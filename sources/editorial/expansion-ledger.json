@@ -477,6 +477,10 @@
         {
           "source": "Author approval of consolidated AS08.4 Option C",
           "decision": "Professional stewardship of inland waterways; three new codices and ten targeted additive revisions. Maritime identity, crew qualifications and mentorship, shore-service communities, established Lockkeepers and Mira Dalen heritage, and civilian–military distinctions."
+        },
+        {
+          "source": "Author approval of AS09.5 V01–V05 exact proofs, U01/U02 reuse, and consolidated Architecture, Settlement and Civilian Visual Culture canon package",
+          "decision": "Five exact illustrative masters and two approved additional contextual placements, with approved provenance, captions and accessibility text. No new codices or independent historical, geographic, architectural or institutional claims."
         }
       ],
       "withheld": [
@@ -6775,6 +6779,10 @@
         {
           "source": "Author approval, consolidated AS04.4 transport and settlement networks package",
           "decision": "Four transportation modes, five functional national corridors, Fornstein major hub without compulsory centralisation, six mixed public-private ownership and administration arrangements, four urban transport modes adapted to demand, military transportation institutionally distinct and lawful use of civilian infrastructure, luxury civilian aviation up to approximately twenty passengers, no exact route alignments or coordinates."
+        },
+        {
+          "source": "Author approval of AS09.5 V01–V05 exact proofs, U01/U02 reuse, and consolidated Architecture, Settlement and Civilian Visual Culture canon package",
+          "decision": "Five exact illustrative masters and two approved additional contextual placements, with approved provenance, captions and accessibility text. No new codices or independent historical, geographic, architectural or institutional claims."
         }
       ],
       "withheld": [
@@ -7047,6 +7055,10 @@
         {
           "source": "Author approval of consolidated AS08.4 Option C",
           "decision": "Professional stewardship of inland waterways; three new codices and ten targeted additive revisions. Maritime identity, crew qualifications and mentorship, shore-service communities, established Lockkeepers and Mira Dalen heritage, and civilian–military distinctions."
+        },
+        {
+          "source": "Author approval of AS09.5 V01–V05 exact proofs, U01/U02 reuse, and consolidated Architecture, Settlement and Civilian Visual Culture canon package",
+          "decision": "Five exact illustrative masters and two approved additional contextual placements, with approved provenance, captions and accessibility text. No new codices or independent historical, geographic, architectural or institutional claims."
         }
       ],
       "withheld": [
@@ -7215,6 +7227,10 @@
         {
           "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
           "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        },
+        {
+          "source": "Author approval of AS09.5 V01–V05 exact proofs, U01/U02 reuse, and consolidated Architecture, Settlement and Civilian Visual Culture canon package",
+          "decision": "Five exact illustrative masters and two approved additional contextual placements, with approved provenance, captions and accessibility text. No new codices or independent historical, geographic, architectural or institutional claims."
         }
       ],
       "withheld": [
@@ -7521,6 +7537,10 @@
         {
           "source": "Author approval, consolidated AS05.8 social classes and contemporary tensions, Option C",
           "decision": "Uneven but socially mobile industrial republic; seven descriptive socioeconomic groupings, seven mobility pathways, eight contemporary tensions, six regional pressures, five lifespan-related economic considerations and seven civilian association categories. No legal caste hierarchy, guaranteed political authority from wealth or ancestry, automatic restoration of dissolved Clans, or change to established constitutional representation and term limits."
+        },
+        {
+          "source": "Author approval of AS09.5 V01–V05 exact proofs, U01/U02 reuse, and consolidated Architecture, Settlement and Civilian Visual Culture canon package",
+          "decision": "Five exact illustrative masters and two approved additional contextual placements, with approved provenance, captions and accessibility text. No new codices or independent historical, geographic, architectural or institutional claims."
         }
       ],
       "withheld": [
@@ -7811,6 +7831,10 @@
         {
           "source": "Author approval, consolidated AS05.7 arts, literature, media and sports, Option C",
           "decision": "Layered cultural civilisation: four artistic traditions, five musical traditions, seven literary genres, independent and mixed media with four formats, conventional recording and cinema, eight sporting categories, four flexible competition arrangements and eight cultural institution categories. No Aux audio, television or modern digital multimedia; no universal racial sporting segregation. Existing constitutional protections retained."
+        },
+        {
+          "source": "Author approval of AS09.5 V01–V05 exact proofs, U01/U02 reuse, and consolidated Architecture, Settlement and Civilian Visual Culture canon package",
+          "decision": "Five exact illustrative masters and two approved additional contextual placements, with approved provenance, captions and accessibility text. No new codices or independent historical, geographic, architectural or institutional claims."
         }
       ],
       "withheld": [
@@ -11114,6 +11138,10 @@
         {
           "source": "Author approval of consolidated AS08.8 Option C",
           "decision": "Service and citizenship; three new codices and twelve targeted additive revisions. Completion of contractual service, civilian reintegration and employment, service-related welfare and recognition, veterans’ communities, historical remembrance and constitutional citizenship."
+        },
+        {
+          "source": "Author approval of AS09.5 V01–V05 exact proofs, U01/U02 reuse, and consolidated Architecture, Settlement and Civilian Visual Culture canon package",
+          "decision": "Five exact illustrative masters and two approved additional contextual placements, with approved provenance, captions and accessibility text. No new codices or independent historical, geographic, architectural or institutional claims."
         }
       ],
       "withheld": [
@@ -14061,6 +14089,28 @@
       "withheld": [
         "No purported original legal manuscript, signatories, exact historical dates, ceremonial reconstructions or new constitutional instruments. Voltrune quotation occasion/date and original uniform details unspecified.",
         "Civilian state emblem and official seal deferred. EM09 and AS10 paused; preserve atlas and 135 accepted placements, including all approved flag and heraldry masters. Eleven revised historical masters remain a separate recovery task."
+      ]
+    },
+    "AS09.5": {
+      "newArticles": [],
+      "revisedArticles": [
+        "westmere",
+        "archonian-community-institutions",
+        "archonian-arts-and-artistic-traditions",
+        "archon-maritime-forces",
+        "archon-veterans-and-civilian-reintegration",
+        "archonian-cultural-traditions",
+        "archonian-inland-commerce"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of AS09.5 V01–V05 exact proofs, U01/U02 reuse, and consolidated Architecture, Settlement and Civilian Visual Culture canon package",
+          "decision": "Five exact illustrative masters and two approved additional contextual placements, with approved provenance, captions and accessibility text. No new codices or independent historical, geographic, architectural or institutional claims."
+        }
+      ],
+      "withheld": [
+        "All incidental architecture, anonymous persons, objects, clothes, transport and facilities are illustrative; no new dates, sites, designs, names, rules, events or symbolism. Inland maritime service only.",
+        "Existing national flag, atlas, 139 accepted artwork placements and original reuse placements remain unchanged. Civilian state emblem and official seal deferred; EM09 and AS10 paused. Eleven revised masters remain a separate recovery requirement."
       ]
     }
   }

@@ -9,7 +9,10 @@ const tree='26687b86e71338e4ace99717c7a2b9186d541a1b';
 const production='dac2de1d6b989651b498d3e8cbce7e0f88c7cab6';
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:20*1024*1024}).trimEnd();
 const historical=p=>execFileSync('git',['show',tree+':'+p],{maxBuffer:20*1024*1024});
-const read=p=>readFileSync(new URL('../'+p,import.meta.url));
+const acceptedAS094='9e35f8998e0d76e2673dab1a6c80ebef026c46ff';
+const acceptedAS094Tree='1590341542f5edfc58753c58a28ff683118b99dc';
+// Retain every AS09.4 assertion against its immutable accepted snapshot; AS09.5 independently protects the entire live tree.
+const read=p=>execFileSync('git',['show',acceptedAS094Tree+':'+p],{maxBuffer:20*1024*1024});
 const text=p=>read(p).toString('utf8');
 const article=id=>'src/content/articles/'+id+'.md';
 const hash=b=>createHash('sha256').update(b).digest('hex');
@@ -27,7 +30,7 @@ const placements=[
 ];
 test('AS09.4 exact documentary proofs, four additive contextual figures, complete AS09.3 tree and 135 existing placements preserved',()=>{
  assert.equal(record.baseline,baseline);assert.equal(record.baselineTree,tree);assert.equal(record.production,production);assert.equal(record.baselineCI,501);
- if(process.env.CI)assert.equal(git('rev-parse',baseline+'^{tree}'),tree);
+ if(process.env.CI){assert.equal(git('rev-parse',baseline+'^{tree}'),tree);assert.equal(git('rev-parse',acceptedAS094+'^{tree}'),acceptedAS094Tree);}
  assert.deepEqual(record.newArticles,[]);assert.deepEqual(record.revisedArticles,ids);
  assert.deepEqual(record.approvedProofs,placements.map(x=>x[0]));
  assert.deepEqual(record.paused,['EM09','AS10']);assert.equal(record.recoveryPending,11);
@@ -36,9 +39,9 @@ test('AS09.4 exact documentary proofs, four additive contextual figures, complet
  assert.equal(record.masterTimelineChanges,0);assert.equal(record.atlasChanges,0);
  const allowed=[...ids.map(article),...placements.map(x=>x[1]),manifest,proofManifest,'PHASE-6-WORK-PLAN.md','sources/editorial/expansion-ledger.json','tests/as09-3-authorised-expansion.test.mjs','tests/as09-4-authorised-expansion.test.mjs','scripts/check-site.mjs','scripts/audit-editorial.mjs','scripts/check-whole-site-browser.mjs','scripts/check-er03-browser.mjs'].sort();
  assert.deepEqual(record.allowedPaths,allowed);
- assert.deepEqual(git('diff','--name-only',tree,'--').split('\n').sort(),allowed,'complete accepted-tree diff; no unrelated changes');
+ assert.deepEqual(git('diff','--name-only',tree,acceptedAS094Tree,'--').split('\n').sort(),allowed,'complete accepted-tree diff; no unrelated changes');
  const baseArticles=Object.fromEntries(git('ls-tree','-r',tree,'src/content/articles/').split('\n').map(l=>[l.split('\t')[1],l.split(' ')[2].split('\t')[0]]));
- const live=readdirSync(new URL('../src/content/articles/',import.meta.url)).filter(n=>n.endsWith('.md')).map(n=>'src/content/articles/'+n).sort();
+ const live=git('ls-tree','-r','--name-only',acceptedAS094Tree,'src/content/articles/').split('\n').filter(n=>n.endsWith('.md')).sort();
  assert.equal(live.length,498);assert.deepEqual(live,Object.keys(baseArticles).sort());
  for(const p of live)if(!ids.map(article).includes(p))assert.equal(blob(read(p)),baseArticles[p],p+' exact preservation');
  assert.deepEqual(record.edits.map(x=>x.id),ids);assert.deepEqual(record.newArtworkPlacements.map(x=>x.article),ids);
@@ -77,8 +80,8 @@ test('AS09.4 exact documentary proofs, four additive contextual figures, complet
  assert.equal(126+flag.newArtworkPlacements.length+heraldry.newArtworkPlacements.length,135);
  assert.equal(135+record.newArtworkPlacements.length,139);
  for(const [p,h] of Object.entries({...flag.artworkSha256,...heraldry.artworkSha256}))assert.equal(hash(read(p)),h,p+' prior master preserved');
- assert.deepEqual(git('diff','--name-only',tree,'--','public').split('\n').sort(),placements.map(x=>x[1]).sort());
- assert.equal(git('diff','--name-only',tree,'--','src/components','src/data','src/layouts','src/lib','src/pages','src/styles','.github','phase-viii','sources/master-timeline'),'');
+ assert.deepEqual(git('diff','--name-only',tree,acceptedAS094Tree,'--','public').split('\n').sort(),placements.map(x=>x[1]).sort());
+ assert.equal(git('diff','--name-only',tree,acceptedAS094Tree,'--','src/components','src/data','src/layouts','src/lib','src/pages','src/styles','.github','phase-viii','sources/master-timeline'),'');
  assert.deepEqual(record.provenance[2].incorporatedAssets.map(a=>a.sha256),['7d1156388273765fbdd2127af564a3437959f6088d8cbe254d9aa2982a370e73','1900acef6e0f823681cc9220345dbbd4fd6f69f439c7d5f50ced7707863324b3']);
  assert.deepEqual(record.provenance[3].incorporatedAssets.map(a=>a.sha256),['d5d67801b6f0ac61ddc709fb2b019fea54eee9b4e6521503c8c6a7ad58ec2af3']);
  assert.match(text(article('lorraine-voltrune')),/<blockquote><p>The uniform belongs to the Sphere, not to the blood of the one who wears it\.<\/p><\/blockquote>/);

@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "package": "AS09.5",
+  "baseline": "9e35f8998e0d76e2673dab1a6c80ebef026c46ff",
+  "baselineTree": "1590341542f5edfc58753c58a28ff683118b99dc",
+  "production": "dac2de1d6b989651b498d3e8cbce7e0f88c7cab6",
+  "baselineCI": 502,
+  "baselineEvidence": {
+    "head": "9e35f8998e0d76e2673dab1a6c80ebef026c46ff",
+    "ci": 502,
+    "artifact": 17200122546,
+    "sha256": "05a7fe82cf72ceaa5b5aedd85109c25b0e35206a63126a78e9a2f42801f12718",
+    "zipCRC": "passed",
+    "routes": 510,
+    "visits": 1020,
+    "links": 24154,
+    "fragments": 5166,
+    "articles": 498,
+    "protectedBlobs": 555,
+    "expandedConfigurations": 1992,
+    "representativeArticles": 168,
+    "representativeScreenshots": 1344,
+    "flagScreenshots": 16,
+    "heraldryScreenshots": 56,
+    "documentaryScreenshots": 32,
+    "totalScreenshots": 1448,
+    "approvedPlacements": 139,
+    "failures": 0
+  },
+  "model": "Option C — source-led architecture, settlement and civilian visual culture",
+  "newArticles": [],
+  "revisedArticles": [
+    "westmere",
+    "archonian-community-institutions",
+    "archonian-arts-and-artistic-traditions",
+    "archon-maritime-forces",
+    "archon-veterans-and-civilian-reintegration",
+    "archonian-cultural-traditions",
+    "archonian-inland-commerce"
+  ],
+  "approvedProofs": [
+    "AS09.5-V01",
+    "AS09.5-V02",
+    "AS09.5-V03",
+    "AS09.5-V04",
+    "AS09.5-V05"
+  ],
+  "approvedReuse": [
+    "U01",
+    "U02"
+  ],
+  "authorDecisions": [
+    {
+      "source": "Author approval of AS09.5 V01–V05 exact proofs, U01/U02 reuse, and consolidated Architecture, Settlement and Civilian Visual Culture canon package",
+      "decision": "Five exact illustrative masters and two approved additional contextual placements, with approved provenance, captions and accessibility text. No new codices or independent historical, geographic, architectural or institutional claims."
+    }
+  ],
+  "withheld": [
+    "All incidental architecture, anonymous persons, objects, clothes, transport and facilities are illustrative; no new dates, sites, designs, names, rules, events or symbolism. Inland maritime service only.",
+    "Existing national flag, atlas, 139 accepted artwork placements and original reuse placements remain unchanged. Civilian state emblem and official seal deferred; EM09 and AS10 paused. Eleven revised masters remain a separate recovery requirement."
+  ],
+  "workPackage": {
+    "newArticles": [],
+    "revisedArticles": [
+      "westmere",
+      "archonian-community-institutions",
+      "archonian-arts-and-artistic-traditions",
+      "archon-maritime-forces",
+      "archon-veterans-and-civilian-reintegration",
+      "archonian-cultural-traditions",
+      "archonian-inland-commerce"
+    ],
+    "sources": [
+      {
+        "source": "Author approval of AS09.5 V01–V05 exact proofs, U01/U02 reuse, and consolidated Architecture, Settlement and Civilian Visual Culture canon package",
+        "decision": "Five exact illustrative masters and two approved additional contextual placements, with approved provenance, captions and accessibility text. No new codices or independent historical, geographic, architectural or institutional claims."
+      }
+    ],
+    "withheld": [
+      "All incidental architecture, anonymous persons, objects, clothes, transport and facilities are illustrative; no new dates, sites, designs, names, rules, events or symbolism. Inland maritime service only.",
+      "Existing national flag, atlas, 139 accepted artwork placements and original reuse placements remain unchanged. Civilian state emblem and official seal deferred; EM09 and AS10 paused. Eleven revised masters remain a separate recovery requirement."
+    ]
+  },
+  "paused": [
+    "EM09",
+    "AS10"
+  ],
+  "recoveryPending": 11,
+  "targetArticles": 498,
+  "publicRoutes": 510,
+  "productionArticles": 497,
+  "existingArtworkPlacements": 139,
+  "targetArtworkPlacements": 146,
+  "masterTimelineChanges": 0,
+  "atlasChanges": 0,
+  "edits": [
+    {
+      "id": "westmere",
+      "baselineBlob": "b950cc343f605af2a3b527077d08c7d3c81486f1",
+      "changes": [
+        {
+          "before": "Westmere's river commerce and aviation connect it to the western corridor of the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/), [Archonian Inland Commerce](/Galatonia/articles/archonian-inland-commerce/) and [Archonian Civilian Aviation](/Galatonia/articles/archonian-civilian-aviation/). No civilian airport location or specific route is established.\n",
+          "after": "Westmere's river commerce and aviation connect it to the western corridor of the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/), [Archonian Inland Commerce](/Galatonia/articles/archonian-inland-commerce/) and [Archonian Civilian Aviation](/Galatonia/articles/archonian-civilian-aviation/). No civilian airport location or specific route is established.\n\n<figure class=\"article-illustration\" id=\"as095-v01-westmere\"><a href=\"/Galatonia/images/as095-v01-westmere.png\" aria-label=\"View larger illustration: Westmere\"><img src=\"/Galatonia/images/as095-v01-westmere.png\" alt=\"Elevated view of an inland river settlement with warehouses, quay commerce, period vehicles and a distant propeller aircraft.\" width=\"1536\" height=\"1024\" loading=\"lazy\" decoding=\"async\" /></a><figcaption>Illustrative panorama of Westmere, highlighting the settlement's river commerce and regional aviation. The town layout, buildings and vehicle details are representative rather than definitive geographical or technical specifications.</figcaption></figure>\n"
+        }
+      ]
+    },
+    {
+      "id": "archonian-community-institutions",
+      "baselineBlob": "a3e271a9d718549eba14e7727b35e661af933ab0",
+      "changes": [
+        {
+          "before": "## Related context\n",
+          "after": "<figure class=\"article-illustration\" id=\"as095-v02-archonian-community-institutions\"><a href=\"/Galatonia/images/as095-v02-archonian-community-institutions.png\" aria-label=\"View larger illustration: Archonian Community Institutions\"><img src=\"/Galatonia/images/as095-v02-archonian-community-institutions.png\" alt=\"Neighbours of different ages and peoples gathering in a community hall, sharing craft knowledge and arranging furniture and refreshments.\" width=\"1536\" height=\"1024\" loading=\"lazy\" decoding=\"async\" /></a><figcaption>Illustrative view of voluntary community life in the Archon Sphere, depicting practical mentorship and preparations for a gathering.</figcaption></figure>\n\n## Related context\n"
+        }
+      ]
+    },
+    {
+      "id": "archonian-arts-and-artistic-traditions",
+      "baselineBlob": "d11447be7ca7b620b21a06616416d9522e180864",
+      "changes": [
+        {
+          "before": "## Related context\n",
+          "after": "<figure class=\"article-illustration\" id=\"as095-v03-archonian-arts-and-artistic-traditions\"><a href=\"/Galatonia/images/as095-v03-archonian-arts-and-artistic-traditions.png\" aria-label=\"View larger illustration: Archonian Arts and Artistic Traditions\"><img src=\"/Galatonia/images/as095-v03-archonian-arts-and-artistic-traditions.png\" alt=\"Visitors explore a gallery displaying classical portraiture and sculpture, a civic painting, patterned textiles and an industrial-modernist landscape.\" width=\"1536\" height=\"1024\" loading=\"lazy\" decoding=\"async\" /></a><figcaption>Illustrative gallery scene bringing together imperial classical, post-Settlement civic, industrial-modernist and ancestral or regional artistic traditions.</figcaption></figure>\n\n## Related context\n"
+        }
+      ]
+    },
+    {
+      "id": "archon-maritime-forces",
+      "baselineBlob": "ef68a4b45ff3a982e8c02e283609222a923f9db6",
+      "changes": [
+        {
+          "before": "## Organisation\n",
+          "after": "<figure class=\"article-illustration\" id=\"as095-v04-archon-maritime-forces\"><a href=\"/Galatonia/images/as095-v04-archon-maritime-forces.png\" aria-label=\"View larger illustration: Archon Maritime Forces\"><img src=\"/Galatonia/images/as095-v04-archon-maritime-forces.png\" alt=\"Personnel carrying out ordinary shore duties beside a brick workshop and landing facilities, with small inland service craft and a wooded opposite riverbank.\" width=\"1536\" height=\"1024\" loading=\"lazy\" decoding=\"async\" /></a><figcaption>Illustrative River Station of the inland Archon Maritime Forces, with workshops, landing facilities and routine shore-service activity. Watercraft, working attire and facility layout are representative.</figcaption></figure>\n\n## Organisation\n"
+        }
+      ]
+    },
+    {
+      "id": "archon-veterans-and-civilian-reintegration",
+      "baselineBlob": "8b09dc451c29602b7f372b7b3afcc12a7b73ead9",
+      "changes": [
+        {
+          "before": "## Lifespans and professional transitions\n",
+          "after": "<figure class=\"article-illustration\" id=\"as095-v05-archon-veterans-and-civilian-reintegration\"><a href=\"/Galatonia/images/as095-v05-archon-veterans-and-civilian-reintegration.png\" aria-label=\"View larger illustration: Archon Veterans and Civilian Reintegration\"><img src=\"/Galatonia/images/as095-v05-archon-veterans-and-civilian-reintegration.png\" alt=\"Civilian workers discussing a mechanical component and technical drawing in a transport workshop, while another worker operates machinery.\" width=\"1536\" height=\"1024\" loading=\"lazy\" decoding=\"async\" /></a><figcaption>Illustrative civilian technical workplace, representing occupational experience that former service personnel may bring to civilian employment.</figcaption></figure>\n\n## Lifespans and professional transitions\n"
+        }
+      ]
+    },
+    {
+      "id": "archonian-cultural-traditions",
+      "baselineBlob": "126efe0732c5e960b0893361934de880ba0faa13",
+      "changes": [
+        {
+          "before": "## Related context\n",
+          "after": "<figure class=\"article-illustration\" id=\"as095-u01-archonian-cultural-traditions\"><a href=\"/Galatonia/em06/em06-m065-1440w.webp\" aria-label=\"View larger illustration: Fornstein\"><img src=\"/Galatonia/em06/em06-m065-720w.webp\" srcset=\"/Galatonia/em06/em06-m065-720w.webp 720w, /Galatonia/em06/em06-m065-1440w.webp 1440w\" sizes=\"(max-width: 899px) 90vw, 700px\" alt=\"Pedestrians and a tram along a commercial street with a domed building in the distance.\" width=\"1440\" height=\"960\" loading=\"lazy\" decoding=\"async\" /></a><figcaption>Illustrative street scene of everyday life in Fornstein. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.</figcaption></figure>\n\n## Related context\n"
+        }
+      ]
+    },
+    {
+      "id": "archonian-inland-commerce",
+      "baselineBlob": "f878e0371913686625f48bd4c884f3c6d3c52588",
+      "changes": [
+        {
+          "before": "## Civilian and military responsibilities\n",
+          "after": "<figure class=\"article-illustration\" id=\"as095-u02-archonian-inland-commerce\"><a href=\"/Galatonia/em06/em06-m010-1440w.webp\" aria-label=\"View larger illustration: Stillbank\"><img src=\"/Galatonia/em06/em06-m010-720w.webp\" srcset=\"/Galatonia/em06/em06-m010-720w.webp 720w, /Galatonia/em06/em06-m010-1440w.webp 1440w\" sizes=\"(max-width: 899px) 90vw, 700px\" alt=\"Workers and civilians near cargo, cranes and a river port.\" width=\"1440\" height=\"810\" loading=\"lazy\" decoding=\"async\" /></a><figcaption>Illustrative view of inland port commerce in Stillbank. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.</figcaption></figure>\n\n## Civilian and military responsibilities\n"
+        }
+      ]
+    }
+  ],
+  "expectedSources": {
+    "westmere": "---\ntitle: \"Westmere\"\nsummary: \"Westmere, an Archonian settlement associated with river commerce and regional aviation.\"\nsection: geography\nstatus: canon\ninfobox:\n  \"Civilisation\": \"Archon Sphere\"\n  \"Region\": \"Western waterways\"\n  \"Principal identity\": \"River commerce and regional aviation\"\nrelated:\n  - archon-territories\n  - archon-sphere\n  - westmere-air-station\n  - archonian-transportation-networks\n  - archonian-inland-commerce\n  - archonian-civilian-aviation\n---\n**Westmere** is an Archonian settlement in the western waterways of the [Archon Sphere](/Galatonia/articles/archon-sphere/). It is known for river commerce and regional aviation.\n\nThe settlement is associated with [Westmere Air Station](/Galatonia/articles/westmere-air-station/), established in 1618 A.Di. The institution's history does not establish the date of foundation of the civilian settlement, its exact location or municipal boundaries.\n\n## Contemporary character\n\nWestmere is a significant specialised settlement associated with river commerce and aviation. Its regional identity does not imply that the established military air station is a civilian airport; the detailed arrangements for civilian aviation remain unspecified.\n\nSee [Archon Territories](/Galatonia/articles/archon-territories/) for its regional context. Its founding date, precise geographical location, population, municipal boundaries, individual institutions and detailed historical development remain unspecified.\n\nWestmere's river commerce and aviation connect it to the western corridor of the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/), [Archonian Inland Commerce](/Galatonia/articles/archonian-inland-commerce/) and [Archonian Civilian Aviation](/Galatonia/articles/archonian-civilian-aviation/). No civilian airport location or specific route is established.\n\n<figure class=\"article-illustration\" id=\"as095-v01-westmere\"><a href=\"/Galatonia/images/as095-v01-westmere.png\" aria-label=\"View larger illustration: Westmere\"><img src=\"/Galatonia/images/as095-v01-westmere.png\" alt=\"Elevated view of an inland river settlement with warehouses, quay commerce, period vehicles and a distant propeller aircraft.\" width=\"1536\" height=\"1024\" loading=\"lazy\" decoding=\"async\" /></a><figcaption>Illustrative panorama of Westmere, highlighting the settlement's river commerce and regional aviation. The town layout, buildings and vehicle details are representative rather than definitive geographical or technical specifications.</figcaption></figure>\n",
+    "archonian-community-institutions": "---\ntitle: \"Archonian Community Institutions\"\nsummary: \"Voluntary civilian associations and shared community facilities.\"\nsection: peoples\nstatus: canon\ninfobox:\n  \"Civilisation\": \"Archon Sphere\"\n  \"Reference year\": \"1762 A.Di.\"\nrelated:\n  - archon-sphere\n  - archonian-cultural-traditions\n  - archonian-healthcare-and-welfare\n  - fornstein\n  - archonian-family-and-household-life\n  - archonian-intergenerational-relations\n  - archonian-civic-celebrations\n  - archonian-regional-and-institutional-observances\n  - archonian-arts-and-artistic-traditions\n  - archonian-sports-and-recreation\n  - archonian-social-mobility\n  - archonian-civilian-associations\n---\n**Archonian community institutions** comprise voluntary civilian organisations and shared facilities through which residents cooperate beyond formal government structures.\n\n## Community establishments\n\nMentorship, apprenticeships and mutual assistance provide pathways to advancement. Voluntary civilian associations represent socioeconomic and cultural concerns without acquiring independent governmental authority. See [Archonian Social Mobility](/Galatonia/articles/archonian-social-mobility/), [Archonian Civilian Associations](/Galatonia/articles/archonian-civilian-associations/).\n\nCultural societies, museums, galleries, performance venues and sporting associations contribute to civilian cultural life through public, commercial, charitable and independent arrangements. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Sports and Recreation](/Galatonia/articles/archonian-sports-and-recreation/).\n\nVoluntary community institutions support local celebrations, communal meals, cultural exhibitions and regional or institutional observances. See [Archonian Civic Celebrations](/Galatonia/articles/archonian-civic-celebrations/), [Archonian Regional and Institutional Observances](/Galatonia/articles/archonian-regional-and-institutional-observances/).\n\n| Institution | Principal purpose |\n| --- | --- |\n| Neighbourhood associations | Local cooperation and community concerns. |\n| Mutual assistance societies | Support during illness, bereavement and economic hardship. |\n| Cultural associations | Preservation of ancestral languages and traditions. |\n| Professional societies | Occupational relationships, education and mentorship. |\n| Religious communities | Worship, spiritual guidance and charitable activities. |\n| Community halls | Gatherings, celebrations and civilian social activities. |\n\nThese establishments are voluntary civilian institutions rather than additional branches of government. Their character varies by settlement and economic activity. Manufacturing and professional associations may shape industrial neighbourhoods, while agricultural cooperation may shape rural communities.\n\nCommunity institutions complement rather than replace public welfare and civilian administration. Specific organisations, founding dates, membership rules and funding arrangements remain unspecified.\n\n<figure class=\"article-illustration\" id=\"as095-v02-archonian-community-institutions\"><a href=\"/Galatonia/images/as095-v02-archonian-community-institutions.png\" aria-label=\"View larger illustration: Archonian Community Institutions\"><img src=\"/Galatonia/images/as095-v02-archonian-community-institutions.png\" alt=\"Neighbours of different ages and peoples gathering in a community hall, sharing craft knowledge and arranging furniture and refreshments.\" width=\"1536\" height=\"1024\" loading=\"lazy\" decoding=\"async\" /></a><figcaption>Illustrative view of voluntary community life in the Archon Sphere, depicting practical mentorship and preparations for a gathering.</figcaption></figure>\n\n## Related context\n\n[Archon Sphere](/Galatonia/articles/archon-sphere/); [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/); [Archonian Healthcare and Welfare](/Galatonia/articles/archonian-healthcare-and-welfare/); [Fornstein](/Galatonia/articles/fornstein/); [Archonian Family and Household Life](/Galatonia/articles/archonian-family-and-household-life/); [Archonian Intergenerational Relations](/Galatonia/articles/archonian-intergenerational-relations/).\n",
+    "archonian-arts-and-artistic-traditions": "---\ntitle: \"Archonian Arts and Artistic Traditions\"\nsummary: \"Classical, civic, industrial and ancestral artistic traditions.\"\nsection: peoples\nstatus: canon\ninfobox:\n  \"Civilisation\": \"Archon Sphere\"\n  \"Reference year\": \"1762 A.Di.\"\nrelated:\n  - archon-sphere\n  - archonian-cultural-traditions\n  - archonian-regional-cultures\n  - archonian-community-institutions\n  - fornstein\n  - archonian-music-and-performing-arts\n---\n**Archonian artistic traditions** combine inherited artistic forms with modern industrial popular culture. The traditions overlap and are not restricted to particular peoples.\n\n## Artistic traditions\n\n| Tradition | Characteristics |\n| --- | --- |\n| Imperial classical tradition | Elaborate portraits, monumental sculpture, ceremonial art and decorative craftsmanship inherited from Arkos. |\n| Post-Settlement civic tradition | Depictions of ordinary citizens, constitutional reconstruction, revolutionary history and shared civilisation. |\n| Industrial modernism | Machinery, engineering, industrial landscapes, geometric forms and technological advancement. |\n| Ancestral and regional arts | Woodcarving, metalwork, textiles, ornamental crafts and traditions preserved through families and communities. |\n\n## Cultural institutions\n\n| Institution | Function |\n| --- | --- |\n| Museums | Historical, artistic and scientific preservation. |\n| Libraries | Literature, education and public access to knowledge. |\n| Art galleries | Exhibitions and artistic patronage. |\n| Theatres and concert halls | Performing arts and public entertainment. |\n| Publishing houses | Commercial and scholarly publications. |\n| Broadcasting establishments | Radio news, music and entertainment. |\n| Sporting associations | Organisation of clubs and competitions. |\n| Cultural societies | Preservation and development of regional and ancestral traditions. |\n\nPublic institutions, commercial enterprises, charities and independent associations may participate in cultural life. Named artists, movements beyond these broad categories, artworks and individual establishments remain unspecified.\n\n<figure class=\"article-illustration\" id=\"as095-v03-archonian-arts-and-artistic-traditions\"><a href=\"/Galatonia/images/as095-v03-archonian-arts-and-artistic-traditions.png\" aria-label=\"View larger illustration: Archonian Arts and Artistic Traditions\"><img src=\"/Galatonia/images/as095-v03-archonian-arts-and-artistic-traditions.png\" alt=\"Visitors explore a gallery displaying classical portraiture and sculpture, a civic painting, patterned textiles and an industrial-modernist landscape.\" width=\"1536\" height=\"1024\" loading=\"lazy\" decoding=\"async\" /></a><figcaption>Illustrative gallery scene bringing together imperial classical, post-Settlement civic, industrial-modernist and ancestral or regional artistic traditions.</figcaption></figure>\n\n## Related context\n\n[Archon Sphere](/Galatonia/articles/archon-sphere/); [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/); [Archonian Regional Cultures](/Galatonia/articles/archonian-regional-cultures/); [Archonian Community Institutions](/Galatonia/articles/archonian-community-institutions/); [Fornstein](/Galatonia/articles/fornstein/); [Archonian Music and Performing Arts](/Galatonia/articles/archonian-music-and-performing-arts/).\n",
+    "archon-maritime-forces": "---\ntitle: \"Archon Maritime Forces\"\nsummary: \"The inland-waterway service of the landlocked Archon Sphere, responsible for military watercraft, riverine security, waterborne transportation and associated establishments.\"\nsection: military\nstatus: placeholder\ninfobox:\n  \"Civilisation\": \"Archon Sphere\"\n  \"Parent institution\": \"Archon Armed Forces\"\n  \"National coordination\": \"General Headquarters\"\n  \"Geographical character\": \"Landlocked; inland waterways\"\n  \"Principal vessels\": \"River patrol craft, transports, barges and engineering vessels\"\n  \"Reference year\": \"1762 A.Di.\"\nrelated:\n  - archon-armed-forces\n  - archon-general-headquarters\n  - archon-sphere\n  - archon-territories\n  - mesomaic-coastal-territories\n  - military-institutions\n  - archon-military-watercraft\n  - v-04-waypost\n  - v-17-lockward\n  - v-26-watchreed\n  - v-32-ferryhand\n  - v-41-millback\n  - v-45-loadmere\n  - v-53-crosswell\n  - archon-maritime-flotillas-and-detachments\n  - archon-waterway-commands\n  - archon-river-stations\n  - archon-maritime-training-establishments\n  - archon-formation-honours\n  - archon-named-military-formations\n  - 6th-lockkeepers-flotilla\n  - archonian-inland-commerce\n  - archonian-maritime-commercial-access\n  - southern-continental-strategic-relations\n  - archon-defence-doctrine\n  - archon-maritime-forces-professional-culture\n  - archon-watercraft-personnel-and-crew-culture\n  - archon-maritime-shore-service-culture\n---\nThe **Archon Maritime Forces** are the inland-waterway service branch of the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/), responsible for military waterborne transportation, patrol, engineering support and the administration of inland military vessels. Descended from the waterborne capabilities of the Arkos Imperial Formations, the service developed alongside the reconstruction and industrialisation of the Archon military. By 1762 A.Di., its fleet consists of patrol craft, transports, tugs, barges and specialist engineering vessels, supported by permanent shore establishments under the national coordination of [General Headquarters](/Galatonia/articles/archon-general-headquarters/) (GHQ).\n\nUnlike an ocean-going navy, the Maritime Forces are shaped by the landlocked geography of the Archon Sphere. Their service identity reflects professional responsibilities in aquatic environments rather than possession of a sovereign coastline.\n\n## Geography and institutional character\n\nCommercial maritime access through foreign operators remains distinct from the inland military responsibilities of the service and confers no ocean-going fleet or basing rights. See [Archonian Maritime Commercial Access](/Galatonia/articles/archonian-maritime-commercial-access/); [Southern Continental Strategic Relations](/Galatonia/articles/southern-continental-strategic-relations/).\n\nThe [Archon Territories](/Galatonia/articles/archon-territories/) occupy the central continental interior, encompassing forests, hills, plains and inland waterways. The Mesomaic buffer zone and [Mesomaic Coastal Territories](/Galatonia/articles/mesomaic-coastal-territories/) separate the Sphere from the southern ocean. The Sphere has no sovereign coastline.\n\nThe Misan Republic lies west of the Sphere and possesses an extensive riverine military tradition. Communities of the Thalassian Concord inhabit waterways within Misan. These communities and the Mesomaic Matriarchy represent distinct political entities, not extensions of the Archon military establishment.\n\nThe Maritime Forces administer military activity on the Sphere's own inland waters. The service does not possess sovereign ocean ports by virtue of its maritime designation. Any foreign port access or passage through foreign waters depends upon the arrangements governing those territories.\n\n## Historical development\n\n### Imperial inheritance and reconstruction\n\nWaterways served as means of transportation and administration during the Arkos imperial period. The Imperial Formations employed watercraft as part of their wider military establishment. Following the [Great Settlement](/Galatonia/history/#event-115) in 851 A.Di. and the [foundation of the Archon Sphere](/Galatonia/history/#event-116) in 852 A.Di., inherited waterborne capabilities were incorporated into the reconstructed Armed Forces.\n\nThe early military's infantry-first tradition gave waterborne transportation and support an auxiliary role. Over time, the professional responsibilities associated with watercraft and inland-waterway establishments developed a distinct institutional identity.\n\n### Industrial development\n\nThe [First Loretician–Archon War](/Galatonia/history/#event-140) of 1274–1282 A.Di. and subsequent expansion of military manufacturing increased the importance of military supply institutions. Waterborne carriage remained one means of transporting military personnel and equipment where waterways permitted it.\n\nIndustrialisation and the development of mechanical propulsion gradually transformed the equipment available to inland-waterway services. The [mechanisation of military transport](/Galatonia/history/#event-163) in 1576–1600 A.Di., the Second Loretician–Archon War and subsequent modernisation formed part of the wider industrial environment in which the contemporary Maritime Forces developed. The service retained its inland-waterway orientation.\n\n## Institutional responsibilities\n\n| Function | Institutional scope |\n| --- | --- |\n| Inland-waterway security | Military patrol and protection responsibilities on inland waters |\n| Waterborne transportation | Movement of personnel, equipment and suitable supplies by water |\n| Inspection | Inspection duties within assigned military authority |\n| Engineering support | Watercraft and specialist personnel supporting land-force river crossings and associated works |\n| Watercraft administration | Management, inspection and maintenance of military vessels and facilities |\n| Maritime liaison | Professional liaison with foreign maritime and riverine authorities through authorised arrangements |\n\nThe service's inspection and security responsibilities do not establish general jurisdiction over civilian policing or foreign waterways. The Maritime Forces provide military waterborne support without assuming the land forces' responsibility for their own formations.\n\n<figure class=\"article-illustration\" id=\"as095-v04-archon-maritime-forces\"><a href=\"/Galatonia/images/as095-v04-archon-maritime-forces.png\" aria-label=\"View larger illustration: Archon Maritime Forces\"><img src=\"/Galatonia/images/as095-v04-archon-maritime-forces.png\" alt=\"Personnel carrying out ordinary shore duties beside a brick workshop and landing facilities, with small inland service craft and a wooded opposite riverbank.\" width=\"1536\" height=\"1024\" loading=\"lazy\" decoding=\"async\" /></a><figcaption>Illustrative River Station of the inland Archon Maritime Forces, with workshops, landing facilities and routine shore-service activity. Watercraft, working attire and facility layout are representative.</figcaption></figure>\n\n## Organisation\n\nThe service distinguishes watercraft formations from shore-based establishments. Craft are grouped into detachments or flotillas according to the institutional requirements of the waterways and facilities they serve. Their composition varies with vessel type and assigned responsibility.\n\n| Establishment | Typical commander | Administrative role |\n| --- | --- | --- |\n| Watercraft Detachment | Lieutenant | Assigned vessels and personnel |\n| Flotilla | Major | Multiple detachments |\n| River Station | Captain or Major | Inland shore facilities |\n| Waterway Command | Lieutenant Colonel | Regional maritime administration |\n| Maritime Forces Headquarters | Senior appointed officer | Service-wide administration |\n\nWaterway Commands coordinate flotillas and River Stations as distinct establishments. Vessel complements and personnel strengths vary according to the authorised responsibilities of the formation. See [Archon Maritime Flotillas and Detachments](/Galatonia/articles/archon-maritime-flotillas-and-detachments/) and [Archon Waterway Commands](/Galatonia/articles/archon-waterway-commands/).\n\nInland landing facilities, workshops and storage establishments support the administration and maintenance of vessels. These facilities are situated on inland waters rather than sovereign ocean ports. Technical and instructional establishments maintain the professional qualifications required for watercraft operation, mechanical maintenance and associated engineering duties.\n\nThe service authority administers these establishments within the common standards of GHQ. Its organisation does not reproduce the standard land-force platoon, company and battalion hierarchy as a universal establishment for watercraft.\n\nShore administration and instruction are described in [Archon River Stations](/Galatonia/articles/archon-river-stations/) and [Archon Maritime Training Establishments](/Galatonia/articles/archon-maritime-training-establishments/).\n\n## Watercraft\n\nThe Maritime Forces employ vessels suited to inland navigation. Their broad equipment categories comprise river patrol craft, transports, barges and specialist engineering vessels. The categories describe professional responsibilities rather than universal vessel designs, inventories or crew strengths.\n\nIndustrial machinery and selected magical engineering applications form part of the wider Archon manufacturing tradition. Watercraft maintenance depends upon suitable mechanical components, materials, workshops and trained personnel. The service's inland-waterway responsibilities do not imply a fleet of ocean-going capital ships.\n\n### Watercraft catalogue\n\n| Vessel | Production (A.Di.) | Role | Status |\n| --- | --- | --- | --- |\n| [V-04 Waypost](/Galatonia/articles/v-04-waypost/) | 1579–1631 | Mechanically propelled river launch | Historical; retired |\n| [V-17 Lockward](/Galatonia/articles/v-17-lockward/) | 1692–1730 | River patrol launch | Historical; retired |\n| [V-26 Watchreed](/Galatonia/articles/v-26-watchreed/) | 1736–1762 (ongoing) | River patrol craft | Current service |\n| [V-32 Ferryhand](/Galatonia/articles/v-32-ferryhand/) | 1741–1762 (ongoing) | Personnel and equipment transport | Current service |\n| [V-41 Millback](/Galatonia/articles/v-41-millback/) | 1748–1762 (ongoing) | Inland tug | Current service |\n| [V-45 Loadmere](/Galatonia/articles/v-45-loadmere/) | 1750–1762 (ongoing) | Unpowered cargo barge | Current service |\n| [V-53 Crosswell](/Galatonia/articles/v-53-crosswell/) | 1755–1762 (ongoing) | Engineering support craft | Current service |\n\nSee [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) for individual vessel histories and the V-series designation.\n\n## Personnel\n\nThe professional identity of the service encompasses stewardship of inland military watercraft, the occupational traditions of crews and the responsibilities of shore establishments. See [Archon Maritime Forces Professional Culture](/Galatonia/articles/archon-maritime-forces-professional-culture/); [Archon Watercraft Personnel and Crew Culture](/Galatonia/articles/archon-watercraft-personnel-and-crew-culture/); [Archon Maritime Shore Service Culture](/Galatonia/articles/archon-maritime-shore-service-culture/).\n\nThe Maritime Forces participate in the common [Archon military personnel and recruitment system](/Galatonia/articles/archon-military-personnel-and-recruitment/). Academy or direct-entry officer preparation is distinct from the professional qualifications required for watercraft appointments.\n\nWatercraft crews, engineering and maintenance specialists, communications personnel, administrative staff and shore establishment personnel constitute distinct professional components of the service. Qualifications for watercraft duties are separate from military grade. Technical appointments require the professional qualifications appropriate to their responsibilities. The [Archon Military Training and Education](/Galatonia/articles/archon-military-training-and-education/) framework provides common standards alongside the branch's own occupational instruction.\n\nThe service follows the common principles of racial equality, professional assessment and institutional integration of the reconstructed Armed Forces. No racial bars restrict entry to the Maritime Forces or attainment of commissioned rank. Its professional identity is based upon waterway duties rather than racial affiliation.\n\nThe inland shore establishments form part of the wider [Archon Military Support Institutions](/Galatonia/articles/archon-military-support-institutions/). Their professional responsibilities reflect the service's watercraft and facilities rather than the personnel structure of a land-force support company.\n\n## Relationship with General Headquarters and other services\n\nInland maritime service contributes to the common defence establishment through its distinct geographical responsibilities and professional qualifications. See [Archon Defence Doctrine](/Galatonia/articles/archon-defence-doctrine/).\n\nThe service's professional leadership administers military watercraft and inland-waterway establishments under the common constitutional and administrative framework. GHQ coordinates its requirements with those of the land and aerial branches and retains responsibility for national defence administration, procurement oversight, training standards and mobilisation.\n\nThe Maritime Forces maintain a distinct institutional identity while supporting the wider Armed Forces. Their geographical remit reflects the continental position of the Archon Sphere and the separate political authority of neighbouring riverine and maritime civilisations.\n\nThe [Archon Land Forces](/Galatonia/articles/archon-land-forces/) article describes the army's history, organisation and relationship with the wider Armed Forces.\n\nFurther detail on military recognition appears in [Archon Formation Honours](/Galatonia/articles/archon-formation-honours/).\n\n## Selected formation histories\n\nSelected formations and their associated traditions are described in [Named Formations of the Archon Armed Forces](/Galatonia/articles/archon-named-military-formations/), [6th Lockkeepers Flotilla](/Galatonia/articles/6th-lockkeepers-flotilla/).\n\nCivilian shipping and [Archonian Inland Commerce](/Galatonia/articles/archonian-inland-commerce/) remain distinct from the military remit of the Maritime Forces. The use of civilian transport infrastructure by the Armed Forces is subject to lawful arrangements.\n",
+    "archon-veterans-and-civilian-reintegration": "---\ntitle: \"Archon Veterans and Civilian Reintegration\"\nsummary: \"Completion of contractual military service, civilian occupations and the professional experience of former personnel.\"\nsection: military\nstatus: canon\ninfobox:\n  \"Reference year\": \"1762 A.Di.\"\nrelated:\n  - archon-armed-forces\n  - archon-military-personnel-and-recruitment\n  - archon-professional-military-development\n  - archonian-employment-standards\n  - archon-veterans-welfare-and-service-recognition\n  - archon-veterans-communities-and-civilian-military-relations\n---\n**Veterans and civilian reintegration in the Archon Sphere** concern the transition from regular employment in the [Archon Armed Forces](/Galatonia/articles/archon-armed-forces/) to civilian life. Release from regular service is distinct from retirement from employment generally, particularly in a society whose constituent peoples differ in lifespan and maturation.\n\n## Completion of service\n\nThe regular [military personnel and recruitment system](/Galatonia/articles/archon-military-personnel-and-recruitment/) provides for voluntary contractual service. Enlisted personnel undertake an initial five-year bond. Commissioned officers also have an initial five-year obligation; military-sponsored further education completed by direct-entry officers adds three years to their existing bond. On fulfilment of their applicable obligations, personnel may seek a further contract or return to civilian life. Personnel records distinguish qualifications, grade, appointments and completed obligations.\n\n## Civilian employment\n\nMilitary professional education and occupational experience can be relevant to civilian work in administration, transportation, engineering, communications and other occupations. [Professional military development](/Galatonia/articles/archon-professional-military-development/) records individual qualifications separately from military grade. Where an occupation requires a civilian qualification, previous military experience does not dispense with its requirements.\n\nFormer personnel enter civilian employment under the established [Archonian employment standards](/Galatonia/articles/archonian-employment-standards/). These include occupational freedom, contractual protection, workplace safety and protection against unlawful discriminatory employment practices. Prior military grade does not confer a civilian appointment or guarantee employment.\n\n<figure class=\"article-illustration\" id=\"as095-v05-archon-veterans-and-civilian-reintegration\"><a href=\"/Galatonia/images/as095-v05-archon-veterans-and-civilian-reintegration.png\" aria-label=\"View larger illustration: Archon Veterans and Civilian Reintegration\"><img src=\"/Galatonia/images/as095-v05-archon-veterans-and-civilian-reintegration.png\" alt=\"Civilian workers discussing a mechanical component and technical drawing in a transport workshop, while another worker operates machinery.\" width=\"1536\" height=\"1024\" loading=\"lazy\" decoding=\"async\" /></a><figcaption>Illustrative civilian technical workplace, representing occupational experience that former service personnel may bring to civilian employment.</figcaption></figure>\n\n## Lifespans and professional transitions\n\nA return to civilian employment may occur after one service obligation or a longer military career. Differences in working life and maturity among the peoples of the Sphere mean that departure from the military does not denote a common chronological age or stage of civilian retirement.\n\nThe transition may also involve healthcare, welfare or retirement considerations described in [Archon Veterans’ Welfare and Service Recognition](/Galatonia/articles/archon-veterans-welfare-and-service-recognition/). Professional relationships and involvement in civilian society are discussed in [Archon Veterans’ Communities and Civilian–Military Relations](/Galatonia/articles/archon-veterans-communities-and-civilian-military-relations/).\n",
+    "archonian-cultural-traditions": "---\ntitle: \"Archonian Cultural Traditions\"\nsummary: \"Convergence of ancestral customs and shared civilian traditions.\"\nsection: peoples\nstatus: canon\ninfobox:\n  \"Civilisation\": \"Archon Sphere\"\n  \"Reference year\": \"1762 A.Di.\"\nrelated:\n  - archon-sphere\n  - fornstein\n  - archonian-peoples\n  - archonian-national-identity\n  - archonian-regional-cultures\n  - archonian-linguistic-traditions\n  - archonian-naming-conventions\n  - archonian-civilian-worship\n  - archonian-family-and-household-life\n  - archonian-community-institutions\n  - archonian-everyday-life\n  - archonian-civilian-clothing-and-fashion\n  - archonian-cuisine-and-dining-culture\n  - archonian-civic-celebrations\n  - archonian-arts-and-artistic-traditions\n  - archonian-music-and-performing-arts\n  - archonian-literature-and-publishing\n  - archonian-cinema-and-popular-entertainment\n---\n**Archonian cultural traditions** reflect centuries of interaction among the constituent peoples. Ancestral customs coexist with shared national traditions; cultural convergence does not require their abandonment.\n\n## Cultural exchange\n\nClassical, civic, industrial and regional artistic traditions coexist with diverse musical, literary and cinematic practices. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Music and Performing Arts](/Galatonia/articles/archonian-music-and-performing-arts/), [Archonian Literature and Publishing](/Galatonia/articles/archonian-literature-and-publishing/), [Archonian Cinema and Popular Entertainment](/Galatonia/articles/archonian-cinema-and-popular-entertainment/).\n\nNational civic celebrations include shared cultural exhibitions, communal dining, neighbourhood festivities and family observances while retaining local and ancestral variation. See [Archonian Civic Celebrations](/Galatonia/articles/archonian-civic-celebrations/).\n\nIndustrial clothing, regional cuisine and shared civilian commercial life coexist with ancestral material traditions. See [Everyday Life in the Archon Sphere](/Galatonia/articles/archonian-everyday-life/), [Archonian Civilian Clothing and Fashion](/Galatonia/articles/archonian-civilian-clothing-and-fashion/), [Archonian Cuisine and Dining Culture](/Galatonia/articles/archonian-cuisine-and-dining-culture/).\n\nDiverse family and household traditions coexist with shared civic life. Voluntary community organisations support cultural continuity, mutual assistance and local cooperation. See [Archonian Family and Household Life](/Galatonia/articles/archonian-family-and-household-life/), [Archonian Community Institutions](/Galatonia/articles/archonian-community-institutions/).\n\nAncestral religious traditions and individual spiritual convictions coexist with shared Archonian civilian life. No compulsory national religious observance is established. See [Archonian Civilian Worship](/Galatonia/articles/archonian-civilian-worship/).\n\nAncestral languages and naming customs coexist with national linguistic practices; families may preserve or adapt their traditions. See [Archonian Linguistic Traditions](/Galatonia/articles/archonian-linguistic-traditions/), [Archonian Naming Conventions](/Galatonia/articles/archonian-naming-conventions/).\n\nSchools, workplaces, scholarship, commerce, civilian institutions and neighbourhoods connect people of different ancestries. Professional dignity and institutional belonging are common ideals. The metropolitan society of Fornstein illustrates the coexistence of communal institutions and shared civic life. Cultural exchange varies among regions, households and settlements.\n\nThe development of a common culture has not eliminated differences in ancestral practices or social experience. Ancestral language names, particular religious and local festivals, household customs and individual artistic works remain unspecified.\n\n<figure class=\"article-illustration\" id=\"as095-u01-archonian-cultural-traditions\"><a href=\"/Galatonia/em06/em06-m065-1440w.webp\" aria-label=\"View larger illustration: Fornstein\"><img src=\"/Galatonia/em06/em06-m065-720w.webp\" srcset=\"/Galatonia/em06/em06-m065-720w.webp 720w, /Galatonia/em06/em06-m065-1440w.webp 1440w\" sizes=\"(max-width: 899px) 90vw, 700px\" alt=\"Pedestrians and a tram along a commercial street with a domed building in the distance.\" width=\"1440\" height=\"960\" loading=\"lazy\" decoding=\"async\" /></a><figcaption>Illustrative street scene of everyday life in Fornstein. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.</figcaption></figure>\n\n## Related context\n\n[Archon Sphere](/Galatonia/articles/archon-sphere/); [Fornstein](/Galatonia/articles/fornstein/); [Archonian Peoples](/Galatonia/articles/archonian-peoples/); [Archonian National Identity](/Galatonia/articles/archonian-national-identity/); [Archonian Regional Cultures](/Galatonia/articles/archonian-regional-cultures/).\n",
+    "archonian-inland-commerce": "---\ntitle: \"Archonian Inland Commerce\"\nsummary: \"Civilian inland shipping, river freight and commercial exchange through the Sphere's waterways.\"\nsection: magic-technology\nstatus: canon\ninfobox:\n  \"Civilisation\": \"Archon Sphere\"\n  \"Scope\": \"Civilian transportation\"\nrelated:\n  - archonian-transportation-networks\n  - archon-territories\n  - archon-maritime-forces\n  - stillbank\n  - westmere\n  - archonian-international-trade\n  - archonian-commercial-logistics\n  - archon-maritime-forces-professional-culture\n---\n**Archonian inland commerce** supports bulk transport and regional trade through the Sphere's inland waterways. Merchant companies, cooperatives and public operators participate in inland shipping within the [Archonian Transportation Networks](/Galatonia/articles/archonian-transportation-networks/).\n\n## Commercial geography\n\nInland shipping supports domestic logistics and international trade. Foreign waterway and port access remains subject to lawful arrangements. See [Archonian International Trade](/Galatonia/articles/archonian-international-trade/); [Archonian Commercial Logistics](/Galatonia/articles/archonian-commercial-logistics/).\n\nThe western corridor supports river freight and trade with Misan. [Stillbank](/Galatonia/articles/stillbank/) is a major inland port, with shipyards, freight terminals and merchant establishments; [Westmere](/Galatonia/articles/westmere/) combines river commerce and regional aviation. Agricultural produce, timber, raw materials and heavy industrial goods are important categories of inland cargo.\n\n<figure class=\"article-illustration\" id=\"as095-u02-archonian-inland-commerce\"><a href=\"/Galatonia/em06/em06-m010-1440w.webp\" aria-label=\"View larger illustration: Stillbank\"><img src=\"/Galatonia/em06/em06-m010-720w.webp\" srcset=\"/Galatonia/em06/em06-m010-720w.webp 720w, /Galatonia/em06/em06-m010-1440w.webp 1440w\" sizes=\"(max-width: 899px) 90vw, 700px\" alt=\"Workers and civilians near cargo, cranes and a river port.\" width=\"1440\" height=\"810\" loading=\"lazy\" decoding=\"async\" /></a><figcaption>Illustrative view of inland port commerce in Stillbank. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.</figcaption></figure>\n\n## Civilian and military responsibilities\n\nThe professional responsibilities of inland military maritime personnel remain distinct from civilian commercial administration. See [Archon Maritime Forces Professional Culture](/Galatonia/articles/archon-maritime-forces-professional-culture/).\n\nCivilian shipping is distinct from the [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/). Foreign waterway access remains subject to the arrangements governing the relevant territories. The [Archon Territories](/Galatonia/articles/archon-territories/) remain landlocked; inland ports do not constitute sovereign ocean ports.\n\nSpecific navigation routes, treaties, merchant fleets, companies, cargo volumes, tariffs, locks and facility locations remain unspecified.\n"
+  },
+  "newArtworkPlacements": [
+    {
+      "proof": "AS09.5-V01",
+      "asset": "public/images/as095-v01-westmere.png",
+      "sha256": "3f180d818d399df0d0ffcd4986ff8b37d2f0e9293c0f4154c2e27b140e168c38",
+      "sourceFile": "AS09.5-V01_Westmere.png",
+      "article": "westmere",
+      "target": "contemporary-character",
+      "id": "as095-v01-westmere",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Elevated view of an inland river settlement with warehouses, quay commerce, period vehicles and a distant propeller aircraft.",
+      "caption": "Illustrative panorama of Westmere, highlighting the settlement's river commerce and regional aviation. The town layout, buildings and vehicle details are representative rather than definitive geographical or technical specifications.",
+      "src": "/Galatonia/images/as095-v01-westmere.png",
+      "fullResolutionLink": "/Galatonia/images/as095-v01-westmere.png"
+    },
+    {
+      "proof": "AS09.5-V02",
+      "asset": "public/images/as095-v02-archonian-community-institutions.png",
+      "sha256": "fa7ab1bf5cbce09180bb150933e46027506cede2201b0c31b64b800077033bd5",
+      "sourceFile": "AS09.5-V02_Archonian_Community_Hall.png",
+      "article": "archonian-community-institutions",
+      "target": "community-establishments",
+      "id": "as095-v02-archonian-community-institutions",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Neighbours of different ages and peoples gathering in a community hall, sharing craft knowledge and arranging furniture and refreshments.",
+      "caption": "Illustrative view of voluntary community life in the Archon Sphere, depicting practical mentorship and preparations for a gathering.",
+      "src": "/Galatonia/images/as095-v02-archonian-community-institutions.png",
+      "fullResolutionLink": "/Galatonia/images/as095-v02-archonian-community-institutions.png"
+    },
+    {
+      "proof": "AS09.5-V03",
+      "asset": "public/images/as095-v03-archonian-arts-and-artistic-traditions.png",
+      "sha256": "bc8a3f344f1da3d544125cf8f9c47bf1d222751b5510714e0607cabfa1b85dd9",
+      "sourceFile": "AS09.5-V03_Archonian_Gallery_of_Arts.png",
+      "article": "archonian-arts-and-artistic-traditions",
+      "target": "cultural-institutions",
+      "id": "as095-v03-archonian-arts-and-artistic-traditions",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Visitors explore a gallery displaying classical portraiture and sculpture, a civic painting, patterned textiles and an industrial-modernist landscape.",
+      "caption": "Illustrative gallery scene bringing together imperial classical, post-Settlement civic, industrial-modernist and ancestral or regional artistic traditions.",
+      "src": "/Galatonia/images/as095-v03-archonian-arts-and-artistic-traditions.png",
+      "fullResolutionLink": "/Galatonia/images/as095-v03-archonian-arts-and-artistic-traditions.png"
+    },
+    {
+      "proof": "AS09.5-V04",
+      "asset": "public/images/as095-v04-archon-maritime-forces.png",
+      "sha256": "83a79057f2791d89064f540c6edcd90d6231fd570f7b6eaa91d7c3ecc14966a0",
+      "sourceFile": "AS09.5-V04_Inland_Maritime_Establishment.png",
+      "article": "archon-maritime-forces",
+      "target": "institutional-responsibilities",
+      "id": "as095-v04-archon-maritime-forces",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Personnel carrying out ordinary shore duties beside a brick workshop and landing facilities, with small inland service craft and a wooded opposite riverbank.",
+      "caption": "Illustrative River Station of the inland Archon Maritime Forces, with workshops, landing facilities and routine shore-service activity. Watercraft, working attire and facility layout are representative.",
+      "src": "/Galatonia/images/as095-v04-archon-maritime-forces.png",
+      "fullResolutionLink": "/Galatonia/images/as095-v04-archon-maritime-forces.png"
+    },
+    {
+      "proof": "AS09.5-V05",
+      "asset": "public/images/as095-v05-archon-veterans-and-civilian-reintegration.png",
+      "sha256": "f03ceca3b3074209a6f068abe82b297d2d96ff0e865b6c85da1381d16b920f0e",
+      "sourceFile": "AS09.5-V05_Life_After_Military_Service.png",
+      "article": "archon-veterans-and-civilian-reintegration",
+      "target": "civilian-employment",
+      "id": "as095-v05-archon-veterans-and-civilian-reintegration",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Civilian workers discussing a mechanical component and technical drawing in a transport workshop, while another worker operates machinery.",
+      "caption": "Illustrative civilian technical workplace, representing occupational experience that former service personnel may bring to civilian employment.",
+      "src": "/Galatonia/images/as095-v05-archon-veterans-and-civilian-reintegration.png",
+      "fullResolutionLink": "/Galatonia/images/as095-v05-archon-veterans-and-civilian-reintegration.png"
+    }
+  ],
+  "reusePlacements": [
+    {
+      "proof": "U01",
+      "reusedArtwork": "EM06-M065",
+      "originalArticle": "fornstein",
+      "originalTarget": "urban-society",
+      "masterSha256": "aa38b6fa7fa782da940e469dcc61ee7db36e4369c5affc6c7e0436f68df7f437",
+      "derivatives": {
+        "/Galatonia/em06/em06-m065-720w.webp": "ff15c29f405ae68b1881001a4512fcfcf86a0cb4f26d8c2dc722d4121533d21f",
+        "/Galatonia/em06/em06-m065-1440w.webp": "58bdad132f7fae44bce0da58e74b5d9f1e578dd6273cae2f66d793be8922f4f4"
+      },
+      "archive": "Galatonia_EM06_incremental_northgarde_to_motorcar_2026-12-13.zip",
+      "archiveMember": "approved/AS-AV04-009-fornstein-urban-life.png",
+      "article": "archonian-cultural-traditions",
+      "target": "cultural-exchange",
+      "id": "as095-u01-archonian-cultural-traditions",
+      "width": 1440,
+      "height": 960,
+      "alt": "Pedestrians and a tram along a commercial street with a domed building in the distance.",
+      "caption": "Illustrative street scene of everyday life in Fornstein. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "src": "/Galatonia/em06/em06-m065-720w.webp",
+      "fullResolutionLink": "/Galatonia/em06/em06-m065-1440w.webp"
+    },
+    {
+      "proof": "U02",
+      "reusedArtwork": "EM06-M010",
+      "originalArticle": "stillbank",
+      "originalTarget": "contemporary-character",
+      "masterSha256": "4027eec98a9897a8ae7c503766016f2fd4ec38623b6136a4fd9ce6bf91ae9082",
+      "derivatives": {
+        "/Galatonia/em06/em06-m010-720w.webp": "73754eba475d3d416154ea8bbc3c3ced0d2dde39402725e73f8cec90eba768ca",
+        "/Galatonia/em06/em06-m010-1440w.webp": "b267287686629bbf9eeeebdf481f88b8d131dc75c361fa6b6cc39d34aa1c0d43"
+      },
+      "archive": "Galatonia_Phase_VIII_Artwork_Backup_2026-12-13.zip",
+      "archiveMember": "approved/AS-AV04-004-stillbank-port.png",
+      "article": "archonian-inland-commerce",
+      "target": "commercial-geography",
+      "id": "as095-u02-archonian-inland-commerce",
+      "width": 1440,
+      "height": 810,
+      "alt": "Workers and civilians near cargo, cranes and a river port.",
+      "caption": "Illustrative view of inland port commerce in Stillbank. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "src": "/Galatonia/em06/em06-m010-720w.webp",
+      "fullResolutionLink": "/Galatonia/em06/em06-m010-1440w.webp"
+    }
+  ],
+  "artworkSha256": {
+    "public/images/as095-v01-westmere.png": "3f180d818d399df0d0ffcd4986ff8b37d2f0e9293c0f4154c2e27b140e168c38",
+    "public/images/as095-v02-archonian-community-institutions.png": "fa7ab1bf5cbce09180bb150933e46027506cede2201b0c31b64b800077033bd5",
+    "public/images/as095-v03-archonian-arts-and-artistic-traditions.png": "bc8a3f344f1da3d544125cf8f9c47bf1d222751b5510714e0607cabfa1b85dd9",
+    "public/images/as095-v04-archon-maritime-forces.png": "83a79057f2791d89064f540c6edcd90d6231fd570f7b6eaa91d7c3ecc14966a0",
+    "public/images/as095-v05-archon-veterans-and-civilian-reintegration.png": "f03ceca3b3074209a6f068abe82b297d2d96ff0e865b6c85da1381d16b920f0e",
+    "sources/editorial/as09-5-proof-manifest.json": "83787a6ae3d5d436e37959bc4cddba53996ded4641e769b9bb4514507c18a848"
+  },
+  "provenance": [
+    {
+      "proof": "AS09.5-V01",
+      "source": "Westmere; Archonian Civilian Aviation; Archonian Inland Commerce. Westmere is in the western waterways, associated with river commerce and regional aviation. Its military air station (1618 A.Di.) does not establish a civilian airport, nor the settlement's founding date. Civilian flight is costly and limited, with luxury passenger craft accommodating approximately twenty passengers.",
+      "class": "Source-led illustrative scene, not documentary evidence",
+      "limitations": "All incidental architecture, anonymous persons, objects, clothes, transport and facilities are illustrative; no new dates, sites, designs, names, rules, events or symbolism. Inland maritime service only."
+    },
+    {
+      "proof": "AS09.5-V02",
+      "source": "Archonian Community Institutions; Archonian Cultural Traditions. Voluntary community halls, associations, cultural societies, mentorship, mutual assistance and communal gatherings coexist with public welfare and do not exercise government authority.",
+      "class": "Source-led illustrative scene, not documentary evidence",
+      "limitations": "All incidental architecture, anonymous persons, objects, clothes, transport and facilities are illustrative; no new dates, sites, designs, names, rules, events or symbolism. Inland maritime service only."
+    },
+    {
+      "proof": "AS09.5-V03",
+      "source": "Archonian Arts and Artistic Traditions; Archonian Cultural Traditions. Four documented broad traditions overlap: imperial classical, post-Settlement civic, industrial modernism, and ancestral/regional arts. Galleries, museums, and other cultural institutions provide settings for exhibits; named artworks, artists or establishments remain unspecified.",
+      "class": "Source-led illustrative scene, not documentary evidence",
+      "limitations": "All incidental architecture, anonymous persons, objects, clothes, transport and facilities are illustrative; no new dates, sites, designs, names, rules, events or symbolism. Inland maritime service only."
+    },
+    {
+      "proof": "AS09.5-V04",
+      "source": "Archon Maritime Forces; Archon River Stations; Archon Military Ranks and Uniforms; Archon Military Symbols and Formation Heritage. The landlocked Sphere maintains inland vessels and permanent shore facilities; stations maintain distinct administrative, engineering, supply, communications and other professional functions. No ocean-going navy or sovereign coastline. Existing military reference charts remain definitive; the two deferred uniform plates are not approved uniform-detail masters.",
+      "class": "Source-led illustrative scene, not documentary evidence",
+      "limitations": "All incidental architecture, anonymous persons, objects, clothes, transport and facilities are illustrative; no new dates, sites, designs, names, rules, events or symbolism. Inland maritime service only."
+    },
+    {
+      "proof": "AS09.5-V05",
+      "source": "Archon Veterans and Civilian Reintegration; Archon Veterans’ Communities and Civilian–Military Relations; Archonian Civilian Associations. Prior service and occupational training may be relevant to civilian employment, but prior grade does not grant an appointment or exempt civilian qualifications. Releases from service are distinct from retirement generally, especially across different lifespans.",
+      "class": "Source-led illustrative scene, not documentary evidence",
+      "limitations": "All incidental architecture, anonymous persons, objects, clothes, transport and facilities are illustrative; no new dates, sites, designs, names, rules, events or symbolism. Inland maritime service only."
+    },
+    {
+      "proof": "U01",
+      "source": "fornstein",
+      "class": "Exact additional use of previously accepted artwork",
+      "limitations": "Illustrative street scene of everyday life in Fornstein. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "archive": "Galatonia_EM06_incremental_northgarde_to_motorcar_2026-12-13.zip",
+      "archiveMember": "approved/AS-AV04-009-fornstein-urban-life.png"
+    },
+    {
+      "proof": "U02",
+      "source": "stillbank",
+      "class": "Exact additional use of previously accepted artwork",
+      "limitations": "Illustrative view of inland port commerce in Stillbank. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "archive": "Galatonia_Phase_VIII_Artwork_Backup_2026-12-13.zip",
+      "archiveMember": "approved/AS-AV04-004-stillbank-port.png"
+    }
+  ],
+  "proofArchiveSha256": "f4f1359689b311a102aaa5e93e845ca2dd8e18b82f66d09bd7ae8bf51124bec6",
+  "proofArchiveLibraryId": "libfile_e2d38a86a1b48191a7293da5248ee622",
+  "allowedPaths": [
+    "PHASE-6-WORK-PLAN.md",
+    "public/images/as095-v01-westmere.png",
+    "public/images/as095-v02-archonian-community-institutions.png",
+    "public/images/as095-v03-archonian-arts-and-artistic-traditions.png",
+    "public/images/as095-v04-archon-maritime-forces.png",
+    "public/images/as095-v05-archon-veterans-and-civilian-reintegration.png",
+    "scripts/audit-editorial.mjs",
+    "scripts/check-site.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/as09-5-proof-manifest.json",
+    "sources/editorial/expansion-ledger.json",
+    "sources/editorial/phase-6-as09-5-civilian-visual-culture.json",
+    "src/content/articles/archon-maritime-forces.md",
+    "src/content/articles/archon-veterans-and-civilian-reintegration.md",
+    "src/content/articles/archonian-arts-and-artistic-traditions.md",
+    "src/content/articles/archonian-community-institutions.md",
+    "src/content/articles/archonian-cultural-traditions.md",
+    "src/content/articles/archonian-inland-commerce.md",
+    "src/content/articles/westmere.md",
+    "tests/as09-4-authorised-expansion.test.mjs",
+    "tests/as09-5-authorised-expansion.test.mjs",
+    "tests/em07-refinements.test.mjs"
+  ]
+}

@@ -46,6 +46,8 @@ Schools, workplaces, scholarship, commerce, civilian institutions and neighbourh
 
 The development of a common culture has not eliminated differences in ancestral practices or social experience. Ancestral language names, particular religious and local festivals, household customs and individual artistic works remain unspecified.
 
+<figure class="article-illustration" id="as095-u01-archonian-cultural-traditions"><a href="/Galatonia/em06/em06-m065-1440w.webp" aria-label="View larger illustration: Fornstein"><img src="/Galatonia/em06/em06-m065-720w.webp" srcset="/Galatonia/em06/em06-m065-720w.webp 720w, /Galatonia/em06/em06-m065-1440w.webp 1440w" sizes="(max-width: 899px) 90vw, 700px" alt="Pedestrians and a tram along a commercial street with a domed building in the distance." width="1440" height="960" loading="lazy" decoding="async" /></a><figcaption>Illustrative street scene of everyday life in Fornstein. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.</figcaption></figure>
+
 ## Related context
 
 [Archon Sphere](/Galatonia/articles/archon-sphere/); [Fornstein](/Galatonia/articles/fornstein/); [Archonian Peoples](/Galatonia/articles/archonian-peoples/); [Archonian National Identity](/Galatonia/articles/archonian-national-identity/); [Archonian Regional Cultures](/Galatonia/articles/archonian-regional-cultures/).

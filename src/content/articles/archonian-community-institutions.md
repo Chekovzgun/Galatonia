@@ -43,6 +43,8 @@ These establishments are voluntary civilian institutions rather than additional 
 
 Community institutions complement rather than replace public welfare and civilian administration. Specific organisations, founding dates, membership rules and funding arrangements remain unspecified.
 
+<figure class="article-illustration" id="as095-v02-archonian-community-institutions"><a href="/Galatonia/images/as095-v02-archonian-community-institutions.png" aria-label="View larger illustration: Archonian Community Institutions"><img src="/Galatonia/images/as095-v02-archonian-community-institutions.png" alt="Neighbours of different ages and peoples gathering in a community hall, sharing craft knowledge and arranging furniture and refreshments." width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption>Illustrative view of voluntary community life in the Archon Sphere, depicting practical mentorship and preparations for a gathering.</figcaption></figure>
+
 ## Related context
 
 [Archon Sphere](/Galatonia/articles/archon-sphere/); [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/); [Archonian Healthcare and Welfare](/Galatonia/articles/archonian-healthcare-and-welfare/); [Fornstein](/Galatonia/articles/fornstein/); [Archonian Family and Household Life](/Galatonia/articles/archonian-family-and-household-life/); [Archonian Intergenerational Relations](/Galatonia/articles/archonian-intergenerational-relations/).
