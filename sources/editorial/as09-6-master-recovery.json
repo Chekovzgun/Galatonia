@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "package": "AS09.6",
+  "source": "AS09.1 verified visual and provenance inventory",
+  "sourceInventorySha256": "752b81cc9a90aa89e3e7ddea445a6f5924506cd2ac4644dad320a8ea418d8ef7",
+  "outstanding": 11,
+  "policy": "Original historical masters and published derivatives remain verified. Missing selected master bytes are an archival recovery requirement, not missing artwork placements. Recover only exact matching SHA-256 bytes; no replacement of currently accepted assets.",
+  "records": [
+    {
+      "id": "EM06-M021",
+      "title": "Artisan passage, revised",
+      "version": "R02",
+      "expectedSelectedMasterSha256": "62c9e567ae2e82977cb4d7d5dfd4aa8e95690632e8e7465cf75a9ac2731476aa",
+      "originalMasterSha256": "29f2a9351591cad551033a8f36951c0e840cecddea4af176d679fd219e17acdb",
+      "originalMasterArchive": "Galatonia_Phase_VIII_Artwork_Backup_2026-12-13.zip",
+      "originalMasterMember": "review/AS-AV08-001-artisan-passage-revised.png",
+      "publicPlacements": 2,
+      "publishedDerivatives": {
+        "em06-m021-720w.webp": {
+          "path": "derivatives/em06-m021-720w.webp",
+          "width": 720,
+          "height": 405,
+          "bytes": 112138,
+          "sha256": "d95058e1c0453921b9d042c42161129e3b3c1f86f9cdd84d9321d5d78476bd7a"
+        },
+        "em06-m021-1440w.webp": {
+          "path": "derivatives/em06-m021-1440w.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 319318,
+          "sha256": "afdefac356c1f5664443b1fba14912d973b1fb4e79c8d44e851775d5c5e80076"
+        }
+      },
+      "status": "outstanding: recover exact approved full-resolution revised master; no replacement or regeneration"
+    },
+    {
+      "id": "EM06-M044",
+      "title": "Industrial Fornstein — railway and factory development",
+      "version": "R02",
+      "expectedSelectedMasterSha256": "25997d59c04704511ed18ec6c744dd71f45eaccc6786a505e334b0ab31417e74",
+      "originalMasterSha256": "cbd599fb69b85f56e26bfd8421a2454db58b00bfa9eaeed6cbe0b615c44e019f",
+      "originalMasterArchive": "Galatonia_EM06_available_originals_northgarde_2026-12-13.zip",
+      "originalMasterMember": "review/AS-AV02-008-industrial-fornstein.png",
+      "publicPlacements": 2,
+      "publishedDerivatives": {
+        "em06-m044-720w.webp": {
+          "path": "derivatives/em06-m044-720w.webp",
+          "width": 720,
+          "height": 433,
+          "bytes": 120646,
+          "sha256": "a7ea4299e386a44d3e04929b75db41067bfde2867e5b1854f5710a98b4b1d194"
+        },
+        "em06-m044-1440w.webp": {
+          "path": "derivatives/em06-m044-1440w.webp",
+          "width": 1440,
+          "height": 865,
+          "bytes": 465144,
+          "sha256": "81a996742eba5ae1abdba2f0120a0f95595384abc698e3533bbaba6cf14f45c5"
+        }
+      },
+      "status": "outstanding: recover exact approved full-resolution revised master; no replacement or regeneration"
+    },
+    {
+      "id": "EM06-M082",
+      "title": "Public utilities — municipal mana distribution facility",
+      "version": "R02",
+      "expectedSelectedMasterSha256": "31d128c98be15b7b08d24d8ce5cd7e8a954c5f5ea8dcc8016f6d1974918d6310",
+      "originalMasterSha256": "5582009bc70cc366864b4c176708db816564e59469ef797aada0b04681dab8d8",
+      "originalMasterArchive": "Galatonia_EM06_incremental_textile_to_utilities_2026-12-13.zip",
+      "originalMasterMember": "approved/AS-AV06-008-public-utilities.png",
+      "publicPlacements": 1,
+      "publishedDerivatives": {
+        "em06-m082-720w.webp": {
+          "path": "derivatives/em06-m082-720w.webp",
+          "width": 720,
+          "height": 432,
+          "bytes": 71432,
+          "sha256": "f3f77fb4d24cf2321403a2b1d3d8eacbf57c2a46527dbc7753c0103f669cad1d"
+        },
+        "em06-m082-1440w.webp": {
+          "path": "derivatives/em06-m082-1440w.webp",
+          "width": 1440,
+          "height": 864,
+          "bytes": 191110,
+          "sha256": "b23e5af01a8c0cd8f71984b7fe14566f01d36c434e8a3215c0c93b29fc113d31"
+        }
+      },
+      "status": "outstanding: recover exact approved full-resolution revised master; no replacement or regeneration"
+    },
+    {
+      "id": "EM06-M083",
+      "title": "Multiracial family life — an afternoon at home",
+      "version": "R03",
+      "expectedSelectedMasterSha256": "3813a67520a6f6dcd7a180ff3d24ee0553638671d8abea94e170f469d66ef9fe",
+      "originalMasterSha256": "7b4ff698da0f0f905f86d0b5f60b0db6ced31413ddcbc278ebc64b07cb4b6189",
+      "originalMasterArchive": "Galatonia_EM06_incremental_society_culture_2026-12-13.zip",
+      "originalMasterMember": "approved/AS-AV07-001-multiracial-family-life.png",
+      "publicPlacements": 2,
+      "publishedDerivatives": {
+        "em06-m083-720w.webp": {
+          "path": "derivatives/em06-m083-720w.webp",
+          "width": 720,
+          "height": 480,
+          "bytes": 76976,
+          "sha256": "ab88c824868fc7ed7a8561f3f8971f61ef7d3acb0429844b2a420e09674650bc"
+        },
+        "em06-m083-1440w.webp": {
+          "path": "derivatives/em06-m083-1440w.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 214560,
+          "sha256": "340ea8c8ce353134e659a5535e57b92ed1ad0f3c14cb1159bf2c07a194b88449"
+        }
+      },
+      "status": "outstanding: recover exact approved full-resolution revised master; no replacement or regeneration"
+    },
+    {
+      "id": "EM06-M084",
+      "title": "Archonian café — afternoon conversation",
+      "version": "R02",
+      "expectedSelectedMasterSha256": "5dc03e53977b68316b17b344af07cdc44a36646607947e1e4b67106234b218b5",
+      "originalMasterSha256": "5d93943e0ab197ddab639e356ee9c3966dbdb828c8689e77c61b85c2053c40c2",
+      "originalMasterArchive": "Galatonia_EM06_incremental_society_culture_2026-12-13.zip",
+      "originalMasterMember": "approved/AS-AV07-002-archonian-cafe.png",
+      "publicPlacements": 2,
+      "publishedDerivatives": {
+        "em06-m084-720w.webp": {
+          "path": "derivatives/em06-m084-720w.webp",
+          "width": 720,
+          "height": 480,
+          "bytes": 78476,
+          "sha256": "f3383310312623fed51b237479987be1747139d5611219aec8ba93a28defb4c4"
+        },
+        "em06-m084-1440w.webp": {
+          "path": "derivatives/em06-m084-1440w.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 202074,
+          "sha256": "c7a317c5e4fc459d65e50fde56aad685775dbbe8bd732616e4d7e5334a679f45"
+        }
+      },
+      "status": "outstanding: recover exact approved full-resolution revised master; no replacement or regeneration"
+    },
+    {
+      "id": "EM06-M086",
+      "title": "Archonian public school — civic studies",
+      "version": "R02",
+      "expectedSelectedMasterSha256": "b919e6227bc052fedc0c9fe27e37947d8719afb40c149a4ac5d4767b9326c98d",
+      "originalMasterSha256": "4a34dd73134114b5089fde41b20fa6f261c4e26c76ca3b0b077b26ff9eff2cf5",
+      "originalMasterArchive": "Galatonia_EM06_incremental_society_culture_2026-12-13.zip",
+      "originalMasterMember": "approved/AS-AV07-003-public-school.png",
+      "publicPlacements": 2,
+      "publishedDerivatives": {
+        "em06-m086-720w.webp": {
+          "path": "derivatives/em06-m086-720w.webp",
+          "width": 720,
+          "height": 480,
+          "bytes": 60580,
+          "sha256": "4f9c27526fbe094f9c52193847a1ddf4339674458cacd0704472ad9531046686"
+        },
+        "em06-m086-1440w.webp": {
+          "path": "derivatives/em06-m086-1440w.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 179288,
+          "sha256": "6f31d7dd73051efdf2496d8f0879f19c35042825ef4afb7fa0a6cc65d860e976"
+        }
+      },
+      "status": "outstanding: recover exact approved full-resolution revised master; no replacement or regeneration"
+    },
+    {
+      "id": "EM06-M087",
+      "title": "Archonian civilian hospital — nursing care",
+      "version": "R02",
+      "expectedSelectedMasterSha256": "0d2196aa005afbc6f42896308f6037b821b75d40aa267b04b1ae36a4ebb5b82e",
+      "originalMasterSha256": "97d7da302177027aa71b3cd684c22d387b586deeef2f33cde4f8e8bf762699d2",
+      "originalMasterArchive": "Galatonia_EM06_incremental_society_culture_2026-12-13.zip",
+      "originalMasterMember": "approved/AS-AV07-004-civilian-hospital.png",
+      "publicPlacements": 2,
+      "publishedDerivatives": {
+        "em06-m087-720w.webp": {
+          "path": "derivatives/em06-m087-720w.webp",
+          "width": 720,
+          "height": 480,
+          "bytes": 55266,
+          "sha256": "e5ef370bad37c036a9c64c0bb70f0bd7edbe1475b475b51650db2c870d4aac2a"
+        },
+        "em06-m087-1440w.webp": {
+          "path": "derivatives/em06-m087-1440w.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 157172,
+          "sha256": "843caa16cdc8ef8008b64bdf8673ba959bf9325bd48b2a63ed8ea19e1ed9ae9b"
+        }
+      },
+      "status": "outstanding: recover exact approved full-resolution revised master; no replacement or regeneration"
+    },
+    {
+      "id": "EM06-M088",
+      "title": "Archonian music and performing arts — chamber concert",
+      "version": "R02",
+      "expectedSelectedMasterSha256": "9e4323b131d63b2d63fedc9369a21211e31a5c32350495a4e15aa9fe7aef027d",
+      "originalMasterSha256": "a8b02af172aa05210b8b4582692ef05c321de37429512d8188a0eb1ed5335cfb",
+      "originalMasterArchive": "Galatonia_EM06_incremental_society_culture_2026-12-13.zip",
+      "originalMasterMember": "approved/AS-AV07-005-music-performing-arts.png",
+      "publicPlacements": 2,
+      "publishedDerivatives": {
+        "em06-m088-720w.webp": {
+          "path": "derivatives/em06-m088-720w.webp",
+          "width": 720,
+          "height": 480,
+          "bytes": 70016,
+          "sha256": "13527a87feabd0133feec3637446380bef8b5c8dba52a4f256790e313617064b"
+        },
+        "em06-m088-1440w.webp": {
+          "path": "derivatives/em06-m088-1440w.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 196428,
+          "sha256": "15e2e5c082b2030826723a5dfad59c861daff210b5280e603024c282f67799cc"
+        }
+      },
+      "status": "outstanding: recover exact approved full-resolution revised master; no replacement or regeneration"
+    },
+    {
+      "id": "EM06-M090",
+      "title": "Archonian national celebrations — civilian festivities",
+      "version": "R02",
+      "expectedSelectedMasterSha256": "68ece29b8027484e98a41f0eb41001fa0cf4cceae111fdf4824a61f989f7250b",
+      "originalMasterSha256": "ef884bc80572476d1b2103ce382f11418c4a34478ff8049d6858014d6f08ef2b",
+      "originalMasterArchive": "Galatonia_EM06_incremental_society_culture_2026-12-13.zip",
+      "originalMasterMember": "approved/AS-AV07-007-national-celebrations.png",
+      "publicPlacements": 2,
+      "publishedDerivatives": {
+        "em06-m090-720w.webp": {
+          "path": "derivatives/em06-m090-720w.webp",
+          "width": 720,
+          "height": 480,
+          "bytes": 80214,
+          "sha256": "d839a2d474b44e7296359cd122c2b8c362bb4382384c06a815cf15daf7645c6e"
+        },
+        "em06-m090-1440w.webp": {
+          "path": "derivatives/em06-m090-1440w.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 217960,
+          "sha256": "6b82c6449f10f38a21f22253c30ef6f8f6730d21adcca4c08f5890dbb838f801"
+        }
+      },
+      "status": "outstanding: recover exact approved full-resolution revised master; no replacement or regeneration"
+    },
+    {
+      "id": "EM06-M091",
+      "title": "The Archonian Tailor",
+      "version": "R02",
+      "expectedSelectedMasterSha256": "dc880901f63925a383d1a9258adc0c833f1d67fd01e4e9354adc51466da01f49",
+      "originalMasterSha256": "c8a548c31a8e603712a9e3a587ab02bbed474f3845dc2279571f4723a530a4a1",
+      "originalMasterArchive": "Galatonia_EM06_incremental_society_culture_2026-12-13.zip",
+      "originalMasterMember": "approved/AS-AV07-008-archonian-tailor.png",
+      "publicPlacements": 2,
+      "publishedDerivatives": {
+        "em06-m091-720w.webp": {
+          "path": "derivatives/em06-m091-720w.webp",
+          "width": 720,
+          "height": 480,
+          "bytes": 60632,
+          "sha256": "2e4a7547e7e1f19be4503891cecd7145ff3e683c1941647f9fa198240ae221d4"
+        },
+        "em06-m091-1440w.webp": {
+          "path": "derivatives/em06-m091-1440w.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 172444,
+          "sha256": "0d3a65d6b365e59ef48bcc68c715da75a7e5cb7c43bfe32a75271950f7d5f8b8"
+        }
+      },
+      "status": "outstanding: recover exact approved full-resolution revised master; no replacement or regeneration"
+    },
+    {
+      "id": "EM06-M097",
+      "title": "Ka7 RHA — recruit familiarisation",
+      "version": "approved-final",
+      "expectedSelectedMasterSha256": "aca703629b03e3c7796ff91984f8326eeec2b2e93983843a9fe56f7785368959",
+      "originalMasterSha256": "0175a5c2b82fa68c6fa978bc7c01f070bfb30a44ab1bd7a36e977b443a250ff0",
+      "originalMasterArchive": "Galatonia_EM06_military_artwork_backup_2026-12-13.zip",
+      "originalMasterMember": "approved/AS-AV08-006-ka7-rha-recruit-training.png",
+      "publicPlacements": 3,
+      "publishedDerivatives": {
+        "em06-m097-720w.webp": {
+          "path": "derivatives/em06-m097-720w.webp",
+          "width": 720,
+          "height": 480,
+          "bytes": 52930,
+          "sha256": "da7d8e71edde32d1e9516d75f927ff81e5a2e867464e61fe45041b94c6cc278b"
+        },
+        "em06-m097-1440w.webp": {
+          "path": "derivatives/em06-m097-1440w.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 143762,
+          "sha256": "e7af88e07223c71f498d86155c0a3db77b1fe29776c22ca06e4499ed5cdfa726"
+        }
+      },
+      "status": "outstanding: recover exact approved full-resolution revised master; no replacement or regeneration"
+    }
+  ]
+}

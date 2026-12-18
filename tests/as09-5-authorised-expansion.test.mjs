@@ -9,7 +9,10 @@ const tree='1590341542f5edfc58753c58a28ff683118b99dc';
 const production='dac2de1d6b989651b498d3e8cbce7e0f88c7cab6';
 const git=(...a)=>execFileSync('git',a,{encoding:'utf8',maxBuffer:20*1024*1024}).trimEnd();
 const historical=p=>execFileSync('git',['show',tree+':'+p],{maxBuffer:20*1024*1024});
-const read=p=>readFileSync(new URL('../'+p,import.meta.url));
+const acceptedAS095='d1bbc15b85afb38f9c4153295629b76f7a52e6d2';
+const acceptedAS095Tree='60f1e10763a9893cacff54baab84f7df0a95bb2e';
+// Preserve every AS09.5 acceptance assertion on its exact immutable snapshot. AS09.6 separately protects the entire current tree.
+const read=p=>execFileSync('git',['show',acceptedAS095Tree+':'+p],{maxBuffer:20*1024*1024});
 const text=p=>read(p).toString('utf8');
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const blob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
@@ -23,7 +26,7 @@ const old=['b950cc343f605af2a3b527077d08c7d3c81486f1','a3e271a9d718549eba14e7727
 const article=id=>'src/content/articles/'+id+'.md';
 test('AS09.5 exact approved masters, two exact reuse placements and complete preservation of AS09.4 accepted tree',()=>{
  assert.equal(record.baseline,baseline);assert.equal(record.baselineTree,tree);assert.equal(record.production,production);assert.equal(record.baselineCI,502);
- if(process.env.CI)assert.equal(git('rev-parse',baseline+'^{tree}'),tree);
+ if(process.env.CI){assert.equal(git('rev-parse',baseline+'^{tree}'),tree);assert.equal(git('rev-parse',acceptedAS095+'^{tree}'),acceptedAS095Tree);}
  assert.deepEqual(record.newArticles,[]);assert.deepEqual(record.revisedArticles,ids);
  assert.deepEqual(record.approvedProofs,hashes.map((_,i)=>'AS09.5-V0'+(i+1)));assert.deepEqual(record.approvedReuse,['U01','U02']);
  assert.deepEqual(record.paused,['EM09','AS10']);assert.equal(record.recoveryPending,11);
@@ -32,9 +35,9 @@ test('AS09.5 exact approved masters, two exact reuse placements and complete pre
  assert.equal(record.masterTimelineChanges,0);assert.equal(record.atlasChanges,0);
  const assets=ids.slice(0,5).map((id,i)=>'public/images/as095-v0'+(i+1)+'-'+id+'.png');
  const allowed=[...ids.map(article),...assets,manifest,proofManifest,'PHASE-6-WORK-PLAN.md','sources/editorial/expansion-ledger.json','tests/as09-4-authorised-expansion.test.mjs','tests/as09-5-authorised-expansion.test.mjs','tests/em07-refinements.test.mjs','scripts/check-site.mjs','scripts/audit-editorial.mjs','scripts/check-whole-site-browser.mjs'].sort();
- assert.deepEqual(record.allowedPaths,allowed);assert.deepEqual(git('diff','--name-only',tree,'--').split('\n').sort(),allowed);
+ assert.deepEqual(record.allowedPaths,allowed);assert.deepEqual(git('diff','--name-only',tree,acceptedAS095Tree,'--').split('\n').sort(),allowed);
  const baseArticles=Object.fromEntries(git('ls-tree','-r',tree,'src/content/articles/').split('\n').map(l=>[l.split('\t')[1],l.split(' ')[2].split('\t')[0]]));
- const live=readdirSync(new URL('../src/content/articles/',import.meta.url)).filter(n=>n.endsWith('.md')).map(n=>'src/content/articles/'+n).sort();
+ const live=git('ls-tree','-r','--name-only',acceptedAS095Tree,'src/content/articles/').split('\n').filter(n=>n.endsWith('.md')).sort();
  assert.equal(live.length,498);assert.deepEqual(live,Object.keys(baseArticles).sort());
  for(const p of live)if(!ids.map(article).includes(p))assert.equal(blob(read(p)),baseArticles[p],p+' exact preservation');
  const proof=JSON.parse(text(proofManifest));assert.equal(hash(read(proofManifest)),record.artworkSha256[proofManifest]);
@@ -68,6 +71,6 @@ test('AS09.5 exact approved masters, two exact reuse placements and complete pre
   for(const [asset,h] of Object.entries(accepted.artworkSha256))assert.equal(hash(read(asset)),h,'protected prior artwork '+asset);
  }
  assert.equal(count,139);assert.equal(count+items.length,146);
- assert.deepEqual(git('diff','--name-only',tree,'--','public').split('\n').sort(),assets.sort());
- assert.equal(git('diff','--name-only',tree,'--','src/components','src/data','src/layouts','src/lib','src/pages','src/styles','.github','phase-viii','sources/master-timeline'),'');
+ assert.deepEqual(git('diff','--name-only',tree,acceptedAS095Tree,'--','public').split('\n').sort(),assets.sort());
+ assert.equal(git('diff','--name-only',tree,acceptedAS095Tree,'--','src/components','src/data','src/layouts','src/lib','src/pages','src/styles','.github','phase-viii','sources/master-timeline'),'');
 });

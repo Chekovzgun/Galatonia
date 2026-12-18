@@ -14112,6 +14112,22 @@
         "All incidental architecture, anonymous persons, objects, clothes, transport and facilities are illustrative; no new dates, sites, designs, names, rules, events or symbolism. Inland maritime service only.",
         "Existing national flag, atlas, 139 accepted artwork placements and original reuse placements remain unchanged. Civilian state emblem and official seal deferred; EM09 and AS10 paused. Eleven revised masters remain a separate recovery requirement."
       ]
+    },
+    "AS09.6": {
+      "newArticles": [],
+      "revisedArticles": [],
+      "sources": [
+        {
+          "source": "Author approval of AS09.6 Consolidation and Release, Option C",
+          "decision": "Reconcile all approved artwork and source records without new canon, edits, images, assets, atlas changes or deployment. Separate production release approval required."
+        }
+      ],
+      "withheld": [
+        "Production release pending separate approval",
+        "Civilian state emblem and official seal deferred",
+        "Eleven exact revised full-resolution masters remain separately recorded for archival recovery",
+        "EM09 and AS10 paused"
+      ]
     }
   }
 }
