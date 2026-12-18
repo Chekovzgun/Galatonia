@@ -33,6 +33,10 @@ The ceremonial passing of the colours between successive company commanders expr
 
 ## Contemporary identity
 
+<figure class="article-illustration" id="as093-c01-8th-colour-company"><a href="/Galatonia/images/8th-colour-company-colours.png" aria-label="View full-resolution Colours of the 8th Colour Company"><img src="/Galatonia/images/8th-colour-company-colours.png" alt="Wine-red company colours with gold edging, two folded gold standards, Roman numeral VIII and the motto The Colours Shall Remain." width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption>Colours of the 8th Colour Company</figcaption></figure>
+
+The company colours comprise a wine-red field with gold edging, two folded gold standards, the Roman numeral VIII and the traditional motto. The field expresses collective resolve and continuity; the gold treatment reflects custodianship and enduring tradition. The folded standards represent the transmission of colours between successive commanders, while VIII identifies the formation. The precise adoption date of the design is not documented.
+
 The transmission of the colours belongs to the wider traditions of [military ceremonial and remembrance](/Galatonia/articles/archon-military-ceremonial-and-remembrance/) and [formation heritage](/Galatonia/articles/archon-military-symbols-and-formation-heritage/). The preservation of those colours remains distinct from individual honours.
 
 The ceremonial continuity of the colours exemplifies formation identity beyond individual command appointments and remains compatible with regular infantry service. See [Archon Regimental Identity and Formation Communities](/Galatonia/articles/archon-regimental-identity-and-formation-communities/); [Archon Infantry Service Culture](/Galatonia/articles/archon-infantry-service-culture/).

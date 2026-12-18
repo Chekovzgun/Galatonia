@@ -25,6 +25,8 @@ Military professional education and occupational experience can be relevant to c
 
 Former personnel enter civilian employment under the established [Archonian employment standards](/Galatonia/articles/archonian-employment-standards/). These include occupational freedom, contractual protection, workplace safety and protection against unlawful discriminatory employment practices. Prior military grade does not confer a civilian appointment or guarantee employment.
 
+<figure class="article-illustration" id="as095-v05-archon-veterans-and-civilian-reintegration"><a href="/Galatonia/images/as095-v05-archon-veterans-and-civilian-reintegration.png" aria-label="View larger illustration: Archon Veterans and Civilian Reintegration"><img src="/Galatonia/images/as095-v05-archon-veterans-and-civilian-reintegration.png" alt="Civilian workers discussing a mechanical component and technical drawing in a transport workshop, while another worker operates machinery." width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption>Illustrative civilian technical workplace, representing occupational experience that former service personnel may bring to civilian employment.</figcaption></figure>
+
 ## Lifespans and professional transitions
 
 A return to civilian employment may occur after one service obligation or a longer military career. Differences in working life and maturity among the peoples of the Sphere mean that departure from the military does not denote a common chronological age or stage of civilian retirement.

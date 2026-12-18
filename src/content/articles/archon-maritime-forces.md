@@ -81,6 +81,8 @@ Industrialisation and the development of mechanical propulsion gradually transfo
 
 The service's inspection and security responsibilities do not establish general jurisdiction over civilian policing or foreign waterways. The Maritime Forces provide military waterborne support without assuming the land forces' responsibility for their own formations.
 
+<figure class="article-illustration" id="as095-v04-archon-maritime-forces"><a href="/Galatonia/images/as095-v04-archon-maritime-forces.png" aria-label="View larger illustration: Archon Maritime Forces"><img src="/Galatonia/images/as095-v04-archon-maritime-forces.png" alt="Personnel carrying out ordinary shore duties beside a brick workshop and landing facilities, with small inland service craft and a wooded opposite riverbank." width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption>Illustrative River Station of the inland Archon Maritime Forces, with workshops, landing facilities and routine shore-service activity. Watercraft, working attire and facility layout are representative.</figcaption></figure>
+
 ## Organisation
 
 The service distinguishes watercraft formations from shore-based establishments. Craft are grouped into detachments or flotillas according to the institutional requirements of the waterways and facilities they serve. Their composition varies with vessel type and assigned responsibility.

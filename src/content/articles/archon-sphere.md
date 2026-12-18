@@ -10,6 +10,10 @@ infobox:
   "Government": "Multiracial Matriarch Council"
   "Presiding office": "Archon (female High Elf)"
   "Represented peoples": "Elves, Humans, Dwarves and Gnomes"
+figure:
+  src: "images/archon-national-flag.png"
+  alt: "Midnight-blue and ivory horizontal bands with a central golden arch and keystone."
+  caption: "National flag of the Archon Sphere"
 related:
   - nations-and-civilisations
   - arkos-empire
@@ -193,6 +197,7 @@ related:
   - continental-industrial-interdependence
   - intensification-of-strategic-competition
   - regional-security-and-diplomatic-independence
+  - flag-of-the-archon-sphere
 ---
 
 The **Archon Sphere** is a multiracial state in the central continental region of the Known World, with its capital at Fornstein. Established in 852 A.Di. following the collapse of the [Arkos Empire](/Galatonia/articles/arkos-empire/), the Sphere emerged from a struggle against imperial racial privilege. Its government brings together representatives of Elves, Humans, Dwarves and Gnomes in a Matriarch Council presided over by a female High Elf holding the office of Archon.
@@ -246,6 +251,8 @@ The [Great Settlement](/Galatonia/history/#event-115) of 851 A.Di. abolished for
 The [postwar fate of the Great Clans](/Galatonia/articles/postwar-fate-of-the-great-clans/) reflected a distinction between hereditary authority and familial or professional continuity. Six Clan institutions survived without constitutional privilege and six were dissolved, while their individual members could remain part of civilian society.
 
 The reconstruction of the military illustrates how the new political order affected professional life. [Lorraine Voltrune](/Galatonia/articles/lorraine-voltrune/), the first Grand Marshal of the Sphere, led efforts to open recruitment and commissioned appointments to the constituent peoples. Former imperial personnel and Browncoat veterans entered a common service, with advancement based on professional suitability rather than ancestry or former political affiliation.
+
+<figure class="article-illustration" id="as094-d03-archon-sphere"><a href="/Galatonia/images/as094-d03-archon-sphere.png" aria-label="View full-resolution Foundation of the Archon Sphere reference plate"><img src="/Galatonia/images/as094-d03-archon-sphere.png" alt="Portrait of Tekan beside the midnight-blue and ivory national flag with its golden arch, accompanied by a summary of the first Archon, Matriarch Council and common citizenship." width="1920" height="1440" loading="lazy" decoding="async" /></a><figcaption>Retrospective exhibit of the foundation of the Archon Sphere (852 A.Di.), incorporating the artistic portrait of Tekan, first Archon, and the national flag adopted at the foundation.</figcaption></figure>
 
 ### Early constitutional development
 
@@ -558,6 +565,8 @@ Industrial clothing, regional cuisine and shared civilian commercial life coexis
 The northern frontier is associated with forestry, frontier solidarity and military remembrance; the central heartland with agricultural customs and Arkosian architectural inheritance. Merchant traditions, river communities and Misan cultural exchange characterise the western waterways, while engineering, industrial communities and craftsmanship distinguish the eastern highlands. The southern territories combine agricultural traditions with cultural exchange through Algonian and Mesomaic connections. Fornstein is a metropolitan centre of scholarship, administration and cosmopolitan culture. These regional identities are descriptive rather than exclusive racial or administrative divisions. See [Archonian Regional Cultures](/Galatonia/articles/archonian-regional-cultures/).
 
 ## National identity and heritage
+
+The [national flag](/Galatonia/articles/flag-of-the-archon-sphere/), adopted in 852 A.Di., identifies the Sphere through a golden open arch set against midnight-blue and ivory bands. Its civic symbolism expresses common citizenship and constitutional continuity, distinct from the military emblem.
 
 Five recognised communities share a national identity developed through cultural convergence, rather than compulsory assimilation. Ancestral customs coexist with national and regional cultures, while prejudice and inherited disparities persist. See [Archonian Peoples](/Galatonia/articles/archonian-peoples/), [Archonian National Identity](/Galatonia/articles/archonian-national-identity/), [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/), [Archonian Regional Cultures](/Galatonia/articles/archonian-regional-cultures/).
 

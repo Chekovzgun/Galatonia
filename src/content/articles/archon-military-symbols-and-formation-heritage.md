@@ -19,9 +19,15 @@ related:
 
 ## Common emblem and insignia
 
-The common military emblem incorporates two crossed swords beneath a golden shield bearing an oak wreath and a central star. It identifies the Armed Forces rather than any individual grade or appointment. The separate insignia of rank and appointment, described in [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/), identify administrative and command distinctions.
+<figure class="article-illustration" id="as093-e01-archon-military-symbols-and-formation-heritage"><img src="/Galatonia/images/archon-armed-forces-emblem.png" alt="Gold outline shield containing a central eight-pointed star, flanked by stylised golden foliage above crossed swords on navy." width="1254" height="1254" loading="lazy" decoding="async" /><figcaption>Common emblem of the Archon Armed Forces</figcaption></figure>
+
+The common military emblem incorporates two crossed swords beneath a gold-outlined shield containing a central star, with stylised oak foliage flanking the shield. It identifies the Armed Forces rather than any individual grade or appointment. The separate insignia of rank and appointment, described in [Archon Military Ranks and Uniforms](/Galatonia/articles/archon-military-ranks-and-uniforms/), identify administrative and command distinctions.
+
+The shield represents protection of the Sphere and its peoples; the central star expresses the unity of the three services. Crossed swords signify collective military service and defence, while the stylised oak foliage expresses endurance, continuity and institutional service. The emblem is distinct from the national flag and from individual or formation honours. Its precise adoption date and original designer are not known.
 
 ## Formation heritage
+
+<figure class="article-illustration" id="as093-c01-archon-military-symbols-and-formation-heritage"><a href="/Galatonia/images/8th-colour-company-colours.png" aria-label="View full-resolution Colours of the 8th Colour Company"><img src="/Galatonia/images/8th-colour-company-colours.png" alt="Wine-red company colours with gold edging, two folded gold standards, Roman numeral VIII and the motto The Colours Shall Remain." width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption>Colours of the 8th Colour Company</figcaption></figure>
 
 Traditional names, colours, mottos and documented honours preserve aspects of collective history. A formation may maintain continuity of identity through changes of personnel and command without implying an unchanged establishment or uninterrupted lineage. The [register of named formations](/Galatonia/articles/archon-named-military-formations/) documents selected histories across the three service branches.
 

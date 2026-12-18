@@ -40,6 +40,8 @@ related:
 
 Public institutions, commercial enterprises, charities and independent associations may participate in cultural life. Named artists, movements beyond these broad categories, artworks and individual establishments remain unspecified.
 
+<figure class="article-illustration" id="as095-v03-archonian-arts-and-artistic-traditions"><a href="/Galatonia/images/as095-v03-archonian-arts-and-artistic-traditions.png" aria-label="View larger illustration: Archonian Arts and Artistic Traditions"><img src="/Galatonia/images/as095-v03-archonian-arts-and-artistic-traditions.png" alt="Visitors explore a gallery displaying classical portraiture and sculpture, a civic painting, patterned textiles and an industrial-modernist landscape." width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption>Illustrative gallery scene bringing together imperial classical, post-Settlement civic, industrial-modernist and ancestral or regional artistic traditions.</figcaption></figure>
+
 ## Related context
 
 [Archon Sphere](/Galatonia/articles/archon-sphere/); [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/); [Archonian Regional Cultures](/Galatonia/articles/archonian-regional-cultures/); [Archonian Community Institutions](/Galatonia/articles/archonian-community-institutions/); [Fornstein](/Galatonia/articles/fornstein/); [Archonian Music and Performing Arts](/Galatonia/articles/archonian-music-and-performing-arts/).

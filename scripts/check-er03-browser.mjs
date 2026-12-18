@@ -133,6 +133,12 @@ assert.equal((eighthText.match(/'/g)||[]).length,1);
 assert.ok(eighthText.includes("The Sphere's military preparedness,"));
 const eighthRenderedText=eighthText.replace("The Sphere's military preparedness,","The Sphere’s military preparedness,");
 const isEighthText=text=>text===eighthText||text===eighthRenderedText;
+const flagRecord=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as09-2-national-flag.json'),'utf8'));
+const flagParagraph=flagRecord.edits.find(e=>e.id==='archon-sphere').insertion.trim();
+assert.equal(flagParagraph,'The [national flag](/Galatonia/articles/flag-of-the-archon-sphere/), adopted in 852 A.Di., identifies the Sphere through a golden open arch set against midnight-blue and ivory bands. Its civic symbolism expresses common citizenship and constitutional continuity, distinct from the military emblem.');
+const flagLinks=[['national flag','/Galatonia/articles/flag-of-the-archon-sphere/']];
+const flagText=flagParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1');
+
 
 
 
@@ -225,7 +231,7 @@ try{
    // Preserve each old rendered paragraph and inline link, all anchors and all original facts.
    const m=JSON.parse(await readFile(resolve('phase-viii/archon-sphere-passage-map.json'),'utf8'));
    assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,58);
-   assert.equal(y.paragraphs.length,120+8,'frozen EM07 paragraphs plus exact authorised AS07.1–8 insertions');
+   assert.equal(y.paragraphs.length,120+8+1,'frozen EM07 paragraphs plus exact authorised AS07.1–8 and AS09.2 insertions');
    const candidates=y.paragraphs.filter(p=>isAs07Text(p.text));
    assert.equal(candidates.length,1,'exact authorised rendered insertion; observed linked paragraphs: '+JSON.stringify(y.paragraphs.filter(p=>p.links.some(l=>as07Links.some(a=>a[1]===l[1])))));
    assert.deepEqual(candidates[0].links,as07Links,'exact authorised inline link text, destinations and order');
@@ -247,7 +253,10 @@ try{
      return {text:norm(p.textContent),links:[...p.querySelectorAll('a')].map(n=>[norm(n.textContent),n.getAttribute('href')])};
    });
    assert.deepEqual(eighthPlacement,eighthCandidates[0],'exact AS07.8 insertion placement');
-   const frozenParagraphs=y.paragraphs.filter(p=>!isAs07Text(p.text)&&p.text!==secondText&&p.text!==thirdText&&p.text!==fourthText&&p.text!==fifthText&&p.text!==sixthText&&p.text!==seventhText&&!isEighthText(p.text));
+   assert.deepEqual(y.paragraphs.filter(p=>p.text===flagText),[{text:flagText,links:flagLinks}],'exact AS09.2 rendered paragraph and link');
+   const flagPlacement=await b.evaluate(()=>{const h=document.querySelector('#national-identity-and-heritage');const p=h?.nextElementSibling;return p?.tagName==='P'?{text:p.textContent.replace(/\s+/g,' ').trim(),links:[...p.querySelectorAll('a')].map(a=>[a.textContent,a.getAttribute('href')])}:null;});
+   assert.deepEqual(flagPlacement,{text:flagText,links:flagLinks},'exact flag paragraph placement');
+   const frozenParagraphs=y.paragraphs.filter(p=>!isAs07Text(p.text)&&p.text!==secondText&&p.text!==thirdText&&p.text!==fourthText&&p.text!==fifthText&&p.text!==sixthText&&p.text!==seventhText&&!isEighthText(p.text)&&p.text!==flagText);
    assert.equal(frozenParagraphs.length,120);
    const remaining=frozenParagraphs.map(p=>JSON.stringify(p));
    for(const p of x.paragraphs){const at=remaining.indexOf(JSON.stringify(p));assert.ok(at>=0,'original rendered passage and links retained: '+p.text.slice(0,80));remaining.splice(at,1);}
@@ -263,7 +272,7 @@ try{
    assert.deepEqual(cultureRefs,[{text:'Further information: Archonian Cultural Traditions.',links:[['Archonian Cultural Traditions','/Galatonia/articles/archonian-cultural-traditions/']]}],'single cultural reference with exact punctuation and destination');
    for(const id of ['education-and-professional-life','intergenerational-relationships','regional-cultural-identities'])assert.ok(y.headings.some(h=>h[0]===id),'EM07 anchor '+id);
    for(const key of ['facts','tables'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
-   assert.deepEqual(y.related,[...x.related,...as07Links.map(l=>l[1]),...secondLinks.map(l=>l[1]),...thirdLinks.map(l=>l[1]),...fourthLinks.map(l=>l[1]),...fifthLinks.map(l=>l[1]),...sixthLinks.map(l=>l[1]),...seventhLinks.map(l=>l[1]),...eighthLinks.map(l=>l[1])].sort(),id+' exact original and authorised relationship destinations');
+   assert.deepEqual(y.related,[...x.related,...as07Links.map(l=>l[1]),...secondLinks.map(l=>l[1]),...thirdLinks.map(l=>l[1]),...fourthLinks.map(l=>l[1]),...fifthLinks.map(l=>l[1]),...sixthLinks.map(l=>l[1]),...seventhLinks.map(l=>l[1]),...eighthLinks.map(l=>l[1]),...flagLinks.map(l=>l[1])].sort(),id+' exact original and authorised relationship destinations');
   }else if(id==='third-arkos-civil-war'){
    // AS07.2 explicitly authorises a single paragraph and reciprocal link in this pilot.
    // Compare the entire original rendered body, original ordered paragraphs and all
@@ -303,15 +312,48 @@ try{
      const heading=before.trim().replace(/^#+ /,'');
      inserts.push({text,links,heading,level:before.match(/^#+/)[0].length});
    }
-   assert.deepEqual(y.paragraphs.filter(p=>!inserts.some(i=>i.text===p.text)),x.paragraphs,'all original ordered paragraphs and links');
+   // AS09.3 authorises only this exact emblem sentence replacement and one image.
+   // Verify the entire revised paragraph and its added link before restoring the
+   // previously approved paragraph for the original ordered-paragraph comparison.
+   const heraldry=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as09-3-institutional-heraldry.json'),'utf8'));
+   const changes=heraldry.edits.find(e=>e.id===id).changes;
+   assert.equal(changes.length,2);
+   const edit=changes[0];
+   assert.equal(edit.before,'Their common emblem depicts crossed swords beneath a golden shield bearing an oak wreath and central star, separate from rank and appointment insignia.');
+   const oldParagraphs=x.paragraphs.filter(p=>p.text.includes(edit.before));
+   assert.equal(oldParagraphs.length,1);assert.deepEqual(oldParagraphs[0].links,[]);
+   const original=oldParagraphs[0];
+   const links=[...edit.after.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]]);
+   assert.deepEqual(links,[['Archon Military Symbols and Formation Heritage','/Galatonia/articles/archon-military-symbols-and-formation-heritage/']]);
+   const revised={text:original.text.replace(edit.before,edit.after.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1')),links};
+   assert.deepEqual(y.paragraphs.filter(p=>p.text===revised.text),[revised],'exact authorised AS09.3 emblem paragraph and link');
+   assert.deepEqual(y.paragraphs.filter(p=>!inserts.some(i=>i.text===p.text)).map(p=>p.text===revised.text?original:p),x.paragraphs,'all original ordered paragraphs and links, with only the verified AS09.3 reconciliation');
+   const figures=heraldry.newArtworkPlacements.filter(p=>p.article===id);
+   assert.equal(figures.length,1);
+   const emblem=figures[0];
+   assert.equal(emblem.proof,'AS09.3-E01');assert.equal(emblem.id,'as093-e01-archon-armed-forces');
+   assert.equal(emblem.asset,'public/images/archon-armed-forces-emblem.png');
+   assert.equal(changes[1].before,'## Military identity and traditions\n\n');
+   assert.ok(changes[1].after.startsWith(changes[1].before));
    // A heading's words can also occur in running prose. Locate actual heading
    // elements, confirm the approved paragraph immediately follows its heading,
    // and remove only those verified nodes from a detached clone before checking
    // the entire remaining rendered prose against the immutable ER02 baseline.
-   const restored=await b.evaluate(inserts=>{
+   const restored=await b.evaluate(({inserts,emblem,original,revised})=>{
      const norm=s=>(s||'').replace(/\s+/g,' ').trim();
      const clone=document.querySelector('.prose').cloneNode(true);
      const failures=[];
+     const matching=[...clone.querySelectorAll('#'+emblem.id)];
+     const identity=[...clone.querySelectorAll('h2')].filter(n=>norm(n.textContent)==='Military identity and traditions');
+     const f=matching[0],img=f?.querySelector('img');
+     if(matching.length!==1||identity.length!==1||identity[0].nextElementSibling!==f||f.tagName!=='FIGURE'||!img||
+        img.getAttribute('src')!=='/Galatonia/'+emblem.asset.replace(/^public\//,'')||img.getAttribute('alt')!==emblem.alt||
+        Number(img.getAttribute('width'))!==emblem.width||Number(img.getAttribute('height'))!==emblem.height||
+        norm(f.querySelector('figcaption')?.textContent)!==emblem.caption)failures.push('incorrect AS09.3 emblem figure or placement');
+     else f.remove();
+     const updated=[...clone.querySelectorAll('p')].filter(n=>norm(n.textContent)===revised.text);
+     if(updated.length!==1||JSON.stringify([...updated[0].querySelectorAll('a')].map(n=>[norm(n.textContent),n.getAttribute('href')]))!==JSON.stringify(revised.links))failures.push('incorrect AS09.3 paragraph or links');
+     else updated[0].textContent=original.text;
      for(const item of inserts){
        const nodes=[...clone.querySelectorAll('h'+item.level)].filter(n=>norm(n.textContent)===item.heading);
        if(nodes.length!==1){failures.push('heading '+item.heading+' count '+nodes.length);continue;}
@@ -322,7 +364,7 @@ try{
        p.remove();
      }
      return {prose:norm(clone.textContent),failures};
-   },inserts);
+   },{inserts,emblem,original,revised});
    assert.deepEqual(restored.failures,[],'exact authorised insertion placement and links');
    assert.equal(restored.prose,x.prose,'complete original rendered prose retained');
    for(const key of ['headings','facts','tables','toc'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
@@ -363,6 +405,35 @@ try{
    assert.equal(restored.prose,x.prose,'complete original rendered prose retained');
    for(const key of ['headings','facts','tables','toc'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
    assert.deepEqual(y.related,[...x.related,...inserts.flatMap(i=>i.links.map(l=>l[1]))].sort(),'original and authorised reciprocal destinations');
+  }else if(id==='lorraine-voltrune'){
+   // AS09.4 authorises one exact documentary plate only. Verify the full figure
+   // and heading placement, then remove that verified node from a detached clone
+   // before the original complete prose comparison. All other pilot comparisons
+   // (including the original quotation and its attribution) remain unchanged.
+   const documentary=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as09-4-documentary-identity.json'),'utf8'));
+   const figures=documentary.newArtworkPlacements.filter(p=>p.article===id);
+   assert.equal(figures.length,1);
+   const item=figures[0];
+   assert.equal(item.proof,'AS09.4-D04');assert.equal(item.id,'as094-d04-lorraine-voltrune');
+   assert.equal(item.target,'doctrine-of-common-service');
+   const restored=await b.evaluate(item=>{
+     const norm=s=>(s||'').replace(/\s+/g,' ').trim();
+     const clone=document.querySelector('.prose').cloneNode(true);
+     const figures=[...clone.querySelectorAll('#'+item.id)];
+     if(figures.length!==1)return {error:'incorrect documentary figure count'};
+     const f=figures[0],img=f.querySelector('img'),a=f.querySelector('a'),caption=f.querySelector('figcaption');
+     const target=[...clone.querySelectorAll('h2[id],h3[id],h4[id]')].filter(h=>h.compareDocumentPosition(f)&Node.DOCUMENT_POSITION_FOLLOWING).at(-1)?.id;
+     if(f.tagName!=='FIGURE'||!f.classList.contains('article-illustration')||target!==item.target||
+       f.querySelectorAll('img').length!==1||f.querySelectorAll('a').length!==1||f.querySelectorAll('figcaption').length!==1||
+       img.getAttribute('src')!==item.fullResolutionLink||a.getAttribute('href')!==item.fullResolutionLink||
+       img.getAttribute('alt')!==item.alt||Number(img.getAttribute('width'))!==item.width||Number(img.getAttribute('height'))!==item.height||
+       norm(caption.textContent)!==item.caption)return {error:'incorrect documentary placement or semantics'};
+     f.remove();
+     return {prose:norm(clone.textContent)};
+   },item);
+   assert.equal(restored.error,undefined,'exact approved AS09.4 documentary figure');
+   assert.equal(restored.prose,x.prose,'complete original rendered prose retained, including quotation');
+   for(const key of ['headings','facts','tables','related','toc','paragraphs'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
   }else{
    for(const key of ['prose','headings','facts','tables','related','toc','paragraphs'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
   }

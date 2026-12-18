@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "package": "AS09.4 Documentary Identity",
+  "status": "Proofs only; no canonisation or deployment",
+  "developmentHead": "131688f280b028e63292b1abacbc28344c5c834d",
+  "productionHead": "dac2de1d6b989651b498d3e8cbce7e0f88c7cab6",
+  "preserved": {
+    "developmentCodices": 498,
+    "productionCodices": 497,
+    "acceptedArtworkPlacements": 135,
+    "pr30": "draft",
+    "nationalFlag": "unchanged",
+    "atlas": "unchanged",
+    "deferred": "civilian state emblem, official seal",
+    "paused": [
+      "EM09",
+      "AS10"
+    ]
+  },
+  "proofs": [
+    {
+      "id": "D01",
+      "selection": "D01-A",
+      "file": "AS09.4-D01_Arkosian_Articles_of_Settlement.png",
+      "sha256": "58c0911f61c4678c6908ea006e8117f1a29dccb8a10113769b8039b098a03439",
+      "dimensions": [
+        1920,
+        1440
+      ],
+      "sources": [
+        "arkosian-articles-of-settlement",
+        "government-of-arkos",
+        "veyrath-system",
+        "first-arkos-civil-war"
+      ],
+      "caption": "Retrospective reference plate summarising the constitutional arrangements and limits of the Arkosian Articles of Settlement of 430 A.Di.",
+      "incorporatedAssets": [],
+      "approval": "pending separate author approval"
+    },
+    {
+      "id": "D02",
+      "selection": "D02-A",
+      "file": "AS09.4-D02_Great_Settlement.png",
+      "sha256": "9ee2fc575279bc3074d30281c1aebcd13c4c4a52dee64279052156981e6cb8e2",
+      "dimensions": [
+        1920,
+        1440
+      ],
+      "sources": [
+        "great-settlement",
+        "government-of-arkos",
+        "veyrath-system",
+        "archon-sphere"
+      ],
+      "caption": "Retrospective comparative plate contrasting the imperial constitutional order and the reforms associated with the Great Settlement of 851 A.Di.",
+      "incorporatedAssets": [],
+      "approval": "pending separate author approval"
+    },
+    {
+      "id": "D03",
+      "selection": "D03-A",
+      "file": "AS09.4-D03_Foundation_of_the_Archon_Sphere.png",
+      "sha256": "a56972f81cda0e484374bcb35a022dd994d48ac2e6ae31fc3dc4f74631bad0bd",
+      "dimensions": [
+        1920,
+        1440
+      ],
+      "sources": [
+        "archon-sphere",
+        "tekan",
+        "flag-of-the-archon-sphere",
+        "great-settlement"
+      ],
+      "caption": "Retrospective reference exhibit of the Sphere’s foundation in 852 A.Di., incorporating the approved portrait of Tekan and the exact national flag.",
+      "incorporatedAssets": [
+        {
+          "id": "EM06-M049",
+          "file": "EM06-M049-Tekan.png",
+          "sha256": "7d1156388273765fbdd2127af564a3437959f6088d8cbe254d9aa2982a370e73",
+          "use": "uncropped proportional display; source retained intact"
+        },
+        {
+          "id": "AS09.2-01",
+          "file": "AS09.2-01-national-flag.png",
+          "sha256": "1900acef6e0f823681cc9220345dbbd4fd6f69f439c7d5f50ced7707863324b3",
+          "gitBlob": "5e4a70081d4c4834061cb8737013708f58c7115f",
+          "use": "uncropped proportional display; source retained intact"
+        }
+      ],
+      "approval": "pending separate author approval"
+    },
+    {
+      "id": "D04",
+      "selection": "D04-A",
+      "file": "AS09.4-D04_Voltrune_Doctrine_of_Common_Service.png",
+      "sha256": "0efae8362aeb1607e5f9ff8208b9afacc59052e3fb2f8582f45b5c7bc2014eb1",
+      "dimensions": [
+        1920,
+        1440
+      ],
+      "sources": [
+        "lorraine-voltrune",
+        "archon-armed-forces",
+        "archon-military-personnel-and-recruitment"
+      ],
+      "caption": "Biographical reference plate illustrating the Voltrune Doctrine of Common Service with the approved portrait and exact attributed maxim.",
+      "incorporatedAssets": [
+        {
+          "id": "EM06-M054",
+          "file": "EM06-M054-Voltrune.png",
+          "sha256": "d5d67801b6f0ac61ddc709fb2b019fea54eee9b4e6521503c8c6a7ad58ec2af3",
+          "use": "uncropped proportional display; source retained intact"
+        }
+      ],
+      "approval": "pending separate author approval"
+    }
+  ]
+}

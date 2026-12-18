@@ -1,0 +1,284 @@
+{
+  "package": "AS09.3 visual proofs",
+  "status": "pending individual author approval",
+  "selections": {
+    "rank": "R-A",
+    "emblem": "E-A",
+    "company": "C-A",
+    "historical_clans": "H-A"
+  },
+  "development_head": "448805cacdbea4c8cc82a69c7f847b57e3c02d56",
+  "production_head": "dac2de1d6b989651b498d3e8cbce7e0f88c7cab6",
+  "protected_artwork_placements": 128,
+  "pr": 30,
+  "pr_draft": true,
+  "no_canonisation": true,
+  "no_deployment": true,
+  "method": "Built-in image generation for three new review masters; original author-supplied reference bytes copied unchanged. H01–H12 are separately reviewable clipped PDF layouts of the H00 master board, not separately generated or edited raster files. Cartouches and colours are editorial preview treatment, not approved historical details.",
+  "files": [
+    {
+      "id": "AS09.3-C01",
+      "file": "AS09.3-C01_8th_Colour_Company.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1038745,
+      "sha256": "b2790e6e6c055c20ae78d31137c4cd9cd3857a991144ad7901e59a47c25bc2e6",
+      "authority": "newly generated proof candidate"
+    },
+    {
+      "id": "AS09.3-E01",
+      "file": "AS09.3-E01_Military_Emblem.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 1622136,
+      "sha256": "3145b6085859def4101e09a7dbcd21359b849adfee469fce160a9db152fbace9",
+      "authority": "newly generated proof candidate"
+    },
+    {
+      "id": "AS09.3-H00",
+      "file": "AS09.3-H00_Clan_Device_Board.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1920249,
+      "sha256": "98f27b3217dc523b277a4fc2b32846f535223529ff4ee6097121774c28b4bbe0",
+      "authority": "newly generated proof candidate"
+    },
+    {
+      "id": "AS09.3-R01",
+      "file": "AS09.3-R01_Commissioned_Rank_Reference.webp",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 287126,
+      "sha256": "8296647087fb478f4dc4660e159eef5ac449e7ceda02aa42a44fdf1c3f6d9bf1",
+      "authority": "unchanged author-supplied Library reference"
+    },
+    {
+      "id": "AS09.3-R02",
+      "file": "AS09.3-R02_Enlisted_Rank_Reference.webp",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 305762,
+      "sha256": "fa578bf070d3b92a8f239f39e59142835985ca4f4157fed060028f31cfd2c462",
+      "authority": "unchanged author-supplied Library reference"
+    },
+    {
+      "id": "AS09.3-R03",
+      "file": "AS09.3-R03_Officer_Uniform_Reference.webp",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 255972,
+      "sha256": "119ab7e640e7a516d92ef2ae9068df99a8db2785a4f0e24b58404f92105adb55",
+      "authority": "unchanged author-supplied Library reference"
+    },
+    {
+      "id": "AS09.3-R04",
+      "file": "AS09.3-R04_Enlisted_Uniform_Held_Reference.webp",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 266588,
+      "sha256": "972fe3ce646624fbe5c11f1ecad490499651c7e1f9a3c8435c54fa3bf2141bd4",
+      "authority": "unchanged author-supplied Library reference"
+    }
+  ],
+  "proof_pages": [
+    {
+      "id": "AS09.3-R01",
+      "title": "Commissioned officer rank chart",
+      "page": 1,
+      "note": "Original reference — 11/11 ranks reconciled. Header ornaments are not canonised."
+    },
+    {
+      "id": "AS09.3-R02",
+      "title": "Enlisted rank chart",
+      "page": 2,
+      "note": "Original reference — 10/10 ranks reconciled. Canonical abbreviation PFC; header ornaments are non-authoritative."
+    },
+    {
+      "id": "AS09.3-E01",
+      "title": "Common military emblem",
+      "page": 3,
+      "note": "E-A — standalone interpretation of the supplied uniform plate; not a recovered pixel-exact original."
+    },
+    {
+      "id": "AS09.3-C01",
+      "title": "8th Colour Company",
+      "page": 4,
+      "note": "C-A — wine-red field, gold edge, two folded standards, VIII and the established motto. No battle honours or date."
+    },
+    {
+      "id": "AS09.3-H00",
+      "title": "Twelve Great Clans — specimen board",
+      "page": 5,
+      "note": "H-A — twelve distinct review concepts. Cartouches and palette are editorial presentation, not historical heraldic convention."
+    },
+    {
+      "id": "AS09.3-H01",
+      "title": "Clan Eludo",
+      "page": 6,
+      "note": "Sheaf and furrows. Source basis: Agriculture, estates and food security. Unapproved design; shared cartouche is editorial.",
+      "source": "AS09.3-H00",
+      "source_pixel_bounds": [
+        8,
+        9,
+        388,
+        351
+      ]
+    },
+    {
+      "id": "AS09.3-H02",
+      "title": "Clan Setia",
+      "page": 7,
+      "note": "Interlocking rings. Source basis: Diplomacy, jurisprudence and mediation. Unapproved design; shared cartouche is editorial.",
+      "source": "AS09.3-H00",
+      "source_pixel_bounds": [
+        388,
+        9,
+        768,
+        351
+      ]
+    },
+    {
+      "id": "AS09.3-H03",
+      "title": "Clan Frontor",
+      "page": 8,
+      "note": "Crenellations and masonry arch. Source basis: Fortifications, construction and civil engineering. Unapproved design; shared cartouche is editorial.",
+      "source": "AS09.3-H00",
+      "source_pixel_bounds": [
+        768,
+        9,
+        1148,
+        351
+      ]
+    },
+    {
+      "id": "AS09.3-H04",
+      "title": "Clan Garuda",
+      "page": 9,
+      "note": "Crossed pennant staves. Source basis: Military leadership and martial traditions; no link to Garuda Rifles implied. Unapproved design; shared cartouche is editorial.",
+      "source": "AS09.3-H00",
+      "source_pixel_bounds": [
+        1148,
+        9,
+        1528,
+        351
+      ]
+    },
+    {
+      "id": "AS09.3-H05",
+      "title": "Clan Gaston",
+      "page": 10,
+      "note": "Trade weights and tally. Source basis: Commerce, markets and financial administration. Unapproved design; shared cartouche is editorial.",
+      "source": "AS09.3-H00",
+      "source_pixel_bounds": [
+        8,
+        351,
+        388,
+        691
+      ]
+    },
+    {
+      "id": "AS09.3-H06",
+      "title": "Clan Veyrath",
+      "page": 11,
+      "note": "Stacked stone tablets. Source basis: Governance and historical state formation; no modern authority implied. Unapproved design; shared cartouche is editorial.",
+      "source": "AS09.3-H00",
+      "source_pixel_bounds": [
+        388,
+        351,
+        768,
+        691
+      ]
+    },
+    {
+      "id": "AS09.3-H07",
+      "title": "Clan Ordelain",
+      "page": 12,
+      "note": "Open manuscript and quill. Source basis: Scholarship, education and historical preservation. Unapproved design; shared cartouche is editorial.",
+      "source": "AS09.3-H00",
+      "source_pixel_bounds": [
+        768,
+        351,
+        1148,
+        691
+      ]
+    },
+    {
+      "id": "AS09.3-H08",
+      "title": "Clan Caldris",
+      "page": 13,
+      "note": "Hammer and anvil. Source basis: Metallurgy, craftsmanship and manufacturing. Unapproved design; shared cartouche is editorial.",
+      "source": "AS09.3-H00",
+      "source_pixel_bounds": [
+        1148,
+        351,
+        1528,
+        691
+      ]
+    },
+    {
+      "id": "AS09.3-H09",
+      "title": "Clan Merenault",
+      "page": 14,
+      "note": "Water channels and bridge. Source basis: Inland water transport and logistics. Unapproved design; shared cartouche is editorial.",
+      "source": "AS09.3-H00",
+      "source_pixel_bounds": [
+        8,
+        691,
+        388,
+        1015
+      ]
+    },
+    {
+      "id": "AS09.3-H10",
+      "title": "Clan Asterin",
+      "page": 15,
+      "note": "Geometric ring and branching line. Source basis: Magical scholarship; decorative motif, not a functional formula. Unapproved design; shared cartouche is editorial.",
+      "source": "AS09.3-H00",
+      "source_pixel_bounds": [
+        388,
+        691,
+        768,
+        1015
+      ]
+    },
+    {
+      "id": "AS09.3-H11",
+      "title": "Clan Talvoss",
+      "page": 16,
+      "note": "Gateposts and ridge. Source basis: Frontier settlement and territorial development. Unapproved design; shared cartouche is editorial.",
+      "source": "AS09.3-H00",
+      "source_pixel_bounds": [
+        768,
+        691,
+        1148,
+        1015
+      ]
+    },
+    {
+      "id": "AS09.3-H12",
+      "title": "Clan Evrane",
+      "page": 17,
+      "note": "Open hand and sprig. Source basis: Medicine, healing and public welfare. Unapproved design; shared cartouche is editorial.",
+      "source": "AS09.3-H00",
+      "source_pixel_bounds": [
+        1148,
+        691,
+        1528,
+        1015
+      ]
+    },
+    {
+      "id": "AS09.3-R03",
+      "title": "Officer field uniform — reference only",
+      "page": 18,
+      "note": "Original, illustrative reference only; not submitted for a new artwork placement. Incidental devices are not separately canonised."
+    },
+    {
+      "id": "AS09.3-R04",
+      "title": "Enlisted field uniform — held",
+      "page": 19,
+      "note": "Original, retained unchanged. Sleeve rank depiction conflicts with canonical shoulder rank placement. Not a publication candidate."
+    }
+  ],
+  "review_pdf_sha256": "7f8e1793b729fbf24f9e04f43b01a96a5b8ef532eb8b6f84f3cbe8a69b47a1f7"
+}

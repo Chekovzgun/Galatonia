@@ -42,6 +42,10 @@ related:
 
 ## Enlisted insignia
 
+<figure class="article-illustration" id="as093-r02-archon-military-ranks-and-uniforms"><a href="/Galatonia/images/archon-enlisted-rank-chart.webp" aria-label="View full-resolution Enlisted rank insignia"><img src="/Galatonia/images/archon-enlisted-rank-chart.webp" alt="Enlisted shoulder boards from Private to Sergeant Major of the Army: golden circle, downward chevrons, upper rockers, separate CSM pin, and SMA star and oak wreath." width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption>Enlisted rank insignia</figcaption></figure>
+
+The reference plate uses an alternative printed abbreviation for Private First Class; PFC is the standard abbreviation in the rank table. The decorative crowns and monogram in the plate framing are not rank insignia or official emblems.
+
 All enlisted chevrons point downwards. Rockers are positioned above the golden circle. Every enlisted grade uses the golden circle except the Sergeant Major of the Army, for whom a star with an oak-leaf wreath replaces the circle.
 
 | Grade | Abbreviation | Downward chevrons | Golden circle | Upper rockers | Additional distinction |
@@ -60,6 +64,10 @@ All enlisted chevrons point downwards. Rockers are positioned above the golden c
 Lance Corporal and Corporal share the same shoulder insignia. They remain distinct grades. The CSM shoulder insignia is identical to that of a Master Sergeant; the separate tunic pin identifies the appointment and is not part of the shoulder rank insignia.
 
 ## Officer insignia
+
+<figure class="article-illustration" id="as093-r01-archon-military-ranks-and-uniforms"><a href="/Galatonia/images/archon-commissioned-rank-chart.webp" aria-label="View full-resolution Commissioned officer rank insignia"><img src="/Galatonia/images/archon-commissioned-rank-chart.webp" alt="Commissioned officer shoulder boards from Second Lieutenant to General: horizontal gold bars, stars, and stars with oak foliage." width="1536" height="1024" loading="lazy" decoding="async" /></a><figcaption>Commissioned officer rank insignia</figcaption></figure>
+
+The ornamental crowns and monogram in the reference plate framing are not part of the commissioned rank system.
 
 Commissioned officers are divided into three grade groups: Junior Officers (2LT–CPT), Field Officers (MAJ–COL) and General Officers (BGEN–GEN).
 
@@ -96,7 +104,7 @@ Field uniforms distinguish enlisted personnel from commissioned officers.
 
 The common emblem belongs to the institution as a whole; formation colours and documented collective distinctions have a separate historical significance. See [Archon Military Symbols and Formation Heritage](/Galatonia/articles/archon-military-symbols-and-formation-heritage/).
 
-The common emblem incorporates two crossed swords beneath a golden shield bearing an oak wreath and central star. Its identifying function is distinct from the shoulder insignia of a particular grade and the separate tunic pin of the Company Sergeant Major. The [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) article describes the broader institutional context.
+The common emblem incorporates two crossed swords beneath a gold-outlined shield containing a central star, with stylised oak foliage flanking the shield. Its identifying function is distinct from the shoulder insignia of a particular grade and the separate tunic pin of the Company Sergeant Major. The [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) article describes the broader institutional context.
 
 Further detail on military recognition appears in [Archon Military Honours and Decorations](/Galatonia/articles/archon-military-honours-and-decorations/).
 

@@ -5,8 +5,10 @@ import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import GithubSlugger from 'github-slugger';
 import {artworkByArticle} from '../src/lib/em06-public-artwork.mjs';
-const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
-const bytes=p=>readFileSync(new URL('../'+p,import.meta.url));
+// AS08.9 was released; keep its complete historical gate on the exact immutable released tree. AS09 has an independent complete live gate.
+const releasedAS08Tree='9a8cfadb34e7f77aa7b3dc08829837b1a66d30bd';
+const bytes=p=>execFileSync('git',['show',releasedAS08Tree+':'+p],{maxBuffer:20*1024*1024});
+const read=p=>bytes(p).toString('utf8');
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:20*1024*1024});
 const blob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
 const sourceBlob=s=>blob(Buffer.from(s,'utf8'));
@@ -27,7 +29,7 @@ test('AS08.9 exact consolidation allowlist, immutable article corpus, historical
  assert.deepEqual(record.productionEvidence,{head:production,ci:487,run:49537292698,regressionArtifact:16878557345,conclusion:'success',deploy:'success',articleCount:472});
  assert.equal(record.model,'Option C — Controlled release preparation');
  assert.deepEqual(record.allowedPaths,paths);
- assert.deepEqual(sorted(git('diff','--name-only',contentHead,'--').trim().split('\n')),paths,'only five explicitly authorised consolidation paths');
+ assert.deepEqual(sorted(git('diff','--name-only',contentHead,releasedAS08Tree,'--').trim().split('\n')),paths,'only five explicitly authorised consolidation paths');
  assert.equal(record.productionArticles,472);assert.equal(record.targetArticles,497);assert.equal(record.publicRoutes,509);
  const base=articleTree(production),expected={...base};
  assert.equal(Object.keys(base).length,472);
@@ -72,7 +74,7 @@ test('AS08.9 exact consolidation allowlist, immutable article corpus, historical
  assert.deepEqual(record.newArticleRoster,uniq(newIds));assert.deepEqual(record.revisedArticleRoster,uniq(revisions));
  const freq={};for(const id of revisions)freq[id]=(freq[id]||0)+1;assert.deepEqual(record.revisionFrequency,freq);
  assert.deepEqual(record.articleBlobs,expected);assert.deepEqual(articleTree(contentHead),expected);
- const live=readdirSync(new URL('../src/content/articles/',import.meta.url)).filter(p=>p.endsWith('.md')).map(p=>p.slice(0,-3));
+ const live=Object.keys(articleTree(releasedAS08Tree));
  assert.deepEqual(sorted(live),sorted(Object.keys(expected)));
  for(const id of live)assert.equal(blob(bytes(articlePath(id))),expected[id],id+' exact final article blob');
  const productionDiff=git('diff','--name-status',production,contentHead,'--','src/content/articles/').trim().split('\n').map(l=>l.split('\t'));
@@ -80,10 +82,10 @@ test('AS08.9 exact consolidation allowlist, immutable article corpus, historical
  assert.deepEqual(sorted(productionDiff.filter(([status])=>status==='M').map(([,p])=>idOf(p))),uniq(revisions).filter(id=>!newIds.includes(id)));
  assert.equal(productionDiff.length,85);
  assert.deepEqual(sorted(git('diff','--name-only',production,contentHead,'--').trim().split('\n')),uniq(changedPaths));
- assert.deepEqual(sorted(git('diff','--name-only',production,'--').trim().split('\n')),uniq([...changedPaths,...paths]));
+ assert.deepEqual(sorted(git('diff','--name-only',production,releasedAS08Tree,'--').trim().split('\n')),uniq([...changedPaths,...paths]));
  const protectedPaths=['.github','public','src/components','src/data','src/layouts','src/lib','src/styles'];
  assert.deepEqual(sorted(Object.keys(record.protectedTrees)),sorted(protectedPaths));
- for(const p of protectedPaths){assert.equal(record.protectedTrees[p],git('rev-parse',production+':'+p).trim());assert.equal(record.protectedTrees[p],git('rev-parse',contentHead+':'+p).trim());assert.equal(git('diff','--name-only',production,'--',p),'');}
+ for(const p of protectedPaths){assert.equal(record.protectedTrees[p],git('rev-parse',production+':'+p).trim());assert.equal(record.protectedTrees[p],git('rev-parse',contentHead+':'+p).trim());assert.equal(git('diff','--name-only',production,releasedAS08Tree,'--',p),'');}
  assert.equal(record.masterTimelineChanges,0);assert.equal(record.atlasChanges,0);assert.equal(record.artworkChanges,0);assert.equal(record.protectedHistoricalBlobs,555);
  assert.equal(record.approvedArtworkPlacements,126);assert.equal(Object.values(artworkByArticle).flat().length,126);
  for(const [id,figures] of Object.entries(artworkByArticle)){

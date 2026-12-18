@@ -120,6 +120,12 @@ assert.equal((eighthText.match(/'/g)||[]).length,1);
 assert.ok(eighthText.includes("The Sphere's military preparedness,"));
 const eighthRenderedText=eighthText.replace("The Sphere's military preparedness,","The Sphere’s military preparedness,");
 const isEighthText=text=>text===eighthText||text===eighthRenderedText;
+const flagRecord=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as09-2-national-flag.json'),'utf8'));
+const flagParagraph=flagRecord.edits.find(e=>e.id==='archon-sphere').insertion.trim();
+assert.equal(flagParagraph,'The [national flag](/Galatonia/articles/flag-of-the-archon-sphere/), adopted in 852 A.Di., identifies the Sphere through a golden open arch set against midnight-blue and ivory bands. Its civic symbolism expresses common citizenship and constitutional continuity, distinct from the military emblem.');
+const flagLinks=[['national flag','/Galatonia/articles/flag-of-the-archon-sphere/']];
+const flagText=flagParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1');
+
 
 
 
@@ -138,7 +144,7 @@ try{
  assert.equal(await page.locator('.national-exhibits-collection .national-exhibit').count(),7);
  const baseline=await semantic(page);
  const paragraphs=baseline.filter(x=>x[0]==='P');
- assert.equal(paragraphs.length,120+8,'frozen EM07 paragraphs plus exact authorised AS07.1–8 insertions');
+ assert.equal(paragraphs.length,120+8+1,'frozen EM07 paragraphs plus exact authorised AS07.1–8 and AS09.2 insertions');
  assert.equal(paragraphs.filter(x=>isAs07Text(x[2].replace(/\s+/g,' ').trim())).length,1,'exact authorised insertion present once');
  assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===secondText).length,1,'exact AS07.2 insertion present once');
  assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===thirdText).length,1,'exact AS07.3 insertion present once');
@@ -147,7 +153,8 @@ try{
  assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===sixthText).length,1,'exact AS07.6 insertion present once');
  assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===seventhText).length,1,'exact AS07.7 insertion present once');
  assert.equal(paragraphs.filter(x=>isEighthText(x[2].replace(/\s+/g,' ').trim())).length,1,'exact AS07.8 insertion present once');
- assert.equal(paragraphs.filter(x=>!isAs07Text(x[2].replace(/\s+/g,' ').trim())&&x[2].replace(/\s+/g,' ').trim()!==secondText&&x[2].replace(/\s+/g,' ').trim()!==thirdText&&x[2].replace(/\s+/g,' ').trim()!==fourthText&&x[2].replace(/\s+/g,' ').trim()!==fifthText&&x[2].replace(/\s+/g,' ').trim()!==sixthText&&x[2].replace(/\s+/g,' ').trim()!==seventhText&&!isEighthText(x[2].replace(/\s+/g,' ').trim())).length,120,'frozen paragraph count');
+ assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===flagText).length,1,'exact AS09.2 rendered flag insertion present once');
+ assert.equal(paragraphs.filter(x=>!isAs07Text(x[2].replace(/\s+/g,' ').trim())&&x[2].replace(/\s+/g,' ').trim()!==secondText&&x[2].replace(/\s+/g,' ').trim()!==thirdText&&x[2].replace(/\s+/g,' ').trim()!==fourthText&&x[2].replace(/\s+/g,' ').trim()!==fifthText&&x[2].replace(/\s+/g,' ').trim()!==sixthText&&x[2].replace(/\s+/g,' ').trim()!==seventhText&&!isEighthText(x[2].replace(/\s+/g,' ').trim())&&x[2].replace(/\s+/g,' ').trim()!==flagText).length,120,'frozen paragraph count');
  assert.equal(await page.locator('.national-exhibit .article-table-scroll > table').count(),6);
  const exhibits=await page.locator('.national-exhibit').evaluateAll(ns=>ns.map(n=>({id:n.dataset.exhibitId,text:n.textContent,links:[...n.querySelectorAll('a')].map(a=>a.getAttribute('href')),tables:[...n.querySelectorAll('table')].map(t=>t.textContent)})));
  for(const id of expected)assert.ok(exhibits.some(e=>e.id===id));
