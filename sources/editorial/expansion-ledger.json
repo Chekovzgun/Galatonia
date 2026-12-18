@@ -3828,6 +3828,10 @@
         {
           "source": "Delegated development",
           "decision": "Expanded biography, proposed written works, Voltrune maxim and doctrine name, institutional reception; historical title and prior company service interpreted conservatively."
+        },
+        {
+          "source": "Author approval of AS09.4 D01–D04 exact visual proofs and consolidated documentary identity canon package",
+          "decision": "Four exact retrospective documentary masters with approved captions, accessibility descriptions, provenance limitations and four primary contextual placements. No new lore or codices."
         }
       ],
       "withheld": [
@@ -4348,6 +4352,10 @@
         {
           "source": "Author acceptance, Phase VI AS02.13.2",
           "decision": "Negotiated settlement primarily resolves aristocratic and territorial grievances while neglecting lower-stratum concerns; adopt proposed Arkosian Articles of Settlement and broad constitutional and administrative concessions."
+        },
+        {
+          "source": "Author approval of AS09.4 D01–D04 exact visual proofs and consolidated documentary identity canon package",
+          "decision": "Four exact retrospective documentary masters with approved captions, accessibility descriptions, provenance limitations and four primary contextual placements. No new lore or codices."
         }
       ],
       "withheld": [
@@ -5338,6 +5346,10 @@
         {
           "source": "Author approval of exact AS09.2-01 artwork and consolidated national flag canon package",
           "decision": "Adoption in 852 A.Di.; exact approved design, civic symbolism, historical provenance and usage; one new codex, six additive revisions and exactly two flag placements."
+        },
+        {
+          "source": "Author approval of AS09.4 D01–D04 exact visual proofs and consolidated documentary identity canon package",
+          "decision": "Four exact retrospective documentary masters with approved captions, accessibility descriptions, provenance limitations and four primary contextual placements. No new lore or codices."
         }
       ],
       "withheld": [
@@ -14030,6 +14042,25 @@
       "withheld": [
         "No exact adoption date, historical object, named designer, awards, uniforms or new ceremonies. Rank plate decorations are non-authoritative; canonical PFC abbreviation unchanged. Clan specimen framing and palette are editorial; no new hereditary privileges or Garuda Rifles relationship.",
         "Civilian emblem, official seal, R03/R04 uniform plates and four later formation concepts deferred. Production unchanged; EM09 and AS10 paused; eleven revised-master recovery requirement unaffected."
+      ]
+    },
+    "AS09.4": {
+      "newArticles": [],
+      "revisedArticles": [
+        "arkosian-articles-of-settlement",
+        "great-settlement",
+        "archon-sphere",
+        "lorraine-voltrune"
+      ],
+      "sources": [
+        {
+          "source": "Author approval of AS09.4 D01–D04 exact visual proofs and consolidated documentary identity canon package",
+          "decision": "Four exact retrospective documentary masters with approved captions, accessibility descriptions, provenance limitations and four primary contextual placements. No new lore or codices."
+        }
+      ],
+      "withheld": [
+        "No purported original legal manuscript, signatories, exact historical dates, ceremonial reconstructions or new constitutional instruments. Voltrune quotation occasion/date and original uniform details unspecified.",
+        "Civilian state emblem and official seal deferred. EM09 and AS10 paused; preserve atlas and 135 accepted placements, including all approved flag and heraldry masters. Eleven revised historical masters remain a separate recovery task."
       ]
     }
   }

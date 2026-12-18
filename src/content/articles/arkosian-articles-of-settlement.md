@@ -36,6 +36,8 @@ The settlement did not confer unrestricted sovereignty on the Imperial Matriarch
 
 The formalisation of military obligations formed one stage in the development of the [Imperial Formations](/Galatonia/articles/arkosian-imperial-formations/) from Clan-based establishments towards predominantly professional standing service.
 
+<figure class="article-illustration" id="as094-d01-arkosian-articles-of-settlement"><a href="/Galatonia/images/as094-d01-arkosian-articles-of-settlement.png" aria-label="View full-resolution Arkosian Articles of Settlement reference plate"><img src="/Galatonia/images/as094-d01-arkosian-articles-of-settlement.png" alt="Documentary plate summarising imperial authority, Castle jurisdiction, taxation, military obligations, aristocratic standing and the retained racial hierarchy." width="1920" height="1440" loading="lazy" decoding="async" /></a><figcaption>Retrospective reference plate summarising the constitutional provisions and limitations of the Arkosian Articles of Settlement (430 A.Di.). The original legal text and ratification procedures are not established.</figcaption></figure>
+
 ## Limits and consequences
 
 The Articles primarily addressed the competing interests of the aristocracy and territorial authorities. Human and other lower-stratum grievances remained inadequately addressed. The continued operation of the [Veyrath System](/Galatonia/articles/veyrath-system/) allowed political inequality to become increasingly entrenched in the subsequent centuries of urban, administrative and economic development.

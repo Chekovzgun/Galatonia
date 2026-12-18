@@ -9,7 +9,10 @@ const tree='b72fc84908ee28c45acc6df7368bd86cdb174947';
 const production='dac2de1d6b989651b498d3e8cbce7e0f88c7cab6';
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:20*1024*1024}).trimEnd();
 const historical=p=>execFileSync('git',['show',tree+':'+p],{maxBuffer:20*1024*1024});
-const read=p=>readFileSync(new URL('../'+p,import.meta.url));
+const acceptedAS093='131688f280b028e63292b1abacbc28344c5c834d';
+const acceptedAS093Tree='26687b86e71338e4ace99717c7a2b9186d541a1b';
+// Run every existing AS09.3 assertion against its exact accepted snapshot. AS09.4 independently checks the entire live tree.
+const read=p=>execFileSync('git',['show',acceptedAS093Tree+':'+p],{maxBuffer:20*1024*1024});
 const text=p=>read(p).toString('utf8');
 const manifest='sources/editorial/phase-6-as09-3-institutional-heraldry.json';
 const record=JSON.parse(text(manifest));
@@ -32,7 +35,7 @@ const expectedPlacementPairs=[
 ];
 test('AS09.3 exact approved canon, full AS09.2 snapshot preservation, seven placements and all master hashes',()=>{
  assert.equal(record.baseline,baseline);assert.equal(record.baselineTree,tree);assert.equal(record.production,production);assert.equal(record.baselineCI,499);
- if(process.env.CI)assert.equal(git('rev-parse',baseline+'^{tree}'),tree);
+ if(process.env.CI){assert.equal(git('rev-parse',baseline+'^{tree}'),tree);assert.equal(git('rev-parse',acceptedAS093+'^{tree}'),acceptedAS093Tree);}
  assert.deepEqual(record.newArticles,[]);assert.deepEqual(record.revisedArticles,ids);
  assert.deepEqual(record.approvedProofs,['AS09.3-R01','AS09.3-R02','AS09.3-E01','AS09.3-C01',...Array.from({length:12},(_,i)=>'AS09.3-H'+String(i+1).padStart(2,'0'))]);
  assert.deepEqual(record.paused,['EM09','AS10']);
@@ -41,9 +44,9 @@ test('AS09.3 exact approved canon, full AS09.2 snapshot preservation, seven plac
  const archival=['sources/editorial/as09-3-references/proof_manifest.json','sources/editorial/as09-3-references/generation_prompts.json'];
  const allowed=[...ids.map(article),...Object.keys(masterHashes),...archival,'PHASE-6-WORK-PLAN.md','sources/editorial/expansion-ledger.json',manifest,'tests/as09-2-authorised-expansion.test.mjs','tests/as09-3-authorised-expansion.test.mjs','scripts/check-site.mjs','scripts/audit-editorial.mjs','scripts/check-whole-site-browser.mjs','scripts/check-er03-browser.mjs'].sort();
  assert.deepEqual(record.allowedPaths,allowed);
- assert.deepEqual(git('diff','--name-only',tree,'--').split('\n').sort(),allowed,'complete snapshot diff, no unrelated changes');
+ assert.deepEqual(git('diff','--name-only',tree,acceptedAS093Tree,'--').split('\n').sort(),allowed,'complete snapshot diff, no unrelated changes');
  const baseArticles=Object.fromEntries(git('ls-tree','-r',tree,'src/content/articles/').split('\n').map(l=>[l.split('\t')[1],l.split(' ')[2].split('\t')[0]]));
- const live=readdirSync(new URL('../src/content/articles/',import.meta.url)).filter(n=>n.endsWith('.md')).map(n=>'src/content/articles/'+n).sort();
+ const live=git('ls-tree','-r','--name-only',acceptedAS093Tree,'src/content/articles/').split('\n').filter(n=>n.endsWith('.md')).sort();
  assert.equal(live.length,498);assert.deepEqual(live,Object.keys(baseArticles).sort());
  for(const p of live)if(!ids.map(article).includes(p))assert.equal(blob(read(p)),baseArticles[p],p+' exact preservation');
  assert.deepEqual(record.edits.map(x=>x.id),ids);
@@ -81,8 +84,8 @@ test('AS09.3 exact approved canon, full AS09.2 snapshot preservation, seven plac
  assert.equal(sha(read('public/images/archon-national-flag.png')),'1900acef6e0f823681cc9220345dbbd4fd6f69f439c7d5f50ced7707863324b3');
  assert.equal(sha(read('sources/editorial/as09-national-flag-master.svg')),'68e0d24cb7682404d1bf7e54a80e1a3bf0c3f44bb7bf8a8cf3543b44d0be3c22');
  assert.deepEqual(live.filter(p=>text(p).includes('images/archon-national-flag.png')),[article('archon-sphere'),article('flag-of-the-archon-sphere')].sort());
- assert.equal(git('diff','--name-only',tree,'--','src/components','src/data','src/layouts','src/lib','src/styles','.github','phase-viii','sources/master-timeline'),'');
- assert.deepEqual(git('diff','--name-only',tree,'--','public').split('\n').sort(),Object.keys(masterHashes).filter(p=>p.startsWith('public/')).sort());
+ assert.equal(git('diff','--name-only',tree,acceptedAS093Tree,'--','src/components','src/data','src/layouts','src/lib','src/styles','.github','phase-viii','sources/master-timeline'),'');
+ assert.deepEqual(git('diff','--name-only',tree,acceptedAS093Tree,'--','public').split('\n').sort(),Object.keys(masterHashes).filter(p=>p.startsWith('public/')).sort());
  assert.match(text(article(ids[0])),/Private First Class \| PFC/);
  assert.match(text(article(ids[4])),/precise adoption dates of Clan devices/);
 });

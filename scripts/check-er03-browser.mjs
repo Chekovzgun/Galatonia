@@ -405,6 +405,35 @@ try{
    assert.equal(restored.prose,x.prose,'complete original rendered prose retained');
    for(const key of ['headings','facts','tables','toc'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
    assert.deepEqual(y.related,[...x.related,...inserts.flatMap(i=>i.links.map(l=>l[1]))].sort(),'original and authorised reciprocal destinations');
+  }else if(id==='lorraine-voltrune'){
+   // AS09.4 authorises one exact documentary plate only. Verify the full figure
+   // and heading placement, then remove that verified node from a detached clone
+   // before the original complete prose comparison. All other pilot comparisons
+   // (including the original quotation and its attribution) remain unchanged.
+   const documentary=JSON.parse(await readFile(resolve('sources/editorial/phase-6-as09-4-documentary-identity.json'),'utf8'));
+   const figures=documentary.newArtworkPlacements.filter(p=>p.article===id);
+   assert.equal(figures.length,1);
+   const item=figures[0];
+   assert.equal(item.proof,'AS09.4-D04');assert.equal(item.id,'as094-d04-lorraine-voltrune');
+   assert.equal(item.target,'doctrine-of-common-service');
+   const restored=await b.evaluate(item=>{
+     const norm=s=>(s||'').replace(/\s+/g,' ').trim();
+     const clone=document.querySelector('.prose').cloneNode(true);
+     const figures=[...clone.querySelectorAll('#'+item.id)];
+     if(figures.length!==1)return {error:'incorrect documentary figure count'};
+     const f=figures[0],img=f.querySelector('img'),a=f.querySelector('a'),caption=f.querySelector('figcaption');
+     const target=[...clone.querySelectorAll('h2[id],h3[id],h4[id]')].filter(h=>h.compareDocumentPosition(f)&Node.DOCUMENT_POSITION_FOLLOWING).at(-1)?.id;
+     if(f.tagName!=='FIGURE'||!f.classList.contains('article-illustration')||target!==item.target||
+       f.querySelectorAll('img').length!==1||f.querySelectorAll('a').length!==1||f.querySelectorAll('figcaption').length!==1||
+       img.getAttribute('src')!==item.fullResolutionLink||a.getAttribute('href')!==item.fullResolutionLink||
+       img.getAttribute('alt')!==item.alt||Number(img.getAttribute('width'))!==item.width||Number(img.getAttribute('height'))!==item.height||
+       norm(caption.textContent)!==item.caption)return {error:'incorrect documentary placement or semantics'};
+     f.remove();
+     return {prose:norm(clone.textContent)};
+   },item);
+   assert.equal(restored.error,undefined,'exact approved AS09.4 documentary figure');
+   assert.equal(restored.prose,x.prose,'complete original rendered prose retained, including quotation');
+   for(const key of ['headings','facts','tables','related','toc','paragraphs'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
   }else{
    for(const key of ['prose','headings','facts','tables','related','toc','paragraphs'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');
   }

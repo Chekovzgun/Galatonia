@@ -39,6 +39,7 @@ export async function checkWholeSite(browser,origin,base) {
   const as089=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as08-consolidation.json',import.meta.url),'utf8'));
   const as092=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as09-2-national-flag.json',import.meta.url),'utf8'));
   const as093=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as09-3-institutional-heraldry.json',import.meta.url),'utf8'));
+  const as094=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as09-4-documentary-identity.json',import.meta.url),'utf8'));
   const additions=[...authorised.newArticles,...second.newArticles,...third.newArticles,...fourth.newArticles,...fifth.newArticles,...sixth.newArticles,...seventh.newArticles,...eighth.newArticles,...as081.newArticles,...as082.newArticles,...as083.newArticles,...as084.newArticles,...as085.newArticles,...as086.newArticles,...as087.newArticles,...as088.newArticles,...as092.newArticles].map(id=>'articles/'+id+'/');
   const fullRoster=[...frozenRoutes,...additions].sort();
   assert.equal(frozenRoutes.length,434,'complete frozen ER11 article corpus');
@@ -49,7 +50,7 @@ export async function checkWholeSite(browser,origin,base) {
   // Live changes must independently pass the exact AS07 source/allowlist test.
   assert.equal(authorised.baseline,phaseVIIIProduction);
   const liveChanges=execFileSync('git',['diff','--name-only',phaseVIIIProduction,'HEAD','--'],{encoding:'utf8'}).trim().split('\n').sort();
-  assert.deepEqual(liveChanges,[...new Set([...authorised.allowedPaths,...second.allowedPaths,...third.allowedPaths,...fourth.allowedPaths,...fifth.allowedPaths,...sixth.allowedPaths,...seventh.allowedPaths,...eighth.allowedPaths,...as081.allowedPaths,...as082.allowedPaths,...as083.allowedPaths,...as084.allowedPaths,...as085.allowedPaths,...as086.allowedPaths,...as087.allowedPaths,...as088.allowedPaths,...as089.allowedPaths,...as092.allowedPaths,...as093.allowedPaths])].sort(),'only explicitly authorised live changes');
+  assert.deepEqual(liveChanges,[...new Set([...authorised.allowedPaths,...second.allowedPaths,...third.allowedPaths,...fourth.allowedPaths,...fifth.allowedPaths,...sixth.allowedPaths,...seventh.allowedPaths,...eighth.allowedPaths,...as081.allowedPaths,...as082.allowedPaths,...as083.allowedPaths,...as084.allowedPaths,...as085.allowedPaths,...as086.allowedPaths,...as087.allowedPaths,...as088.allowedPaths,...as089.allowedPaths,...as092.allowedPaths,...as093.allowedPaths,...as094.allowedPaths])].sort(),'only explicitly authorised live changes');
   const protectedBlobs=protectedTree(phaseVIIIProduction);
   // Narrow EM03 exception: compare the archived byte-identical Archon source in its original slot.
   // All other protected paths and blobs must still match the ER11 baseline exactly.
@@ -68,7 +69,7 @@ export async function checkWholeSite(browser,origin,base) {
   assert.deepEqual(protectedBlobs.map(l=>l.endsWith('\t'+em03Path)?'100644 blob '+em03ArchiveBlob+'\t'+em03Path:l),protectedTree(er11Baseline),'ER11 protected source, data, asset and original provenance blobs unchanged (Archon archival baseline substituted)');
   const known=new Set(routes.map(route=>base+route));
   const expandedResults=[],visualRows=[];
-  const riskSamples=new Set(['archon-sphere','archon-armed-forces','misan-republic','mermaids','fornstein','third-arkos-civil-war','lorraine-voltrune','aux-computer','ka12-rica','archonian-public-utilities','archonian-manufacturing-enterprises','fa-97-pattern-landship'].map(id=>'articles/'+id+'/').concat(additions,[...second.revisedArticles,...third.revisedArticles,...fourth.revisedArticles,...fifth.revisedArticles,...sixth.revisedArticles,...seventh.revisedArticles,...eighth.revisedArticles,...as081.revisedArticles,...as082.revisedArticles,...as083.revisedArticles,...as084.revisedArticles,...as085.revisedArticles,...as086.revisedArticles,...as087.revisedArticles,...as088.revisedArticles,...as092.revisedArticles,...as093.revisedArticles].map(id=>'articles/'+id+'/')));
+  const riskSamples=new Set(['archon-sphere','archon-armed-forces','misan-republic','mermaids','fornstein','third-arkos-civil-war','lorraine-voltrune','aux-computer','ka12-rica','archonian-public-utilities','archonian-manufacturing-enterprises','fa-97-pattern-landship'].map(id=>'articles/'+id+'/').concat(additions,[...second.revisedArticles,...third.revisedArticles,...fourth.revisedArticles,...fifth.revisedArticles,...sixth.revisedArticles,...seventh.revisedArticles,...eighth.revisedArticles,...as081.revisedArticles,...as082.revisedArticles,...as083.revisedArticles,...as084.revisedArticles,...as085.revisedArticles,...as086.revisedArticles,...as087.revisedArticles,...as088.revisedArticles,...as092.revisedArticles,...as093.revisedArticles,...as094.revisedArticles].map(id=>'articles/'+id+'/')));
   const visualDir=resolve(directory,'er11-representative');
   await mkdir(visualDir,{recursive:true});
   const anchors=new Map(),links=[],results=[],failures=[];
@@ -257,6 +258,42 @@ export async function checkWholeSite(browser,origin,base) {
   }
   assert.equal(heraldryRows.length,56,'seven new placements at both widths, both themes, with and without JavaScript');
   await writeFile(resolve(heraldryDir,'manifest.json'),JSON.stringify({placements:7,protectedExistingPlacements:128,rows:heraldryRows},null,2)+'\n');
+  // AS09.4 adds exact documentary masters; all previous checks above remain in force.
+  const documentaryDir=resolve(directory,'as09-documentary-identity');
+  await mkdir(documentaryDir,{recursive:true});
+  const documentaryRows=[];
+  for(const width of [390,1440])for(const theme of ['light','dark'])for(const javascript of [true,false]){
+    const context=await browser.newContext({viewport:{width,height:900},colorScheme:theme,javaScriptEnabled:javascript});
+    try{
+      if(javascript)await context.addInitScript(t=>localStorage.setItem('galatonia-theme',t),theme);
+      const page=await context.newPage();
+      for(const item of as094.newArtworkPlacements){
+        const route='articles/'+item.article+'/';
+        assert.equal((await page.goto(origin+base+route)).status(),200);
+        if(javascript)await page.locator('.article-layout[data-references-ready="true"]').waitFor();
+        const figure=page.locator('#'+item.id);
+        assert.equal(await figure.count(),1,item.id);
+        const img=figure.locator('img');
+        const expectedPath=base+item.asset.replace(/^public\//,'');
+        assert.equal(await page.locator('img[src="'+expectedPath+'"]').count(),1,item.id+' unique image');
+        const outer=figure.locator('xpath=ancestor::details[contains(@class, "article-section")][1]');
+        if(await outer.count()&&(await outer.getAttribute('open')===null))await outer.locator(':scope > summary').click();
+        await figure.scrollIntoViewIfNeeded();
+        const info=await img.evaluate(async n=>{await n.decode();const r=n.getBoundingClientRect();return {src:n.getAttribute('src'),width:n.naturalWidth,height:n.naturalHeight,left:r.left,right:r.right,alt:n.alt};});
+        assert.equal(info.src,expectedPath);assert.equal(info.width,item.width);assert.equal(info.height,item.height);
+        assert.equal(info.alt,item.alt);assert.equal(await figure.locator('figcaption').innerText(),item.caption);
+        assert.equal(await figure.locator('a').getAttribute('href'),item.fullResolutionLink);
+        assert.ok(info.left>=-1&&info.right<=width+1,item.id+' image containment');
+        const target=await figure.evaluate(n=>[...document.querySelectorAll('.prose h2[id],.prose h3[id],.prose h4[id]')].filter(h=>h.compareDocumentPosition(n)&Node.DOCUMENT_POSITION_FOLLOWING).at(-1)?.id);
+        assert.equal(target,item.target,item.id+' exact heading placement');
+        const name=item.id+'-'+width+'-'+theme+'-'+(javascript?'js':'nojs')+'.png';
+        await figure.screenshot({path:resolve(documentaryDir,name),animations:'disabled'});
+        documentaryRows.push({article:item.article,proof:item.proof,viewport:width,theme,javascript,file:name,target,...info});
+      }
+    }finally{await context.close();}
+  }
+  assert.equal(documentaryRows.length,32,'four documentary placements at both widths, both themes, with and without JavaScript');
+  await writeFile(resolve(documentaryDir,'manifest.json'),JSON.stringify({placements:4,protectedExistingPlacements:135,rows:documentaryRows},null,2)+'\n');
   let checkedFragments=0;
   for(const link of links) {
     const path=link.target.replace(/index\.html$/,'');

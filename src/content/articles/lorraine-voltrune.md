@@ -36,6 +36,8 @@ Voltrune's philosophy is remembered as the Voltrune Doctrine of Common Service. 
 
 Her legacy lies in making common military service a practical reality rather than merely a political aspiration. The contemporary [personnel and recruitment system](/Galatonia/articles/archon-military-personnel-and-recruitment/) retains the distinction between professional suitability and racial ancestry. No fixed racial quota is attributed to her reforms.
 
+<figure class="article-illustration" id="as094-d04-lorraine-voltrune"><a href="/Galatonia/images/as094-d04-lorraine-voltrune.png" aria-label="View full-resolution Voltrune Doctrine of Common Service reference plate"><img src="/Galatonia/images/as094-d04-lorraine-voltrune.png" alt="Portrait of Grand Marshal Lorraine Voltrune with her common-service maxim and four principles of inclusive recruitment, commissioned appointments, personnel integration and professional assessment." width="1920" height="1440" loading="lazy" decoding="async" /></a><figcaption>Biographical reference plate on the Voltrune Doctrine of Common Service, incorporating her illustrative portrait and the maxim preserved in her biographical account. Its original occasion and date are undocumented; uniform details are illustrative.</figcaption></figure>
+
 ## Historical title and legacy
 
 Grand Marshal is retained as Voltrune's historical title. It is treated as a historical senior military appointment, not an additional grade in the [contemporary commissioned rank chart](/Galatonia/articles/archon-military-ranks-and-uniforms/). Its precise historical powers, duration and subsequent succession are not documented. Her role does not establish the founding date of General Headquarters or alter the constitutional authority of the Matriarch Council.
