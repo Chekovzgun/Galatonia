@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "authorDecision": "Remove the circled Foundation of the Archon Sphere exhibit and its caption from the Archon Sphere article; retain the approved source master and all other lore and placements.",
+  "baseline": "65cc18fcf9eb3481faccf13ec4a285928f86c78c",
+  "baselineTree": "753a56a12353766961a3dd9388de995614ea5801",
+  "removedPlacement": {
+    "article": "archon-sphere",
+    "proof": "AS09.4-D03",
+    "id": "as094-d03-archon-sphere",
+    "asset": "public/images/as094-d03-archon-sphere.png",
+    "sha256": "a56972f81cda0e484374bcb35a022dd994d48ac2e6ae31fc3dc4f74631bad0bd",
+    "figure": "<figure class=\"article-illustration\" id=\"as094-d03-archon-sphere\"><a href=\"/Galatonia/images/as094-d03-archon-sphere.png\" aria-label=\"View full-resolution Foundation of the Archon Sphere reference plate\"><img src=\"/Galatonia/images/as094-d03-archon-sphere.png\" alt=\"Portrait of Tekan beside the midnight-blue and ivory national flag with its golden arch, accompanied by a summary of the first Archon, Matriarch Council and common citizenship.\" width=\"1920\" height=\"1440\" loading=\"lazy\" decoding=\"async\" /></a><figcaption>Retrospective exhibit of the foundation of the Archon Sphere (852 A.Di.), incorporating the artistic portrait of Tekan, first Archon, and the national flag adopted at the foundation.</figcaption></figure>\n\n"
+  },
+  "targetArticles": 498,
+  "publicRoutes": 510,
+  "previousArtworkPlacements": 146,
+  "targetArtworkPlacements": 145,
+  "allowedPaths": [
+    "scripts/check-site.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/as09-post-release-removal.json",
+    "src/content/articles/archon-sphere.md",
+    "tests/as09-6-consolidation.test.mjs"
+  ]
+}

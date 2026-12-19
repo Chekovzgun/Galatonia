@@ -3255,6 +3255,12 @@ const as0808=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as0
 const as092=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as09-2-national-flag.json',import.meta.url),'utf8'));
 const as093=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as09-3-institutional-heraldry.json',import.meta.url),'utf8'));
 const as094=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as09-4-documentary-identity.json',import.meta.url),'utf8'));
+const removal=JSON.parse(await readFile(new URL('../sources/editorial/as09-post-release-removal.json',import.meta.url),'utf8'));
+const removedPlacement=removal.removedPlacement;
+assert.equal(removedPlacement.id,'as094-d03-archon-sphere');
+assert.equal(as094.expectedSources[removedPlacement.article].split(removedPlacement.figure).length,2);
+as094.expectedSources[removedPlacement.article]=as094.expectedSources[removedPlacement.article].replace(removedPlacement.figure,'');
+
 const as095=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as09-5-civilian-visual-culture.json',import.meta.url),'utf8'));
 for(const id of as0701.newArticles){assert.equal(await sourceArticle(id),as095.expectedSources[id]??as094.expectedSources[id]??as093.expectedSources[id]??as092.expectedSources[id]??as0808.expectedSources[id]??as0807.expectedSources[id]??as0806.expectedSources[id]??as0805.expectedSources[id]??as0804.expectedSources[id]??as0803.expectedSources[id]??as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??as0703.expectedSources[id]??as0702.expectedSources[id]??as0701.newSources[id]);}
 for(const id of as0702.newArticles){assert.equal(await sourceArticle(id),as095.expectedSources[id]??as094.expectedSources[id]??as093.expectedSources[id]??as092.expectedSources[id]??as0808.expectedSources[id]??as0807.expectedSources[id]??as0806.expectedSources[id]??as0805.expectedSources[id]??as0804.expectedSources[id]??as0803.expectedSources[id]??as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??as0702.newSources[id]);}
@@ -3304,6 +3310,13 @@ assert.equal(as094.newArtworkPlacements.length,4);
 for(const item of as094.newArtworkPlacements){
  const html=await readFile(new URL('articles/'+item.article+'/index.html',root),'utf8');
  const href=item.asset.replace(/^public\//,'');
+ if(item.id===removedPlacement.id){
+   assert.equal(html.includes('id="'+item.id+'"'),false);
+   assert.equal(html.includes('src="/Galatonia/'+href+'"'),false);
+   assert.equal(html.includes(item.caption),false);
+   assert.deepEqual(await readFile(new URL(href,root)),await readFile(new URL('../'+item.asset,import.meta.url)),'retain exact archived documentary master');
+   continue;
+ }
  assert.equal(html.split('src="/Galatonia/'+href+'"').length-1,1,item.article+' exact documentary placement');
  assert.ok(html.includes('id="'+item.id+'"'));
  assert.ok(html.includes('alt="'+item.alt+'"'));
