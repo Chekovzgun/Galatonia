@@ -6,8 +6,9 @@ import { resolve } from 'node:path';
 const routes = ['archon-sphere','age-of-catastrophe','aux-computer'];
 const viewports = [{width:320,height:720},{width:390,height:844},{width:768,height:1024},{width:1440,height:1000}];
 import { artworkByArticle } from '../src/lib/em06-public-artwork.mjs';
+import { visualCaption } from '../src/lib/visual-captions.mjs';
 const semantic = async (page,id) => {
- const expected=(artworkByArticle[id]??[]).map(f=>({id:f.id,target:f.target,caption:f.caption,alt:f.alt,large:'/Galatonia/em06/'+f.derivatives[1].path.split('/').at(-1)}));
+ const expected=(artworkByArticle[id]??[]).map(f=>({id:f.id,target:f.target,caption:visualCaption('/Galatonia/em06/'+f.derivatives[0].path.split('/').at(-1),f.caption),alt:f.alt,large:'/Galatonia/em06/'+f.derivatives[1].path.split('/').at(-1)}));
  const actual=await page.locator('.article-body .prose figure.contextual-artwork[data-artwork-id]').evaluateAll(nodes=>nodes.map(f=>({
   id:f.dataset.artworkId,target:f.dataset.artworkTarget,caption:f.querySelector('figcaption')?.childNodes[0]?.textContent?.trim(),alt:f.querySelector('img')?.alt,large:f.querySelector(':scope > a')?.getAttribute('href'),
   nestedOriginalContent:!!f.querySelector('p,h1,h2,h3,h4,h5,h6,table'),links:[...f.querySelectorAll('a')].map(a=>a.getAttribute('href'))

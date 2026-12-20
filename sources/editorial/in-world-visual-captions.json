@@ -12,6 +12,8 @@
     "astro.config.mjs",
     "scripts/check-em06-browser.mjs",
     "scripts/check-er03-browser.mjs",
+    "scripts/check-er11-illustrations-browser.mjs",
+    "scripts/check-er11-typography-browser.mjs",
     "scripts/check-in-world-captions.mjs",
     "scripts/check-site.mjs",
     "scripts/check-whole-site-browser.mjs",

@@ -3,12 +3,13 @@ import assert from 'node:assert/strict';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { artworkByArticle } from '../src/lib/em06-public-artwork.mjs';
+import { visualCaption } from '../src/lib/visual-captions.mjs';
 
 const routes=['archon-armed-forces','lorraine-voltrune','fa-97-pattern-landship'];
 const viewports=[{width:320,height:720},{width:390,height:844},{width:768,height:1024},{width:1440,height:1000}];
 const semantic=async(page,id,enhanced)=>{
   // CI #452: validate approved EM06 supplements independently, then preserve the exact original-figure comparison.
-  const expected=(artworkByArticle[id]??[]).map(f=>({id:f.id,target:f.target,caption:f.caption,alt:f.alt,small:'/Galatonia/em06/'+f.derivatives[0].path.split('/').at(-1),large:'/Galatonia/em06/'+f.derivatives[1].path.split('/').at(-1),width:String(f.derivatives[1].width),height:String(f.derivatives[1].height)}));
+  const expected=(artworkByArticle[id]??[]).map(f=>({id:f.id,target:f.target,caption:visualCaption('/Galatonia/em06/'+f.derivatives[0].path.split('/').at(-1),f.caption),alt:f.alt,small:'/Galatonia/em06/'+f.derivatives[0].path.split('/').at(-1),large:'/Galatonia/em06/'+f.derivatives[1].path.split('/').at(-1),width:String(f.derivatives[1].width),height:String(f.derivatives[1].height)}));
   const actual=await page.locator('.article-layout figure.contextual-artwork').evaluateAll(nodes=>nodes.map(f=>({id:f.dataset.artworkId,target:f.dataset.artworkTarget,caption:f.querySelector('figcaption')?.childNodes[0]?.textContent?.trim(),alt:f.querySelector('img')?.getAttribute('alt'),small:f.querySelector('img')?.getAttribute('src'),large:f.querySelector(':scope > a')?.getAttribute('href'),width:f.querySelector('img')?.getAttribute('width'),height:f.querySelector('img')?.getAttribute('height'),links:[...f.querySelectorAll('a')].map(a=>a.getAttribute('href')),nestedOriginalContent:!!f.querySelector('p,h1,h2,h3,h4,h5,h6,table,blockquote,figure'),imageCount:f.querySelectorAll('img').length,captionCount:f.querySelectorAll('figcaption').length,inFallback:!!f.closest('.contextual-artwork-collection'),inProse:!!f.closest('.article-body .prose')})));
   if(enhanced&&expected.length)await page.locator('.article-layout[data-artwork-ready="true"]').waitFor();
   {
