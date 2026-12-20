@@ -222,7 +222,7 @@ The Sphere also inherited the material and administrative foundations developed 
 
 The [capital of Fornstein](/Galatonia/articles/fornstein/) was founded by the Imperial House in the middle to later imperial period, as a directly administered centre distinct from the increasingly powerful Great Clan networks. Its retention as the capital of the Sphere illustrates the continuity of urban and administrative foundations despite the change in political order.
 
-The professional traditions of the [Arkosian imperial civil service](/Galatonia/articles/arkosian-imperial-civil-service/) formed part of the administrative inheritance available to the successor state. Imperial examinations had sought greater competence and independence from Clan patronage, but their administration remained affected by racial prejudice. Specific post-Settlement civil service reforms require separate historical treatment.
+The professional traditions of the [Arkosian imperial civil service](/Galatonia/articles/arkosian-imperial-civil-service/) formed part of the administrative inheritance available to the successor state. Imperial examinations had sought greater competence and independence from Clan patronage, but their administration remained affected by racial prejudice.
 
 ### First Arkos Civil War
 
@@ -254,7 +254,7 @@ The reconstruction of the military illustrates how the new political order affec
 
 ### Early constitutional development
 
-The [First Archonal Reforms](/Galatonia/history/#event-117) of 853–900 A.Di. reorganised administration and widened the participation of formerly subordinate populations. Human representatives acquired greater influence, while Dwarven and Gnomish communities strengthened their economic and political positions. Algonia developed increasingly close diplomatic relations with the new state. The precise dates of individual electoral and administrative reforms are not established.
+The [First Archonal Reforms](/Galatonia/history/#event-117) of 853–900 A.Di. reorganised administration and widened the participation of formerly subordinate populations. Human representatives acquired greater influence, while Dwarven and Gnomish communities strengthened their economic and political positions. Algonia developed increasingly close diplomatic relations with the new state.
 
 ### Age of Gunpowder and frontier rivalry
 
@@ -262,9 +262,9 @@ Territorial disputes between the Sphere and the Loretician Empire in [1001–104
 
 ### First Loretician–Archon War
 
-The conflict followed [The Armed Peace](/Galatonia/articles/the-armed-peace/). General Isolde Landgaard led the Archon Armed Forces, recognising the importance of gunpowder rifles while retaining her belief in martial valour. The war accelerated changes in military administration and industrial supply. See [Military Institutions of the First Loretician–Archon War](/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/) and [Industrial and Administrative Legacy of the First Loretician–Archon War](/Galatonia/articles/industrial-and-administrative-legacy-of-the-first-loretician-archon-war/).
+The war followed the period of rivalry known as [The Armed Peace](/Galatonia/articles/the-armed-peace/). General Isolde Landgaard led the Archon Armed Forces, recognising the importance of gunpowder rifles while retaining her belief in martial valour. The war accelerated changes in military administration and industrial supply. See [Military Institutions of the First Loretician–Archon War](/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/) and [Industrial and Administrative Legacy of the First Loretician–Archon War](/Galatonia/articles/industrial-and-administrative-legacy-of-the-first-loretician-archon-war/).
 
-The [First Loretician–Archon War](/Galatonia/history/#event-140) (1274–1282 A.Di.) demonstrated the importance of industrial production, logistics and fortifications. Neither power secured a decisive victory, and a negotiated settlement ended the fighting in 1282 A.Di. The conflict prompted the establishment of the Directorate of State Intelligence as a separate civilian national security institution; its exact foundation date is not established. See [First Loretician–Archon War](/Galatonia/articles/first-loretician-archon-war/).
+The [First Loretician–Archon War](/Galatonia/history/#event-140) (1274–1282 A.Di.) demonstrated the importance of industrial production, logistics and fortifications. Neither power secured a decisive victory, and a negotiated settlement ended the fighting in 1282 A.Di. The conflict prompted the establishment of the Directorate of State Intelligence as a separate civilian national security institution. See [First Loretician–Archon War](/Galatonia/articles/first-loretician-archon-war/).
 
 ### Industrialisation
 
@@ -272,7 +272,7 @@ The [expansion of military manufacturing](/Galatonia/history/#event-141) in 1283
 
 ### Second Loretician–Archon War
 
-The immediate crisis concerned Serenity Valley, a disputed territory that had changed hands over generations. A Loretician outpost mysteriously disappeared, setting in motion the events that culminated in war. See [Trench Warfare of the Second Loretician–Archon War](/Galatonia/articles/trench-warfare-of-the-second-loretician-archon-war/); [The Air War of 1616 A.Di.](/Galatonia/articles/the-air-war-of-1616/); [The War Munition Bloc Intervention](/Galatonia/articles/war-munition-bloc-intervention/); [The Armistice of 1620 A.Di.](/Galatonia/articles/armistice-of-1620/); [Post-war Military Reform and Continental Reconstruction](/Galatonia/articles/post-war-military-reform-and-continental-reconstruction/).
+The immediate crisis concerned Serenity Valley, a disputed territory that had changed hands over generations. A Loretician outpost disappeared under unexplained circumstances, setting in motion the events that culminated in war. See [Trench Warfare of the Second Loretician–Archon War](/Galatonia/articles/trench-warfare-of-the-second-loretician-archon-war/); [The Air War of 1616 A.Di.](/Galatonia/articles/the-air-war-of-1616/); [The War Munition Bloc Intervention](/Galatonia/articles/war-munition-bloc-intervention/); [The Armistice of 1620 A.Di.](/Galatonia/articles/armistice-of-1620/); [Post-war Military Reform and Continental Reconstruction](/Galatonia/articles/post-war-military-reform-and-continental-reconstruction/).
 
 The [Second Loretician–Archon War](/Galatonia/history/#event-167) began in 1612 A.Di. Industrial capacity and transport became central to sustaining the conflict; the [Air War](/Galatonia/history/#event-170) of 1616 A.Di. accelerated aviation development. Archon's provisional arrangement with the War Munition Bloc did not make the entire Cradle a belligerent. The [armistice](/Galatonia/history/#event-174) of 1620 A.Di. ended the fighting without resolving the underlying rivalry. See [Second Loretician–Archon War](/Galatonia/articles/second-loretician-archon-war/).
 
@@ -298,9 +298,9 @@ Deep forests are a prominent feature of the Archon landscape.
 
 ### Regions and settlements
 
-The five broad geographical identities of the Sphere are the northern frontier, central heartland, western waterways, eastern highlands and southern territories. They describe physical and socioeconomic characteristics rather than fixed administrative territories. Fornstein is treated separately as the National Capital Territory; exact regional boundaries and settlement locations remain unspecified.
+The five broad geographical identities of the Sphere are the northern frontier, central heartland, western waterways, eastern highlands and southern territories. These geographical identities reflect the physical and socioeconomic characteristics of the Sphere rather than its administrative divisions. Fornstein constitutes the separate National Capital Territory.
 
-Notable settlements include [Rosenfeld](/Galatonia/articles/rosenfeld/), [Richvern](/Galatonia/articles/richvern/), [Northgarde](/Galatonia/articles/northgarde/), [Valdren](/Galatonia/articles/valdren/), [Westmere](/Galatonia/articles/westmere/), [Stillbank](/Galatonia/articles/stillbank/), [Eisenbruck](/Galatonia/articles/eisenbruck/), [Velstara](/Galatonia/articles/velstara/), [Marenthal](/Galatonia/articles/marenthal/), [Calden](/Galatonia/articles/calden/). Their regional roles are catalogued in the [Archon Territories](/Galatonia/articles/archon-territories/); the catalogue is not a complete list of cities or administrative territories.
+Notable settlements include [Rosenfeld](/Galatonia/articles/rosenfeld/), [Richvern](/Galatonia/articles/richvern/), [Northgarde](/Galatonia/articles/northgarde/), [Valdren](/Galatonia/articles/valdren/), [Westmere](/Galatonia/articles/westmere/), [Stillbank](/Galatonia/articles/stillbank/), [Eisenbruck](/Galatonia/articles/eisenbruck/), [Velstara](/Galatonia/articles/velstara/), [Marenthal](/Galatonia/articles/marenthal/), [Calden](/Galatonia/articles/calden/). These settlements occupy distinct regional roles within the [Archon Territories](/Galatonia/articles/archon-territories/).
 
 Fornstein's urban districts and architectural layers reflect imperial inheritance, post-Settlement civic development and industrialisation. Five major regional cities complement the capital: [Northgarde](/Galatonia/articles/northgarde/), [Rosenfeld](/Galatonia/articles/rosenfeld/), [Stillbank](/Galatonia/articles/stillbank/), [Eisenbruck](/Galatonia/articles/eisenbruck/), [Marenthal](/Galatonia/articles/marenthal/). Other significant settlements have specialised academic, industrial and commercial roles. Urban communities vary in wealth, infrastructure and cultural composition within the common constitutional order.
 
@@ -322,7 +322,7 @@ The Archon is the presiding member of the Matriarch Council. The office is held 
 
 The distinction between the presiding office and the Council is central to the settlement: the Archon retains a specifically High Elven role, while the Council represents the four constituent peoples. In national defence, the Council authorises war and approves resources; the Archon represents its authority rather than holding a military commission by virtue of her office.
 
-The Archon is elected by at least two-thirds of the 120 ordinary councillors, for a renewable twelve-year term limited to two consecutive terms. She presides outside the ordinary seat allocation, represents the state and coordinates implementation of Council decisions without an ordinary or casting vote. The exact history of these procedures, including Tekan's accession, remains to be documented.
+Under the contemporary constitutional arrangements, the Archon is elected by at least two-thirds of the 120 ordinary councillors, for a renewable twelve-year term limited to two consecutive terms. She presides outside the ordinary seat allocation, represents the state and coordinates implementation of Council decisions without an ordinary or casting vote.
 
 ### Civilian administration
 
@@ -408,13 +408,13 @@ The standard infantry company comprises 140 military personnel and the standard 
 
 The [Archon Maritime Forces](/Galatonia/articles/archon-maritime-forces/) are an inland-waterway service rather than a conventional ocean-going navy. They administer military watercraft, riverine security and waterborne transportation, with supporting technical and shore establishments. The Sphere has no sovereign coastline or ocean ports.
 
-The [Archon Military Watercraft](/Galatonia/articles/archon-military-watercraft/) catalogue describes the historical and contemporary inland military vessels of the Maritime Forces.
+The [military watercraft of the Sphere](/Galatonia/articles/archon-military-watercraft/) developed from early mechanically propelled launches into the patrol, transport and engineering craft of 1762 A.Di.
 
 ### Aerial forces
 
 The [Archon Aerial Forces](/Galatonia/articles/archon-aerial-forces/) administer military aviation as a distinct service, drawing upon the Sphere's hybrid propeller-driven aviation industry. Its historical development was accelerated by the Air War of 1616 A.Di. The service encompasses flying formations and the associated technical, airfield and training establishments under GHQ coordination.
 
-The [Archon Military Aircraft](/Galatonia/articles/archon-military-aircraft/) catalogue records the historical and contemporary aircraft associated with the Sphere's military aviation tradition.
+By 1762 A.Di., the Aerial Forces employ [specialist fighter, reconnaissance, bomber, training and transport aircraft](/Galatonia/articles/archon-military-aircraft/), developed through the Sphere's hybrid aviation tradition.
 
 ### Military justice
 
@@ -422,13 +422,13 @@ The Armed Forces operate under an integrated system of [Archonian military justi
 
 ### Military premises
 
-Selected military premises, including those in the capital, are described in [Archon Military Installations](/Galatonia/articles/archon-military-installations/).
+The [military installations of the Sphere](/Galatonia/articles/archon-military-installations/), including those in the capital, support the national military administration and professional activities of the three services.
 
 ## Economy
 
 The Sphere maintains a strategic mixed market economy. Independent enterprises, cooperatives, selected public enterprises and mixed-ownership undertakings coexist with national economic coordination. See [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/), [Archonian Commercial Enterprises](/Galatonia/articles/archonian-commercial-enterprises/), [Archonian Public Enterprises](/Galatonia/articles/archonian-public-enterprises/), [Archonian Economic Governance](/Galatonia/articles/archonian-economic-governance/).
 
-The Archonian Crown (AC), divided into 100 Marks, is the managed national currency. Monetary administration is undertaken by the Archonian Reserve Bank; authorised public expenditure and fiscal administration retain their established constitutional framework. See [Archonian Crown](/Galatonia/articles/archonian-crown/), [Archonian Reserve Bank](/Galatonia/articles/archonian-reserve-bank/), [Archonian Monetary System](/Galatonia/articles/archonian-monetary-system/), [Archonian Public Debt and Expenditure](/Galatonia/articles/archonian-public-debt-and-expenditure/).
+The Archonian Crown (AC), divided into 100 Marks, is the managed national currency. Monetary administration is undertaken by the Archonian Reserve Bank. The Matriarch Council authorises public expenditure, while the Treasury coordinates fiscal administration. See [Archonian Crown](/Galatonia/articles/archonian-crown/), [Archonian Reserve Bank](/Galatonia/articles/archonian-reserve-bank/), [Archonian Monetary System](/Galatonia/articles/archonian-monetary-system/), [Archonian Public Debt and Expenditure](/Galatonia/articles/archonian-public-debt-and-expenditure/).
 
 Diversified mechanised agriculture, commercial forestry, mineral resources and food distribution support civilian industry and consumption. Selective magical integration remains constrained by mana supply and technical feasibility. See [Archonian Agriculture](/Galatonia/articles/archonian-agriculture/), [Archonian Forestry](/Galatonia/articles/archonian-forestry/), [Archonian Mining and Mineral Resources](/Galatonia/articles/archonian-mining-and-mineral-resources/), [Archonian Food Production and Distribution](/Galatonia/articles/archonian-food-production-and-distribution/).
 
@@ -436,7 +436,7 @@ Civilian industry serves ordinary consumers, agriculture, commerce, transport an
 
 Civilian enterprise extends beyond the military industry. The [Brannock Textile Cooperative](/Galatonia/articles/brannock-textile-cooperative/), founded in 1547 A.Di., grew from workers and outfitters supplying durable fabrics and working clothing. [Drevik Commercial Motors](/Galatonia/articles/drevik-commercial-motors/), founded in 1604 A.Di., began by serving merchants, forestry enterprises and freight carriers. [Halden & Rusk Electrical](/Galatonia/articles/halden-and-rusk-electrical/) began producing electrical fittings and commercial instruments in 1638 A.Di., later expanding into radio equipment. All three serve civilian customers alongside military contracts.
 
-Domestic and international commerce connect producers, merchants, wholesalers and customers. Foreign currency settlements and access to foreign goods operate within the established financial and commercial framework. See [Archonian Domestic Commerce](/Galatonia/articles/archonian-domestic-commerce/); [Archonian International Trade](/Galatonia/articles/archonian-international-trade/); [Archonian International Commercial Finance](/Galatonia/articles/archonian-international-commercial-finance/).
+Domestic and international commerce connect producers, merchants, wholesalers and customers. Foreign currency exchange facilitates trade between different monetary systems, while commercial insurance and documentary settlement support international transactions and access to foreign goods. See [Archonian Domestic Commerce](/Galatonia/articles/archonian-domestic-commerce/); [Archonian International Trade](/Galatonia/articles/archonian-international-trade/); [Archonian International Commercial Finance](/Galatonia/articles/archonian-international-commercial-finance/).
 
 *Further information: [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/).*
 
@@ -462,7 +462,7 @@ The [Archonian Transportation Networks](/Galatonia/articles/archonian-transporta
 
 Civilian communications and infrastructure operate under national coordination and mixed ownership; local access varies by region and settlement. See [Archonian Civilian Communications](/Galatonia/articles/archonian-civilian-communications/); [Archonian Urban Planning and Development](/Galatonia/articles/archonian-urban-planning-and-development/).
 
-The dual conventional and magical energy framework retains established resource limitations, institutional responsibilities and uneven civilian access. See [Archonian Energy Economy](/Galatonia/articles/archonian-energy-economy/).
+Conventional electricity and combustible fuels sustain much of Archon's civilian and industrial activity, while mana serves specialised applications where its advantages justify the cost. Access to energy infrastructure varies across regions and settlements. See [Archonian Energy Economy](/Galatonia/articles/archonian-energy-economy/).
 
 ### Communications
 
@@ -496,7 +496,7 @@ The sizeable [Dwarven](/Galatonia/articles/dwarves/) population reflects histori
 
 Standard Archonian is the common working language, descended from imperial Arkosian and shaped by cultural convergence. Ancestral languages, regional speech and diverse naming conventions coexist with it. See [Archonian Language](/Galatonia/articles/archonian-language/), [Archonian Linguistic Traditions](/Galatonia/articles/archonian-linguistic-traditions/), [Archonian Naming Conventions](/Galatonia/articles/archonian-naming-conventions/).
 
-Standard Archonian is taught through the educational system and used in national administration. Citizens remain free to maintain ancestral languages. A shared working language does not imply that every citizen has the same first language or fluency. Exact linguistic origins, grammar, alphabet, ancestral language names and dates of standardisation remain unspecified.
+Standard Archonian is taught through the educational system and used in national administration. Citizens remain free to maintain ancestral languages. A shared working language does not imply that every citizen has the same first language or fluency.
 
 *Further information: [Archonian Language](/Galatonia/articles/archonian-language/).*
 
@@ -536,7 +536,7 @@ The existence of surviving divine entities and the practice of Faith Magic are e
 
 ## Science and technology
 
-The Department of Science and Advancement within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) coordinates national research programmes in the [Archon Sphere](/Galatonia/articles/archon-sphere/) without monopolising scientific development. Research may be conducted by universities, private enterprises, professional institutes, government establishments and independent scholars.
+The Department of Science and Advancement within the [Archonian Civilian Government](/Galatonia/articles/archonian-civilian-government/) coordinates national research programmes across the [Sphere](/Galatonia/articles/archon-sphere/) without monopolising scientific development. Research may be conducted by universities, private enterprises, professional institutes, government establishments and independent scholars.
 
 *Further information: [Archonian Research Institutions](/Galatonia/articles/archonian-research-institutions/).*
 

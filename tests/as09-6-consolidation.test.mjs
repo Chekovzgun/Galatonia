@@ -96,7 +96,7 @@ test('Author-requested post-release removal: exact one-figure deletion, all othe
  assert.equal(hash(current(item.asset)),item.sha256);
  const path='src/content/articles/archon-sphere.md',before=read(path).toString('utf8');
  const figure=before.match(/^<figure class="article-illustration" id="as094-d03-archon-sphere">.*?<\/figure>\n\n/gm);
- assert.deepEqual(figure,[item.figure]);assert.equal(current(path).toString('utf8'),before.replace(item.figure,''));
+ assert.deepEqual(figure,[item.figure]);assert.equal(execFileSync('git',['show','9357d1e3605da57a538cf8fffd94d7e7fb7d8135:'+path],{encoding:'utf8'}),before.replace(item.figure,''));
  const allowed=[path,'sources/editorial/as09-post-release-removal.json','tests/as09-6-consolidation.test.mjs','scripts/check-site.mjs','scripts/check-whole-site-browser.mjs'].sort();
  assert.deepEqual(removal.allowedPaths,allowed);
  const removalTree='9357d1e3605da57a538cf8fffd94d7e7fb7d8135';

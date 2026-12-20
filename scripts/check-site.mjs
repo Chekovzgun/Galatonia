@@ -3262,6 +3262,14 @@ const removedPlacement=removal.removedPlacement;
 assert.equal(removedPlacement.id,'as094-d03-archon-sphere');
 assert.equal(as094.expectedSources[removedPlacement.article].split(removedPlacement.figure).length,2);
 as094.expectedSources[removedPlacement.article]=as094.expectedSources[removedPlacement.article].replace(removedPlacement.figure,'');
+// Exact approved Stage A delta over the historical source after the one-figure removal.
+const stageA=JSON.parse(await readFile(new URL('../sources/editorial/archon-flagship-stage-a.json',import.meta.url),'utf8'));
+assert.equal(stageA.edits.length,16);
+for(const edit of stageA.edits){
+ assert.equal(as094.expectedSources['archon-sphere'].split(edit.before).length,2,edit.id);
+ as094.expectedSources['archon-sphere']=as094.expectedSources['archon-sphere'].replace(edit.before,edit.after);
+}
+
 
 const as095=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as09-5-civilian-visual-culture.json',import.meta.url),'utf8'));
 for(const id of as0701.newArticles){assert.equal(await sourceArticle(id),as095.expectedSources[id]??as094.expectedSources[id]??as093.expectedSources[id]??as092.expectedSources[id]??as0808.expectedSources[id]??as0807.expectedSources[id]??as0806.expectedSources[id]??as0805.expectedSources[id]??as0804.expectedSources[id]??as0803.expectedSources[id]??as0802.expectedSources[id]??as0801.expectedSources[id]??as0708.expectedSources[id]??as0707.expectedSources[id]??as0706.expectedSources[id]??as0705.expectedSources[id]??as0704.expectedSources[id]??as0703.expectedSources[id]??as0702.expectedSources[id]??as0701.newSources[id]);}

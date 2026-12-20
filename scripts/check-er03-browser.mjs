@@ -232,6 +232,20 @@ try{
    // Preserve each old rendered paragraph and inline link, all anchors and all original facts.
    const m=JSON.parse(await readFile(resolve('phase-viii/archon-sphere-passage-map.json'),'utf8'));
    assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,58);
+   // Verify each exact revised rendered paragraph and every inline link before
+   // comparing the original historical passage inventory, without normalising anything else.
+   const stageA=JSON.parse(await readFile(resolve('sources/editorial/archon-flagship-stage-a.json'),'utf8'));
+   assert.equal(stageA.edits.length,16);
+   // Match the three exact possessives rendered by Astro smart punctuation.
+   const renderedParagraph=md=>({text:md.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace("Tekan's","Tekan’s").replace("Sphere's","Sphere’s").replace("Archon's","Archon’s").replace(/\s+/g,' ').trim(),links:[...md.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]])});
+   for(const edit of stageA.edits){
+     const revised=renderedParagraph(edit.after),original=renderedParagraph(edit.before);
+     const matches=y.paragraphs.map((p,i)=>p.text===revised.text?i:-1).filter(i=>i>=0);
+     assert.equal(matches.length,1,edit.id+' revised paragraph');
+     assert.deepEqual(y.paragraphs[matches[0]],revised,edit.id+' exact rendered links and prose');
+     y.paragraphs[matches[0]]=original;
+   }
+
    assert.equal(y.paragraphs.length,120+8+1,'frozen EM07 paragraphs plus exact authorised AS07.1–8 and AS09.2 insertions');
    const candidates=y.paragraphs.filter(p=>isAs07Text(p.text));
    assert.equal(candidates.length,1,'exact authorised rendered insertion; observed linked paragraphs: '+JSON.stringify(y.paragraphs.filter(p=>p.links.some(l=>as07Links.some(a=>a[1]===l[1])))));
