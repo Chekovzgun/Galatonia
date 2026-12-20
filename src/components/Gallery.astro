@@ -1,4 +1,5 @@
 ---
+import { visualCaption } from '../lib/visual-captions.mjs';
 import artwork from '../data/gallery.json';
 import collections from '../data/visual-collections.json';
 import { getCollection } from 'astro:content';
@@ -17,7 +18,7 @@ for (const collection of collections) {
     {artwork.map(image => <figure>
       <a href={sitePath(image.src)}><img src={sitePath(image.src)} alt={image.alt} loading="lazy" /></a>
       <figcaption>
-        {image.caption}
+        {visualCaption(sitePath(image.src),image.caption)}
         {image.credit && <span> · {image.credit}</span>}
         {image.article && <span> · <a href={articlePath(image.article)}>Related article</a></span>}
       </figcaption>

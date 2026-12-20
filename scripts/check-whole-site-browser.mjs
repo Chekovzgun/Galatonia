@@ -1,3 +1,4 @@
+import { visualCaption, visualCaptionRegistry } from '../src/lib/visual-captions.mjs';
 // R09: visit every public route, including all articles, in the generated site.
 import assert from 'node:assert/strict';
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
@@ -56,7 +57,7 @@ export async function checkWholeSite(browser,origin,base) {
   // Live changes must independently pass the exact AS07 source/allowlist test.
   assert.equal(authorised.baseline,phaseVIIIProduction);
   const liveChanges=execFileSync('git',['diff','--name-only',phaseVIIIProduction,'HEAD','--'],{encoding:'utf8'}).trim().split('\n').sort();
-  assert.deepEqual(liveChanges,[...new Set([...authorised.allowedPaths,...second.allowedPaths,...third.allowedPaths,...fourth.allowedPaths,...fifth.allowedPaths,...sixth.allowedPaths,...seventh.allowedPaths,...eighth.allowedPaths,...as081.allowedPaths,...as082.allowedPaths,...as083.allowedPaths,...as084.allowedPaths,...as085.allowedPaths,...as086.allowedPaths,...as087.allowedPaths,...as088.allowedPaths,...as089.allowedPaths,...as092.allowedPaths,...as093.allowedPaths,...as094.allowedPaths,...as095.allowedPaths,...as096.allowedPaths,...removal.allowedPaths])].sort(),'only explicitly authorised live changes');
+  assert.deepEqual(liveChanges,[...new Set([...authorised.allowedPaths,...second.allowedPaths,...third.allowedPaths,...fourth.allowedPaths,...fifth.allowedPaths,...sixth.allowedPaths,...seventh.allowedPaths,...eighth.allowedPaths,...as081.allowedPaths,...as082.allowedPaths,...as083.allowedPaths,...as084.allowedPaths,...as085.allowedPaths,...as086.allowedPaths,...as087.allowedPaths,...as088.allowedPaths,...as089.allowedPaths,...as092.allowedPaths,...as093.allowedPaths,...as094.allowedPaths,...as095.allowedPaths,...as096.allowedPaths,...removal.allowedPaths,...visualCaptionRegistry.allowedPaths])].sort(),'only explicitly authorised live changes');
   const protectedBlobs=protectedTree(phaseVIIIProduction);
   // Narrow EM03 exception: compare the archived byte-identical Archon source in its original slot.
   // All other protected paths and blobs must still match the ER11 baseline exactly.
@@ -253,7 +254,7 @@ export async function checkWholeSite(browser,origin,base) {
           await figure.scrollIntoViewIfNeeded();
           const info=await img.evaluate(async n=>{await n.decode();const r=n.getBoundingClientRect();return {src:n.getAttribute('src'),width:n.naturalWidth,height:n.naturalHeight,left:r.left,right:r.right,alt:n.alt};});
           assert.equal(info.src,expectedPath);assert.equal(info.width,item.width);assert.equal(info.height,item.height);
-          assert.equal(info.alt,item.alt);assert.equal(await figure.locator('figcaption').innerText(),item.caption);
+          assert.equal(info.alt,item.alt);assert.equal(await figure.locator('figcaption').innerText(),visualCaption(item.src??base+item.asset.replace(/^public\//,''),item.caption));
           assert.ok(info.left>=-1&&info.right<=width+1,item.id+' image containment');
           const name=item.id+'-'+width+'-'+theme+'-'+(javascript?'js':'nojs')+'.png';
           await figure.screenshot({path:resolve(heraldryDir,name),animations:'disabled'});
@@ -293,7 +294,7 @@ export async function checkWholeSite(browser,origin,base) {
         await figure.scrollIntoViewIfNeeded();
         const info=await img.evaluate(async n=>{await n.decode();const r=n.getBoundingClientRect();return {src:n.getAttribute('src'),width:n.naturalWidth,height:n.naturalHeight,left:r.left,right:r.right,alt:n.alt};});
         assert.equal(info.src,expectedPath);assert.equal(info.width,item.width);assert.equal(info.height,item.height);
-        assert.equal(info.alt,item.alt);assert.equal(await figure.locator('figcaption').innerText(),item.caption);
+        assert.equal(info.alt,item.alt);assert.equal(await figure.locator('figcaption').innerText(),visualCaption(item.src??base+item.asset.replace(/^public\//,''),item.caption));
         assert.equal(await figure.locator('a').getAttribute('href'),item.fullResolutionLink);
         assert.ok(info.left>=-1&&info.right<=width+1,item.id+' image containment');
         const target=await figure.evaluate(n=>[...document.querySelectorAll('.prose h2[id],.prose h3[id],.prose h4[id]')].filter(h=>h.compareDocumentPosition(n)&Node.DOCUMENT_POSITION_FOLLOWING).at(-1)?.id);
@@ -329,7 +330,7 @@ export async function checkWholeSite(browser,origin,base) {
         await figure.scrollIntoViewIfNeeded();
         const info=await img.evaluate(async n=>{await n.decode();const intrinsic=new Image();intrinsic.src=n.currentSrc;await intrinsic.decode();const r=n.getBoundingClientRect();return {src:n.getAttribute('src'),currentSrc:new URL(n.currentSrc).pathname,width:intrinsic.naturalWidth,height:intrinsic.naturalHeight,left:r.left,right:r.right,alt:n.alt};});
         assert.equal(info.src,expectedPath);if(item.asset){assert.equal(info.width,item.width);assert.equal(info.height,item.height);}else {assert.ok(Object.hasOwn(item.derivatives,info.currentSrc));assert.ok([720,1440].includes(info.width));assert.equal(info.height, item.height*info.width/1440);assert.equal(await img.getAttribute('srcset'),item.src+' 720w, '+item.fullResolutionLink+' 1440w');}
-        assert.equal(info.alt,item.alt);assert.equal(await figure.locator('figcaption').innerText(),item.caption);
+        assert.equal(info.alt,item.alt);assert.equal(await figure.locator('figcaption').innerText(),visualCaption(item.src??base+item.asset.replace(/^public\//,''),item.caption));
         assert.equal(await figure.locator('a').getAttribute('href'),item.fullResolutionLink);
         assert.ok(info.left>=-1&&info.right<=width+1,item.id+' image containment');
         const target=await figure.evaluate(n=>[...document.querySelectorAll('.prose h2[id],.prose h3[id],.prose h4[id]')].filter(h=>h.compareDocumentPosition(n)&Node.DOCUMENT_POSITION_FOLLOWING).at(-1)?.id);

@@ -99,7 +99,9 @@ test('Author-requested post-release removal: exact one-figure deletion, all othe
  assert.deepEqual(figure,[item.figure]);assert.equal(current(path).toString('utf8'),before.replace(item.figure,''));
  const allowed=[path,'sources/editorial/as09-post-release-removal.json','tests/as09-6-consolidation.test.mjs','scripts/check-site.mjs','scripts/check-whole-site-browser.mjs'].sort();
  assert.deepEqual(removal.allowedPaths,allowed);
- assert.deepEqual(git('diff','--name-only',acceptedTree,'--').split('\n').sort(),allowed);
+ const removalTree='9357d1e3605da57a538cf8fffd94d7e7fb7d8135';
+ if(process.env.CI)assert.equal(git('rev-parse','1c4996d9b929c372244d50547ffd02279b4464e1^{tree}'),removalTree);
+ assert.deepEqual(git('diff','--name-only',acceptedTree,removalTree,'--').split('\n').sort(),allowed);
  assert.equal(removal.previousArtworkPlacements,m.targetArtworkPlacements);assert.equal(removal.targetArtworkPlacements,m.targetArtworkPlacements-1);
  assert.equal(removal.targetArticles,m.targetArticles);assert.equal(removal.publicRoutes,m.publicRoutes);
 });

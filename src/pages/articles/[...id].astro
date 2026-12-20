@@ -1,4 +1,5 @@
 ---
+import { visualCaption } from '../../lib/visual-captions.mjs';
 import { getCollection, render } from 'astro:content';
 import Site from '../../layouts/Site.astro';
 import NationalProfile from '../../components/NationalProfile.astro';
@@ -39,7 +40,7 @@ if (groupedRelated.reduce((count, group) => count + group.articles.length, 0) !=
 const leadPlan = planArticleLead(data.summary, entry.body, presentationPilots.includes(entry.id));
 const visualReferences = visualCollections.filter(collection => collection.articles.includes(entry.id));
 const { Content, headings } = await render(entry);
-const artwork = artworkByArticle[entry.id];
+const artwork = artworkByArticle[entry.id]?.map(item=>({...item,caption:visualCaption(sitePath('em06/'+item.derivatives[0].path.split('/').at(-1)),item.caption)}));
 if (artwork) for (const item of artwork) if (!headings.some(h=>h.slug===item.target)) throw new Error('Unresolved artwork section: '+entry.id+' '+item.target);
 const contents = headings.filter(heading => heading.depth === 2 || heading.depth === 3 || (entry.id === 'archon-armed-forces' && heading.depth === 4));
 const section = sections.find(section => section.slug === data.section)!;
@@ -67,7 +68,7 @@ const hasSide = Boolean(data.figure || facts.length);
       <h2 id="article-facts">{data.title}</h2>
       {data.figure && <figure>
         <img src={sitePath(data.figure.src)} alt={data.figure.alt} />
-        <figcaption>{data.figure.caption}</figcaption>
+        <figcaption>{visualCaption(sitePath(data.figure.src),data.figure.caption)}</figcaption>
       </figure>}
       {facts.length > 0 && <dl>
         {facts.map(([key, value]) => <div><dt>{key}</dt><dd>{value}</dd></div>)}

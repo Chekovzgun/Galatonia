@@ -1,4 +1,5 @@
 ---
+import { visualCaption } from '../lib/visual-captions.mjs';
 import atlas from '../data/atlas.json';
 import { articlePath, sitePath } from '../lib/navigation.mjs';
 const { map, markers } = atlas;
@@ -29,7 +30,7 @@ if (markers.some(marker => !map || !marker.title || !marker.article ||
             aria-label={marker.title} title={marker.title}>{index + 1}</a>)}
         </div>
       </div>
-      <figcaption>{map.caption}</figcaption>
+      <figcaption>{visualCaption(sitePath(map.src),map.caption)}</figcaption>
     </figure>
     {markers.length > 0 && <section aria-labelledby="map-locations">
       <h3 id="map-locations">Map locations</h3>

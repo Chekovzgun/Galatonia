@@ -1,3 +1,5 @@
+import { visualCaption } from '../src/lib/visual-captions.mjs';
+import { checkInWorldCaptions } from './check-in-world-captions.mjs';
 import {createHash} from 'node:crypto';
 import {historicalSource} from './phase-viii-approved-snapshot.mjs';
 import { access, readFile } from 'node:fs/promises';
@@ -1965,7 +1967,7 @@ for (const asset of le06.assets) {
   assert.ok(html.includes('id="'+asset.anchor+'"'));
   assert.ok(html.includes('src="'+base+filename+'"'));
   assert.ok(html.includes('alt="'+asset.alt+'"'));
-  assert.ok(html.includes(asset.caption));
+  assert.ok(html.includes(visualCaption(base+filename,asset.caption)));
   assert.ok(original.includes('<title id="title">')&&original.includes('<desc id="desc">'));
   for(const source of asset.sources) assert.ok((await sourceArticle(source)).length>0);
 }
@@ -3320,7 +3322,7 @@ for(const item of as094.newArtworkPlacements){
  assert.equal(html.split('src="/Galatonia/'+href+'"').length-1,1,item.article+' exact documentary placement');
  assert.ok(html.includes('id="'+item.id+'"'));
  assert.ok(html.includes('alt="'+item.alt+'"'));
- assert.ok(html.includes('<figcaption>'+item.caption+'</figcaption>'));
+ assert.ok(html.includes('<figcaption>'+visualCaption(item.src??base+item.asset.replace(/^public\//,''),item.caption)+'</figcaption>'));
  assert.ok(html.includes('href="'+item.fullResolutionLink+'"'));
  assert.deepEqual(await readFile(new URL(href,root)),await readFile(new URL('../'+item.asset,import.meta.url)),'exact built documentary master '+href);
 }
@@ -3332,7 +3334,7 @@ for(const item of [...as095.newArtworkPlacements,...as095.reusePlacements]){
  assert.equal(html.split('id="'+item.id+'"').length-1,1,item.article+' unique approved figure');
  assert.equal(html.split('src="'+item.src+'"').length-1,1,item.article+' exact artwork placement');
  assert.ok(html.includes('alt="'+item.alt+'"'));
- assert.ok(html.includes('<figcaption>'+item.caption+'</figcaption>'));
+ assert.ok(html.includes('<figcaption>'+visualCaption(item.src??base+item.asset.replace(/^public\//,''),item.caption)+'</figcaption>'));
  assert.ok(html.includes('href="'+item.fullResolutionLink+'"'));
  if(item.asset)assert.deepEqual(await readFile(new URL(item.src.replace('/Galatonia/',''),root)),await readFile(new URL('../'+item.asset,import.meta.url)),'exact built master '+item.proof);
  else for(const [path,expected] of Object.entries(item.derivatives))assert.equal(createHash('sha256').update(await readFile(new URL(path.replace('/Galatonia/',''),root))).digest('hex'),expected,'unchanged reused derivative '+path);
@@ -3344,7 +3346,7 @@ for(const item of as093.newArtworkPlacements){
  assert.equal(html.split('src="/Galatonia/'+href+'"').length-1,1,item.article+' '+item.proof+' exact placement');
  assert.ok(html.includes('id="'+item.id+'"'));
  assert.ok(html.includes('alt="'+item.alt+'"'));
- assert.ok(html.includes('<figcaption>'+item.caption+'</figcaption>'));
+ assert.ok(html.includes('<figcaption>'+visualCaption(item.src??base+item.asset.replace(/^public\//,''),item.caption)+'</figcaption>'));
  verifiedHeraldry.add(href);
 }
 assert.equal(verifiedHeraldry.size,5);
@@ -3367,3 +3369,5 @@ assert.equal(as0703.newArticles.length,4);assert.equal(as0703.revisedArticles.le
 assert.equal(as0702.newArticles.length,3);assert.equal(as0702.revisedArticles.length,9);
 for(const item of as0701.edits){const article=await sourceArticle(item.id);for(const id of item.links){assert.ok(article.includes('/Galatonia/articles/'+id+'/'));assert.ok((await sourceArticle(id)).includes('/Galatonia/articles/'+item.id+'/'));}}
 assert.equal(as0701.masterTimelineChanges,0);assert.equal(as0701.atlasChanges,0);assert.equal(as0701.artworkChanges,0);
+
+await checkInWorldCaptions();

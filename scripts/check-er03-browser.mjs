@@ -1,3 +1,4 @@
+import { visualCaption } from '../src/lib/visual-captions.mjs';
 // Compare actual built ER02 baseline and ER03 pages at five widths and two themes.
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
@@ -430,7 +431,7 @@ try{
        norm(caption.textContent)!==item.caption)return {error:'incorrect documentary placement or semantics'};
      f.remove();
      return {prose:norm(clone.textContent)};
-   },item);
+   },{...item,caption:visualCaption(item.fullResolutionLink,item.caption)});
    assert.equal(restored.error,undefined,'exact approved AS09.4 documentary figure');
    assert.equal(restored.prose,x.prose,'complete original rendered prose retained, including quotation');
    for(const key of ['headings','facts','tables','related','toc','paragraphs'])assert.deepEqual(y[key],x[key],id+' '+key+' changed');

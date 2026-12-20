@@ -1,4 +1,5 @@
 ---
+import { visualCaption } from '../lib/visual-captions.mjs';
 import { articlePath, sitePath } from '../lib/navigation.mjs';
 const { profile } = Astro.props;
 ---
@@ -7,7 +8,7 @@ const { profile } = Astro.props;
   {profile.media.length > 0 && <div class="national-media">
     {profile.media.map(item => <figure>
       <img src={sitePath(item.src)} alt={item.alt} width={item.width} height={item.height} loading="lazy" />
-      <figcaption>{item.caption}</figcaption>
+      <figcaption>{visualCaption(sitePath(item.src),item.caption)}</figcaption>
     </figure>)}
   </div>}
   <p class="national-atlas"><a href={articlePath(profile.atlas)}>Regional atlas and geographical context</a></p>

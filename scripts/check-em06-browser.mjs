@@ -1,3 +1,4 @@
+import { visualCaption } from '../src/lib/visual-captions.mjs';
 // EM06 exact rendered image coverage, including no-script fallback.
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
@@ -50,7 +51,7 @@ try{
      const correctSubsection=heading?.tagName==='H2'?!previous:previous===heading;
      return {target:!!heading&&heading.closest('details.article-section')===panel&&!!panel&&correctSubsection,caption:f.querySelector('figcaption').textContent.trim(),alt:img.alt,width:img.naturalWidth,left:r.left,right:r.right,doc:document.documentElement.scrollWidth};
     });
-    assert(info.target&&info.caption.includes(item.caption)&&info.alt===item.alt&&info.width>0,id+' '+item.id);
+    assert(info.target&&info.caption.includes(visualCaption(base+'em06/'+item.derivatives[0].path.split('/').at(-1),item.caption))&&info.alt===item.alt&&info.width>0,id+' '+item.id);
     assert(info.left>=-1&&info.right<=width+1&&info.doc<=width+2,'Artwork containment '+id+' '+width);
     const file=id+'-'+item.id+'-'+width+'-'+theme+'.png';
     await figure.screenshot({path:resolve(out,file),animations:'disabled'});

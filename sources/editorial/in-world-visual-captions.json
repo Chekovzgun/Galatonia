@@ -1,0 +1,791 @@
+{
+  "schemaVersion": 1,
+  "authorDecision": "Present all visual captions in an in-world encyclopaedic and curatorial voice. Describe the subject and visual medium, retaining historical uncertainties without referring to the editorial production process. Preserve all original records, images, lore and accessibility text.",
+  "baseline": "1c4996d9b929c372244d50547ffd02279b4464e1",
+  "baselineTree": "9357d1e3605da57a538cf8fffd94d7e7fb7d8135",
+  "canonicalCodices": 498,
+  "publicRoutes": 510,
+  "artworkPlacements": 145,
+  "captionedVisualPlacements": 146,
+  "distinctVisuals": 77,
+  "allowedPaths": [
+    "astro.config.mjs",
+    "scripts/check-em06-browser.mjs",
+    "scripts/check-er03-browser.mjs",
+    "scripts/check-in-world-captions.mjs",
+    "scripts/check-site.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/in-world-visual-captions.json",
+    "src/components/Atlas.astro",
+    "src/components/Gallery.astro",
+    "src/components/NationalProfile.astro",
+    "src/lib/visual-captions.mjs",
+    "src/pages/articles/[...id].astro",
+    "tests/as09-6-consolidation.test.mjs",
+    "tests/in-world-visual-captions.test.mjs"
+  ],
+  "entries": [
+    {
+      "src": "/Galatonia/images/8th-colour-company-colours.png",
+      "medium": "heraldry",
+      "previousCaption": "Colours of the 8th Colour Company",
+      "caption": "Colours of the 8th Colour Company",
+      "routes": [
+        "articles/8th-colour-company/index.html",
+        "articles/archon-military-symbols-and-formation-heritage/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m043-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Retrospective painting of early Archonian rifle formations following the invention and diffusion of gunpowder. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "An artist's retrospective painting of early Archonian rifle formations following the spread of gunpowder.",
+      "routes": [
+        "articles/age-of-gunpowder/index.html",
+        "articles/archon-armed-forces/index.html",
+        "articles/archon-sphere/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m095-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative scene of flying personnel and ground crew at an Archon military airfield. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Photograph of flight personnel and ground crew at an Archon military airfield.",
+      "routes": [
+        "articles/archon-aerial-forces/index.html",
+        "articles/archon-armed-forces/index.html",
+        "articles/archon-sphere/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/images/diagrams/archon-national-defence.svg",
+      "medium": "diagram",
+      "previousCaption": "National defence administration in 1762 A.Di. The Matriarch Council exercises constitutional authority; General Headquarters coordinates the three services. Operational command remains with appointed commanders. Reference diagram.",
+      "caption": "National defence administration in 1762 A.Di. The Matriarch Council exercises constitutional authority; General Headquarters coordinates the three services. Operational command remains with appointed commanders. Reference diagram.",
+      "routes": [
+        "articles/archon-armed-forces/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/images/archon-armed-forces-emblem.png",
+      "medium": "heraldry",
+      "previousCaption": "Common emblem of the Archon Armed Forces",
+      "caption": "Common emblem of the Archon Armed Forces",
+      "routes": [
+        "articles/archon-armed-forces/index.html",
+        "articles/archon-military-symbols-and-formation-heritage/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m039-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Rebel-art-style representation of a Browncoat assembly preceding the Third Arkos Civil War (843–851 A.Di.).",
+      "caption": "A Browncoat-inspired painting depicting a revolutionary assembly in the years preceding the Third Arkos Civil War (843–851 A.Di.).",
+      "routes": [
+        "articles/archon-armed-forces/index.html",
+        "articles/archon-sphere/index.html",
+        "articles/browncoats/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m097-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative documentary-style scene of recruit familiarisation. Equipment details are not a technical reference.",
+      "caption": "Photograph depicting recruits gathered for instruction at a military camp.",
+      "routes": [
+        "articles/archon-armed-forces/index.html",
+        "articles/archon-military-training-and-education/index.html",
+        "articles/archon-sphere/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m054-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Illustrative portrait of Lorraine Voltrune; uniform details are not a historical reference.",
+      "caption": "Painted portrait of Grand Marshal Lorraine Voltrune, first Grand Marshal of the Archon Sphere.",
+      "routes": [
+        "articles/archon-armed-forces/index.html",
+        "articles/archon-sphere/index.html",
+        "articles/lorraine-voltrune/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m057-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative portrait of Ferida Korilane; uniform details are not a rank reference.",
+      "caption": "Photographic portrait of Colonel Ferida Korilane.",
+      "routes": [
+        "articles/archon-armed-forces/index.html",
+        "articles/ferida-korilane/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m058-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative portrait of Samuel Tarson; the depicted papers and uniform are not authenticated records.",
+      "caption": "Photographic portrait of Lieutenant Samuel Tarson reading at his desk.",
+      "routes": [
+        "articles/archon-armed-forces/index.html",
+        "articles/samuel-tarson/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m056-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative portrait of Dr. Levina Lorkurt. The background drawing is not a validated engineering plan.",
+      "caption": "Photographic portrait of Dr. Levina Lorkurt beside a drawing board.",
+      "routes": [
+        "articles/archon-armed-forces/index.html",
+        "articles/archon-sphere/index.html",
+        "articles/levina-lorkurt/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m045-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Retrospective representation of fighting during the First Loretician–Archon War (1274–1282 A.Di.). Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "An artist's retrospective painting depicting fighting during the First Loretician–Archon War (1274–1282 A.Di.).",
+      "routes": [
+        "articles/archon-armed-forces/index.html",
+        "articles/archon-sphere/index.html",
+        "articles/first-loretician-archon-war/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m046-720w.webp",
+      "medium": "painting",
+      "previousCaption": "The Cost of Victory: retrospective painting of the human and social cost of the Second Loretician–Archon War (1612–1620 A.Di.). Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "The Cost of Victory, a retrospective painting reflecting the suffering and social costs of the Second Loretician–Archon War (1612–1620 A.Di.).",
+      "routes": [
+        "articles/archon-armed-forces/index.html",
+        "articles/archon-sphere/index.html",
+        "articles/second-loretician-archon-war/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m048-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Photographic-style reconstruction of rebuilding during the postwar reconstruction period, 1621–1640 A.Di. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Photograph depicting building restoration during the postwar reconstruction period (1621–1640 A.Di.).",
+      "routes": [
+        "articles/archon-armed-forces/index.html",
+        "articles/archon-sphere/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m075-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative exterior of Fornstein Defence House, the permanent GHQ premises. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Photograph of Fornstein Defence House, the permanent premises of General Headquarters.",
+      "routes": [
+        "articles/archon-armed-forces/index.html",
+        "articles/fornstein-defence-house/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m092-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative reconstruction of officer education at Richvern Military Academy in the contemporary Sphere. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Photograph of cadets attending outdoor instruction at Richvern Military Academy.",
+      "routes": [
+        "articles/archon-armed-forces/index.html",
+        "articles/archon-sphere/index.html",
+        "articles/richvern-military-academy/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m093-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative scene of Archon infantry personnel resting during a woodland exercise. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Photograph of Archon infantry personnel resting during a woodland exercise.",
+      "routes": [
+        "articles/archon-armed-forces/index.html",
+        "articles/archon-land-forces/index.html",
+        "articles/archon-sphere/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m094-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative scene of supervised infantry training at an Archonian range. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Photograph of supervised infantry instruction at an Archonian training range.",
+      "routes": [
+        "articles/archon-armed-forces/index.html",
+        "articles/archon-military-training-and-education/index.html",
+        "articles/archon-sphere/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m096-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative scene of Archon armoured vehicles and infantry on a field exercise. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Photograph of Archon armoured vehicles and infantry during a field exercise.",
+      "routes": [
+        "articles/archon-armed-forces/index.html",
+        "articles/archon-armoured-vehicles/index.html",
+        "articles/archon-sphere/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m098-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative scene of a solemn Archonian remembrance observance. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Photograph depicting military personnel and civilians gathered at a remembrance observance.",
+      "routes": [
+        "articles/archon-armed-forces/index.html",
+        "articles/archon-sphere/index.html",
+        "articles/archonian-remembrance-traditions/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/images/as095-v04-archon-maritime-forces.png",
+      "medium": "painting",
+      "previousCaption": "Illustrative River Station of the inland Archon Maritime Forces, with workshops, landing facilities and routine shore-service activity. Watercraft, working attire and facility layout are representative.",
+      "caption": "A painting of a River Station of the inland Archon Maritime Forces, depicting quayside workshops and everyday shore-service activity.",
+      "routes": [
+        "articles/archon-maritime-forces/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/images/archon-enlisted-rank-chart.webp",
+      "medium": "reference chart",
+      "previousCaption": "Enlisted rank insignia",
+      "caption": "Enlisted rank insignia",
+      "routes": [
+        "articles/archon-military-ranks-and-uniforms/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/images/archon-commissioned-rank-chart.webp",
+      "medium": "reference chart",
+      "previousCaption": "Commissioned officer rank insignia",
+      "caption": "Commissioned officer rank insignia",
+      "routes": [
+        "articles/archon-military-ranks-and-uniforms/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/images/archon-national-flag.png",
+      "medium": "flag",
+      "previousCaption": "National flag of the Archon Sphere",
+      "caption": "National flag of the Archon Sphere",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/flag-of-the-archon-sphere/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m002-720w.webp",
+      "medium": "map",
+      "previousCaption": "Political atlas of the principal continental region, 1762 A.Di. Regional cartographic reference; scale and distances are not established.",
+      "caption": "Political atlas of the principal continental region, 1762 A.Di. The map does not establish scale or distances.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archon-territories/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m006-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Illustrative reconstruction of negotiations associated with the Great Settlement of 851 A.Di.",
+      "caption": "An artist's painting of negotiations associated with the Great Settlement of 851 A.Di.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/great-settlement/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m066-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative landscape of the Eastern Highlands.",
+      "caption": "Landscape photograph of the Eastern Highlands, with settlements scattered along a mountain valley.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archon-territories/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m079-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative scene of agricultural labour and conventional mechanisation in the Archon Sphere.",
+      "caption": "Photograph depicting farm workers and mechanised agriculture in the Archon Sphere.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-agriculture/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m081-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative modern civilian Aux terminals with fixed paper surfaces and surrounding Inked Magic inscriptions.",
+      "caption": "Photograph of civilian operators working at Aux terminals with their fixed paper surfaces and Inked Magic inscriptions.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-civilian-aux-infrastructure/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m089-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative depiction of visitors near a World Tree Branch sanctuary.",
+      "caption": "Photograph of visitors at a World Tree Branch sanctuary.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-civilian-worship/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m082-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative documentary-style view of municipal waterworks.",
+      "caption": "Photograph of workers tending equipment at municipal waterworks.",
+      "routes": [
+        "articles/archon-sphere/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m040-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Retrospective painting evoking the First Arkos Civil War; the siege, participants and material details are illustrative.",
+      "caption": "A retrospective painting evoking a siege during the First Arkos Civil War.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/first-arkos-civil-war/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m034-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Retrospective painting of hardship during the Grain Crisis of 684 A.Di.; the people and market are illustrative.",
+      "caption": "A retrospective painting reflecting the hardships endured during the Grain Crisis of 684 A.Di.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/second-arkos-civil-war/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m049-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Artistic portrait of Tekan, first Archon of the Sphere.",
+      "caption": "Painted portrait of Tekan, first Archon of the Sphere.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/tekan/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m053-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Revolutionary-style portrait of Isabelle Terio, Human veteran and Browncoat leader.",
+      "caption": "A revolutionary-style portrait of Isabelle Terio, Human veteran and Browncoat leader.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/isabelle-terio/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m044-720w.webp",
+      "medium": "engraving",
+      "previousCaption": "Illustrative engraving of industrial expansion in Fornstein.",
+      "caption": "An engraving depicting industrial expansion in Fornstein through railway construction and factory development.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/fornstein/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m060-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative view of timber commerce in Northgarde, a northern frontier city.",
+      "caption": "Photograph of the timber district in Northgarde, a northern frontier city.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/northgarde/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m061-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative view of civic remembrance in contemporary Rosenfeld.",
+      "caption": "Photograph of Rosenfeld's civic square during a period of remembrance.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/rosenfeld/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m063-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative view of market commerce in Calden.",
+      "caption": "Photograph of market commerce in Calden.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/calden/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m069-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative view of rural Archonia.",
+      "caption": "Landscape photograph of the Archonian countryside, showing farmland and grazing livestock.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archon-territories/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m070-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative view of Council deliberation. The depicted attendees do not represent a constitutional seat count.",
+      "caption": "Photograph depicting deliberations of the Matriarch Council.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/matriarch-council/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m021-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Illustrative artisan passage, showing independent crafts and commerce.",
+      "caption": "A painting depicting an artisan passage, with independent craftspeople displaying pottery, textiles and paintings.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-everyday-life/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m083-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Illustrative scene of family life in the Archon Sphere.",
+      "caption": "A painting of everyday family life in the Archon Sphere, reflecting the warmth of a shared afternoon at home.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-family-and-household-life/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m084-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative documentary-style café scene.",
+      "caption": "Photograph of patrons in an Archonian café.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-everyday-life/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m086-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative documentary-style classroom scene, not a record of a prescribed national curriculum.",
+      "caption": "Photograph depicting a teacher and pupils during a lesson at an Archonian public school.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-education-system/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m087-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative documentary-style scene of civilian nursing care.",
+      "caption": "Photograph of civilian medical personnel attending to a patient in a hospital ward.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-healthcare-and-welfare/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m088-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative documentary-style chamber concert.",
+      "caption": "Photograph of a chamber concert, with a singer and instrumentalists performing before an audience.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-music-and-performing-arts/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m090-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative documentary-style scene of civilian festivities; no particular holiday identified.",
+      "caption": "Photograph of civilians gathering for festivities in a decorated street.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-civic-celebrations/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m091-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative documentary-style scene of bespoke tailoring.",
+      "caption": "Photograph depicting bespoke tailoring in an Archonian workshop.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-civilian-clothing-and-fashion/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m067-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative holiday photograph of two Elven visitors in the Eastern Highlands.",
+      "caption": "Holiday photograph of two Elven visitors in the Eastern Highlands.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-regional-cultures/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m023-720w.webp",
+      "medium": "manuscript art",
+      "previousCaption": "Manuscript-style reconstruction of a pre-imperial Castle domain centred on a World Tree Branch. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "An illuminated manuscript-style painting of a pre-imperial Castle domain centred on a World Tree Branch.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/pre-imperial-arkos/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m024-720w.webp",
+      "medium": "manuscript art",
+      "previousCaption": "Manuscript-style representation of the formation of the Arkos Empire, 311–375 A.Di. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "An illuminated manuscript-style painting depicting the formation of the Arkos Empire (311–375 A.Di.).",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/arkos-empire/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m008-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Illustrative cityscape of Fornstein in the Modern Age. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "A painted cityscape of Fornstein in the Modern Age, looking across the city's bridges and industrial districts.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/fornstein/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m013-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Illustrative academic discussion at the Fornstein University of Science. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "A painting depicting an academic discussion at the Fornstein University of Science.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/fornstein/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m071-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative depiction of the Archon conducting civilian executive business. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Photograph of the Archon reviewing civilian executive business with officials.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-civilian-government/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m072-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Architectural illustration of the Supreme Court, reflecting Elven-derived civic design. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Photograph of the Supreme Court, whose architectural forms reflect Elven-derived civic design.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-judiciary/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m074-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative scene of Archonian constables assisting civilians. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Photograph of Archonian constables speaking with civilians.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-constabulary/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m076-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative passenger platform in Fornstein, a major railway hub. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Photograph of passengers and railway personnel at a station in Fornstein, a major railway hub.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-railway-system/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m077-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative motorcar assembly workshop in the Archon Sphere. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Photograph depicting workers assembling motorcars in an Archonian factory.",
+      "routes": [
+        "articles/archon-sphere/index.html",
+        "articles/archonian-civilian-industry/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/images/as095-v05-archon-veterans-and-civilian-reintegration.png",
+      "medium": "painting",
+      "previousCaption": "Illustrative civilian technical workplace, representing occupational experience that former service personnel may bring to civilian employment.",
+      "caption": "A painting of a civilian technical workshop, reflecting the occupational experience former service personnel bring to civilian life.",
+      "routes": [
+        "articles/archon-veterans-and-civilian-reintegration/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/images/as095-v03-archonian-arts-and-artistic-traditions.png",
+      "medium": "painting",
+      "previousCaption": "Illustrative gallery scene bringing together imperial classical, post-Settlement civic, industrial-modernist and ancestral or regional artistic traditions.",
+      "caption": "A painting depicting a gallery where imperial classical, post-Settlement civic, industrial-modernist and ancestral or regional works are displayed together.",
+      "routes": [
+        "articles/archonian-arts-and-artistic-traditions/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m080-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative scene of civilian propeller aircraft maintenance. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Photograph of civilian propeller aircraft maintenance at an airfield.",
+      "routes": [
+        "articles/archonian-civilian-aviation/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m078-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative mechanised textile mill producing fabric. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Photograph of workers operating the weaving machinery of a mechanised textile mill.",
+      "routes": [
+        "articles/archonian-civilian-industry/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/images/as095-v02-archonian-community-institutions.png",
+      "medium": "painting",
+      "previousCaption": "Illustrative view of voluntary community life in the Archon Sphere, depicting practical mentorship and preparations for a gathering.",
+      "caption": "A painting of an Archonian community hall, depicting practical mentorship and preparations for a gathering.",
+      "routes": [
+        "articles/archonian-community-institutions/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m065-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative street scene of everyday life in Fornstein. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Street photograph of everyday life in Fornstein, with pedestrians and a tram along a commercial avenue.",
+      "routes": [
+        "articles/archonian-cultural-traditions/index.html",
+        "articles/fornstein/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m011-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Illustrative commercial street in the Archon Sphere. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "A painted city scene depicting traders and pedestrians on an Archonian commercial street.",
+      "routes": [
+        "articles/archonian-everyday-life/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m010-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Illustrative view of inland port commerce in Stillbank. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "A painting of Stillbank's inland port, depicting cargo-handling and commerce along the waterfront.",
+      "routes": [
+        "articles/archonian-inland-commerce/index.html",
+        "articles/stillbank/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/images/as094-d01-arkosian-articles-of-settlement.png",
+      "medium": "reference plate",
+      "previousCaption": "Retrospective reference plate summarising the constitutional provisions and limitations of the Arkosian Articles of Settlement (430 A.Di.). The original legal text and ratification procedures are not established.",
+      "caption": "A historical reference plate summarising the provisions and limitations of the Arkosian Articles of Settlement (430 A.Di.), rather than reproducing the original legal text.",
+      "routes": [
+        "articles/arkosian-articles-of-settlement/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m003-720w.webp",
+      "medium": "map",
+      "previousCaption": "Grid edition of the regional continental atlas, 1762 A.Di. Grid reference only; exact coordinates and scale are not established.",
+      "caption": "Grid edition of the regional continental atlas, 1762 A.Di. The grid provides a reference for location rather than measured coordinates or scale.",
+      "routes": [
+        "articles/atlas-of-the-known-world/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m009-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Illustrative view of railway engineering and heavy industry in Eisenbruck. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "A painting of Eisenbruck's industrial district, depicting railway engineering and heavy industry.",
+      "routes": [
+        "articles/eisenbruck/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/images/as094-d02-great-settlement.png",
+      "medium": "reference plate",
+      "previousCaption": "Retrospective comparison of the imperial constitutional order and the reforms associated with the Great Settlement (851 A.Di.), preceding the foundation of the Archon Sphere in 852 A.Di.",
+      "caption": "A historical reference plate comparing the imperial constitutional order with the reforms of the Great Settlement (851 A.Di.), preceding the foundation of the Archon Sphere in 852 A.Di.",
+      "routes": [
+        "articles/great-settlement/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/images/as094-d04-lorraine-voltrune.png",
+      "medium": "reference plate",
+      "previousCaption": "Biographical reference plate on the Voltrune Doctrine of Common Service, incorporating her illustrative portrait and the maxim preserved in her biographical account. Its original occasion and date are undocumented; uniform details are illustrative.",
+      "caption": "A biographical reference plate on the Voltrune Doctrine of Common Service, pairing her painted portrait with the maxim preserved in her biographical account. The occasion and date of the maxim are unrecorded.",
+      "routes": [
+        "articles/lorraine-voltrune/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m064-720w.webp",
+      "medium": "photograph",
+      "previousCaption": "Illustrative view of an urban avenue in Marenthal. Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "Street photograph of an urban avenue in Marenthal, with pedestrians, tram tracks and motorcars.",
+      "routes": [
+        "articles/marenthal/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m052-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Court-style portrait of Queen Toura, Imperial Matriarch during the Second Arkos Civil War (686–720 A.Di.). Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "A court-style painted portrait of Queen Toura, Imperial Matriarch during the Second Arkos Civil War (686–720 A.Di.).",
+      "routes": [
+        "articles/queen-toura/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/em06/em06-m042-720w.webp",
+      "medium": "painting",
+      "previousCaption": "Renaissance panel-style representation of the Second Arkos Civil War (686–720 A.Di.). Artist’s interpretation; visible emblems, inscriptions, architecture and equipment details are illustrative, not independent evidence of canon.",
+      "caption": "A historical battle panel depicting the Second Arkos Civil War (686–720 A.Di.).",
+      "routes": [
+        "articles/second-arkos-civil-war/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/images/arkos-twelve-great-clan-devices.png",
+      "medium": "heraldry",
+      "previousCaption": "Historical devices of the Twelve Great Clans of Arkos",
+      "caption": "Historical devices of the Twelve Great Clans of Arkos",
+      "routes": [
+        "articles/twelve-founding-clans/index.html"
+      ]
+    },
+    {
+      "src": "/Galatonia/images/as095-v01-westmere.png",
+      "medium": "painting",
+      "previousCaption": "Illustrative panorama of Westmere, highlighting the settlement's river commerce and regional aviation. The town layout, buildings and vehicle details are representative rather than definitive geographical or technical specifications.",
+      "caption": "A painted panorama of Westmere, reflecting its river commerce and regional aviation.",
+      "routes": [
+        "articles/westmere/index.html"
+      ]
+    }
+  ]
+}
