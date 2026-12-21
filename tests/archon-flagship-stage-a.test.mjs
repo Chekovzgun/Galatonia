@@ -30,10 +30,15 @@ test('Flagship Stage A: exact sixteen authorised paragraph replacements, all non
  assert.equal(after.split('\n---\n')[0],before.split('\n---\n')[0],'frontmatter unchanged');
  assert.deepEqual(lines(after,/^#{2,6} /),lines(before,/^#{2,6} /),'heading and anchor roster unchanged');
  assert.deepEqual(lines(after,/<figure|<img|<figcaption|^\|/),lines(before,/<figure|<img|<figcaption|^\|/),'embedded artwork and tables unchanged');
- const allowed=[path,'sources/editorial/archon-flagship-stage-a.json','tests/archon-flagship-stage-a.test.mjs','tests/in-world-visual-captions.test.mjs','tests/as09-6-consolidation.test.mjs','scripts/check-site.mjs','scripts/check-er03-browser.mjs','scripts/check-em05-browser.mjs','scripts/check-whole-site-browser.mjs'].sort();
+ const allowed=[path,'.github/workflows/pages.yml','sources/editorial/archon-flagship-stage-a.json','tests/archon-flagship-stage-a.test.mjs','tests/in-world-visual-captions.test.mjs','tests/as09-6-consolidation.test.mjs','scripts/check-site.mjs','scripts/check-er03-browser.mjs','scripts/check-em05-browser.mjs','scripts/check-whole-site-browser.mjs'].sort();
  assert.deepEqual(record.allowedPaths,allowed);
  assert.deepEqual(git('diff','--name-only',baseline,'--').trim().split('\n').sort(),allowed);
- assert.equal(git('diff','--name-only',baseline,'--','public','src/data','phase-viii','sources/master-timeline','.github'),'');
+ assert.equal(git('diff','--name-only',baseline,'--','public','src/data','phase-viii','sources/master-timeline'),'');
+ const install=record.browserDependencyCorrection;
+ assert.equal(install.path,'.github/workflows/pages.yml');assert.deepEqual(git('diff','--name-only',baseline,'--','.github').trim().split('\n'),[install.path]);
+ const oldWorkflow=git('show',baseline+':'+install.path);
+ assert.equal(oldWorkflow.split(install.before).length,2);
+ assert.equal(read(install.path),oldWorkflow.replace(install.before,install.after),'only isolated installation delta; every test, artifact and deployment gate remains unchanged');
  assert.deepEqual(git('diff','--name-only',baseline,'--','src/content/articles').trim().split('\n'),[path]);
  assert.equal(record.canonicalCodices,498);assert.equal(record.publicRoutes,510);assert.equal(record.artworkPlacements,145);
  assert.equal(record.unresolvedHistoricalQuestions.length,7);

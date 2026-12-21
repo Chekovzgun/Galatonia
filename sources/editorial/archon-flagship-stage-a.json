@@ -9,6 +9,7 @@
   "publicRoutes": 510,
   "artworkPlacements": 145,
   "allowedPaths": [
+    ".github/workflows/pages.yml",
     "scripts/check-em05-browser.mjs",
     "scripts/check-er03-browser.mjs",
     "scripts/check-site.mjs",
@@ -132,5 +133,14 @@
     "failedHead": "3788f71c56d23bc62fc1e3574ca0d179b065827d",
     "failure": "EM05 frozen AS07.4 rendered insertion assertion still expected the pre-Stage A paragraph.",
     "resolution": "Verify all sixteen actual rendered paragraph and link pairs, then reconstruct the exact historical paragraph texts for the original assertions. Unchanged exhibit, responsive, semantic and print validations remain mandatory."
+  },
+  "browserDependencyCorrection": {
+    "failedCI": 511,
+    "failedHead": "5510a9093e209651940586b4d3423236023bfdc4",
+    "failure": "npm install of a separate Playwright QA dependency attempted to resolve @shikijs/langs@4.6.2, unavailable in registry.",
+    "path": ".github/workflows/pages.yml",
+    "before": "        run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1\n      - run: npx playwright install --with-deps chromium",
+    "after": "        run: |\n          mkdir -p \"$RUNNER_TEMP/browser-qa\"\n          npm install --prefix \"$RUNNER_TEMP/browser-qa\" --no-save --package-lock=false --ignore-scripts playwright@1.56.1\n          ln -s \"$RUNNER_TEMP/browser-qa/node_modules/playwright\" node_modules/playwright\n      - run: node node_modules/playwright/cli.js install --with-deps chromium",
+    "resolution": "Install the same pinned Playwright 1.56.1 independently of the locked application dependencies. Execute the same Chromium install with dependencies and all existing browser QA checks and artifact requirements."
   }
 }
