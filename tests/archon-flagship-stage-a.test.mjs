@@ -30,7 +30,7 @@ test('Flagship Stage A: exact sixteen authorised paragraph replacements, all non
  assert.equal(after.split('\n---\n')[0],before.split('\n---\n')[0],'frontmatter unchanged');
  assert.deepEqual(lines(after,/^#{2,6} /),lines(before,/^#{2,6} /),'heading and anchor roster unchanged');
  assert.deepEqual(lines(after,/<figure|<img|<figcaption|^\|/),lines(before,/<figure|<img|<figcaption|^\|/),'embedded artwork and tables unchanged');
- const allowed=[path,'sources/editorial/archon-flagship-stage-a.json','tests/archon-flagship-stage-a.test.mjs','tests/in-world-visual-captions.test.mjs','tests/as09-6-consolidation.test.mjs','scripts/check-site.mjs','scripts/check-er03-browser.mjs','scripts/check-whole-site-browser.mjs'].sort();
+ const allowed=[path,'sources/editorial/archon-flagship-stage-a.json','tests/archon-flagship-stage-a.test.mjs','tests/in-world-visual-captions.test.mjs','tests/as09-6-consolidation.test.mjs','scripts/check-site.mjs','scripts/check-er03-browser.mjs','scripts/check-em05-browser.mjs','scripts/check-whole-site-browser.mjs'].sort();
  assert.deepEqual(record.allowedPaths,allowed);
  assert.deepEqual(git('diff','--name-only',baseline,'--').trim().split('\n').sort(),allowed);
  assert.equal(git('diff','--name-only',baseline,'--','public','src/data','phase-viii','sources/master-timeline','.github'),'');

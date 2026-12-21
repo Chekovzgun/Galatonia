@@ -9,6 +9,7 @@
   "publicRoutes": 510,
   "artworkPlacements": 145,
   "allowedPaths": [
+    "scripts/check-em05-browser.mjs",
     "scripts/check-er03-browser.mjs",
     "scripts/check-site.mjs",
     "scripts/check-whole-site-browser.mjs",
@@ -125,5 +126,11 @@
     "History of contemporary electoral procedures, including Tekan’s accession",
     "Exact linguistic origins, grammar, alphabet, ancestral language names and dates of standardisation"
   ],
-  "editorialNote": "The author requires retention of all existing links. The redundant full-name self-reference is shortened to Sphere while retaining its destination. No new historical facts or dates are established."
+  "editorialNote": "The author requires retention of all existing links. The redundant full-name self-reference is shortened to Sphere while retaining its destination. No new historical facts or dates are established.",
+  "correctiveValidation": {
+    "failedCI": 510,
+    "failedHead": "3788f71c56d23bc62fc1e3574ca0d179b065827d",
+    "failure": "EM05 frozen AS07.4 rendered insertion assertion still expected the pre-Stage A paragraph.",
+    "resolution": "Verify all sixteen actual rendered paragraph and link pairs, then reconstruct the exact historical paragraph texts for the original assertions. Unchanged exhibit, responsive, semantic and print validations remain mandatory."
+  }
 }

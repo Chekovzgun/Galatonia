@@ -144,6 +144,21 @@ try{
  assert.equal(await page.locator('.national-exhibits-collection .national-exhibit').count(),7);
  const baseline=await semantic(page);
  const paragraphs=baseline.filter(x=>x[0]==='P');
+ // Independently verify the exact Stage A source-to-render delta before
+ // reconstituting the original historical paragraphs for the frozen checks.
+ const stageA=JSON.parse(await readFile(resolve('sources/editorial/archon-flagship-stage-a.json'),'utf8'));
+ assert.equal(stageA.edits.length,16);
+ const rendered=md=>({text:md.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace("Tekan's","Tekan’s").replace("Sphere's","Sphere’s").replace("Archon's","Archon’s").replace(/\s+/g,' ').trim(),links:[...md.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]])});
+ const actual=await page.locator('.prose p').evaluateAll(ns=>ns.filter(n=>!n.closest('.national-exhibit,.article-section-controls,.article-table-hint,.article-contents-return')).map(n=>({text:n.textContent.replace(/\s+/g,' ').trim(),links:[...n.querySelectorAll('a')].map(a=>[a.textContent.replace(/\s+/g,' ').trim(),a.getAttribute('href')])})));
+ for(const edit of stageA.edits){
+  const next=rendered(edit.after),prior=rendered(edit.before);
+  const match=actual.filter(p=>p.text===next.text);
+  assert.equal(match.length,1,edit.id+' exact revised paragraph');
+  assert.deepEqual(match[0],next,edit.id+' revised text and links');
+  const indices=paragraphs.map((p,i)=>p[2].replace(/\s+/g,' ').trim()===next.text?i:-1).filter(i=>i>=0);
+  assert.equal(indices.length,1,edit.id+' semantic paragraph');
+  paragraphs[indices[0]]=['P',paragraphs[indices[0]][1],prior.text];
+ }
  assert.equal(paragraphs.length,120+8+1,'frozen EM07 paragraphs plus exact authorised AS07.1–8 and AS09.2 insertions');
  assert.equal(paragraphs.filter(x=>isAs07Text(x[2].replace(/\s+/g,' ').trim())).length,1,'exact authorised insertion present once');
  assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===secondText).length,1,'exact AS07.2 insertion present once');
