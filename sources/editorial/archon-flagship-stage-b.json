@@ -1,0 +1,1162 @@
+{
+  "stage": "B",
+  "option": "C",
+  "baseline": "80d4d927ed4ca1b1dcef5d233581640cdbe9f6d1",
+  "baselineTree": "40216af9862628bb841ac591070e5a41564dc45e",
+  "baselineCI": 512,
+  "sourcePath": "src/content/articles/archon-sphere.md",
+  "baselineBlob": "5c5d3dd8a6426188265a2c69b608559fd6f04b09",
+  "targetBlob": "80f98a309e781a1e7d02bb492da38c9ecb708341",
+  "revisionAreas": 8,
+  "canonicalCodices": 498,
+  "publicRoutes": 510,
+  "artworkPlacements": 145,
+  "beforeLinkOccurrences": 241,
+  "afterLinkOccurrences": 238,
+  "uniqueLinkDestinations": 211,
+  "specialistSourceBlobs": {
+    "src/content/articles/matriarch-council.md": "b588360522f9bc944bb7fadc53fc80960cda4722",
+    "src/content/articles/archon-general-headquarters.md": "bd92b30942cb6132c12e8becc62760b1b139690b",
+    "src/content/articles/archonian-judiciary.md": "21cdc97806a421afff5e98aa7fbf1a44360ed17f",
+    "src/content/articles/judicial-appointments-commission.md": "59475ec0968e5abf5ab02899db6c5399fb68f798",
+    "src/content/articles/independent-judicial-disciplinary-tribunal.md": "75b87d2bfc8e276459a0309aab7a96c3d14e84de",
+    "src/content/articles/archonian-public-prosecution-service.md": "3fd63b58052d9c9e9a9ea4fcd0e312c9fc6e7ecf",
+    "src/content/articles/archonian-correctional-service.md": "d72814aa31d0e61431919a787a67c3d46da74a12",
+    "src/content/articles/archon-mesomaic-relations.md": "95e1bad120ce5fa2e953afc97b380811e38394db",
+    "src/content/articles/archonian-maritime-commercial-access.md": "0ffd9ada43b94ae84565d828ad049b2402788e69",
+    "src/content/articles/archon-armed-forces.md": "67f1ab0eb2121579d934fe991cbb8a6d0ffe8abb",
+    "src/content/articles/archonian-economy.md": "0173c7679023d4f3907a23f1d3bff9ca122852d4",
+    "src/content/articles/archonian-labour-and-employment.md": "12cc1521cc8c4c9672e511490dc9ffd3b23e571d",
+    "src/content/articles/archonian-arts-and-artistic-traditions.md": "55e55ef7807a64ac8d4553141ffe79bae5dfa003",
+    "src/content/articles/archonian-literature-and-publishing.md": "56c2a9f38033e7dc95856730cd8f802f30f0d256",
+    "src/content/articles/archonian-music-and-performing-arts.md": "a861c3d3710191c7bf7af6f44550db0c73ce70ec",
+    "src/content/articles/archonian-cinema-and-popular-entertainment.md": "7ff02f445b450c908cbd438ce5939515ac9e1dc1",
+    "src/content/articles/archonian-cultural-traditions.md": "7866706f47bacf3e35dcfc3f64b8200bf406ba21"
+  },
+  "specialistEvidence": {
+    "archonian-judiciary": [
+      "four-year leadership terms",
+      "rotating five-judge panels",
+      "| Invalidation of unconstitutional legislation | At least ten affirmative votes |",
+      "confirmation requires at least 80 affirmative votes",
+      "Subordinate judges hold continuing professional appointments",
+      "Race alone cannot constitute an aggravating or mitigating circumstance.",
+      "| Accountability |",
+      "| Public protection |",
+      "| Deterrence |",
+      "| Rehabilitation |",
+      "| Restitution |"
+    ],
+    "judicial-appointments-commission": [
+      "six-year non-renewable terms",
+      "Neither the Council nor the nominating institutions may recall commissioners at discretion.",
+      "| Supreme Court nominations | 10 of 15 |",
+      "three-year leadership terms",
+      "| Serious misconduct referrals | 10 of 15 |",
+      "| Subordinate judicial appointments and promotions",
+      "equal racial representation"
+    ],
+    "independent-judicial-disciplinary-tribunal": [
+      "Each comprises five adjudicators",
+      "Members are selected randomly",
+      "Removal of a Supreme Court judge requires a prior tribunal determination"
+    ],
+    "archonian-public-prosecution-service": [
+      "National Prosecution Office",
+      "Territorial Prosecution Offices",
+      "District Prosecution Offices",
+      "| Term | Eight years, non-renewable |",
+      "cannot unilaterally dismiss the Director",
+      "at least 80 affirmative votes",
+      "The Department of Justice professionally assesses and recommends candidates"
+    ],
+    "archonian-correctional-service": [
+      "Headed by the Commissioner of Corrections",
+      "Remand institutions",
+      "Community corrections",
+      "Parole constitutes conditional liberty rather than cancellation of a sentence.",
+      "submits recommendations to the appropriate court",
+      "retains oversight of the lawfulness of detention"
+    ]
+  },
+  "edits": [
+    {
+      "id": "B01",
+      "area": "Government",
+      "changes": [
+        {
+          "before": "The Archon is the presiding member of the Matriarch Council. The office is held exclusively by a female High Elf, preserving an element of High Elven political continuity within the multiracial institutions of the successor state.\n\nThe distinction between the presiding office and the Council is central to the settlement: the Archon retains a specifically High Elven role, while the Council represents the four constituent peoples. In national defence, the Council authorises war and approves resources; the Archon represents its authority rather than holding a military commission by virtue of her office.",
+          "after": "The Archon presides over the Matriarch Council. The office is held exclusively by a female High Elf, preserving an element of High Elven political continuity within the multiracial constitutional institutions of the successor state."
+        }
+      ],
+      "specialistSources": [
+        "matriarch-council",
+        "archon-general-headquarters"
+      ],
+      "rationale": "The Council and office are already defined under Government. Defence authority and the absence of an ex officio military commission are retained in Military."
+    },
+    {
+      "id": "B02",
+      "area": "Judiciary",
+      "changes": [
+        {
+          "before": "The [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) operates as an independent unified national system, culminating in the Supreme Court with ordinary appellate and constitutional authority. Adjudication remains separate from executive legal administration and the Council's legislative responsibilities. The independent Judicial Appointments Commission appoints subordinate judges and nominates Supreme Court judges for confirmation by the Council; neither the Archon nor the Council may direct individual judicial decisions. Supreme Court judges serve a single twelve-year non-renewable term regardless of race, while subordinate judges hold continuing professional appointments. The Supreme Court comprises fifteen judges, three from each of the five recognised racial communities, with equal judicial authority. The Supreme Court elects its own Chief Justice and Deputy Chief Justice for four-year leadership terms, hears ordinary appeals in rotating five-judge panels and conducts constitutional interpretation in plenary. Invalidation of unconstitutional legislation requires at least ten affirmative judicial votes. Supreme Court appointments require Council confirmation by at least 80 of 120 authorised votes. The [Independent Judicial Disciplinary Tribunal](/Galatonia/articles/independent-judicial-disciplinary-tribunal/) adjudicates serious misconduct allegations through case-specific five-member panels drawn randomly from an eligible professional roster; removal of a Supreme Court judge requires its prior determination and recommendation and at least 80 affirmative Council votes. Subordinate appointments remain merit-based without mandatory numerical quotas; the Judicial Appointments Commission must include all five communities. The fifteen-member [Judicial Appointments Commission](/Galatonia/articles/judicial-appointments-commission/) combines judicial, legal, academic and civic membership with equal racial representation and six-year non-renewable terms. Eligible institutions nominate commissioners for confirmation by at least 80 of the Council's 120 authorised voting seats; neither the Council nor nominating institutions may recall commissioners at discretion. The Commission elects its own Chief and Deputy Chief Commissioners for three-year leadership terms; major professional decisions require ten of its fifteen authorised votes.",
+          "after": "The [Archonian judiciary](/Galatonia/articles/archonian-judiciary/) operates as an independent, unified national system headed by the Supreme Court, which exercises appellate and constitutional authority. Its fifteen seats are allocated equally among the five recognised racial communities; Supreme Court judges exercise equal authority and each serves a single twelve-year non-renewable term, while subordinate judges hold continuing professional appointments.\n\nThe independent [Judicial Appointments Commission](/Galatonia/articles/judicial-appointments-commission/) appoints subordinate judges on merit and nominates Supreme Court judges for Council confirmation. The [Independent Judicial Disciplinary Tribunal](/Galatonia/articles/independent-judicial-disciplinary-tribunal/) adjudicates serious allegations of judicial misconduct. Neither the Archon nor the Matriarch Council may direct individual judicial decisions."
+        }
+      ],
+      "specialistSources": [
+        "archonian-judiciary",
+        "judicial-appointments-commission",
+        "independent-judicial-disciplinary-tribunal"
+      ],
+      "rationale": "Specialist codices contain the complete appointment thresholds, composition, tenure, panel procedures, disciplinary and recall rules. Retain constitutional independence, Supreme Court composition and tenure, appointment and disciplinary responsibilities in flagship."
+    },
+    {
+      "id": "B03",
+      "area": "Criminal justice",
+      "changes": [
+        {
+          "before": "The [Archonian Public Prosecution Service](/Galatonia/articles/archonian-public-prosecution-service/) operates within the Department of Justice with professional independence in individual criminal proceedings. It is headed by a Director of Public Prosecutions and operates through national, territorial and district prosecution offices. The Director is nominated by the Archon after departmental professional assessment and recommendation, confirmed by at least 80 of the Council's 120 authorised votes, and serves an eight-year non-renewable term protected from unilateral executive dismissal. The Constabulary investigates suspected offences, prosecutors assess evidence and conduct prosecutions, professional judges determine guilt and impose sentences without citizen juries, and the [Archonian Correctional Service](/Galatonia/articles/archonian-correctional-service/) administers sentences and rehabilitation. The Correctional Service is a unified national institution under the Department of Justice, headed by a Commissioner of Corrections, with remand, custodial, community corrections and rehabilitation functions subject to judicial oversight. Criminal trials uphold the presumption of innocence and require the prosecution to prove guilt beyond reasonable doubt. Courts apply a uniform statutory sentencing framework applicable to all races while considering relevant individual circumstances within statutory limits. Race alone cannot constitute an aggravating or mitigating circumstance. Sentences pursue accountability, public protection, deterrence, rehabilitation and restitution. Conditional release is recommended by the Correctional Service's Parole Review Board and authorised by the competent court; parole remains supervised conditional liberty rather than cancellation of the sentence.",
+          "after": "Criminal justice distinguishes investigation, prosecution, adjudication and corrections. The Constabulary investigates suspected offences, while the [Archonian Public Prosecution Service](/Galatonia/articles/archonian-public-prosecution-service/) assesses evidence and conducts prosecutions with professional independence within the Department of Justice. Professional judges determine guilt and impose sentences without citizen juries; the [Archonian Correctional Service](/Galatonia/articles/archonian-correctional-service/) administers sentences and rehabilitation under judicial oversight.\n\nCriminal trials uphold the presumption of innocence and require the prosecution to prove guilt beyond reasonable doubt. Courts apply a uniform statutory sentencing framework applicable to all races, allowing individualised judicial assessment within statutory limits; race alone cannot aggravate or mitigate a sentence. Parole is supervised conditional liberty recommended by the Parole Review Board and authorised by the competent court."
+        }
+      ],
+      "specialistSources": [
+        "archonian-public-prosecution-service",
+        "archonian-judiciary",
+        "archonian-correctional-service"
+      ],
+      "rationale": "Preserve criminal justice functions and essential rights; detailed DPP appointment, tenure and dismissal, sentencing objectives, correctional administration and conditional release procedures remain in the linked specialist codices."
+    },
+    {
+      "id": "B04",
+      "area": "International relations",
+      "changes": [
+        {
+          "before": "### Misan Republic and Gnomish civilisation\n\nPragmatic coexistence with the Mesomaic Matriarchy combines regulated maritime commerce with political differences and respect for territorial authority. Commercial access remains distinct from military access and sovereign ownership of coastal infrastructure. See [Archon–Mesomaic Relations](/Galatonia/articles/archon-mesomaic-relations/); [Archonian Maritime Commercial Access](/Galatonia/articles/archonian-maritime-commercial-access/); [Mesomaic Coastal Commerce](/Galatonia/articles/mesomaic-coastal-commerce/); [Archon–Mesomaic Ideological and Diplomatic Relations](/Galatonia/articles/archon-mesomaic-ideological-and-diplomatic-relations/); [Southern Continental Strategic Relations](/Galatonia/articles/southern-continental-strategic-relations/).\n\nThe Sphere shares the central continental region with Misan and Gnomish civilisation. Their geographical proximity and differing political and technological traditions shape the regional political landscape.",
+          "after": "### Misan Republic and Gnomish civilisation\n\nThe Sphere shares the central continental region with Misan and Gnomish civilisation. Their geographical proximity and differing political and technological traditions shape the regional political landscape.\n\n### Mesomaic Matriarchy\n\nPragmatic coexistence with the Mesomaic Matriarchy combines regulated maritime commerce with political differences and respect for territorial authority. Commercial access remains distinct from military access and sovereign ownership of coastal infrastructure. See [Archon–Mesomaic Relations](/Galatonia/articles/archon-mesomaic-relations/); [Archonian Maritime Commercial Access](/Galatonia/articles/archonian-maritime-commercial-access/); [Mesomaic Coastal Commerce](/Galatonia/articles/mesomaic-coastal-commerce/); [Archon–Mesomaic Ideological and Diplomatic Relations](/Galatonia/articles/archon-mesomaic-ideological-and-diplomatic-relations/); [Southern Continental Strategic Relations](/Galatonia/articles/southern-continental-strategic-relations/)."
+        }
+      ],
+      "specialistSources": [
+        "archon-mesomaic-relations",
+        "archonian-maritime-commercial-access"
+      ],
+      "rationale": "Move existing Mesomaic material under dedicated heading; preserve original Misan and Gnomish anchor and all text, links and geography."
+    },
+    {
+      "id": "B05",
+      "area": "Military",
+      "changes": [
+        {
+          "before": "Constitutional authority over national defence rests with the Matriarch Council, presided over by the Archon. The Council determines defence policy, authorises war and approves military resources. The Archon represents its authority in relations with General Headquarters; the office does not itself constitute a military commission. Professional military administration is entrusted to General Headquarters and the service authorities.",
+          "after": "The Matriarch Council determines defence policy, authorises war and approves military resources. Its presiding Archon represents that authority in relations with General Headquarters but does not hold a military commission by virtue of her office. Professional military administration is entrusted to General Headquarters and the service authorities."
+        },
+        {
+          "before": "The common military identity reflects the integration of former imperial personnel and Browncoat veterans after the foundation of the Sphere. Unity, racial equality, professional merit, institutional integration and continuity underpin its professional culture. See [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) for the emblem, uniform traditions and institutional heritage.",
+          "after": "Unity, racial equality, professional merit, institutional integration and continuity underpin the common military identity. See [Archon Military Identity and Traditions](/Galatonia/articles/archon-military-identity-and-traditions/) for the emblem, uniform traditions and institutional heritage."
+        }
+      ],
+      "specialistSources": [
+        "archon-armed-forces",
+        "archon-general-headquarters"
+      ],
+      "rationale": "Consolidate defence authority under Military; retain Council powers and Archon’s non-commissioned constitutional role."
+    },
+    {
+      "id": "B06",
+      "area": "Economy",
+      "changes": [
+        {
+          "before": "Domestic and international commerce connect producers, merchants, wholesalers and customers. Foreign currency exchange facilitates trade between different monetary systems, while commercial insurance and documentary settlement support international transactions and access to foreign goods. See [Archonian Domestic Commerce](/Galatonia/articles/archonian-domestic-commerce/); [Archonian International Trade](/Galatonia/articles/archonian-international-trade/); [Archonian International Commercial Finance](/Galatonia/articles/archonian-international-commercial-finance/).\n\n*Further information: [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/).*\n\nIndependent employment and collective bargaining coexist with statutory protections and contributory welfare within the mixed market economy. See [Archonian Labour and Employment](/Galatonia/articles/archonian-labour-and-employment/).\n\n*Further information: [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/).*",
+          "after": "Domestic and international commerce connect producers, merchants, wholesalers and customers. Foreign currency exchange facilitates trade between different monetary systems, while commercial insurance and documentary settlement support international transactions and access to foreign goods. See [Archonian Domestic Commerce](/Galatonia/articles/archonian-domestic-commerce/); [Archonian International Trade](/Galatonia/articles/archonian-international-trade/); [Archonian International Commercial Finance](/Galatonia/articles/archonian-international-commercial-finance/).\n\nIndependent employment and collective bargaining coexist with statutory protections and contributory welfare within the mixed market economy. See [Archonian Labour and Employment](/Galatonia/articles/archonian-labour-and-employment/).\n\n*Further information: [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/).*"
+        }
+      ],
+      "specialistSources": [
+        "archonian-economy",
+        "archonian-labour-and-employment"
+      ],
+      "rationale": "Remove one duplicate specialist reference and keep the commerce and labour paragraphs adjacent."
+    },
+    {
+      "id": "B07",
+      "area": "Culture",
+      "changes": [
+        {
+          "before": "Ancestral and classical arts coexist with industrial popular culture, literature, independent journalism and organised sports. Cultural institutions include museums, libraries, performance venues and sporting associations. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Literature and Publishing](/Galatonia/articles/archonian-literature-and-publishing/), [Archonian Mass Media and Journalism](/Galatonia/articles/archonian-mass-media-and-journalism/), [Archonian Sports and Recreation](/Galatonia/articles/archonian-sports-and-recreation/).\n\nCivic, industrial and regional artistic traditions coexist with diverse musical, literary and cinematic practices. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Music and Performing Arts](/Galatonia/articles/archonian-music-and-performing-arts/), [Archonian Literature and Publishing](/Galatonia/articles/archonian-literature-and-publishing/), [Archonian Cinema and Popular Entertainment](/Galatonia/articles/archonian-cinema-and-popular-entertainment/).",
+          "after": "Ancestral and classical arts coexist with civic, industrial and regional artistic traditions, popular culture, music, literature, cinema, independent journalism and organised sports. Cultural institutions include museums, libraries, performance venues and sporting associations. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Music and Performing Arts](/Galatonia/articles/archonian-music-and-performing-arts/), [Archonian Literature and Publishing](/Galatonia/articles/archonian-literature-and-publishing/), [Archonian Cinema and Popular Entertainment](/Galatonia/articles/archonian-cinema-and-popular-entertainment/), [Archonian Mass Media and Journalism](/Galatonia/articles/archonian-mass-media-and-journalism/), [Archonian Sports and Recreation](/Galatonia/articles/archonian-sports-and-recreation/)."
+        }
+      ],
+      "specialistSources": [
+        "archonian-arts-and-artistic-traditions",
+        "archonian-literature-and-publishing",
+        "archonian-music-and-performing-arts",
+        "archonian-cinema-and-popular-entertainment"
+      ],
+      "rationale": "Merge overlapping introductory arts paragraphs while preserving each distinct cultural subject and unique destination."
+    },
+    {
+      "id": "B08",
+      "area": "Article navigation",
+      "changes": [
+        {
+          "before": "The Sphere maintains a strategic mixed market economy. Independent enterprises, cooperatives, selected public enterprises and mixed-ownership undertakings coexist with national economic coordination. See [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/), [Archonian Commercial Enterprises](/Galatonia/articles/archonian-commercial-enterprises/), [Archonian Public Enterprises](/Galatonia/articles/archonian-public-enterprises/), [Archonian Economic Governance](/Galatonia/articles/archonian-economic-governance/).",
+          "after": "The Sphere maintains a strategic mixed market economy. Independent enterprises, cooperatives, selected public enterprises and mixed-ownership undertakings coexist with national economic coordination. See [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/), [Archonian Commercial Enterprises](/Galatonia/articles/archonian-commercial-enterprises/), [Archonian Public Enterprises](/Galatonia/articles/archonian-public-enterprises/), [Archonian Economic Governance](/Galatonia/articles/archonian-economic-governance/).\n\n*Further information: [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/).*"
+        },
+        {
+          "before": "Independent employment and collective bargaining coexist with statutory protections and contributory welfare within the mixed market economy. See [Archonian Labour and Employment](/Galatonia/articles/archonian-labour-and-employment/).\n\n*Further information: [Economy of the Archon Sphere](/Galatonia/articles/archonian-economy/).*",
+          "after": "Independent employment and collective bargaining coexist with statutory protections and contributory welfare within the mixed market economy. See [Archonian Labour and Employment](/Galatonia/articles/archonian-labour-and-employment/)."
+        },
+        {
+          "before": "Ancestral and classical arts coexist with civic, industrial and regional artistic traditions, popular culture, music, literature, cinema, independent journalism and organised sports. Cultural institutions include museums, libraries, performance venues and sporting associations. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Music and Performing Arts](/Galatonia/articles/archonian-music-and-performing-arts/), [Archonian Literature and Publishing](/Galatonia/articles/archonian-literature-and-publishing/), [Archonian Cinema and Popular Entertainment](/Galatonia/articles/archonian-cinema-and-popular-entertainment/), [Archonian Mass Media and Journalism](/Galatonia/articles/archonian-mass-media-and-journalism/), [Archonian Sports and Recreation](/Galatonia/articles/archonian-sports-and-recreation/).",
+          "after": "Ancestral and classical arts coexist with civic, industrial and regional artistic traditions, popular culture, music, literature, cinema, independent journalism and organised sports. Cultural institutions include museums, libraries, performance venues and sporting associations. See [Archonian Arts and Artistic Traditions](/Galatonia/articles/archonian-arts-and-artistic-traditions/), [Archonian Music and Performing Arts](/Galatonia/articles/archonian-music-and-performing-arts/), [Archonian Literature and Publishing](/Galatonia/articles/archonian-literature-and-publishing/), [Archonian Cinema and Popular Entertainment](/Galatonia/articles/archonian-cinema-and-popular-entertainment/), [Archonian Mass Media and Journalism](/Galatonia/articles/archonian-mass-media-and-journalism/), [Archonian Sports and Recreation](/Galatonia/articles/archonian-sports-and-recreation/).\n\n*Further information: [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/).*"
+        },
+        {
+          "before": "Industrial clothing, regional cuisine and shared civilian commercial life coexist with ancestral material traditions. See [Everyday Life in the Archon Sphere](/Galatonia/articles/archonian-everyday-life/), [Archonian Civilian Clothing and Fashion](/Galatonia/articles/archonian-civilian-clothing-and-fashion/), [Archonian Cuisine and Dining Culture](/Galatonia/articles/archonian-cuisine-and-dining-culture/).\n\n*Further information: [Archonian Cultural Traditions](/Galatonia/articles/archonian-cultural-traditions/).*",
+          "after": "Industrial clothing, regional cuisine and shared civilian commercial life coexist with ancestral material traditions. See [Everyday Life in the Archon Sphere](/Galatonia/articles/archonian-everyday-life/), [Archonian Civilian Clothing and Fashion](/Galatonia/articles/archonian-civilian-clothing-and-fashion/), [Archonian Cuisine and Dining Culture](/Galatonia/articles/archonian-cuisine-and-dining-culture/)."
+        }
+      ],
+      "specialistSources": [
+        "archonian-economy",
+        "archonian-cultural-traditions"
+      ],
+      "rationale": "Move general specialist references next to the opening summaries; all existing illustration, exhibit and historical guide anchors remain unchanged."
+    }
+  ],
+  "addedHeading": "Mesomaic Matriarchy",
+  "addedAnchor": "mesomaic-matriarchy",
+  "allowedPaths": [
+    "scripts/archon-flagship-stage-b-render.mjs",
+    "scripts/check-em05-browser.mjs",
+    "scripts/check-er03-browser.mjs",
+    "scripts/check-site.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/archon-flagship-stage-b.json",
+    "src/content/articles/archon-sphere.md",
+    "tests/archon-flagship-stage-a.test.mjs",
+    "tests/archon-flagship-stage-b.test.mjs"
+  ],
+  "renderedDelta": {
+    "beforeParagraphCount": 129,
+    "afterParagraphCount": 128,
+    "beforeSHA256": "add7b322a0d08606b9952c5d875882dffef8f2a761d346de7e3863dd2530bd40",
+    "afterSHA256": "35fbac7caf63732b10a6c618b856ffbdfa0fc3e061c581e5dc71cfccc506ce02",
+    "reverseSplices": [
+      {
+        "afterIndex": 40,
+        "before": [
+          {
+            "text": "The Archon is the presiding member of the Matriarch Council. The office is held exclusively by a female High Elf, preserving an element of High Elven political continuity within the multiracial institutions of the successor state.",
+            "links": []
+          },
+          {
+            "text": "The distinction between the presiding office and the Council is central to the settlement: the Archon retains a specifically High Elven role, while the Council represents the four constituent peoples. In national defence, the Council authorises war and approves resources; the Archon represents its authority rather than holding a military commission by virtue of her office.",
+            "links": []
+          }
+        ],
+        "after": [
+          {
+            "text": "The Archon presides over the Matriarch Council. The office is held exclusively by a female High Elf, preserving an element of High Elven political continuity within the multiracial constitutional institutions of the successor state.",
+            "links": []
+          }
+        ]
+      },
+      {
+        "afterIndex": 46,
+        "before": [
+          {
+            "text": "The Archonian judiciary operates as an independent unified national system, culminating in the Supreme Court with ordinary appellate and constitutional authority. Adjudication remains separate from executive legal administration and the Council’s legislative responsibilities. The independent Judicial Appointments Commission appoints subordinate judges and nominates Supreme Court judges for confirmation by the Council; neither the Archon nor the Council may direct individual judicial decisions. Supreme Court judges serve a single twelve-year non-renewable term regardless of race, while subordinate judges hold continuing professional appointments. The Supreme Court comprises fifteen judges, three from each of the five recognised racial communities, with equal judicial authority. The Supreme Court elects its own Chief Justice and Deputy Chief Justice for four-year leadership terms, hears ordinary appeals in rotating five-judge panels and conducts constitutional interpretation in plenary. Invalidation of unconstitutional legislation requires at least ten affirmative judicial votes. Supreme Court appointments require Council confirmation by at least 80 of 120 authorised votes. The Independent Judicial Disciplinary Tribunal adjudicates serious misconduct allegations through case-specific five-member panels drawn randomly from an eligible professional roster; removal of a Supreme Court judge requires its prior determination and recommendation and at least 80 affirmative Council votes. Subordinate appointments remain merit-based without mandatory numerical quotas; the Judicial Appointments Commission must include all five communities. The fifteen-member Judicial Appointments Commission combines judicial, legal, academic and civic membership with equal racial representation and six-year non-renewable terms. Eligible institutions nominate commissioners for confirmation by at least 80 of the Council’s 120 authorised voting seats; neither the Council nor nominating institutions may recall commissioners at discretion. The Commission elects its own Chief and Deputy Chief Commissioners for three-year leadership terms; major professional decisions require ten of its fifteen authorised votes.",
+            "links": [
+              [
+                "Archonian judiciary",
+                "/Galatonia/articles/archonian-judiciary/"
+              ],
+              [
+                "Independent Judicial Disciplinary Tribunal",
+                "/Galatonia/articles/independent-judicial-disciplinary-tribunal/"
+              ],
+              [
+                "Judicial Appointments Commission",
+                "/Galatonia/articles/judicial-appointments-commission/"
+              ]
+            ]
+          },
+          {
+            "text": "The Archonian Public Prosecution Service operates within the Department of Justice with professional independence in individual criminal proceedings. It is headed by a Director of Public Prosecutions and operates through national, territorial and district prosecution offices. The Director is nominated by the Archon after departmental professional assessment and recommendation, confirmed by at least 80 of the Council’s 120 authorised votes, and serves an eight-year non-renewable term protected from unilateral executive dismissal. The Constabulary investigates suspected offences, prosecutors assess evidence and conduct prosecutions, professional judges determine guilt and impose sentences without citizen juries, and the Archonian Correctional Service administers sentences and rehabilitation. The Correctional Service is a unified national institution under the Department of Justice, headed by a Commissioner of Corrections, with remand, custodial, community corrections and rehabilitation functions subject to judicial oversight. Criminal trials uphold the presumption of innocence and require the prosecution to prove guilt beyond reasonable doubt. Courts apply a uniform statutory sentencing framework applicable to all races while considering relevant individual circumstances within statutory limits. Race alone cannot constitute an aggravating or mitigating circumstance. Sentences pursue accountability, public protection, deterrence, rehabilitation and restitution. Conditional release is recommended by the Correctional Service’s Parole Review Board and authorised by the competent court; parole remains supervised conditional liberty rather than cancellation of the sentence.",
+            "links": [
+              [
+                "Archonian Public Prosecution Service",
+                "/Galatonia/articles/archonian-public-prosecution-service/"
+              ],
+              [
+                "Archonian Correctional Service",
+                "/Galatonia/articles/archonian-correctional-service/"
+              ]
+            ]
+          }
+        ],
+        "after": [
+          {
+            "text": "The Archonian judiciary operates as an independent, unified national system headed by the Supreme Court, which exercises appellate and constitutional authority. Its fifteen seats are allocated equally among the five recognised racial communities; Supreme Court judges exercise equal authority and each serves a single twelve-year non-renewable term, while subordinate judges hold continuing professional appointments.",
+            "links": [
+              [
+                "Archonian judiciary",
+                "/Galatonia/articles/archonian-judiciary/"
+              ]
+            ]
+          },
+          {
+            "text": "The independent Judicial Appointments Commission appoints subordinate judges on merit and nominates Supreme Court judges for Council confirmation. The Independent Judicial Disciplinary Tribunal adjudicates serious allegations of judicial misconduct. Neither the Archon nor the Matriarch Council may direct individual judicial decisions.",
+            "links": [
+              [
+                "Judicial Appointments Commission",
+                "/Galatonia/articles/judicial-appointments-commission/"
+              ],
+              [
+                "Independent Judicial Disciplinary Tribunal",
+                "/Galatonia/articles/independent-judicial-disciplinary-tribunal/"
+              ]
+            ]
+          },
+          {
+            "text": "Criminal justice distinguishes investigation, prosecution, adjudication and corrections. The Constabulary investigates suspected offences, while the Archonian Public Prosecution Service assesses evidence and conducts prosecutions with professional independence within the Department of Justice. Professional judges determine guilt and impose sentences without citizen juries; the Archonian Correctional Service administers sentences and rehabilitation under judicial oversight.",
+            "links": [
+              [
+                "Archonian Public Prosecution Service",
+                "/Galatonia/articles/archonian-public-prosecution-service/"
+              ],
+              [
+                "Archonian Correctional Service",
+                "/Galatonia/articles/archonian-correctional-service/"
+              ]
+            ]
+          },
+          {
+            "text": "Criminal trials uphold the presumption of innocence and require the prosecution to prove guilt beyond reasonable doubt. Courts apply a uniform statutory sentencing framework applicable to all races, allowing individualised judicial assessment within statutory limits; race alone cannot aggravate or mitigate a sentence. Parole is supervised conditional liberty recommended by the Parole Review Board and authorised by the competent court.",
+            "links": []
+          }
+        ]
+      },
+      {
+        "afterIndex": 61,
+        "before": [],
+        "after": [
+          {
+            "text": "The Sphere shares the central continental region with Misan and Gnomish civilisation. Their geographical proximity and differing political and technological traditions shape the regional political landscape.",
+            "links": []
+          }
+        ]
+      },
+      {
+        "afterIndex": 63,
+        "before": [
+          {
+            "text": "The Sphere shares the central continental region with Misan and Gnomish civilisation. Their geographical proximity and differing political and technological traditions shape the regional political landscape.",
+            "links": []
+          }
+        ],
+        "after": []
+      },
+      {
+        "afterIndex": 64,
+        "before": [
+          {
+            "text": "Constitutional authority over national defence rests with the Matriarch Council, presided over by the Archon. The Council determines defence policy, authorises war and approves military resources. The Archon represents its authority in relations with General Headquarters; the office does not itself constitute a military commission. Professional military administration is entrusted to General Headquarters and the service authorities.",
+            "links": []
+          }
+        ],
+        "after": [
+          {
+            "text": "The Matriarch Council determines defence policy, authorises war and approves military resources. Its presiding Archon represents that authority in relations with General Headquarters but does not hold a military commission by virtue of her office. Professional military administration is entrusted to General Headquarters and the service authorities.",
+            "links": []
+          }
+        ]
+      },
+      {
+        "afterIndex": 66,
+        "before": [
+          {
+            "text": "The common military identity reflects the integration of former imperial personnel and Browncoat veterans after the foundation of the Sphere. Unity, racial equality, professional merit, institutional integration and continuity underpin its professional culture. See Archon Military Identity and Traditions for the emblem, uniform traditions and institutional heritage.",
+            "links": [
+              [
+                "Archon Military Identity and Traditions",
+                "/Galatonia/articles/archon-military-identity-and-traditions/"
+              ]
+            ]
+          }
+        ],
+        "after": [
+          {
+            "text": "Unity, racial equality, professional merit, institutional integration and continuity underpin the common military identity. See Archon Military Identity and Traditions for the emblem, uniform traditions and institutional heritage.",
+            "links": [
+              [
+                "Archon Military Identity and Traditions",
+                "/Galatonia/articles/archon-military-identity-and-traditions/"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "afterIndex": 79,
+        "before": [],
+        "after": [
+          {
+            "text": "Further information: Economy of the Archon Sphere.",
+            "links": [
+              [
+                "Economy of the Archon Sphere",
+                "/Galatonia/articles/archonian-economy/"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "afterIndex": 85,
+        "before": [
+          {
+            "text": "Further information: Economy of the Archon Sphere.",
+            "links": [
+              [
+                "Economy of the Archon Sphere",
+                "/Galatonia/articles/archonian-economy/"
+              ]
+            ]
+          }
+        ],
+        "after": []
+      },
+      {
+        "afterIndex": 86,
+        "before": [
+          {
+            "text": "Further information: Economy of the Archon Sphere.",
+            "links": [
+              [
+                "Economy of the Archon Sphere",
+                "/Galatonia/articles/archonian-economy/"
+              ]
+            ]
+          }
+        ],
+        "after": []
+      },
+      {
+        "afterIndex": 119,
+        "before": [
+          {
+            "text": "Ancestral and classical arts coexist with industrial popular culture, literature, independent journalism and organised sports. Cultural institutions include museums, libraries, performance venues and sporting associations. See Archonian Arts and Artistic Traditions, Archonian Literature and Publishing, Archonian Mass Media and Journalism, Archonian Sports and Recreation.",
+            "links": [
+              [
+                "Archonian Arts and Artistic Traditions",
+                "/Galatonia/articles/archonian-arts-and-artistic-traditions/"
+              ],
+              [
+                "Archonian Literature and Publishing",
+                "/Galatonia/articles/archonian-literature-and-publishing/"
+              ],
+              [
+                "Archonian Mass Media and Journalism",
+                "/Galatonia/articles/archonian-mass-media-and-journalism/"
+              ],
+              [
+                "Archonian Sports and Recreation",
+                "/Galatonia/articles/archonian-sports-and-recreation/"
+              ]
+            ]
+          },
+          {
+            "text": "Civic, industrial and regional artistic traditions coexist with diverse musical, literary and cinematic practices. See Archonian Arts and Artistic Traditions, Archonian Music and Performing Arts, Archonian Literature and Publishing, Archonian Cinema and Popular Entertainment.",
+            "links": [
+              [
+                "Archonian Arts and Artistic Traditions",
+                "/Galatonia/articles/archonian-arts-and-artistic-traditions/"
+              ],
+              [
+                "Archonian Music and Performing Arts",
+                "/Galatonia/articles/archonian-music-and-performing-arts/"
+              ],
+              [
+                "Archonian Literature and Publishing",
+                "/Galatonia/articles/archonian-literature-and-publishing/"
+              ],
+              [
+                "Archonian Cinema and Popular Entertainment",
+                "/Galatonia/articles/archonian-cinema-and-popular-entertainment/"
+              ]
+            ]
+          }
+        ],
+        "after": [
+          {
+            "text": "Ancestral and classical arts coexist with civic, industrial and regional artistic traditions, popular culture, music, literature, cinema, independent journalism and organised sports. Cultural institutions include museums, libraries, performance venues and sporting associations. See Archonian Arts and Artistic Traditions, Archonian Music and Performing Arts, Archonian Literature and Publishing, Archonian Cinema and Popular Entertainment, Archonian Mass Media and Journalism, Archonian Sports and Recreation.",
+            "links": [
+              [
+                "Archonian Arts and Artistic Traditions",
+                "/Galatonia/articles/archonian-arts-and-artistic-traditions/"
+              ],
+              [
+                "Archonian Music and Performing Arts",
+                "/Galatonia/articles/archonian-music-and-performing-arts/"
+              ],
+              [
+                "Archonian Literature and Publishing",
+                "/Galatonia/articles/archonian-literature-and-publishing/"
+              ],
+              [
+                "Archonian Cinema and Popular Entertainment",
+                "/Galatonia/articles/archonian-cinema-and-popular-entertainment/"
+              ],
+              [
+                "Archonian Mass Media and Journalism",
+                "/Galatonia/articles/archonian-mass-media-and-journalism/"
+              ],
+              [
+                "Archonian Sports and Recreation",
+                "/Galatonia/articles/archonian-sports-and-recreation/"
+              ]
+            ]
+          },
+          {
+            "text": "Further information: Archonian Cultural Traditions.",
+            "links": [
+              [
+                "Archonian Cultural Traditions",
+                "/Galatonia/articles/archonian-cultural-traditions/"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "afterIndex": 123,
+        "before": [
+          {
+            "text": "Further information: Archonian Cultural Traditions.",
+            "links": [
+              [
+                "Archonian Cultural Traditions",
+                "/Galatonia/articles/archonian-cultural-traditions/"
+              ]
+            ]
+          }
+        ],
+        "after": []
+      }
+    ],
+    "headingsBefore": [
+      [
+        "history",
+        "History"
+      ],
+      [
+        "pre-imperial-arkos",
+        "Pre-imperial Arkos"
+      ],
+      [
+        "arkos-empire",
+        "Arkos Empire"
+      ],
+      [
+        "first-arkos-civil-war",
+        "First Arkos Civil War"
+      ],
+      [
+        "second-arkos-civil-war",
+        "Second Arkos Civil War"
+      ],
+      [
+        "third-arkos-civil-war-and-foundation",
+        "Third Arkos Civil War and foundation"
+      ],
+      [
+        "early-constitutional-development",
+        "Early constitutional development"
+      ],
+      [
+        "age-of-gunpowder-and-frontier-rivalry",
+        "Age of Gunpowder and frontier rivalry"
+      ],
+      [
+        "first-loreticianarchon-war",
+        "First Loretician–Archon War"
+      ],
+      [
+        "industrialisation",
+        "Industrialisation"
+      ],
+      [
+        "second-loreticianarchon-war",
+        "Second Loretician–Archon War"
+      ],
+      [
+        "reconstruction-and-civilian-mechanisation",
+        "Reconstruction and civilian mechanisation"
+      ],
+      [
+        "modern-age",
+        "Modern Age"
+      ],
+      [
+        "geography",
+        "Geography"
+      ],
+      [
+        "physical-geography",
+        "Physical geography"
+      ],
+      [
+        "regions-and-settlements",
+        "Regions and settlements"
+      ],
+      [
+        "government",
+        "Government"
+      ],
+      [
+        "matriarch-council",
+        "Matriarch Council"
+      ],
+      [
+        "office-of-the-archon",
+        "Office of the Archon"
+      ],
+      [
+        "civilian-administration",
+        "Civilian administration"
+      ],
+      [
+        "law-and-constitutional-rights",
+        "Law and constitutional rights"
+      ],
+      [
+        "international-relations",
+        "International relations"
+      ],
+      [
+        "algonian-tri-city-kingdom",
+        "Algonian Tri-City Kingdom"
+      ],
+      [
+        "loretician-empire",
+        "Loretician Empire"
+      ],
+      [
+        "dwarven-city-states",
+        "Dwarven city-states"
+      ],
+      [
+        "misan-republic-and-gnomish-civilisation",
+        "Misan Republic and Gnomish civilisation"
+      ],
+      [
+        "military",
+        "Military"
+      ],
+      [
+        "military-identity",
+        "Military identity"
+      ],
+      [
+        "personnel-and-recruitment",
+        "Personnel and recruitment"
+      ],
+      [
+        "general-headquarters",
+        "General Headquarters"
+      ],
+      [
+        "land-forces",
+        "Land forces"
+      ],
+      [
+        "maritime-forces",
+        "Maritime forces"
+      ],
+      [
+        "aerial-forces",
+        "Aerial forces"
+      ],
+      [
+        "military-justice",
+        "Military justice"
+      ],
+      [
+        "military-premises",
+        "Military premises"
+      ],
+      [
+        "economy",
+        "Economy"
+      ],
+      [
+        "military-manufacturing",
+        "Military manufacturing"
+      ],
+      [
+        "public-finance-and-civilian-institutions",
+        "Public finance and civilian institutions"
+      ],
+      [
+        "infrastructure",
+        "Infrastructure"
+      ],
+      [
+        "communications",
+        "Communications"
+      ],
+      [
+        "aviation",
+        "Aviation"
+      ],
+      [
+        "demographics",
+        "Demographics"
+      ],
+      [
+        "elves",
+        "Elves"
+      ],
+      [
+        "humans",
+        "Humans"
+      ],
+      [
+        "dwarves",
+        "Dwarves"
+      ],
+      [
+        "gnomes",
+        "Gnomes"
+      ],
+      [
+        "language",
+        "Language"
+      ],
+      [
+        "society",
+        "Society"
+      ],
+      [
+        "population-and-society",
+        "Population and society"
+      ],
+      [
+        "education-and-professional-life",
+        "Education and professional life"
+      ],
+      [
+        "intergenerational-relationships",
+        "Intergenerational relationships"
+      ],
+      [
+        "religion",
+        "Religion"
+      ],
+      [
+        "science-and-technology",
+        "Science and technology"
+      ],
+      [
+        "industry-and-technology",
+        "Industry and technology"
+      ],
+      [
+        "culture",
+        "Culture"
+      ],
+      [
+        "regional-cultural-identities",
+        "Regional cultural identities"
+      ],
+      [
+        "national-identity-and-heritage",
+        "National identity and heritage"
+      ],
+      [
+        "contemporary-civilisation",
+        "Contemporary civilisation"
+      ]
+    ],
+    "headingsAfter": [
+      [
+        "history",
+        "History"
+      ],
+      [
+        "pre-imperial-arkos",
+        "Pre-imperial Arkos"
+      ],
+      [
+        "arkos-empire",
+        "Arkos Empire"
+      ],
+      [
+        "first-arkos-civil-war",
+        "First Arkos Civil War"
+      ],
+      [
+        "second-arkos-civil-war",
+        "Second Arkos Civil War"
+      ],
+      [
+        "third-arkos-civil-war-and-foundation",
+        "Third Arkos Civil War and foundation"
+      ],
+      [
+        "early-constitutional-development",
+        "Early constitutional development"
+      ],
+      [
+        "age-of-gunpowder-and-frontier-rivalry",
+        "Age of Gunpowder and frontier rivalry"
+      ],
+      [
+        "first-loreticianarchon-war",
+        "First Loretician–Archon War"
+      ],
+      [
+        "industrialisation",
+        "Industrialisation"
+      ],
+      [
+        "second-loreticianarchon-war",
+        "Second Loretician–Archon War"
+      ],
+      [
+        "reconstruction-and-civilian-mechanisation",
+        "Reconstruction and civilian mechanisation"
+      ],
+      [
+        "modern-age",
+        "Modern Age"
+      ],
+      [
+        "geography",
+        "Geography"
+      ],
+      [
+        "physical-geography",
+        "Physical geography"
+      ],
+      [
+        "regions-and-settlements",
+        "Regions and settlements"
+      ],
+      [
+        "government",
+        "Government"
+      ],
+      [
+        "matriarch-council",
+        "Matriarch Council"
+      ],
+      [
+        "office-of-the-archon",
+        "Office of the Archon"
+      ],
+      [
+        "civilian-administration",
+        "Civilian administration"
+      ],
+      [
+        "law-and-constitutional-rights",
+        "Law and constitutional rights"
+      ],
+      [
+        "international-relations",
+        "International relations"
+      ],
+      [
+        "algonian-tri-city-kingdom",
+        "Algonian Tri-City Kingdom"
+      ],
+      [
+        "loretician-empire",
+        "Loretician Empire"
+      ],
+      [
+        "dwarven-city-states",
+        "Dwarven city-states"
+      ],
+      [
+        "misan-republic-and-gnomish-civilisation",
+        "Misan Republic and Gnomish civilisation"
+      ],
+      [
+        "mesomaic-matriarchy",
+        "Mesomaic Matriarchy"
+      ],
+      [
+        "military",
+        "Military"
+      ],
+      [
+        "military-identity",
+        "Military identity"
+      ],
+      [
+        "personnel-and-recruitment",
+        "Personnel and recruitment"
+      ],
+      [
+        "general-headquarters",
+        "General Headquarters"
+      ],
+      [
+        "land-forces",
+        "Land forces"
+      ],
+      [
+        "maritime-forces",
+        "Maritime forces"
+      ],
+      [
+        "aerial-forces",
+        "Aerial forces"
+      ],
+      [
+        "military-justice",
+        "Military justice"
+      ],
+      [
+        "military-premises",
+        "Military premises"
+      ],
+      [
+        "economy",
+        "Economy"
+      ],
+      [
+        "military-manufacturing",
+        "Military manufacturing"
+      ],
+      [
+        "public-finance-and-civilian-institutions",
+        "Public finance and civilian institutions"
+      ],
+      [
+        "infrastructure",
+        "Infrastructure"
+      ],
+      [
+        "communications",
+        "Communications"
+      ],
+      [
+        "aviation",
+        "Aviation"
+      ],
+      [
+        "demographics",
+        "Demographics"
+      ],
+      [
+        "elves",
+        "Elves"
+      ],
+      [
+        "humans",
+        "Humans"
+      ],
+      [
+        "dwarves",
+        "Dwarves"
+      ],
+      [
+        "gnomes",
+        "Gnomes"
+      ],
+      [
+        "language",
+        "Language"
+      ],
+      [
+        "society",
+        "Society"
+      ],
+      [
+        "population-and-society",
+        "Population and society"
+      ],
+      [
+        "education-and-professional-life",
+        "Education and professional life"
+      ],
+      [
+        "intergenerational-relationships",
+        "Intergenerational relationships"
+      ],
+      [
+        "religion",
+        "Religion"
+      ],
+      [
+        "science-and-technology",
+        "Science and technology"
+      ],
+      [
+        "industry-and-technology",
+        "Industry and technology"
+      ],
+      [
+        "culture",
+        "Culture"
+      ],
+      [
+        "regional-cultural-identities",
+        "Regional cultural identities"
+      ],
+      [
+        "national-identity-and-heritage",
+        "National identity and heritage"
+      ],
+      [
+        "contemporary-civilisation",
+        "Contemporary civilisation"
+      ]
+    ],
+    "tocBefore": [
+      "#aerial-forces",
+      "#age-of-gunpowder-and-frontier-rivalry",
+      "#algonian-tri-city-kingdom",
+      "#arkos-empire",
+      "#aviation",
+      "#civilian-administration",
+      "#communications",
+      "#contemporary-civilisation",
+      "#culture",
+      "#demographics",
+      "#dwarven-city-states",
+      "#dwarves",
+      "#early-constitutional-development",
+      "#economy",
+      "#education-and-professional-life",
+      "#elves",
+      "#first-arkos-civil-war",
+      "#first-loreticianarchon-war",
+      "#general-headquarters",
+      "#geography",
+      "#gnomes",
+      "#government",
+      "#history",
+      "#humans",
+      "#industrialisation",
+      "#industry-and-technology",
+      "#infrastructure",
+      "#intergenerational-relationships",
+      "#international-relations",
+      "#land-forces",
+      "#language",
+      "#law-and-constitutional-rights",
+      "#loretician-empire",
+      "#maritime-forces",
+      "#matriarch-council",
+      "#military",
+      "#military-identity",
+      "#military-justice",
+      "#military-manufacturing",
+      "#military-premises",
+      "#misan-republic-and-gnomish-civilisation",
+      "#modern-age",
+      "#national-identity-and-heritage",
+      "#office-of-the-archon",
+      "#personnel-and-recruitment",
+      "#physical-geography",
+      "#population-and-society",
+      "#pre-imperial-arkos",
+      "#public-finance-and-civilian-institutions",
+      "#reconstruction-and-civilian-mechanisation",
+      "#regional-cultural-identities",
+      "#regions-and-settlements",
+      "#religion",
+      "#science-and-technology",
+      "#second-arkos-civil-war",
+      "#second-loreticianarchon-war",
+      "#society",
+      "#third-arkos-civil-war-and-foundation"
+    ],
+    "tocAfter": [
+      "#aerial-forces",
+      "#age-of-gunpowder-and-frontier-rivalry",
+      "#algonian-tri-city-kingdom",
+      "#arkos-empire",
+      "#aviation",
+      "#civilian-administration",
+      "#communications",
+      "#contemporary-civilisation",
+      "#culture",
+      "#demographics",
+      "#dwarven-city-states",
+      "#dwarves",
+      "#early-constitutional-development",
+      "#economy",
+      "#education-and-professional-life",
+      "#elves",
+      "#first-arkos-civil-war",
+      "#first-loreticianarchon-war",
+      "#general-headquarters",
+      "#geography",
+      "#gnomes",
+      "#government",
+      "#history",
+      "#humans",
+      "#industrialisation",
+      "#industry-and-technology",
+      "#infrastructure",
+      "#intergenerational-relationships",
+      "#international-relations",
+      "#land-forces",
+      "#language",
+      "#law-and-constitutional-rights",
+      "#loretician-empire",
+      "#maritime-forces",
+      "#matriarch-council",
+      "#mesomaic-matriarchy",
+      "#military",
+      "#military-identity",
+      "#military-justice",
+      "#military-manufacturing",
+      "#military-premises",
+      "#misan-republic-and-gnomish-civilisation",
+      "#modern-age",
+      "#national-identity-and-heritage",
+      "#office-of-the-archon",
+      "#personnel-and-recruitment",
+      "#physical-geography",
+      "#population-and-society",
+      "#pre-imperial-arkos",
+      "#public-finance-and-civilian-institutions",
+      "#reconstruction-and-civilian-mechanisation",
+      "#regional-cultural-identities",
+      "#regions-and-settlements",
+      "#religion",
+      "#science-and-technology",
+      "#second-arkos-civil-war",
+      "#second-loreticianarchon-war",
+      "#society",
+      "#third-arkos-civil-war-and-foundation"
+    ]
+  },
+  "stageAAcceptance": {
+    "head": "80d4d927ed4ca1b1dcef5d233581640cdbe9f6d1",
+    "ci": 512,
+    "runId": 50707419422,
+    "result": "success",
+    "artifactId": 17399356007,
+    "artifactSHA256": "630b981ee40e24c369c077227af0fd1d9b06a7f1c310dc5c6459a5dccd8c7893",
+    "archiveEntries": 1535,
+    "archiveIntegrity": "passed",
+    "canonicalCodices": 498,
+    "publicRoutes": 510,
+    "pageVisits": 1020,
+    "internalLinks": 24160,
+    "checkedFragments": 5166,
+    "expandedConfigurations": 1992,
+    "protectedBlobs": 555,
+    "representativeArticles": 172,
+    "screenshots": 1376,
+    "failures": 0,
+    "renderedReview": "1440 and 390 pixel light and dark opening and reading screenshots reviewed; national exhibit check passed.",
+    "productionDeployment": "skipped"
+  }
+}

@@ -1,3 +1,4 @@
+import {verifyAndRestoreStageBParagraphs,verifyStageBHeadings} from './archon-flagship-stage-b-render.mjs';
 import { visualCaption } from '../src/lib/visual-captions.mjs';
 // Compare actual built ER02 baseline and ER03 pages at five widths and two themes.
 import assert from 'node:assert/strict';
@@ -231,6 +232,16 @@ try{
    // EM03 replaces only order-sensitive equality for the specifically authorised flagship.
    // Preserve each old rendered paragraph and inline link, all anchors and all original facts.
    const m=JSON.parse(await readFile(resolve('phase-viii/archon-sphere-passage-map.json'),'utf8'));
+   const stageB=JSON.parse(await readFile(resolve('sources/editorial/archon-flagship-stage-b.json'),'utf8'));
+   assert.equal(stageB.edits.length,8);
+   verifyStageBHeadings(y.headings,y.toc,stageB);
+   const mesomaic=await b.evaluate(()=>{const h=document.querySelector('#mesomaic-matriarchy'),p=h?.nextElementSibling;return p?.tagName==='P'?p.textContent.replace(/\s+/g,' ').trim():null;});
+   assert.equal(mesomaic,seventhText,'Mesomaic relationship paragraph belongs to its own approved heading');
+   y.paragraphs=verifyAndRestoreStageBParagraphs(y.paragraphs,stageB);
+   // The new heading is independently verified above. Continue exact historical
+   // comparison against the original heading and TOC sequence.
+   y.headings=y.headings.filter(h=>h[0]!==stageB.addedAnchor);
+   y.toc=y.toc.filter(h=>h!=='#'+stageB.addedAnchor);
    assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,58);
    // Verify each exact revised rendered paragraph and every inline link before
    // comparing the original historical passage inventory, without normalising anything else.

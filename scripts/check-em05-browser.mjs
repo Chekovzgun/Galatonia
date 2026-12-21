@@ -1,3 +1,4 @@
+import {verifyAndRestoreStageBParagraphs} from './archon-flagship-stage-b-render.mjs';
 // EM05 adds independent rendered checks and screenshots, without replacing ER03.
 import assert from 'node:assert/strict';
 import {createServer} from 'node:http';
@@ -143,13 +144,17 @@ try{
  assert.equal((await page.goto(origin+base+'articles/archon-sphere/')).status(),200);
  assert.equal(await page.locator('.national-exhibits-collection .national-exhibit').count(),7);
  const baseline=await semantic(page);
- const paragraphs=baseline.filter(x=>x[0]==='P');
+ let paragraphs=baseline.filter(x=>x[0]==='P');
  // Independently verify the exact Stage A source-to-render delta before
  // reconstituting the original historical paragraphs for the frozen checks.
  const stageA=JSON.parse(await readFile(resolve('sources/editorial/archon-flagship-stage-a.json'),'utf8'));
  assert.equal(stageA.edits.length,16);
  const rendered=md=>({text:md.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace("Tekan's","Tekan’s").replace("Sphere's","Sphere’s").replace("Archon's","Archon’s").replace(/\s+/g,' ').trim(),links:[...md.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]])});
- const actual=await page.locator('.prose p').evaluateAll(ns=>ns.filter(n=>!n.closest('.national-exhibit,.article-section-controls,.article-table-hint,.article-contents-return')).map(n=>({text:n.textContent.replace(/\s+/g,' ').trim(),links:[...n.querySelectorAll('a')].map(a=>[a.textContent.replace(/\s+/g,' ').trim(),a.getAttribute('href')])})));
+ let actual=await page.locator('.prose p').evaluateAll(ns=>ns.filter(n=>!n.closest('.national-exhibit,.article-section-controls,.article-table-hint,.article-contents-return')).map(n=>({text:n.textContent.replace(/\s+/g,' ').trim(),links:[...n.querySelectorAll('a')].map(a=>[a.textContent.replace(/\s+/g,' ').trim(),a.getAttribute('href')])})));
+ const stageB=JSON.parse(await readFile(resolve('sources/editorial/archon-flagship-stage-b.json'),'utf8'));
+ assert.deepEqual(paragraphs.map(p=>p[2].replace(/\s+/g,' ').trim()),actual.map(p=>p.text),'semantic paragraph inventory matches actual rendered Stage B');
+ actual=verifyAndRestoreStageBParagraphs(actual,stageB);
+ paragraphs=actual.map(p=>['P','',p.text]);
  for(const edit of stageA.edits){
   const next=rendered(edit.after),prior=rendered(edit.before);
   const match=actual.filter(p=>p.text===next.text);

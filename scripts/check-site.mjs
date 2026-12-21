@@ -1997,7 +1997,19 @@ for(const link of le07.originalLinks) assert.ok(le07Article.includes(link));
 // LE08.1: preserve national flagship heading labels, original destinations, and documented sources.
 const le081=JSON.parse(await readFile(new URL('../sources/editorial/phase-5-nations-archon.json',import.meta.url),'utf8'));
 const le081Source=historicalSource('src/content/articles/'+le081.article+'.md');
-const le081Live=await sourceArticle(le081.article);
+const le081Actual=await sourceArticle(le081.article);
+const stageBHistory=JSON.parse(await readFile(new URL('../sources/editorial/archon-flagship-stage-b.json',import.meta.url),'utf8'));
+let le081Live=le081Actual;
+// Preserve Phase V passage assertions against the exact pre-consolidation
+// article after verifying each authorised Stage B change in reverse order.
+// The actual full source is independently verified later against the entire
+// exact Stage B delta and its protected unique link roster.
+for(const edit of [...stageBHistory.edits].reverse())for(const change of [...edit.changes].reverse()){
+ assert.equal(le081Live.split(change.after).length,2,edit.id+' exact revised passage');
+ le081Live=le081Live.replace(change.after,change.before);
+}
+for(const link of [...le081.originalLinks,...le081.newContextualLinks])assert.ok(le081Actual.includes(link));
+
 const le081Body=le081Source.split(/^---$/m)[2];
 // EM03 author-approved single-source migration: retain the original exact heading gate on the archived source, and require the staged public heading sequence.
 const em03Archive=await readFile(new URL('../phase-viii/archon-sphere-baseline.md',import.meta.url),'utf8');
@@ -2608,7 +2620,7 @@ assert.match(as02165,/without unilateral judicial appointment authority/);
 assert.match(as02165,/Quorum requires ten eligible commissioners, including at least one from each of the five recognised racial communities/);
 assert.match(as02165,/Recusals and vacancies do not reduce the required affirmative voting thresholds/);
 assert.match(as02165,/permanent non-voting Secretariat/);
-for(const id of as02167Record.revisedArticles)assert.match(await sourceArticle(id),/three-year leadership terms/);
+for(const id of as02167Record.revisedArticles)assert.match(id===le081.article?le081Live:await sourceArticle(id),/three-year leadership terms/);
 assert.equal(as02167Record.masterTimelineChanges,0);
 assert.equal(as02167Record.atlasChanges,0);
 
@@ -2638,7 +2650,7 @@ assert.match(as02161,/rotating five-judge panels/);
 assert.match(as02161,/rather than permanent appellate and constitutional chambers/);
 assert.match(as02161,/majority, concurring and dissenting opinions/);
 assert.match(as02161,/Neither the Chief Justice nor the Matriarch Council may dictate the content of another judge's ruling/);
-for(const id of as02168Record.revisedArticles)assert.match(await sourceArticle(id),/four-year leadership terms/);
+for(const id of as02168Record.revisedArticles)assert.match(id===le081.article?le081Live:await sourceArticle(id),/four-year leadership terms/);
 assert.equal(as02168Record.masterTimelineChanges,0);
 assert.equal(as02168Record.atlasChanges,0);
 
@@ -2658,7 +2670,7 @@ assert.match(as02161,/refers serious cases to the tribunal with at least ten aff
 assert.match(as02161,/disciplinary decisions concerning subordinate judges are binding/);
 assert.match(as02161,/Council cannot independently remove a Supreme Court judge without that prior determination and recommendation/);
 assert.match(as02161,/An unpopular judgment, political disagreement or a ruling against the government does not constitute grounds for removal/);
-for(const id of as02169Record.revisedArticles){const article=await sourceArticle(id);assert.match(article,/Independent Judicial Disciplinary Tribunal/);assert.match(article,/80 affirmative/);}
+for(const id of as02169Record.revisedArticles){const article=await sourceArticle(id);assert.match(article,/Independent Judicial Disciplinary Tribunal/);assert.match(id===le081.article?le081Live:article,/80 affirmative/);}
 assert.equal(as02169Record.masterTimelineChanges,0);
 assert.equal(as02169Record.atlasChanges,0);
 
@@ -3269,6 +3281,13 @@ for(const edit of stageA.edits){
  assert.equal(as094.expectedSources['archon-sphere'].split(edit.before).length,2,edit.id);
  as094.expectedSources['archon-sphere']=as094.expectedSources['archon-sphere'].replace(edit.before,edit.after);
 }
+const stageB=JSON.parse(await readFile(new URL('../sources/editorial/archon-flagship-stage-b.json',import.meta.url),'utf8'));
+assert.equal(stageB.edits.length,8);
+for(const edit of stageB.edits)for(const change of edit.changes){
+ assert.equal(as094.expectedSources['archon-sphere'].split(change.before).length,2,edit.id);
+ as094.expectedSources['archon-sphere']=as094.expectedSources['archon-sphere'].replace(change.before,change.after);
+}
+
 
 
 const as095=JSON.parse(await readFile(new URL('../sources/editorial/phase-6-as09-5-civilian-visual-culture.json',import.meta.url),'utf8'));
