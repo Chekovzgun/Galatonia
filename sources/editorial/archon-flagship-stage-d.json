@@ -1,0 +1,708 @@
+{
+  "stage": "D",
+  "option": "C",
+  "baseline": "b33a2d3454ca28d00af9da7b103210a2092b76e3",
+  "baselineTree": "a5e01277725a023c7bfaef968bbc81da0b42368a",
+  "baselineCI": 514,
+  "stageCAcceptance": {
+    "head": "b33a2d3454ca28d00af9da7b103210a2092b76e3",
+    "ci": 514,
+    "runId": 50711089294,
+    "result": "success",
+    "artifactId": 17400103719,
+    "artifactSHA256": "89f2bf9d713b148bc4826d8908a8af472998200c1ad1aa2ed62a4b6be5a7f8de",
+    "archiveEntries": 1535,
+    "archiveIntegrity": "passed",
+    "canonicalCodices": 498,
+    "publicRoutes": 510,
+    "pageVisits": 1020,
+    "internalLinks": 24175,
+    "checkedFragments": 5167,
+    "expandedConfigurations": 1992,
+    "protectedBlobs": 555,
+    "representativeArticles": 172,
+    "screenshots": 1376,
+    "failures": 0,
+    "artworkPlacements": 145,
+    "profileArtifactId": 17400602168,
+    "profileArtifactSHA256": "14624dd1198514be7f5cb1e859859cb56dd0bcc5571ed4f90ad34e4fe17da1b7",
+    "profileArchiveEntries": 21,
+    "profileGroups": 6,
+    "profileRows": 33,
+    "profileConfigurations": 10,
+    "profileScreenshots": 20,
+    "profileNoJavaScript": "passed",
+    "productionDeployment": "skipped",
+    "renderedReview": "Inspected 390-pixel light and 1440-pixel dark flagship screenshots plus 320-pixel dark, 390-pixel light and 1440-pixel dark national profile screenshots. All ten profile configurations and semantic source-link checks passed; 320-pixel long labels wrap tightly without clipping."
+  },
+  "canonicalCodices": 498,
+  "publicRoutes": 510,
+  "artworkPlacements": 145,
+  "revisionAreas": 7,
+  "areas": [
+    {
+      "id": "D01",
+      "subject": "Historical reference guide organisation",
+      "groupsBefore": 4,
+      "groupsAfter": 5,
+      "noteBefore": "Selected historical accounts and chronology, arranged by subject.",
+      "noteAfter": "Further reading on the history of Arkos and the Archon Sphere."
+    },
+    {
+      "id": "D02",
+      "subject": "Reconciliation with live historical links",
+      "previousLinks": 18,
+      "targetLinks": 32,
+      "additionalArticleIds": [
+        "the-armed-peace",
+        "military-institutions-of-the-first-loretician-archon-war",
+        "industrial-and-administrative-legacy-of-the-first-loretician-archon-war",
+        "trench-warfare-of-the-second-loretician-archon-war",
+        "the-air-war-of-1616",
+        "war-munition-bloc-intervention",
+        "armistice-of-1620",
+        "post-war-military-reform-and-continental-reconstruction",
+        "the-uneasy-peace",
+        "the-mechanised-arms-race",
+        "contemporary-geopolitics-of-the-known-world",
+        "continental-industrial-interdependence",
+        "intensification-of-strategic-competition",
+        "regional-security-and-diplomatic-independence"
+      ],
+      "historyArticleDestinations": [
+        "/Galatonia/articles/algonian-tri-city-kingdom/",
+        "/Galatonia/articles/arkosian-imperial-civil-service/",
+        "/Galatonia/articles/arkosian-settlements-and-urban-society/",
+        "/Galatonia/articles/armistice-of-1620/",
+        "/Galatonia/articles/contemporary-geopolitics-of-the-known-world/",
+        "/Galatonia/articles/continental-industrial-interdependence/",
+        "/Galatonia/articles/first-arkos-civil-war/",
+        "/Galatonia/articles/first-loretician-archon-war/",
+        "/Galatonia/articles/fornstein/",
+        "/Galatonia/articles/government-of-arkos/",
+        "/Galatonia/articles/great-settlement/",
+        "/Galatonia/articles/industrial-and-administrative-legacy-of-the-first-loretician-archon-war/",
+        "/Galatonia/articles/intensification-of-strategic-competition/",
+        "/Galatonia/articles/lorraine-voltrune/",
+        "/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/",
+        "/Galatonia/articles/post-war-military-reform-and-continental-reconstruction/",
+        "/Galatonia/articles/postwar-fate-of-the-great-clans/",
+        "/Galatonia/articles/pre-imperial-arkos/",
+        "/Galatonia/articles/regional-security-and-diplomatic-independence/",
+        "/Galatonia/articles/second-arkos-civil-war/",
+        "/Galatonia/articles/second-loretician-archon-war/",
+        "/Galatonia/articles/tekan/",
+        "/Galatonia/articles/the-air-war-of-1616/",
+        "/Galatonia/articles/the-armed-peace/",
+        "/Galatonia/articles/the-mechanised-arms-race/",
+        "/Galatonia/articles/the-uneasy-peace/",
+        "/Galatonia/articles/third-arkos-civil-war/",
+        "/Galatonia/articles/trench-warfare-of-the-second-loretician-archon-war/",
+        "/Galatonia/articles/twelve-founding-clans/",
+        "/Galatonia/articles/veyrath-system/",
+        "/Galatonia/articles/war-munition-bloc-intervention/"
+      ]
+    },
+    {
+      "id": "D03",
+      "subject": "Seven in-world national exhibit descriptions",
+      "changes": [
+        {
+          "id": "AS-IV01",
+          "before": "Constitutional seat allocations, not population shares or election results. The Archon sits outside the 120 voting seats.",
+          "after": "The Matriarch Council has 120 ordinary voting seats. These are constitutional seat allocations, not population shares or election results. The Archon is not included in the voting allocation."
+        },
+        {
+          "id": "AS-IV02",
+          "before": "Selected constitutional relationships. The judiciary is independent of executive administration.",
+          "after": "Selected relationships between constitutional institutions. The judiciary is independent of executive administration."
+        },
+        {
+          "id": "AS-IV03",
+          "before": "Descriptive regional identities, not administrative boundaries. The settlement catalogue is selective and not population-ranked.",
+          "after": "Five broad geographical regions describe regional identities rather than administrative boundaries. Selected settlements are listed without population rankings."
+        },
+        {
+          "id": "AS-IV04",
+          "before": "Selected events from the master chronology. Dates and event titles retain the established record.",
+          "after": "Selected events in Archonian history."
+        },
+        {
+          "id": "AS-IV05",
+          "before": "Recorded founding dates and commercial specialisations, not production or revenue rankings.",
+          "after": "Founding dates and commercial specialisations of selected civilian manufacturers; the list is not ranked by production or revenue."
+        },
+        {
+          "id": "AS-IV06",
+          "before": "The regional atlas records the established geographical context. The Sphere is landlocked; no additional boundaries or settlement coordinates are assigned.",
+          "after": "The Atlas of the Known World places the landlocked Sphere in its continental context. It does not establish administrative boundaries or settlement coordinates."
+        },
+        {
+          "id": "AS-IV07",
+          "before": "Contemporary departmental responsibilities. Judicial adjudication is independent of executive legal administration.",
+          "after": "Responsibilities of the principal civilian departments in 1762 A.Di. Judicial adjudication is independent of executive legal administration."
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "subject": "Exact article title and section reference labels",
+      "exhibitSources": [
+        {
+          "id": "AS-IV01",
+          "target": "matriarch-council",
+          "context": "Matriarch Council",
+          "sources": [
+            {
+              "label": "Matriarch Council",
+              "href": "/Galatonia/articles/matriarch-council/"
+            }
+          ]
+        },
+        {
+          "id": "AS-IV02",
+          "target": "civilian-administration",
+          "context": "Civilian administration",
+          "sources": [
+            {
+              "label": "Matriarch Council",
+              "href": "/Galatonia/articles/matriarch-council/"
+            },
+            {
+              "label": "Archonian Civilian Government",
+              "href": "/Galatonia/articles/archonian-civilian-government/"
+            },
+            {
+              "label": "Archonian Judiciary",
+              "href": "/Galatonia/articles/archonian-judiciary/"
+            }
+          ]
+        },
+        {
+          "id": "AS-IV03",
+          "target": "regions-and-settlements",
+          "context": "Regions and settlements",
+          "sources": [
+            {
+              "label": "Archon Territories",
+              "href": "/Galatonia/articles/archon-territories/"
+            }
+          ]
+        },
+        {
+          "id": "AS-IV04",
+          "target": "history",
+          "context": "History",
+          "sources": [
+            {
+              "href": "/Galatonia/history/",
+              "label": "History and Chronology"
+            }
+          ]
+        },
+        {
+          "id": "AS-IV05",
+          "target": "economy",
+          "context": "Economy",
+          "sources": [
+            {
+              "label": "Archonian Manufacturing Enterprises",
+              "href": "/Galatonia/articles/archonian-manufacturing-enterprises/"
+            }
+          ]
+        },
+        {
+          "id": "AS-IV06",
+          "target": "geography",
+          "context": "Geography",
+          "sources": [
+            {
+              "label": "Atlas of the Known World",
+              "href": "/Galatonia/articles/atlas-of-the-known-world/"
+            }
+          ]
+        },
+        {
+          "id": "AS-IV07",
+          "target": "civilian-administration",
+          "context": "Civilian administration",
+          "sources": [
+            {
+              "label": "Archonian Civilian Government",
+              "href": "/Galatonia/articles/archonian-civilian-government/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D05",
+      "subject": "Chronology reference label and original event provenance",
+      "chronologyLabelBefore": "Master chronology",
+      "chronologyLabelAfter": "History and Chronology",
+      "historyEventIds": [
+        "event-082",
+        "event-100",
+        "event-110",
+        "event-113",
+        "event-114",
+        "event-115",
+        "event-116",
+        "event-117",
+        "event-126",
+        "event-131",
+        "event-135",
+        "event-140",
+        "event-141",
+        "event-163",
+        "event-165",
+        "event-167",
+        "event-170",
+        "event-174",
+        "event-175",
+        "event-177",
+        "event-180",
+        "event-184",
+        "event-190",
+        "event-195"
+      ],
+      "exhibitEventIds": [
+        "event-076",
+        "event-082",
+        "event-100",
+        "event-114",
+        "event-115",
+        "event-116",
+        "event-117",
+        "event-126",
+        "event-131",
+        "event-140",
+        "event-167",
+        "event-174",
+        "event-175",
+        "event-177",
+        "event-184",
+        "event-195"
+      ]
+    },
+    {
+      "id": "D06",
+      "subject": "Historical quotation review",
+      "quotations": [
+        {
+          "path": "src/content/articles/lorraine-voltrune.md",
+          "markup": "<figure class=\"historical-quotation\"><blockquote><p>The uniform belongs to the Sphere, not to the blood of the one who wears it.</p></blockquote><figcaption>— Grand Marshal Lorraine Voltrune, first Grand Marshal of the Archon Sphere.</figcaption></figure>",
+          "blob": "9f506ac97d8f15885fae2cd46abbe113fdf284be",
+          "provenance": "Named speaker and biographical context; exact date, occasion and primary document are not established. No new attribution or date."
+        },
+        {
+          "path": "src/content/articles/archon-armed-forces.md",
+          "markup": "<figure class=\"historical-quotation\" id=\"quotation-voltrune-common-service\"><blockquote><p>The uniform belongs to the Sphere, not to the blood of the one who wears it.</p></blockquote><figcaption>— Grand Marshal Lorraine Voltrune, first Grand Marshal of the Archon Sphere. <a href=\"/Galatonia/articles/lorraine-voltrune/#doctrine-of-common-service\">Doctrine of Common Service</a> (biographical account).</figcaption></figure>",
+          "blob": "67f1ab0eb2121579d934fe991cbb8a6d0ffe8abb",
+          "provenance": "Named speaker and biographical context; exact date, occasion and primary document are not established. No new attribution or date."
+        }
+      ]
+    },
+    {
+      "id": "D07",
+      "subject": "In-world presentation verification",
+      "scope": "Historical reference guide and seven national exhibits; no author-facing editorial labels, no fabricated source names, dates, documentary evidence or primary archive claims."
+    }
+  ],
+  "historicalGroupsBefore": [
+    {
+      "title": "Arkosian origins and imperial government",
+      "links": [
+        {
+          "label": "Pre-imperial Arkos",
+          "href": "/Galatonia/articles/pre-imperial-arkos/"
+        },
+        {
+          "label": "Twelve Great Clans",
+          "href": "/Galatonia/articles/twelve-founding-clans/"
+        },
+        {
+          "label": "Veyrath System",
+          "href": "/Galatonia/articles/veyrath-system/"
+        },
+        {
+          "label": "Government of Arkos",
+          "href": "/Galatonia/articles/government-of-arkos/"
+        },
+        {
+          "label": "Arkosian Settlements and Urban Society",
+          "href": "/Galatonia/articles/arkosian-settlements-and-urban-society/"
+        }
+      ]
+    },
+    {
+      "title": "Civil wars and constitutional transformation",
+      "links": [
+        {
+          "label": "First Arkos Civil War",
+          "href": "/Galatonia/articles/first-arkos-civil-war/"
+        },
+        {
+          "label": "Second Arkos Civil War",
+          "href": "/Galatonia/articles/second-arkos-civil-war/"
+        },
+        {
+          "label": "Third Arkos Civil War",
+          "href": "/Galatonia/articles/third-arkos-civil-war/"
+        },
+        {
+          "label": "Great Settlement",
+          "href": "/Galatonia/articles/great-settlement/"
+        },
+        {
+          "label": "Tekan",
+          "href": "/Galatonia/articles/tekan/"
+        },
+        {
+          "label": "Postwar Fate of the Great Clans",
+          "href": "/Galatonia/articles/postwar-fate-of-the-great-clans/"
+        },
+        {
+          "label": "Algonian Tri-City Kingdom",
+          "href": "/Galatonia/articles/algonian-tri-city-kingdom/"
+        }
+      ]
+    },
+    {
+      "title": "Industrialisation and continental rivalry",
+      "links": [
+        {
+          "label": "Master chronology",
+          "href": "/Galatonia/history/"
+        },
+        {
+          "label": "First Loretician–Archon War",
+          "href": "/Galatonia/articles/first-loretician-archon-war/"
+        },
+        {
+          "label": "Second Loretician–Archon War",
+          "href": "/Galatonia/articles/second-loretician-archon-war/"
+        }
+      ]
+    },
+    {
+      "title": "Institutions and historical biographies",
+      "links": [
+        {
+          "label": "Fornstein",
+          "href": "/Galatonia/articles/fornstein/"
+        },
+        {
+          "label": "Arkosian Imperial Civil Service",
+          "href": "/Galatonia/articles/arkosian-imperial-civil-service/"
+        },
+        {
+          "label": "Lorraine Voltrune",
+          "href": "/Galatonia/articles/lorraine-voltrune/"
+        }
+      ]
+    }
+  ],
+  "historicalGroupsAfter": [
+    {
+      "title": "Arkosian origins and imperial government",
+      "links": [
+        {
+          "label": "Pre-imperial Arkos",
+          "href": "/Galatonia/articles/pre-imperial-arkos/"
+        },
+        {
+          "label": "Twelve Great Clans of Arkos",
+          "href": "/Galatonia/articles/twelve-founding-clans/"
+        },
+        {
+          "label": "Veyrath System",
+          "href": "/Galatonia/articles/veyrath-system/"
+        },
+        {
+          "label": "Government of the Arkos Empire",
+          "href": "/Galatonia/articles/government-of-arkos/"
+        },
+        {
+          "label": "Arkosian Settlements and Urban Society",
+          "href": "/Galatonia/articles/arkosian-settlements-and-urban-society/"
+        }
+      ]
+    },
+    {
+      "title": "Civil wars and constitutional transformation",
+      "links": [
+        {
+          "label": "First Arkos Civil War",
+          "href": "/Galatonia/articles/first-arkos-civil-war/"
+        },
+        {
+          "label": "Second Arkos Civil War",
+          "href": "/Galatonia/articles/second-arkos-civil-war/"
+        },
+        {
+          "label": "Third Arkos Civil War",
+          "href": "/Galatonia/articles/third-arkos-civil-war/"
+        },
+        {
+          "label": "Great Settlement",
+          "href": "/Galatonia/articles/great-settlement/"
+        },
+        {
+          "label": "Tekan",
+          "href": "/Galatonia/articles/tekan/"
+        },
+        {
+          "label": "Postwar Fate of the Great Clans",
+          "href": "/Galatonia/articles/postwar-fate-of-the-great-clans/"
+        },
+        {
+          "label": "Algonian Tri-City Kingdom",
+          "href": "/Galatonia/articles/algonian-tri-city-kingdom/"
+        }
+      ]
+    },
+    {
+      "title": "Industrialisation and continental rivalry",
+      "links": [
+        {
+          "label": "History and Chronology",
+          "href": "/Galatonia/history/"
+        },
+        {
+          "label": "First Loretician–Archon War",
+          "href": "/Galatonia/articles/first-loretician-archon-war/"
+        },
+        {
+          "label": "The Armed Peace",
+          "href": "/Galatonia/articles/the-armed-peace/"
+        },
+        {
+          "label": "Military Institutions of the First Loretician–Archon War",
+          "href": "/Galatonia/articles/military-institutions-of-the-first-loretician-archon-war/"
+        },
+        {
+          "label": "Industrial and Administrative Legacy of the First Loretician–Archon War",
+          "href": "/Galatonia/articles/industrial-and-administrative-legacy-of-the-first-loretician-archon-war/"
+        },
+        {
+          "label": "Second Loretician–Archon War",
+          "href": "/Galatonia/articles/second-loretician-archon-war/"
+        },
+        {
+          "label": "Trench Warfare of the Second Loretician–Archon War",
+          "href": "/Galatonia/articles/trench-warfare-of-the-second-loretician-archon-war/"
+        },
+        {
+          "label": "The Air War of 1616 A.Di.",
+          "href": "/Galatonia/articles/the-air-war-of-1616/"
+        },
+        {
+          "label": "The War Munition Bloc Intervention",
+          "href": "/Galatonia/articles/war-munition-bloc-intervention/"
+        },
+        {
+          "label": "The Armistice of 1620 A.Di.",
+          "href": "/Galatonia/articles/armistice-of-1620/"
+        },
+        {
+          "label": "Post-war Military Reform and Continental Reconstruction",
+          "href": "/Galatonia/articles/post-war-military-reform-and-continental-reconstruction/"
+        }
+      ]
+    },
+    {
+      "title": "Contemporary continental relations",
+      "links": [
+        {
+          "label": "The Uneasy Peace",
+          "href": "/Galatonia/articles/the-uneasy-peace/"
+        },
+        {
+          "label": "The Mechanised Arms Race",
+          "href": "/Galatonia/articles/the-mechanised-arms-race/"
+        },
+        {
+          "label": "Contemporary Geopolitics of the Known World",
+          "href": "/Galatonia/articles/contemporary-geopolitics-of-the-known-world/"
+        },
+        {
+          "label": "Continental Industrial Interdependence",
+          "href": "/Galatonia/articles/continental-industrial-interdependence/"
+        },
+        {
+          "label": "The Intensification of Strategic Competition",
+          "href": "/Galatonia/articles/intensification-of-strategic-competition/"
+        },
+        {
+          "label": "Regional Security and Diplomatic Independence",
+          "href": "/Galatonia/articles/regional-security-and-diplomatic-independence/"
+        }
+      ]
+    },
+    {
+      "title": "Institutions and historical biographies",
+      "links": [
+        {
+          "label": "Fornstein",
+          "href": "/Galatonia/articles/fornstein/"
+        },
+        {
+          "label": "Arkosian Imperial Civil Service",
+          "href": "/Galatonia/articles/arkosian-imperial-civil-service/"
+        },
+        {
+          "label": "Lorraine Voltrune",
+          "href": "/Galatonia/articles/lorraine-voltrune/"
+        }
+      ]
+    }
+  ],
+  "exhibits": {
+    "AS-IV01": {
+      "note": "The Matriarch Council has 120 ordinary voting seats. These are constitutional seat allocations, not population shares or election results. The Archon is not included in the voting allocation.",
+      "context": "Matriarch Council",
+      "target": "matriarch-council",
+      "sources": [
+        {
+          "label": "Matriarch Council",
+          "href": "/Galatonia/articles/matriarch-council/"
+        }
+      ]
+    },
+    "AS-IV02": {
+      "note": "Selected relationships between constitutional institutions. The judiciary is independent of executive administration.",
+      "context": "Civilian administration",
+      "target": "civilian-administration",
+      "sources": [
+        {
+          "label": "Matriarch Council",
+          "href": "/Galatonia/articles/matriarch-council/"
+        },
+        {
+          "label": "Archonian Civilian Government",
+          "href": "/Galatonia/articles/archonian-civilian-government/"
+        },
+        {
+          "label": "Archonian Judiciary",
+          "href": "/Galatonia/articles/archonian-judiciary/"
+        }
+      ]
+    },
+    "AS-IV03": {
+      "note": "Five broad geographical regions describe regional identities rather than administrative boundaries. Selected settlements are listed without population rankings.",
+      "context": "Regions and settlements",
+      "target": "regions-and-settlements",
+      "sources": [
+        {
+          "label": "Archon Territories",
+          "href": "/Galatonia/articles/archon-territories/"
+        }
+      ]
+    },
+    "AS-IV04": {
+      "note": "Selected events in Archonian history.",
+      "context": "History",
+      "target": "history",
+      "sources": [
+        {
+          "href": "/Galatonia/history/",
+          "label": "History and Chronology"
+        }
+      ]
+    },
+    "AS-IV05": {
+      "note": "Founding dates and commercial specialisations of selected civilian manufacturers; the list is not ranked by production or revenue.",
+      "context": "Economy",
+      "target": "economy",
+      "sources": [
+        {
+          "label": "Archonian Manufacturing Enterprises",
+          "href": "/Galatonia/articles/archonian-manufacturing-enterprises/"
+        }
+      ]
+    },
+    "AS-IV06": {
+      "note": "The Atlas of the Known World places the landlocked Sphere in its continental context. It does not establish administrative boundaries or settlement coordinates.",
+      "context": "Geography",
+      "target": "geography",
+      "sources": [
+        {
+          "label": "Atlas of the Known World",
+          "href": "/Galatonia/articles/atlas-of-the-known-world/"
+        }
+      ]
+    },
+    "AS-IV07": {
+      "note": "Responsibilities of the principal civilian departments in 1762 A.Di. Judicial adjudication is independent of executive legal administration.",
+      "context": "Civilian administration",
+      "target": "civilian-administration",
+      "sources": [
+        {
+          "label": "Archonian Civilian Government",
+          "href": "/Galatonia/articles/archonian-civilian-government/"
+        }
+      ]
+    }
+  },
+  "sourceBlobs": {
+    "src/content/articles/algonian-tri-city-kingdom.md": "5b3e0de86f8c28ebc250e0802ed4bd55d5008f48",
+    "src/content/articles/archon-armed-forces.md": "67f1ab0eb2121579d934fe991cbb8a6d0ffe8abb",
+    "src/content/articles/archon-sphere.md": "80f98a309e781a1e7d02bb492da38c9ecb708341",
+    "src/content/articles/archon-territories.md": "8366e078beafafc6762edbb3edcfd7fae2164b5b",
+    "src/content/articles/archonian-civilian-government.md": "bbbacbf07fc0a24a82a704cd6596314497b18107",
+    "src/content/articles/archonian-judiciary.md": "21cdc97806a421afff5e98aa7fbf1a44360ed17f",
+    "src/content/articles/archonian-manufacturing-enterprises.md": "3f781b2790133fedd001463cc764cc91e77e4296",
+    "src/content/articles/arkosian-imperial-civil-service.md": "b6b3fa4db5419883e899c06a911df43bb7b0d47a",
+    "src/content/articles/arkosian-settlements-and-urban-society.md": "b755f0b46f4544b0ef001138c10447af0db67886",
+    "src/content/articles/armistice-of-1620.md": "796c77f4b67874d857e70cc1d8c98a5bd1fdcb22",
+    "src/content/articles/atlas-of-the-known-world.md": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+    "src/content/articles/contemporary-geopolitics-of-the-known-world.md": "512ad1e5cb0ff1f8fb4f9333bed542551557b92f",
+    "src/content/articles/continental-industrial-interdependence.md": "cfdadfb997754801c8aa8d8d2435a230b89fc9de",
+    "src/content/articles/first-arkos-civil-war.md": "ec5625231a2f4baedfb001840727a6ec055a3e2a",
+    "src/content/articles/first-loretician-archon-war.md": "450762f4926ef4ede6294689e7d1dafed24131f1",
+    "src/content/articles/fornstein.md": "5855bf4b0c85bb0bb23e632e3758ba06ddb1ae2a",
+    "src/content/articles/government-of-arkos.md": "487703beb6d92f4e8608f8d68c7d5656fd5bdadd",
+    "src/content/articles/great-settlement.md": "92dfb06d1d21019d03851bc1568783097e42b0a1",
+    "src/content/articles/industrial-and-administrative-legacy-of-the-first-loretician-archon-war.md": "fd5f3af7144c2448de0cbdb0776bc55f4db8cd7b",
+    "src/content/articles/intensification-of-strategic-competition.md": "846c7214af705ab98ddbb83060cbdb94fcbf30b9",
+    "src/content/articles/lorraine-voltrune.md": "9f506ac97d8f15885fae2cd46abbe113fdf284be",
+    "src/content/articles/matriarch-council.md": "b588360522f9bc944bb7fadc53fc80960cda4722",
+    "src/content/articles/military-institutions-of-the-first-loretician-archon-war.md": "ea979a7c3b48505d115072872590877ba01145ba",
+    "src/content/articles/post-war-military-reform-and-continental-reconstruction.md": "f583c42de571e5dc8c935e4963aea544a05391ac",
+    "src/content/articles/postwar-fate-of-the-great-clans.md": "2dbdbe982fe7282139da787c2dd5eaf6495d8ca2",
+    "src/content/articles/pre-imperial-arkos.md": "1d1701febc14b1f5cf5ac590fa1012801656157e",
+    "src/content/articles/regional-security-and-diplomatic-independence.md": "bf5e7a16ac84ca06ed2ffca333d992613c7ddc5d",
+    "src/content/articles/second-arkos-civil-war.md": "b519f9106e35507b0f1bdaefee1e6441a3920802",
+    "src/content/articles/second-loretician-archon-war.md": "30bfc854e47800e185127ecf27fa458c5e049d09",
+    "src/content/articles/tekan.md": "6ee661c77a28620bfd5d1ef79128bdaaf41a0ea5",
+    "src/content/articles/the-air-war-of-1616.md": "c46de5e3ab5ce2643c3aafb97d09bf47d30cc52f",
+    "src/content/articles/the-armed-peace.md": "c75eff7288f8d1aed7a84a9df981390c1d413740",
+    "src/content/articles/the-mechanised-arms-race.md": "fe0ee58bee0c59b957ec5099420e4d1554ca3f50",
+    "src/content/articles/the-uneasy-peace.md": "ca16d8424650c45a704447f05949a7854769f17d",
+    "src/content/articles/third-arkos-civil-war.md": "c6dd94e5a527846b6f7cb76d6ddd2e1f15421d14",
+    "src/content/articles/trench-warfare-of-the-second-loretician-archon-war.md": "06b28e915d0fefa597207c50cf69a246722f5dd2",
+    "src/content/articles/twelve-founding-clans.md": "ac5602c5a55e44d3a6a5d7307db3ce01198431fe",
+    "src/content/articles/veyrath-system.md": "096e9c687cb634ba0c6f45263ef86b00943ef1ad",
+    "src/content/articles/war-munition-bloc-intervention.md": "333164292fd2fa8e6ff8529481160ca2fa39a51d",
+    "src/data/timeline.json": "76b205bb4cc583c5b051d2530cda2354e21fa428"
+  },
+  "protectedPresentationBlobs": {
+    "phase-viii/em08-historical-reference-guide.json": "c3eb9f722cd839dffe51812880e444e8f5d68688",
+    "phase-viii/em05-information-visualisation-evidence.json": "bedf4286d683870790166dd46ecc2b1d8238c3f4",
+    "src/lib/national-exhibits.mjs": "6f486d13e005369a5f1b5e505c59d672eb54232d",
+    "src/lib/national-profiles.mjs": "e99a27b58c2c5648915dd4e65c67bc54e5f25887",
+    "src/lib/visual-captions.mjs": "12b16e76de2368e3989389d299cc0c76779c63ac"
+  },
+  "allowedPaths": [
+    "scripts/check-em05-browser.mjs",
+    "scripts/check-er03-browser.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/archon-flagship-stage-d.json",
+    "src/components/HistoricalReferenceGuide.astro",
+    "src/components/NationalExhibits.astro",
+    "src/lib/archon-reference-presentation.mjs",
+    "tests/archon-flagship-stage-c.test.mjs",
+    "tests/archon-flagship-stage-d.test.mjs"
+  ]
+}

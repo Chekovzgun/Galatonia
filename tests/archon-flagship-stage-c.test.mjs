@@ -8,6 +8,7 @@ const git=(...a)=>execFileSync('git',a,{encoding:'utf8',maxBuffer:20*1024*1024})
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const r=JSON.parse(read('sources/editorial/archon-flagship-stage-c.json'));
 const base='930bba654770dffda37117a531bc639e19c8a122',head='b0d83c49e95add080ddd530841e8547b54313ca2';
+const acceptedTree='a5e01277725a023c7bfaef968bbc81da0b42368a',acceptedHead='b33a2d3454ca28d00af9da7b103210a2092b76e3';
 const path='src/lib/national-profiles.mjs';
 const blob=s=>createHash('sha1').update('blob '+Buffer.byteLength(s)+'\0').update(s).digest('hex');
 const {nationalProfiles:previous}=await import('data:text/javascript;base64,'+Buffer.from(git('show',base+':'+path)).toString('base64'));
@@ -15,7 +16,7 @@ test('Flagship Stage C: seven approved source-led areas, all prior national fact
  assert.equal(r.baseline,head);assert.equal(r.baselineTree,base);assert.equal(r.baselineCI,513);assert.equal(r.option,'C');assert.equal(r.stage,'C');
  const a=r.stageBAcceptance;
  assert.equal(a.head,head);assert.equal(a.ci,513);assert.equal(a.runId,50708713968);assert.equal(a.result,'success');assert.equal(a.artifactId,17398954833);assert.equal(a.artifactSHA256,'be8297f672604e2ec02edc8580267f0400ff22ab71e5734ae8f169ef0bf01156');assert.equal(a.archiveIntegrity,'passed');assert.equal(a.archiveEntries,1535);assert.equal(a.failures,0);assert.equal(a.canonicalCodices,498);assert.equal(a.publicRoutes,510);assert.equal(a.screenshots,1376);assert.equal(a.protectedBlobs,555);assert.equal(a.productionDeployment,'skipped');
- if(process.env.CI)assert.equal(git('rev-parse',head+'^{tree}').trim(),base);
+ if(process.env.CI){assert.equal(git('rev-parse',head+'^{tree}').trim(),base);assert.equal(git('rev-parse',acceptedHead+'^{tree}').trim(),acceptedTree);}
  assert.equal(r.revisionAreas,7);assert.deepEqual(r.areas.map(x=>x.id),Array.from({length:7},(_,i)=>'C0'+(i+1)));
  assert.equal(r.canonicalCodices,498);assert.equal(r.publicRoutes,510);assert.equal(r.artworkPlacements,145);
  assert.deepEqual(Object.keys(nationalProfiles),Object.keys(previous));
@@ -41,6 +42,6 @@ test('Flagship Stage C: seven approved source-led areas, all prior national fact
  assert.ok(rows.every(row=>!['population','population density','area','GDP','total military strength'].includes(row.label)));
  const allowed=[path,'sources/editorial/archon-flagship-stage-c.json','tests/archon-flagship-stage-b.test.mjs','tests/archon-flagship-stage-c.test.mjs','tests/em02-national-profile.test.mjs','scripts/check-em02-browser.mjs','scripts/check-whole-site-browser.mjs'].sort();
  assert.deepEqual(r.allowedPaths,allowed);
- assert.deepEqual(git('diff','--name-only',base,'--').trim().split('\n').sort(),allowed);
- assert.equal(git('diff','--name-only',base,'--','src/content/articles','public','src/data','phase-viii','sources/master-timeline','.github'),'');
+ assert.deepEqual(git('diff','--name-only',base,acceptedTree,'--').trim().split('\n').sort(),allowed);
+ assert.equal(git('diff','--name-only',base,acceptedTree,'--','src/content/articles','public','src/data','phase-viii','sources/master-timeline','.github'),'');
 });

@@ -1,14 +1,13 @@
 ---
-import guide from '../../phase-viii/em08-historical-reference-guide.json';
-import { articlePath, sitePath } from '../lib/navigation.mjs';
+import { historicalReferenceGroups, historicalReferenceNote } from '../lib/archon-reference-presentation.mjs';
 ---
 <section class="article-reference-section historical-reference-guide" id="historical-reference-guide" aria-labelledby="historical-reference-guide-heading" data-pagefind-ignore="all">
   <h2 id="historical-reference-guide-heading">Historical references</h2>
-  <p class="historical-reference-note">Selected historical accounts and chronology, arranged by subject.</p>
+  <p class="historical-reference-note">{historicalReferenceNote}</p>
   <div class="historical-reference-grid">
-    {guide.groups.map(group=><div class="historical-reference-group">
+    {historicalReferenceGroups.map(group=><div class="historical-reference-group">
       <h3>{group.title}</h3>
-      <ul>{group.links.map(link=><li><a href={link.id==='chronology'?sitePath('history/'):articlePath(link.id)}>{link.label}</a></li>)}</ul>
+      <ul>{group.links.map(link=><li><a href={link.href}>{link.label}</a></li>)}</ul>
     </div>)}
   </div>
 </section>

@@ -6,6 +6,7 @@ import { createServer } from 'node:http';
 import { readFile, stat, mkdir, writeFile } from 'node:fs/promises';
 import { resolve, extname, sep } from 'node:path';
 import { chromium } from 'playwright';
+import { historicalReferenceGroups, historicalReferenceNote } from '../src/lib/archon-reference-presentation.mjs';
 import { guide, provenanceInventory } from './em08-provenance-inventory.mjs';
 import { presentationPilots } from '../src/lib/article-presentation.mjs';
 const output=resolve('qa-er03'); await mkdir(output,{recursive:true});
@@ -153,13 +154,17 @@ const flagText=flagParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1');
 const rows=[];
 const em08Rows=[];
 const em08Inventory=provenanceInventory();
-const guideExpected=guide.groups.map(g=>({title:g.title,links:g.links.map(l=>[l.label,l.href])}));
+const guideExpected=historicalReferenceGroups.map(g=>({title:g.title,links:g.links.map(l=>[l.label,l.href])}));
+assert.equal(guide.groups.length,4);assert.equal(em08Inventory.guideLinkCount,18);
+assert.equal(guideExpected.length,5);assert.equal(guideExpected.flatMap(g=>g.links).length,32);
+for(const l of guide.groups.flatMap(g=>g.links))assert.ok(guideExpected.flatMap(g=>g.links).some(x=>x[1]===l.href),l.href);
 async function checkGuide(page,id){
  const box=page.locator('.article-body > #historical-reference-guide');
  assert.equal(await box.count(),id==='archon-sphere'?1:0,id+' guide scope');
  if(id!=='archon-sphere')return box;
  assert.equal(await page.locator('.prose #historical-reference-guide').count(),0,'supplemental guide outside original prose');
  assert.ok(await box.isVisible());
+ assert.equal(await box.locator('.historical-reference-note').textContent(),historicalReferenceNote);
  assert.deepEqual(await box.locator('.historical-reference-group').evaluateAll(nodes=>nodes.map(n=>({title:n.querySelector('h3').textContent.trim(),links:[...n.querySelectorAll('a')].map(a=>[a.textContent.trim(),a.getAttribute('href')])}))),guideExpected);
  assert.ok(await box.evaluate(n=>{const r=n.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth+1&&n.scrollWidth<=n.clientWidth+2&&[...n.querySelectorAll('a')].every(a=>{const q=a.getBoundingClientRect();return q.width>0&&q.left>=r.left-1&&q.right<=r.right+1;});}),'guide containment and visible destinations');
  return box;
@@ -499,7 +504,7 @@ try{
  // Verify scope throughout the generated corpus, not only the ten presentation pilots.
  for(const id of em08Inventory.articleIds){const html=await readFile(resolve('dist','articles',id,'index.html'),'utf8');assert.equal(html.split('id="historical-reference-guide"').length-1,id==='archon-sphere'?1:0,id+' static guide scope');}
  assert.equal(em08Rows.length,11);
- await writeFile(resolve(output,'em08-manifest.json'),JSON.stringify({article:'archon-sphere',groups:4,links:18,screenshotCount:11,noJavaScript:'passed',rows:em08Rows},null,2));
+ await writeFile(resolve(output,'em08-manifest.json'),JSON.stringify({article:'archon-sphere',groups:5,links:32,historicalGroups:4,historicalLinks:18,screenshotCount:11,noJavaScript:'passed',rows:em08Rows},null,2));
  await writeFile(resolve(output,'em08-provenance-inventory.json'),JSON.stringify(em08Inventory,null,2));
  console.log('ER03 visual pilots: '+JSON.stringify({articles:presentationPilots.length,screenshots:rows.length,viewports:5,themes:2,noJavaScriptSemanticComparison:'passed'}));
 

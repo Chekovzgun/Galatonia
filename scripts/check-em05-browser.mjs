@@ -1,3 +1,5 @@
+import { exhibitReferencePresentation as presentation } from '../src/lib/archon-reference-presentation.mjs';
+import { nationalExhibits } from '../src/lib/national-exhibits.mjs';
 import {verifyAndRestoreStageBParagraphs} from './archon-flagship-stage-b-render.mjs';
 // EM05 adds independent rendered checks and screenshots, without replacing ER03.
 import assert from 'node:assert/strict';
@@ -177,7 +179,15 @@ try{
  assert.equal(paragraphs.filter(x=>!isAs07Text(x[2].replace(/\s+/g,' ').trim())&&x[2].replace(/\s+/g,' ').trim()!==secondText&&x[2].replace(/\s+/g,' ').trim()!==thirdText&&x[2].replace(/\s+/g,' ').trim()!==fourthText&&x[2].replace(/\s+/g,' ').trim()!==fifthText&&x[2].replace(/\s+/g,' ').trim()!==sixthText&&x[2].replace(/\s+/g,' ').trim()!==seventhText&&!isEighthText(x[2].replace(/\s+/g,' ').trim())&&x[2].replace(/\s+/g,' ').trim()!==flagText).length,120,'frozen paragraph count');
  assert.equal(await page.locator('.national-exhibit .article-table-scroll > table').count(),6);
  const exhibits=await page.locator('.national-exhibit').evaluateAll(ns=>ns.map(n=>({id:n.dataset.exhibitId,text:n.textContent,links:[...n.querySelectorAll('a')].map(a=>a.getAttribute('href')),tables:[...n.querySelectorAll('table')].map(t=>t.textContent)})));
- for(const id of expected)assert.ok(exhibits.some(e=>e.id===id));
+ for(const id of expected){
+  assert.ok(exhibits.some(e=>e.id===id));
+  const record=presentation[id],el=page.locator('[data-exhibit-id="'+id+'"]'),evidence=nationalExhibits['archon-sphere'].find(e=>e.id===id);
+  assert.equal(await el.locator('.exhibit-note').textContent(),record.note);
+  assert.equal(await el.locator('.exhibit-context a').textContent(),record.context);
+  assert.equal(await el.locator('.exhibit-context a').getAttribute('href'),'#'+evidence.target);
+  assert.deepEqual(await el.locator('.exhibit-sources a').evaluateAll(ns=>ns.map(n=>({label:n.textContent,href:n.getAttribute('href')}))),record.sources);
+  assert.deepEqual(record.sources.map(s=>s.href),evidence.sourceLinks);
+ }
  for(const link of [...new Set(exhibits.flatMap(x=>x.links))].filter(x=>x.startsWith('/Galatonia/'))){const response=await plain.request.get(origin+link.split('#')[0]);assert.equal(response.status(),200,link);}
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
  await page.locator('.national-exhibits-collection').screenshot({path:resolve(output,'no-js-320.png'),animations:'disabled'});
