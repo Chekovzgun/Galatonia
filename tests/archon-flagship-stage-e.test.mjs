@@ -1,0 +1,77 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {nationalProfiles} from '../src/lib/national-profiles.mjs';
+import {nationalExhibits} from '../src/lib/national-exhibits.mjs';
+import {historicalReferenceGroups} from '../src/lib/archon-reference-presentation.mjs';
+import {visualCaptionRegistry} from '../src/lib/visual-captions.mjs';
+const git=(...a)=>execFileSync('git',a,{encoding:'utf8',maxBuffer:20*1024*1024});
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const json=p=>JSON.parse(read(p));
+const sha256=s=>createHash('sha256').update(s).digest('hex');
+const blob=s=>createHash('sha1').update('blob '+Buffer.byteLength(s)+'\0').update(s).digest('hex');
+const names=s=>s.trim()?s.trim().split('\n').sort():[];
+const unique=a=>[...new Set(a)].sort();
+const r=json('sources/editorial/archon-flagship-stage-e.json');
+const base='41b80eca42568460689d98226b545031944b9897',head='ac0ac611d11b81afce62ff52aff37feb7088ac90',prod='188377a4a3834da277b3fcd64dcee4667fc41bc3',prodHead='ff550c150e66fb6e4f0bbfd081d1008102aca571';
+test('Flagship Stage E: immutable exact-head acceptance, consolidation of all 38 revision areas, publication unchanged and all protected assets retained',()=>{
+ assert.equal(r.stage,'E');assert.equal(r.option,'C');assert.equal(r.baseline,head);assert.equal(r.baselineTree,base);assert.equal(r.baselineCI,515);assert.equal(r.productionBaseline,prodHead);assert.equal(r.productionBaselineTree,prod);
+ const a=r.stageDAcceptance;
+ assert.equal(a.head,head);assert.equal(a.tree,base);assert.equal(a.ci,515);assert.equal(a.runId,50712505866);assert.equal(a.result,'success');
+ assert.deepEqual(a.archives,{
+ final:{artifactId:17401127304,sha256:'d922c0d0a660b8a14909f2308a73671b75c07f302d6312476f7373fdd8aa469c',entries:1535,integrity:'passed'},
+ guide:{artifactId:17400574700,sha256:'b01bab0db60db5e852496cc58298a51df4d06bfff08845f5f54fc26e135c743a',entries:318,integrity:'passed'},
+ exhibits:{artifactId:17400728994,sha256:'61d66e4c8bd227060fd7daad36b477fe595436b49a636df667ee82f10b787470',entries:44,integrity:'passed'}});
+ for(const [k,v] of Object.entries({canonicalCodices:498,publicRoutes:510,pageVisits:1020,internalLinks:24189,checkedFragments:5167,expandedConfigurations:1992,protectedBlobs:555,representativeArticles:172,screenshots:1376,failures:0,guideGroups:5,guideLinks:32,guideScreenshots:11,exhibits:7,exhibitConfigurations:10,exhibitScreenshots:43,semanticChecks:'passed',productionDeployment:'skipped'}))assert.equal(a[k],v,k);
+ assert.equal(r.revisionAreas,38);assert.deepEqual(r.stages.map(s=>s.stage),['A','B','C','D']);
+ assert.deepEqual(r.stages.map(s=>s.revisionAreas),[16,8,7,7]);
+ const stageHeads=['80d4d927ed4ca1b1dcef5d233581640cdbe9f6d1','b0d83c49e95add080ddd530841e8547b54313ca2','b33a2d3454ca28d00af9da7b103210a2092b76e3',head];
+ const trees=['40216af9862628bb841ac591070e5a41564dc45e','930bba654770dffda37117a531bc639e19c8a122','a5e01277725a023c7bfaef968bbc81da0b42368a',base];
+ const runs=[50707419422,50708713968,50711089294,50712505866];const records=[];
+ for(const [i,s] of r.stages.entries()){
+  assert.equal(s.acceptedHead,stageHeads[i]);assert.equal(s.acceptedTree,trees[i]);assert.equal(s.ci,512+i);assert.equal(s.runId,runs[i]);assert.equal(s.result,'success');
+  assert.equal(s.record,'sources/editorial/archon-flagship-stage-'+s.stage.toLowerCase()+'.json');
+  assert.equal(blob(read(s.record)),s.recordBlob);assert.equal(git('rev-parse',base+':'+s.record).trim(),s.recordBlob);
+  const v=json(s.record);records.push(v);const ids=(v.edits??v.areas).map(e=>e.id);
+  assert.deepEqual(ids,Array.from({length:s.revisionAreas},(_,j)=>s.stage+String(j+1).padStart(2,'0')));assert.deepEqual(s.ids,ids);
+  assert.deepEqual(names(git('diff','--name-only',i?trees[i-1]:prod,trees[i],'--')),v.allowedPaths);
+  if(process.env.CI)assert.equal(git('rev-parse',s.acceptedHead+'^{tree}').trim(),s.acceptedTree);
+ }
+ if(process.env.CI)assert.equal(git('rev-parse',prodHead+'^{tree}').trim(),prod);
+ assert.equal(new Set(r.stages.flatMap(s=>s.ids)).size,38);
+ const allowed=['scripts/check-em05-browser.mjs','scripts/check-whole-site-browser.mjs','sources/editorial/archon-flagship-stage-e.json','tests/archon-flagship-stage-d.test.mjs','tests/archon-flagship-stage-e.test.mjs'].sort();
+ assert.deepEqual(r.allowedPaths,allowed);assert.deepEqual(names(git('diff','--name-only',base,'--')),allowed);
+ assert.deepEqual(r.priorAllowedPaths,unique(records.flatMap(v=>v.allowedPaths)));assert.equal(r.priorAllowedPaths.length,23);
+ assert.deepEqual(r.priorAllowedPaths,names(git('diff','--name-only',prod,base,'--')));
+ assert.deepEqual(r.consolidatedAllowedPaths,unique([...r.priorAllowedPaths,...allowed]));assert.equal(r.consolidatedAllowedPaths.length,25);
+ assert.deepEqual(names(git('diff','--name-only',prod,'--')),r.consolidatedAllowedPaths);
+ assert.deepEqual(r.publicProductPaths,['src/components/HistoricalReferenceGuide.astro','src/components/NationalExhibits.astro','src/content/articles/archon-sphere.md','src/lib/archon-reference-presentation.mjs','src/lib/national-profiles.mjs']);
+ assert.equal(git('diff','--name-only',base,'--','src','public','phase-viii','.github'),'','no Stage E product change');
+ const protectedPaths=['public','src/data','phase-viii','sources/master-timeline','src/lib/em06-public-artwork.mjs','src/lib/visual-captions.mjs','sources/editorial/in-world-visual-captions.json','sources/editorial/as09-6-master-recovery.json','sources/editorial/as09-post-release-removal.json'];
+ assert.deepEqual(r.protectedSnapshotPaths,protectedPaths);
+ const protectedTree=git('ls-tree','-r',base,'--',...protectedPaths);
+ assert.equal(protectedTree,git('ls-tree','-r',prod,'--',...protectedPaths));assert.equal(sha256(protectedTree),r.protectedSnapshotSHA256);
+ assert.equal(protectedTree.trim().split('\n').length,64);assert.equal(r.protectedSnapshotEntries,64);
+ assert.equal(git('diff','--name-only',base,'--',...protectedPaths),'');
+ const roster=git('ls-tree','-r','--name-only',base,'src/content/articles');
+ assert.equal(roster,git('ls-tree','-r','--name-only',prod,'src/content/articles'));assert.equal(roster.trim().split('\n').length,498);assert.equal(sha256(roster),r.articleRosterSHA256);
+ const article='src/content/articles/archon-sphere.md',source=read(article);
+ assert.deepEqual(names(git('diff','--name-only',prod,'--','src/content/articles')),[article]);assert.equal(blob(source),r.flagshipTargetBlob);assert.equal(r.flagshipTargetBlob,records[1].targetBlob);
+ assert.equal(new Set([...source.matchAll(/\]\(([^)]+)\)/g)].map(m=>m[1])).size,211);assert.equal(r.flagshipUniqueReferenceDestinations,211);
+ assert.doesNotMatch(source.split('\n---\n')[1],/master chronology|author.approved|canonical|worldbuilding|editorial|placeholder|illustrative/i);
+ assert.equal(nationalProfiles['archon-sphere'].groups.length,6);assert.equal(nationalProfiles['archon-sphere'].groups.flatMap(g=>g.rows).length,33);assert.equal(r.nationalProfileRows,33);assert.equal(r.nationalProfileGroups,6);
+ assert.equal(historicalReferenceGroups.length,5);assert.equal(historicalReferenceGroups.flatMap(g=>g.links).length,32);assert.equal(r.guideGroups,5);assert.equal(r.guideDestinations,32);assert.equal(nationalExhibits['archon-sphere'].length,7);assert.equal(r.nationalExhibits,7);
+ assert.equal(r.canonicalCodices,498);assert.equal(r.publicRoutes,510);assert.equal(r.artworkPlacements,145);assert.equal(visualCaptionRegistry.artworkPlacements,145);
+ assert.equal(r.captionedVisualPlacements,146);assert.equal(visualCaptionRegistry.entries.reduce((n,e)=>n+e.routes.length,0),146);assert.equal(r.distinctVisuals,77);assert.equal(visualCaptionRegistry.entries.length,77);
+ assert.equal(r.historicalQuotationAttributions,2);assert.equal(records[3].areas[5].quotations.length,2);
+ assert.deepEqual(r.unresolvedHistoricalQuestions,records[0].unresolvedHistoricalQuestions);assert.equal(r.unresolvedHistoricalQuestions.length,7);
+ assert.deepEqual(r.unestablishedStatistics,records[2].unestablishedStatistics);assert.equal(r.unestablishedStatistics.length,6);
+ const recovery=json(r.outstandingArtworkMasterRecovery.register);assert.equal(r.outstandingArtworkMasterRecovery.count,11);assert.equal(recovery.outstanding,11);assert.equal(sha256(read(r.outstandingArtworkMasterRecovery.register)),r.outstandingArtworkMasterRecovery.sha256);
+ const capture=read(r.captureCorrection.path);
+ assert.match(capture,/await Promise\.all\(images\.map\(image=>image\.decode\(\)\)\)/);
+ assert.match(capture,/exhibit geometry changed during capture/);assert.match(capture,/exhibit screenshot width/);assert.match(capture,/exhibit screenshot height/);
+ assert.match(capture,/captureGeometry:'passed'/);assert.match(capture,/assert\.equal\(rows\.length,42\)/);assert.match(capture,/screenshotCount:43/);
+ assert.deepEqual(r.release,{pullRequest:31,draft:true,productionUnchanged:true,releaseRequiresSeparateAuthorApproval:true,EM09:'paused',AS10:'paused',civilianStateEmblem:'deferred',officialSeal:'deferred'});
+});

@@ -10,6 +10,7 @@ const git=(...a)=>execFileSync('git',a,{encoding:'utf8',maxBuffer:20*1024*1024})
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const r=JSON.parse(read('sources/editorial/archon-flagship-stage-d.json'));
 const base='a5e01277725a023c7bfaef968bbc81da0b42368a',head='b33a2d3454ca28d00af9da7b103210a2092b76e3';
+const acceptedTree='41b80eca42568460689d98226b545031944b9897',acceptedHead='ac0ac611d11b81afce62ff52aff37feb7088ac90';
 const blob=s=>createHash('sha1').update('blob '+Buffer.byteLength(s)+'\0').update(s).digest('hex');
 const article=id=>'src/content/articles/'+id+'.md';
 const title=p=>JSON.parse(read(p).match(/^title:\s*(.*)$/m)[1]);
@@ -17,7 +18,7 @@ const unique=x=>[...new Set(x)];
 const stageC=JSON.parse(read('sources/editorial/archon-flagship-stage-c.json'));
 test('Flagship Stage D prerequisite: exact-head Stage C acceptance with immutable final rendered evidence',()=>{
  assert.equal(r.baseline,head);assert.equal(r.baselineTree,base);assert.equal(r.baselineCI,514);assert.equal(r.option,'C');
- if(process.env.CI)assert.equal(git('rev-parse',head+'^{tree}').trim(),base);
+ if(process.env.CI){assert.equal(git('rev-parse',head+'^{tree}').trim(),base);assert.equal(git('rev-parse',acceptedHead+'^{tree}').trim(),acceptedTree);}
  const a=r.stageCAcceptance;assert.ok(a,'Stage C final regression must be accepted before consolidation');
  assert.equal(a.head,head);assert.equal(a.ci,514);assert.equal(a.runId,50711089294);assert.equal(a.result,'success');
  assert.equal(a.artifactId,17400103719);assert.equal(a.artifactSHA256,'89f2bf9d713b148bc4826d8908a8af472998200c1ad1aa2ed62a4b6be5a7f8de');assert.equal(a.archiveEntries,1535);
@@ -72,6 +73,6 @@ test('Flagship Stage D: seven exact authorised reference and presentation revisi
  for(const p of [article('archon-sphere'),article('archon-armed-forces'),article('lorraine-voltrune'),'src/data/timeline.json',...links.filter(l=>l.href.startsWith('/Galatonia/articles/')).map(l=>article(l.href.split('/').at(-2)))])assert.ok(r.sourceBlobs[p],p);
  assert.equal(stageC.addedRowCount+stageC.existingRowCount,33);
  const allowed=['src/lib/archon-reference-presentation.mjs','src/components/HistoricalReferenceGuide.astro','src/components/NationalExhibits.astro','sources/editorial/archon-flagship-stage-d.json','tests/archon-flagship-stage-c.test.mjs','tests/archon-flagship-stage-d.test.mjs','scripts/check-er03-browser.mjs','scripts/check-em05-browser.mjs','scripts/check-whole-site-browser.mjs'].sort();
- assert.deepEqual(r.allowedPaths,allowed);assert.deepEqual(git('diff','--name-only',base,'--').trim().split('\n').sort(),allowed);
- assert.equal(git('diff','--name-only',base,'--','src/content/articles','public','src/data','phase-viii','sources/master-timeline','.github'),'');
+ assert.deepEqual(r.allowedPaths,allowed);assert.deepEqual(git('diff','--name-only',base,acceptedTree,'--').trim().split('\n').sort(),allowed);
+ assert.equal(git('diff','--name-only',base,acceptedTree,'--','src/content/articles','public','src/data','phase-viii','sources/master-timeline','.github'),'');
 });
