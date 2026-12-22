@@ -1,0 +1,320 @@
+{
+  "stage": "E",
+  "option": "C",
+  "baseline": "ac0ac611d11b81afce62ff52aff37feb7088ac90",
+  "baselineTree": "41b80eca42568460689d98226b545031944b9897",
+  "baselineCI": 515,
+  "productionBaseline": "ff550c150e66fb6e4f0bbfd081d1008102aca571",
+  "productionBaselineTree": "188377a4a3834da277b3fcd64dcee4667fc41bc3",
+  "stageDAcceptance": {
+    "head": "ac0ac611d11b81afce62ff52aff37feb7088ac90",
+    "tree": "41b80eca42568460689d98226b545031944b9897",
+    "ci": 515,
+    "runId": 50712505866,
+    "result": "success",
+    "archives": {
+      "final": {
+        "artifactId": 17401127304,
+        "sha256": "d922c0d0a660b8a14909f2308a73671b75c07f302d6312476f7373fdd8aa469c",
+        "entries": 1535,
+        "integrity": "passed"
+      },
+      "guide": {
+        "artifactId": 17400574700,
+        "sha256": "b01bab0db60db5e852496cc58298a51df4d06bfff08845f5f54fc26e135c743a",
+        "entries": 318,
+        "integrity": "passed"
+      },
+      "exhibits": {
+        "artifactId": 17400728994,
+        "sha256": "61d66e4c8bd227060fd7daad36b477fe595436b49a636df667ee82f10b787470",
+        "entries": 44,
+        "integrity": "passed"
+      }
+    },
+    "canonicalCodices": 498,
+    "publicRoutes": 510,
+    "pageVisits": 1020,
+    "internalLinks": 24189,
+    "checkedFragments": 5167,
+    "expandedConfigurations": 1992,
+    "protectedBlobs": 555,
+    "representativeArticles": 172,
+    "screenshots": 1376,
+    "failures": 0,
+    "guideGroups": 5,
+    "guideLinks": 32,
+    "guideScreenshots": 11,
+    "exhibits": 7,
+    "exhibitConfigurations": 10,
+    "exhibitScreenshots": 43,
+    "semanticChecks": "passed",
+    "productionDeployment": "skipped",
+    "renderedReview": "Inspected 390px light and 1440px dark historical reference guide and representative exhibit screenshots, including the full no-JavaScript 320px exhibit collection showing the regional atlas text and source links. Some individual exhibit screenshots were offset by lazy artwork; exact semantic, destination and containment tests passed. Stage E corrects only QA capture; final CI must revalidate all 43 screenshots and geometry."
+  },
+  "stages": [
+    {
+      "stage": "A",
+      "revisionAreas": 16,
+      "ids": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15",
+        "A16"
+      ],
+      "record": "sources/editorial/archon-flagship-stage-a.json",
+      "recordBlob": "48ef763f800177d4842f06daaf1666f2f0dde75c",
+      "acceptedHead": "80d4d927ed4ca1b1dcef5d233581640cdbe9f6d1",
+      "acceptedTree": "40216af9862628bb841ac591070e5a41564dc45e",
+      "ci": 512,
+      "runId": 50707419422,
+      "result": "success"
+    },
+    {
+      "stage": "B",
+      "revisionAreas": 8,
+      "ids": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "B08"
+      ],
+      "record": "sources/editorial/archon-flagship-stage-b.json",
+      "recordBlob": "93c1e86362bbf790463a60ebb9992165210c18b8",
+      "acceptedHead": "b0d83c49e95add080ddd530841e8547b54313ca2",
+      "acceptedTree": "930bba654770dffda37117a531bc639e19c8a122",
+      "ci": 513,
+      "runId": 50708713968,
+      "result": "success"
+    },
+    {
+      "stage": "C",
+      "revisionAreas": 7,
+      "ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07"
+      ],
+      "record": "sources/editorial/archon-flagship-stage-c.json",
+      "recordBlob": "7c868f63cd5978c20d658bbdd00fd36daac102c8",
+      "acceptedHead": "b33a2d3454ca28d00af9da7b103210a2092b76e3",
+      "acceptedTree": "a5e01277725a023c7bfaef968bbc81da0b42368a",
+      "ci": 514,
+      "runId": 50711089294,
+      "result": "success"
+    },
+    {
+      "stage": "D",
+      "revisionAreas": 7,
+      "ids": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07"
+      ],
+      "record": "sources/editorial/archon-flagship-stage-d.json",
+      "recordBlob": "cf0282f699eab3f362b62e732d17ec6093b37570",
+      "acceptedHead": "ac0ac611d11b81afce62ff52aff37feb7088ac90",
+      "acceptedTree": "41b80eca42568460689d98226b545031944b9897",
+      "ci": 515,
+      "runId": 50712505866,
+      "result": "success"
+    }
+  ],
+  "revisionAreas": 38,
+  "canonicalCodices": 498,
+  "publicRoutes": 510,
+  "artworkPlacements": 145,
+  "captionedVisualPlacements": 146,
+  "distinctVisuals": 77,
+  "flagshipUniqueReferenceDestinations": 211,
+  "nationalProfileRows": 33,
+  "nationalProfileGroups": 6,
+  "guideDestinations": 32,
+  "guideGroups": 5,
+  "nationalExhibits": 7,
+  "historicalQuotationAttributions": 2,
+  "priorAllowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/archon-flagship-stage-b-render.mjs",
+    "scripts/check-em02-browser.mjs",
+    "scripts/check-em05-browser.mjs",
+    "scripts/check-er03-browser.mjs",
+    "scripts/check-site.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/archon-flagship-stage-a.json",
+    "sources/editorial/archon-flagship-stage-b.json",
+    "sources/editorial/archon-flagship-stage-c.json",
+    "sources/editorial/archon-flagship-stage-d.json",
+    "src/components/HistoricalReferenceGuide.astro",
+    "src/components/NationalExhibits.astro",
+    "src/content/articles/archon-sphere.md",
+    "src/lib/archon-reference-presentation.mjs",
+    "src/lib/national-profiles.mjs",
+    "tests/archon-flagship-stage-a.test.mjs",
+    "tests/archon-flagship-stage-b.test.mjs",
+    "tests/archon-flagship-stage-c.test.mjs",
+    "tests/archon-flagship-stage-d.test.mjs",
+    "tests/as09-6-consolidation.test.mjs",
+    "tests/em02-national-profile.test.mjs",
+    "tests/in-world-visual-captions.test.mjs"
+  ],
+  "consolidatedAllowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/archon-flagship-stage-b-render.mjs",
+    "scripts/check-em02-browser.mjs",
+    "scripts/check-em05-browser.mjs",
+    "scripts/check-er03-browser.mjs",
+    "scripts/check-site.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/archon-flagship-stage-a.json",
+    "sources/editorial/archon-flagship-stage-b.json",
+    "sources/editorial/archon-flagship-stage-c.json",
+    "sources/editorial/archon-flagship-stage-d.json",
+    "sources/editorial/archon-flagship-stage-e.json",
+    "src/components/HistoricalReferenceGuide.astro",
+    "src/components/NationalExhibits.astro",
+    "src/content/articles/archon-sphere.md",
+    "src/lib/archon-reference-presentation.mjs",
+    "src/lib/national-profiles.mjs",
+    "tests/archon-flagship-stage-a.test.mjs",
+    "tests/archon-flagship-stage-b.test.mjs",
+    "tests/archon-flagship-stage-c.test.mjs",
+    "tests/archon-flagship-stage-d.test.mjs",
+    "tests/archon-flagship-stage-e.test.mjs",
+    "tests/as09-6-consolidation.test.mjs",
+    "tests/em02-national-profile.test.mjs",
+    "tests/in-world-visual-captions.test.mjs"
+  ],
+  "publicProductPaths": [
+    "src/components/HistoricalReferenceGuide.astro",
+    "src/components/NationalExhibits.astro",
+    "src/content/articles/archon-sphere.md",
+    "src/lib/archon-reference-presentation.mjs",
+    "src/lib/national-profiles.mjs"
+  ],
+  "protectedSnapshotPaths": [
+    "public",
+    "src/data",
+    "phase-viii",
+    "sources/master-timeline",
+    "src/lib/em06-public-artwork.mjs",
+    "src/lib/visual-captions.mjs",
+    "sources/editorial/in-world-visual-captions.json",
+    "sources/editorial/as09-6-master-recovery.json",
+    "sources/editorial/as09-post-release-removal.json"
+  ],
+  "protectedSnapshotEntries": 64,
+  "protectedSnapshotSHA256": "0da9dce0eef0edb9ef8e62f2bc48b1c63c23847341ea4f2d51e720c5e80d7c8d",
+  "articleRosterSHA256": "8b23b306c00eebd22e6379bc7d56e2467707613d996df8186a022c562c3622a6",
+  "flagshipTargetBlob": "80f98a309e781a1e7d02bb492da38c9ecb708341",
+  "unresolvedHistoricalQuestions": [
+    "Specific post-Settlement civil service reforms",
+    "Precise dates of individual electoral and administrative reforms",
+    "Exact DSI foundation date",
+    "Exact regional boundaries and settlement locations",
+    "Full settlement catalogue and administrative geography",
+    "History of contemporary electoral procedures, including Tekan’s accession",
+    "Exact linguistic origins, grammar, alphabet, ancestral language names and dates of standardisation"
+  ],
+  "unestablishedStatistics": [
+    {
+      "id": "G01",
+      "subject": "Sovereign area and territorial measurements",
+      "withheld": "Area, boundaries, administrative territory count and settlement coordinates",
+      "contextCodex": "archon-territories",
+      "status": "requires separate author approval",
+      "publication": "withheld"
+    },
+    {
+      "id": "G02",
+      "subject": "Population and demographic measurements",
+      "withheld": "Total population, census date, community population counts or shares, population density",
+      "contextCodex": "archonian-peoples",
+      "status": "requires separate author approval",
+      "publication": "withheld"
+    },
+    {
+      "id": "G03",
+      "subject": "Settlement statistics",
+      "withheld": "Urbanisation, city populations, municipality and district counts",
+      "contextCodex": "archon-territories",
+      "status": "requires separate author approval",
+      "publication": "withheld"
+    },
+    {
+      "id": "G04",
+      "subject": "Economy and national accounts",
+      "withheld": "Economic output, income per capita, sector output, trade volumes, public budget and reserve totals",
+      "contextCodex": "archonian-economy",
+      "status": "requires separate author approval",
+      "publication": "withheld"
+    },
+    {
+      "id": "G05",
+      "subject": "Defence statistics",
+      "withheld": "Total active and reserve personnel, branch strengths, national defence expenditure",
+      "contextCodex": "archon-armed-forces",
+      "status": "requires separate author approval",
+      "publication": "withheld"
+    },
+    {
+      "id": "G06",
+      "subject": "Other civic indicators",
+      "withheld": "Literacy, education enrolment, life expectancy or public health indicators; no numerical values inferred from lifespan lore",
+      "contextCodex": "archonian-peoples",
+      "status": "requires separate author approval",
+      "publication": "withheld"
+    }
+  ],
+  "outstandingArtworkMasterRecovery": {
+    "count": 11,
+    "register": "sources/editorial/as09-6-master-recovery.json",
+    "sha256": "8e5068d8b87852f803a07e7ee65fe8e6e949c4f159a4532da0fbcf4bfaaca42c"
+  },
+  "captureCorrection": {
+    "path": "scripts/check-em05-browser.mjs",
+    "reason": "CI #515 individual exhibit screenshots can be offset by lazy artwork changing document geometry. Full no-JS collection and semantic/containment assertions verified the exhibit content. E preserves the original 43-screenshot roster and adds eager image decoding, stable document-box sampling, clip dimensions and before/after geometry assertions.",
+    "requiredFinalEvidence": "Exact-head successful CI with final regression archive and guide/EM05 evidence; inspect all exhibit captures, including AS-IV06, and require captureGeometry passed. No product changes authorised."
+  },
+  "release": {
+    "pullRequest": 31,
+    "draft": true,
+    "productionUnchanged": true,
+    "releaseRequiresSeparateAuthorApproval": true,
+    "EM09": "paused",
+    "AS10": "paused",
+    "civilianStateEmblem": "deferred",
+    "officialSeal": "deferred"
+  },
+  "allowedPaths": [
+    "scripts/check-em05-browser.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/archon-flagship-stage-e.json",
+    "tests/archon-flagship-stage-d.test.mjs",
+    "tests/archon-flagship-stage-e.test.mjs"
+  ]
+}

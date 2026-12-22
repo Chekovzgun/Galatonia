@@ -4,6 +4,15 @@ import {createServer} from 'node:http';
 import {readFile,stat,mkdir,writeFile} from 'node:fs/promises';
 import {resolve,extname,sep} from 'node:path';
 import {chromium} from 'playwright';
+import {nationalProfiles} from '../src/lib/national-profiles.mjs';
+const expectedGroups=nationalProfiles['archon-sphere'].groups.map(g=>({title:g.title,rows:g.rows.map(r=>[r.label,r.value,'/Galatonia/articles/'+r.source+'/'])}));
+async function verifyNationalProfile(page){
+ const actual=await page.locator('.national-fact-group').evaluateAll(groups=>groups.map(g=>({title:g.querySelector('h3').textContent,rows:[...g.querySelectorAll('tr')].map(r=>[r.querySelector('th').textContent,r.querySelector('td').textContent,r.querySelector('a').getAttribute('href')])})));
+ assert.deepEqual(actual,expectedGroups);
+ assert.equal(await page.locator('.national-fact-list th[scope="row"]').count(),33);
+ assert.equal(await page.locator('.national-fact-list td').count(),33);
+ assert.equal(await page.locator('.national-fact-list[aria-labelledby]').count(),6);
+}
 const root=resolve('dist'),output=resolve('qa-em02'),base='/Galatonia/';
 await mkdir(output,{recursive:true});
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.mjs':'text/javascript','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.svg':'image/svg+xml'};
@@ -24,9 +33,7 @@ try{
  const page=await nojs.newPage();await page.goto(origin+base+'articles/archon-sphere/');
  assert.equal(await page.locator('.article-side > dl > div').count(),6);
  assert.equal(await page.locator('.article-side dt').count(),6);
- assert.equal(await page.locator('.national-fact-list th[scope="row"]').count(),16);
- assert.equal(await page.locator('.national-fact-list td').count(),16);
- assert.equal(await page.locator('.national-fact-list[aria-labelledby]').count(),4);
+ await verifyNationalProfile(page);
  assert.equal(await page.locator('.national-profile-details').evaluate(n=>n.open),true);
  assert.equal(await page.locator('.national-media').count(),0);
  for(const link of await page.locator('.national-profile a').evaluateAll(ns=>ns.map(n=>n.href))) assert.equal((await nojs.request.get(link)).status(),200,link);
@@ -43,7 +50,7 @@ try{
   const profile=p.locator('.national-profile-details');
   await p.locator('.national-profile-details[data-profile-ready="true"]').waitFor();
   assert.equal(await p.locator('.article-side dt').count(),6);
-  assert.equal(await p.locator('.national-fact-list th[scope="row"]').count(),16);
+  await verifyNationalProfile(p);
   assert.equal(await profile.evaluate(n=>n.open),width>=900);
   const prefix=width+'-'+theme;
   await p.screenshot({path:resolve(output,prefix+'-initial.png'),animations:'disabled'});
@@ -53,7 +60,7 @@ try{
     rows:[...n.querySelectorAll('.national-fact-list th,.national-fact-list td')].map(x=>{const a=x.getBoundingClientRect();const s=getComputedStyle(x);return {left:a.left,right:a.right,width:a.width,font:parseFloat(s.fontSize)};}),
     panel:n.getBoundingClientRect().toJSON()
   }));
-  assert.ok(metrics.width<=width+2);assert.equal(metrics.rows.length,32);
+  assert.ok(metrics.width<=width+2);assert.equal(metrics.rows.length,66);
   assert.ok(metrics.panel.left>=0&&metrics.panel.right<=width+1);
   for(const r of metrics.rows)assert.ok(r.width>0&&r.left>=metrics.panel.left-1&&r.right<=metrics.panel.right+1&&r.font>=14);
   assert.deepEqual(errors,[]);
@@ -61,5 +68,5 @@ try{
   rows.push({width,theme,initial:prefix+'-initial.png',profile:prefix+'-profile.png',metrics});
   await context.close();
  }
- await writeFile(resolve(output,'manifest.json'),JSON.stringify({configurations:rows.length,screenshots:rows.length*2,noJavaScript:'passed',rows},null,2));
+ await writeFile(resolve(output,'manifest.json'),JSON.stringify({configurations:rows.length,screenshots:rows.length*2,noJavaScript:'passed',nationalProfileGroups:6,nationalProfileRows:33,rows},null,2));
 }finally{await browser.close();await new Promise(ok=>server.close(ok));}

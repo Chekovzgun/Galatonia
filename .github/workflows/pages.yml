@@ -38,8 +38,11 @@ jobs:
           if-no-files-found: error
           retention-days: 90
       - name: Install browser QA dependency
-        run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
-      - run: npx playwright install --with-deps chromium
+        run: |
+          mkdir -p "$RUNNER_TEMP/browser-qa"
+          npm install --prefix "$RUNNER_TEMP/browser-qa" --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+          ln -s "$RUNNER_TEMP/browser-qa/node_modules/playwright" node_modules/playwright
+      - run: node node_modules/playwright/cli.js install --with-deps chromium
       - name: Run EM06 contextual artwork visual checks
         run: node scripts/check-em06-browser.mjs
       - name: Preserve EM06 contextual artwork evidence

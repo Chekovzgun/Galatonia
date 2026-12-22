@@ -5,6 +5,8 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {nationalProfiles} from '../src/lib/national-profiles.mjs';
+const historicalProfileSource=execFileSync('git',['show',phaseVIIIProduction+':src/lib/national-profiles.mjs'],{encoding:'utf8'});
+const {nationalProfiles:historicalProfiles}=await import('data:text/javascript;base64,'+Buffer.from(historicalProfileSource).toString('base64'));
 test('EM02 pilot facts are sourced; only authorised Archon reconstruction differs from original corpus',()=>{
  const baseline='45a4279b34f9350955c67891cb09c723c4ef2058';
  const changes=execFileSync('git',['diff','--name-only',baseline,phaseVIIIProduction,'--','src/content/articles/'],{encoding:'utf8'}).trim();
@@ -14,7 +16,10 @@ test('EM02 pilot facts are sourced; only authorised Archon reconstruction differ
  assert.deepEqual(Object.keys(nationalProfiles),['archon-sphere']);
  const profile=nationalProfiles['archon-sphere'];
  assert.equal(profile.media.length,0);
- const rows=profile.groups.flatMap(group=>group.rows);
+ const original=historicalProfiles['archon-sphere'];
+ const rows=original.groups.flatMap(group=>group.rows);
+ for(const group of original.groups){const live=profile.groups.find(g=>g.title===group.title);assert.ok(live,group.title);assert.deepEqual(live.rows.slice(0,group.rows.length),group.rows);}
+ assert.equal(profile.referenceYear,original.referenceYear);assert.equal(profile.atlas,original.atlas);
  assert.equal(rows.length,16);
  assert.equal(new Set(rows.map(row=>row.label)).size,16);
  for(const row of rows){

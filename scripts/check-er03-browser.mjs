@@ -1,3 +1,4 @@
+import {verifyAndRestoreStageBParagraphs,verifyStageBHeadings} from './archon-flagship-stage-b-render.mjs';
 import { visualCaption } from '../src/lib/visual-captions.mjs';
 // Compare actual built ER02 baseline and ER03 pages at five widths and two themes.
 import assert from 'node:assert/strict';
@@ -5,6 +6,7 @@ import { createServer } from 'node:http';
 import { readFile, stat, mkdir, writeFile } from 'node:fs/promises';
 import { resolve, extname, sep } from 'node:path';
 import { chromium } from 'playwright';
+import { historicalReferenceGroups, historicalReferenceNote } from '../src/lib/archon-reference-presentation.mjs';
 import { guide, provenanceInventory } from './em08-provenance-inventory.mjs';
 import { presentationPilots } from '../src/lib/article-presentation.mjs';
 const output=resolve('qa-er03'); await mkdir(output,{recursive:true});
@@ -152,13 +154,17 @@ const flagText=flagParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1');
 const rows=[];
 const em08Rows=[];
 const em08Inventory=provenanceInventory();
-const guideExpected=guide.groups.map(g=>({title:g.title,links:g.links.map(l=>[l.label,l.href])}));
+const guideExpected=historicalReferenceGroups.map(g=>({title:g.title,links:g.links.map(l=>[l.label,l.href])}));
+assert.equal(guide.groups.length,4);assert.equal(em08Inventory.guideLinkCount,18);
+assert.equal(guideExpected.length,5);assert.equal(guideExpected.flatMap(g=>g.links).length,32);
+for(const l of guide.groups.flatMap(g=>g.links))assert.ok(guideExpected.flatMap(g=>g.links).some(x=>x[1]===l.href),l.href);
 async function checkGuide(page,id){
  const box=page.locator('.article-body > #historical-reference-guide');
  assert.equal(await box.count(),id==='archon-sphere'?1:0,id+' guide scope');
  if(id!=='archon-sphere')return box;
  assert.equal(await page.locator('.prose #historical-reference-guide').count(),0,'supplemental guide outside original prose');
  assert.ok(await box.isVisible());
+ assert.equal(await box.locator('.historical-reference-note').textContent(),historicalReferenceNote);
  assert.deepEqual(await box.locator('.historical-reference-group').evaluateAll(nodes=>nodes.map(n=>({title:n.querySelector('h3').textContent.trim(),links:[...n.querySelectorAll('a')].map(a=>[a.textContent.trim(),a.getAttribute('href')])}))),guideExpected);
  assert.ok(await box.evaluate(n=>{const r=n.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth+1&&n.scrollWidth<=n.clientWidth+2&&[...n.querySelectorAll('a')].every(a=>{const q=a.getBoundingClientRect();return q.width>0&&q.left>=r.left-1&&q.right<=r.right+1;});}),'guide containment and visible destinations');
  return box;
@@ -231,7 +237,31 @@ try{
    // EM03 replaces only order-sensitive equality for the specifically authorised flagship.
    // Preserve each old rendered paragraph and inline link, all anchors and all original facts.
    const m=JSON.parse(await readFile(resolve('phase-viii/archon-sphere-passage-map.json'),'utf8'));
+   const stageB=JSON.parse(await readFile(resolve('sources/editorial/archon-flagship-stage-b.json'),'utf8'));
+   assert.equal(stageB.edits.length,8);
+   verifyStageBHeadings(y.headings,y.toc,stageB);
+   const mesomaic=await b.evaluate(()=>{const h=document.querySelector('#mesomaic-matriarchy'),p=h?.nextElementSibling;return p?.tagName==='P'?p.textContent.replace(/\s+/g,' ').trim():null;});
+   assert.equal(mesomaic,seventhText,'Mesomaic relationship paragraph belongs to its own approved heading');
+   y.paragraphs=verifyAndRestoreStageBParagraphs(y.paragraphs,stageB);
+   // The new heading is independently verified above. Continue exact historical
+   // comparison against the original heading and TOC sequence.
+   y.headings=y.headings.filter(h=>h[0]!==stageB.addedAnchor);
+   y.toc=y.toc.filter(h=>h!=='#'+stageB.addedAnchor);
    assert.equal(x.paragraphs.length,87);assert.equal(y.headings.length,58);
+   // Verify each exact revised rendered paragraph and every inline link before
+   // comparing the original historical passage inventory, without normalising anything else.
+   const stageA=JSON.parse(await readFile(resolve('sources/editorial/archon-flagship-stage-a.json'),'utf8'));
+   assert.equal(stageA.edits.length,16);
+   // Match the three exact possessives rendered by Astro smart punctuation.
+   const renderedParagraph=md=>({text:md.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace("Tekan's","Tekan’s").replace("Sphere's","Sphere’s").replace("Archon's","Archon’s").replace(/\s+/g,' ').trim(),links:[...md.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]])});
+   for(const edit of stageA.edits){
+     const revised=renderedParagraph(edit.after),original=renderedParagraph(edit.before);
+     const matches=y.paragraphs.map((p,i)=>p.text===revised.text?i:-1).filter(i=>i>=0);
+     assert.equal(matches.length,1,edit.id+' revised paragraph');
+     assert.deepEqual(y.paragraphs[matches[0]],revised,edit.id+' exact rendered links and prose');
+     y.paragraphs[matches[0]]=original;
+   }
+
    assert.equal(y.paragraphs.length,120+8+1,'frozen EM07 paragraphs plus exact authorised AS07.1–8 and AS09.2 insertions');
    const candidates=y.paragraphs.filter(p=>isAs07Text(p.text));
    assert.equal(candidates.length,1,'exact authorised rendered insertion; observed linked paragraphs: '+JSON.stringify(y.paragraphs.filter(p=>p.links.some(l=>as07Links.some(a=>a[1]===l[1])))));
@@ -474,7 +504,7 @@ try{
  // Verify scope throughout the generated corpus, not only the ten presentation pilots.
  for(const id of em08Inventory.articleIds){const html=await readFile(resolve('dist','articles',id,'index.html'),'utf8');assert.equal(html.split('id="historical-reference-guide"').length-1,id==='archon-sphere'?1:0,id+' static guide scope');}
  assert.equal(em08Rows.length,11);
- await writeFile(resolve(output,'em08-manifest.json'),JSON.stringify({article:'archon-sphere',groups:4,links:18,screenshotCount:11,noJavaScript:'passed',rows:em08Rows},null,2));
+ await writeFile(resolve(output,'em08-manifest.json'),JSON.stringify({article:'archon-sphere',groups:5,links:32,historicalGroups:4,historicalLinks:18,screenshotCount:11,noJavaScript:'passed',rows:em08Rows},null,2));
  await writeFile(resolve(output,'em08-provenance-inventory.json'),JSON.stringify(em08Inventory,null,2));
  console.log('ER03 visual pilots: '+JSON.stringify({articles:presentationPilots.length,screenshots:rows.length,viewports:5,themes:2,noJavaScriptSemanticComparison:'passed'}));
 

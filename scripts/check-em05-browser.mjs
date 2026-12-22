@@ -1,3 +1,6 @@
+import { exhibitReferencePresentation as presentation } from '../src/lib/archon-reference-presentation.mjs';
+import { nationalExhibits } from '../src/lib/national-exhibits.mjs';
+import {verifyAndRestoreStageBParagraphs} from './archon-flagship-stage-b-render.mjs';
 // EM05 adds independent rendered checks and screenshots, without replacing ER03.
 import assert from 'node:assert/strict';
 import {createServer} from 'node:http';
@@ -137,13 +140,69 @@ const flagText=flagParagraph.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1');
 
 const rows=[];const widths=[{width:320,height:720},{width:390,height:844},{width:768,height:1024},{width:1024,height:768},{width:1440,height:1000}];
 const expected=['AS-IV01','AS-IV02','AS-IV03','AS-IV04','AS-IV05','AS-IV06','AS-IV07'];
+// Stage E: lazy artwork can move a locator between scrolling and capture.
+ // Settle image decoding and document geometry, then capture the exact document
+ // rectangle. Preserve the original semantic, containment and screenshot roster.
+async function settleExhibitImages(page){
+ await page.bringToFront();
+ await page.evaluate(async()=>{
+  const images=[...document.querySelectorAll('img')];
+  for(const image of images)image.loading='eager';
+  await Promise.all(images.map(image=>image.decode()));
+  await document.fonts.ready;
+ });
+}
+async function captureExhibit(page,box,file){
+ const position=()=>box.evaluate(n=>{const r=n.getBoundingClientRect();return [r.x+scrollX,r.y+scrollY,r.width,r.height];});
+ async function geometry(){
+  let previous=await position(),stable=0;
+  for(let i=0;i<120;i++){
+   await new Promise(resolve=>setTimeout(resolve,50));
+   const current=await position();
+   if(current.every((x,j)=>Math.abs(x-previous[j])<0.25)){stable++;if(stable>=5)return current;}
+   else stable=0;
+   previous=current;
+  }
+  throw new Error('national exhibit layout did not settle');
+ }
+ await box.scrollIntoViewIfNeeded();
+ const before=await geometry();
+ assert.ok(before[2]>0&&before[3]>0,'exhibit capture dimensions');
+ const [x,y,w,h]=before;
+ const clip={x:Math.floor(x),y:Math.floor(y),width:Math.ceil(x+w)-Math.floor(x),height:Math.ceil(y+h)-Math.floor(y)};
+ const png=await page.screenshot({path:resolve(output,file),clip,fullPage:true,animations:'disabled'});
+ assert.equal(png.readUInt32BE(16),clip.width,'exhibit screenshot width');
+ assert.equal(png.readUInt32BE(20),clip.height,'exhibit screenshot height');
+ const after=await geometry();
+ assert.ok(after.every((x,i)=>Math.abs(x-before[i])<0.25),'exhibit geometry changed during capture');
+ return {documentBox:before,clip};
+}
 const semantic=page=>page.locator('.prose').evaluate(original=>{const clone=original.cloneNode(true);clone.querySelectorAll('.national-exhibit,.article-section-controls,.article-table-hint,.article-contents-return').forEach(n=>n.remove());return [...clone.querySelectorAll('p,h2,h3,table')].map(n=>[n.tagName,n.id,n.textContent]);});
 try{
  const plain=await browser.newContext({javaScriptEnabled:false,viewport:widths[0]});const page=await plain.newPage();
  assert.equal((await page.goto(origin+base+'articles/archon-sphere/')).status(),200);
  assert.equal(await page.locator('.national-exhibits-collection .national-exhibit').count(),7);
  const baseline=await semantic(page);
- const paragraphs=baseline.filter(x=>x[0]==='P');
+ let paragraphs=baseline.filter(x=>x[0]==='P');
+ // Independently verify the exact Stage A source-to-render delta before
+ // reconstituting the original historical paragraphs for the frozen checks.
+ const stageA=JSON.parse(await readFile(resolve('sources/editorial/archon-flagship-stage-a.json'),'utf8'));
+ assert.equal(stageA.edits.length,16);
+ const rendered=md=>({text:md.replace(/\[([^\]]+)\]\(([^)]+)\)/g,'$1').replace("Tekan's","Tekan’s").replace("Sphere's","Sphere’s").replace("Archon's","Archon’s").replace(/\s+/g,' ').trim(),links:[...md.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(m=>[m[1],m[2]])});
+ let actual=await page.locator('.prose p').evaluateAll(ns=>ns.filter(n=>!n.closest('.national-exhibit,.article-section-controls,.article-table-hint,.article-contents-return')).map(n=>({text:n.textContent.replace(/\s+/g,' ').trim(),links:[...n.querySelectorAll('a')].map(a=>[a.textContent.replace(/\s+/g,' ').trim(),a.getAttribute('href')])})));
+ const stageB=JSON.parse(await readFile(resolve('sources/editorial/archon-flagship-stage-b.json'),'utf8'));
+ assert.deepEqual(paragraphs.map(p=>p[2].replace(/\s+/g,' ').trim()),actual.map(p=>p.text),'semantic paragraph inventory matches actual rendered Stage B');
+ actual=verifyAndRestoreStageBParagraphs(actual,stageB);
+ paragraphs=actual.map(p=>['P','',p.text]);
+ for(const edit of stageA.edits){
+  const next=rendered(edit.after),prior=rendered(edit.before);
+  const match=actual.filter(p=>p.text===next.text);
+  assert.equal(match.length,1,edit.id+' exact revised paragraph');
+  assert.deepEqual(match[0],next,edit.id+' revised text and links');
+  const indices=paragraphs.map((p,i)=>p[2].replace(/\s+/g,' ').trim()===next.text?i:-1).filter(i=>i>=0);
+  assert.equal(indices.length,1,edit.id+' semantic paragraph');
+  paragraphs[indices[0]]=['P',paragraphs[indices[0]][1],prior.text];
+ }
  assert.equal(paragraphs.length,120+8+1,'frozen EM07 paragraphs plus exact authorised AS07.1–8 and AS09.2 insertions');
  assert.equal(paragraphs.filter(x=>isAs07Text(x[2].replace(/\s+/g,' ').trim())).length,1,'exact authorised insertion present once');
  assert.equal(paragraphs.filter(x=>x[2].replace(/\s+/g,' ').trim()===secondText).length,1,'exact AS07.2 insertion present once');
@@ -157,10 +216,19 @@ try{
  assert.equal(paragraphs.filter(x=>!isAs07Text(x[2].replace(/\s+/g,' ').trim())&&x[2].replace(/\s+/g,' ').trim()!==secondText&&x[2].replace(/\s+/g,' ').trim()!==thirdText&&x[2].replace(/\s+/g,' ').trim()!==fourthText&&x[2].replace(/\s+/g,' ').trim()!==fifthText&&x[2].replace(/\s+/g,' ').trim()!==sixthText&&x[2].replace(/\s+/g,' ').trim()!==seventhText&&!isEighthText(x[2].replace(/\s+/g,' ').trim())&&x[2].replace(/\s+/g,' ').trim()!==flagText).length,120,'frozen paragraph count');
  assert.equal(await page.locator('.national-exhibit .article-table-scroll > table').count(),6);
  const exhibits=await page.locator('.national-exhibit').evaluateAll(ns=>ns.map(n=>({id:n.dataset.exhibitId,text:n.textContent,links:[...n.querySelectorAll('a')].map(a=>a.getAttribute('href')),tables:[...n.querySelectorAll('table')].map(t=>t.textContent)})));
- for(const id of expected)assert.ok(exhibits.some(e=>e.id===id));
+ for(const id of expected){
+  assert.ok(exhibits.some(e=>e.id===id));
+  const record=presentation[id],el=page.locator('[data-exhibit-id="'+id+'"]'),evidence=nationalExhibits['archon-sphere'].find(e=>e.id===id);
+  assert.equal(await el.locator('.exhibit-note').textContent(),record.note);
+  assert.equal(await el.locator('.exhibit-context a').textContent(),record.context);
+  assert.equal(await el.locator('.exhibit-context a').getAttribute('href'),'#'+evidence.target);
+  assert.deepEqual(await el.locator('.exhibit-sources a').evaluateAll(ns=>ns.map(n=>({label:n.textContent,href:n.getAttribute('href')}))),record.sources);
+  assert.deepEqual(record.sources.map(s=>s.href),evidence.sourceLinks);
+ }
  for(const link of [...new Set(exhibits.flatMap(x=>x.links))].filter(x=>x.startsWith('/Galatonia/'))){const response=await plain.request.get(origin+link.split('#')[0]);assert.equal(response.status(),200,link);}
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
- await page.locator('.national-exhibits-collection').screenshot({path:resolve(output,'no-js-320.png'),animations:'disabled'});
+ await settleExhibitImages(page);
+ const noJavaScriptCapture=await captureExhibit(page,page.locator('.national-exhibits-collection'),'no-js-320.png');
  await page.goto(origin+base+'articles/misan-republic/');assert.equal(await page.locator('.national-exhibit').count(),0);await plain.close();
  for(const viewport of widths)for(const theme of ['light','dark']){
   const context=await browser.newContext({viewport,colorScheme:theme,deviceScaleFactor:1});await context.addInitScript(t=>localStorage.setItem('galatonia-theme',t),theme);const p=await context.newPage();const errors=[];p.on('pageerror',e=>errors.push(e.message));
@@ -168,10 +236,11 @@ try{
   assert.deepEqual(await semantic(p),baseline,'accepted article DOM retained');assert.equal(await p.locator('html').getAttribute('data-theme'),theme);assert.equal(await p.locator('.prose .national-exhibit').count(),7);
   assert.equal(await p.locator('.prose .national-exhibit .article-table-scroll > table').count(),6);
   assert.equal(await p.locator('.prose .national-exhibit .article-long-table').count(),3);
+  if([320,390,1440].includes(viewport.width))await settleExhibitImages(p);
   for(const e of exhibits){const el=p.locator('[data-exhibit-id="'+e.id+'"]');assert.equal(await el.count(),1);const sourceText=await el.evaluate(n=>{const c=n.cloneNode(true);c.querySelectorAll('.article-table-hint,.article-long-table > summary').forEach(x=>x.remove());return c.textContent;});assert.equal(sourceText,e.text);assert.deepEqual(await el.locator('a').evaluateAll(ns=>ns.map(n=>n.getAttribute('href'))),e.links);assert.deepEqual(await el.locator('table').evaluateAll(ns=>ns.map(n=>n.textContent)),e.tables);const metrics=await el.evaluate(n=>{const r=n.getBoundingClientRect(),target=document.getElementById(n.dataset.exhibitTarget);return {left:r.left,right:r.right,width:r.width,documentWidth:document.documentElement.scrollWidth,viewport:innerWidth,inside:target.closest('details.article-section')===n.closest('details.article-section'),tables:[...n.querySelectorAll('.exhibit-table-wrap')].map(t=>({width:t.clientWidth,scroll:t.scrollWidth,tab:t.tabIndex,wrapped:t.classList.contains('article-table-scroll'),natural:[...t.querySelectorAll('th,td')].every(c=>getComputedStyle(c).overflowWrap==='normal'&&getComputedStyle(c).wordBreak==='normal')}))};});assert.ok(metrics.left>=-1&&metrics.right<=viewport.width+1&&metrics.documentWidth<=viewport.width+2&&metrics.inside,e.id+' containment');assert.ok(metrics.tables.every(t=>t.width>0&&t.tab===0&&t.wrapped&&t.natural));
-   if([320,390,1440].includes(viewport.width)){const file=viewport.width+'-'+theme+'-'+e.id+'.png';await el.screenshot({path:resolve(output,file),animations:'disabled'});rows.push({id:e.id,viewport:viewport.width,theme,file,metrics});}
+   if([320,390,1440].includes(viewport.width)){const file=viewport.width+'-'+theme+'-'+e.id+'.png';const capture=await captureExhibit(p,el,file);rows.push({id:e.id,viewport:viewport.width,theme,file,metrics,...capture});}
   }
   assert.deepEqual(errors,[]);await p.emulateMedia({media:'print'});assert.equal(await p.locator('.national-exhibit:visible').count(),7);await context.close();
  }
- assert.equal(rows.length,42);await writeFile(resolve(output,'manifest.json'),JSON.stringify({article:'archon-sphere',exhibits:7,configurations:10,screenshotCount:43,noJavaScript:'passed',semanticChecks:'passed',rows},null,2));
+ assert.equal(rows.length,42);await writeFile(resolve(output,'manifest.json'),JSON.stringify({article:'archon-sphere',exhibits:7,configurations:10,screenshotCount:43,noJavaScript:'passed',semanticChecks:'passed',captureGeometry:'passed',noJavaScriptCapture,rows},null,2));
 }finally{await browser.close();await new Promise(ok=>server.close(ok));}

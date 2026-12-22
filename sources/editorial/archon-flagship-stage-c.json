@@ -1,0 +1,260 @@
+{
+  "stage": "C",
+  "option": "C",
+  "baseline": "b0d83c49e95add080ddd530841e8547b54313ca2",
+  "baselineTree": "930bba654770dffda37117a531bc639e19c8a122",
+  "baselineCI": 513,
+  "stageBAcceptance": {
+    "head": "b0d83c49e95add080ddd530841e8547b54313ca2",
+    "ci": 513,
+    "runId": 50708713968,
+    "result": "success",
+    "artifactId": 17398954833,
+    "artifactSHA256": "be8297f672604e2ec02edc8580267f0400ff22ab71e5734ae8f169ef0bf01156",
+    "archiveEntries": 1535,
+    "archiveIntegrity": "passed",
+    "canonicalCodices": 498,
+    "publicRoutes": 510,
+    "pageVisits": 1020,
+    "internalLinks": 24158,
+    "checkedFragments": 5167,
+    "expandedConfigurations": 1992,
+    "protectedBlobs": 555,
+    "representativeArticles": 172,
+    "screenshots": 1376,
+    "failures": 0,
+    "renderedReview": "390-pixel light opening and 1440-pixel dark reading screenshots inspected; CI visual and national exhibit checks passed.",
+    "productionDeployment": "skipped"
+  },
+  "canonicalCodices": 498,
+  "publicRoutes": 510,
+  "artworkPlacements": 145,
+  "revisionAreas": 7,
+  "existingRowCount": 16,
+  "addedRowCount": 17,
+  "targetGroupCount": 6,
+  "areas": [
+    {
+      "id": "C01",
+      "subject": "Geography and territorial reference",
+      "group": "Geography and language",
+      "rows": [
+        {
+          "label": "Regional identities",
+          "value": "Five broad geographical regions",
+          "source": "archon-territories",
+          "evidence": "Five broad geographical and socioeconomic regions characterise the Sphere."
+        },
+        {
+          "label": "Administrative levels",
+          "value": "Territories, districts and municipalities",
+          "source": "archonian-territorial-government",
+          "evidence": "territories, districts and municipalities beneath national government"
+        },
+        {
+          "label": "Capital status",
+          "value": "National Capital Territory",
+          "source": "fornstein",
+          "evidence": "\"Contemporary role\": \"National capital; National Capital Territory\""
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "subject": "Population and demographic framework",
+      "group": "People and citizenship",
+      "rows": [
+        {
+          "label": "Recognised communities",
+          "value": "High Elves, ordinary Elves, Humans, Dwarves and Gnomes",
+          "source": "archonian-peoples",
+          "evidence": "comprise High Elves, ordinary Elves, Humans, Dwarves and Gnomes within the Sphere"
+        },
+        {
+          "label": "Citizenship framework",
+          "value": "Integrated citizenship",
+          "source": "archonian-citizenship-and-legal-identity",
+          "evidence": "\"Model\": \"Integrated citizenship\""
+        },
+        {
+          "label": "Civil registration",
+          "value": "Unified national civil registration",
+          "source": "archonian-citizenship-and-legal-identity",
+          "evidence": "\"Registration\": \"Unified national civil registration\""
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "subject": "Constitutional and governmental statistics",
+      "group": "Government",
+      "rows": [
+        {
+          "label": "Archon’s term",
+          "value": "Twelve years; maximum two consecutive terms",
+          "source": "matriarch-council",
+          "evidence": "She serves a renewable twelve-year term, limited to two consecutive terms."
+        },
+        {
+          "label": "Supreme Court judges",
+          "value": "15",
+          "source": "archonian-judiciary",
+          "evidence": "The Supreme Court comprises fifteen judges, with three seats allocated to each of the five recognised racial communities."
+        },
+        {
+          "label": "Supreme Court judicial term",
+          "value": "Twelve years; non-renewable",
+          "source": "archonian-judiciary",
+          "evidence": "Supreme Court judges serve a single twelve-year non-renewable term"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "subject": "Economic and monetary reference",
+      "group": "Economy",
+      "rows": [
+        {
+          "label": "Monetary authority",
+          "value": "Archonian Reserve Bank",
+          "source": "archonian-monetary-system",
+          "evidence": "Professional monetary administration is undertaken by the Archonian Reserve Bank within its statutory mandate."
+        },
+        {
+          "label": "Fiscal administration",
+          "value": "Treasury",
+          "source": "archonian-public-finance",
+          "evidence": "The Treasury retains fiscal administration, taxation and public accounts."
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "subject": "Military and institutional statistics",
+      "group": "Defence",
+      "rows": [
+        {
+          "label": "Service branches",
+          "value": "Land, Maritime and Aerial Forces",
+          "source": "archon-armed-forces",
+          "evidence": "\"Service branches\": \"Land; maritime; aerial\""
+        },
+        {
+          "label": "Central coordination",
+          "value": "General Headquarters",
+          "source": "archon-armed-forces",
+          "evidence": "\"Central coordinating institution\": \"General Headquarters\""
+        },
+        {
+          "label": "Regular recruitment",
+          "value": "Voluntary contractual service",
+          "source": "archon-armed-forces",
+          "evidence": "\"Regular recruitment\": \"Voluntary contractual service\""
+        },
+        {
+          "label": "Initial service bond",
+          "value": "Five years",
+          "source": "archon-armed-forces",
+          "evidence": "\"Initial service bond\": \"Five years\""
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "subject": "National identity and historical reference",
+      "group": "Establishment",
+      "rows": [
+        {
+          "label": "National flag adoption",
+          "value": "852 A.Di.",
+          "source": "flag-of-the-archon-sphere",
+          "evidence": "\"Adopted\": \"852 A.Di.\""
+        },
+        {
+          "label": "National flag proportions",
+          "value": "3:2",
+          "source": "flag-of-the-archon-sphere",
+          "evidence": "\"Proportions\": \"3:2\""
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "subject": "Statistical gaps and author decisions register",
+      "publicRows": 0
+    }
+  ],
+  "sourceBlobs": {
+    "src/content/articles/archon-territories.md": "8366e078beafafc6762edbb3edcfd7fae2164b5b",
+    "src/content/articles/archonian-territorial-government.md": "5e3b36d8cabc89c044f305c0637d40dcd69a3db7",
+    "src/content/articles/fornstein.md": "5855bf4b0c85bb0bb23e632e3758ba06ddb1ae2a",
+    "src/content/articles/archonian-peoples.md": "782482aba9495753d210bb114a870ed70f7e4edd",
+    "src/content/articles/archonian-citizenship-and-legal-identity.md": "293cc6815e50434be694ca8da12e287b2c556708",
+    "src/content/articles/matriarch-council.md": "b588360522f9bc944bb7fadc53fc80960cda4722",
+    "src/content/articles/archonian-judiciary.md": "21cdc97806a421afff5e98aa7fbf1a44360ed17f",
+    "src/content/articles/archonian-monetary-system.md": "c84b1808b61fbafa522c1cad15ac6061cb1b613e",
+    "src/content/articles/archonian-public-finance.md": "bb0e7a76963c07dab70810582c4e01ea03137026",
+    "src/content/articles/archon-armed-forces.md": "67f1ab0eb2121579d934fe991cbb8a6d0ffe8abb",
+    "src/content/articles/flag-of-the-archon-sphere.md": "ae852d7baf172d5beef21a66446b999b7450add9"
+  },
+  "unestablishedStatistics": [
+    {
+      "id": "G01",
+      "subject": "Sovereign area and territorial measurements",
+      "withheld": "Area, boundaries, administrative territory count and settlement coordinates",
+      "contextCodex": "archon-territories",
+      "status": "requires separate author approval",
+      "publication": "withheld"
+    },
+    {
+      "id": "G02",
+      "subject": "Population and demographic measurements",
+      "withheld": "Total population, census date, community population counts or shares, population density",
+      "contextCodex": "archonian-peoples",
+      "status": "requires separate author approval",
+      "publication": "withheld"
+    },
+    {
+      "id": "G03",
+      "subject": "Settlement statistics",
+      "withheld": "Urbanisation, city populations, municipality and district counts",
+      "contextCodex": "archon-territories",
+      "status": "requires separate author approval",
+      "publication": "withheld"
+    },
+    {
+      "id": "G04",
+      "subject": "Economy and national accounts",
+      "withheld": "Economic output, income per capita, sector output, trade volumes, public budget and reserve totals",
+      "contextCodex": "archonian-economy",
+      "status": "requires separate author approval",
+      "publication": "withheld"
+    },
+    {
+      "id": "G05",
+      "subject": "Defence statistics",
+      "withheld": "Total active and reserve personnel, branch strengths, national defence expenditure",
+      "contextCodex": "archon-armed-forces",
+      "status": "requires separate author approval",
+      "publication": "withheld"
+    },
+    {
+      "id": "G06",
+      "subject": "Other civic indicators",
+      "withheld": "Literacy, education enrolment, life expectancy or public health indicators; no numerical values inferred from lifespan lore",
+      "contextCodex": "archonian-peoples",
+      "status": "requires separate author approval",
+      "publication": "withheld"
+    }
+  ],
+  "policy": "The profile uses direct source evidence. Regional identities are not administrative counts; electoral allocations are not population shares; race lifespans are not life expectancy; formation or service terms are not total strength. No numerical value is inferred or invented. The gap register is private editorial data and is not rendered.",
+  "allowedPaths": [
+    "scripts/check-em02-browser.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/archon-flagship-stage-c.json",
+    "src/lib/national-profiles.mjs",
+    "tests/archon-flagship-stage-b.test.mjs",
+    "tests/archon-flagship-stage-c.test.mjs",
+    "tests/em02-national-profile.test.mjs"
+  ]
+}
