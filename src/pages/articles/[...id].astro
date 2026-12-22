@@ -9,6 +9,9 @@ import HistoricalReferenceGuide from '../../components/HistoricalReferenceGuide.
 import LoreticianNationalReferences from '../../components/LoreticianNationalReferences.astro';
 import LoreticianSpecialistGuide from '../../components/LoreticianSpecialistGuide.astro';
 import { loreticianProfile } from '../../lib/loretician-reference-presentation.mjs';
+import MisanNationalReferences from '../../components/MisanNationalReferences.astro';
+import MisanSpecialistGuide from '../../components/MisanSpecialistGuide.astro';
+import { misanProfile } from '../../lib/misan-reference-presentation.mjs';
 import { artworkByArticle } from '../../lib/em06-public-artwork.mjs';
 import { nationalExhibits } from '../../lib/national-exhibits.mjs';
 import { nationalProfiles } from '../../lib/national-profiles.mjs';
@@ -48,7 +51,7 @@ if (artwork) for (const item of artwork) if (!headings.some(h=>h.slug===item.tar
 const contents = headings.filter(heading => heading.depth === 2 || heading.depth === 3 || (entry.id === 'archon-armed-forces' && heading.depth === 4));
 const section = sections.find(section => section.slug === data.section)!;
 const facts = Object.entries(data.infobox ?? {});
-const nationalProfile = nationalProfiles[entry.id] ?? (entry.id === 'loretician-empire' ? loreticianProfile : undefined);
+const nationalProfile = nationalProfiles[entry.id] ?? (entry.id === 'loretician-empire' ? loreticianProfile : entry.id === 'misan-republic' ? misanProfile : undefined);
 const hasSide = Boolean(data.figure || facts.length);
 ---
 <Site title={data.title} description={data.summary} active={section.slug}>
@@ -80,9 +83,9 @@ const hasSide = Boolean(data.figure || facts.length);
     </aside>}
     <div class="article-body">
       <div class="prose"><Content /></div>
-      {nationalExhibits[entry.id] && <NationalExhibits exhibits={nationalExhibits[entry.id]} />}{entry.id === 'loretician-empire' && <LoreticianNationalReferences />}
+      {nationalExhibits[entry.id] && <NationalExhibits exhibits={nationalExhibits[entry.id]} />}{entry.id === 'loretician-empire' && <LoreticianNationalReferences />}{entry.id === 'misan-republic' && <MisanNationalReferences />}
       {artwork && <ContextualArtwork artwork={artwork} />}
-      {entry.id === 'archon-sphere' && <HistoricalReferenceGuide />}{entry.id === 'loretician-empire' && <LoreticianSpecialistGuide />}
+      {entry.id === 'archon-sphere' && <HistoricalReferenceGuide />}{entry.id === 'loretician-empire' && <LoreticianSpecialistGuide />}{entry.id === 'misan-republic' && <MisanSpecialistGuide />}
       {visualReferences.length > 0 && <section class="article-reference-section" aria-labelledby="visual-references-heading" data-pagefind-ignore="all">
         <h2 id="visual-references-heading">Visual archives</h2>
         <p>Related collections in the visual archives.</p>

@@ -1,0 +1,48 @@
+---
+import { misanChronology, misanGovernment, misanGeography } from '../lib/misan-reference-presentation.mjs';
+---
+<section class="national-exhibits-collection" aria-label="Supplementary national references" data-pagefind-ignore="all">
+  <section class="national-exhibit" id="exhibit-mr-iv01" data-exhibit-id="MR-IV01" data-exhibit-target="historical-origins" aria-labelledby="label-mr-iv01" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-mr-iv01">Selected historical chronology</div>
+    <div class="exhibit-context"><a href="#historical-origins">Historical origins</a></div>
+    <div class="exhibit-note">Selected events in the history of the Misan Republic.</div>
+    <div class="exhibit-table-wrap article-table-scroll" role="region" tabindex="0" aria-label="Selected Misanese historical events">
+      <table class="exhibit-table">
+        <caption>Selected Misanese historical events</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Event</th></tr></thead>
+        <tbody>{misanChronology.map(row=><tr>
+          <th scope="row">{row.date}</th>
+          <td><a href={'/Galatonia/history/#'+row.events[0].id}>{row.title}</a><div>{row.note}</div>{row.events.slice(1).map(event=><div><a href={'/Galatonia/history/#'+event.id}>{event.title}</a></div>)}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+    <div class="exhibit-sources">Reference: <a href="/Galatonia/history/">History and Chronology</a></div>
+  </section>
+  <section class="national-exhibit" id="exhibit-mr-government" data-exhibit-id="MR-GOV" data-exhibit-target="political-organisation" aria-labelledby="label-mr-government" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-mr-government">Republican government</div>
+    <div class="exhibit-context"><a href="#political-organisation">Political organisation</a></div>
+    <div class="exhibit-note">{misanGovernment.note}</div>
+    <div class="misan-government-chain" aria-label="Selection of the governing party and officeholders">
+      <div class="exhibit-node"><strong>{misanGovernment.electorate}</strong></div>
+      <div class="exhibit-edge"><span aria-hidden="true">↓ </span>{misanGovernment.election}</div>
+      <div class="exhibit-node"><strong>{misanGovernment.party}</strong></div>
+      <div class="exhibit-edge"><span aria-hidden="true">↓ </span>{misanGovernment.selection}</div>
+      <ul class="misan-government-offices">{misanGovernment.offices.map(office=><li class="exhibit-node"><strong>{office}</strong></li>)}</ul>
+    </div>
+    <div class="exhibit-sources">Reference: <a href="#political-parties">Political parties</a></div>
+    <style is:inline>
+      .misan-government-chain{max-width:30rem;margin:.75rem auto;text-align:center}
+      .misan-government-offices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;list-style:none!important;padding:0!important;margin:0!important}
+      .misan-government-chain .exhibit-node{overflow-wrap:anywhere;min-width:0}
+      .misan-government-offices li{margin:0!important}
+      @media(max-width:350px){.misan-government-offices{grid-template-columns:minmax(0,1fr)}}
+    </style>
+  </section>
+  <section class="national-exhibit" id="exhibit-mr-iv02" data-exhibit-id="MR-IV02" data-exhibit-target="geography" aria-labelledby="label-mr-iv02" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-mr-iv02">Regional atlas</div>
+    <div class="exhibit-context"><a href="#geography">Geography</a></div>
+    <div class="exhibit-note">{misanGeography.note}</div>
+    <div class="exhibit-atlas"><a href={misanGeography.links[0].href}>Consult the Atlas of the Known World</a></div>
+    <div class="exhibit-sources">References: {misanGeography.links.map((link,i)=><>{i>0?' · ':''}<a href={link.href}>{link.label}</a></>)}</div>
+  </section>
+</section>

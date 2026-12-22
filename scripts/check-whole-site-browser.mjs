@@ -50,6 +50,7 @@ export async function checkWholeSite(browser,origin,base) {
   const stageD=JSON.parse(await readFile(new URL('../sources/editorial/archon-flagship-stage-d.json',import.meta.url),'utf8'));
   const stageE=JSON.parse(await readFile(new URL('../sources/editorial/archon-flagship-stage-e.json',import.meta.url),'utf8'));
   const em091=JSON.parse(await readFile(new URL('../sources/editorial/em09-1-loretician-flagship.json',import.meta.url),'utf8'));
+  const em092=JSON.parse(await readFile(new URL('../sources/editorial/em09-2-misan-flagship.json',import.meta.url),'utf8'));
   const removedPlacement=removal.removedPlacement;
   assert.equal(removedPlacement.id,'as094-d03-archon-sphere');
 
@@ -63,7 +64,7 @@ export async function checkWholeSite(browser,origin,base) {
   // Live changes must independently pass the exact AS07 source/allowlist test.
   assert.equal(authorised.baseline,phaseVIIIProduction);
   const liveChanges=execFileSync('git',['diff','--name-only',phaseVIIIProduction,'HEAD','--'],{encoding:'utf8'}).trim().split('\n').sort();
-  assert.deepEqual(liveChanges,[...new Set([...authorised.allowedPaths,...second.allowedPaths,...third.allowedPaths,...fourth.allowedPaths,...fifth.allowedPaths,...sixth.allowedPaths,...seventh.allowedPaths,...eighth.allowedPaths,...as081.allowedPaths,...as082.allowedPaths,...as083.allowedPaths,...as084.allowedPaths,...as085.allowedPaths,...as086.allowedPaths,...as087.allowedPaths,...as088.allowedPaths,...as089.allowedPaths,...as092.allowedPaths,...as093.allowedPaths,...as094.allowedPaths,...as095.allowedPaths,...as096.allowedPaths,...removal.allowedPaths,...visualCaptionRegistry.allowedPaths,...stageA.allowedPaths,...stageB.allowedPaths,...stageC.allowedPaths,...stageD.allowedPaths,...stageE.allowedPaths,...em091.allowedPaths])].sort(),'only explicitly authorised live changes');
+  assert.deepEqual(liveChanges,[...new Set([...authorised.allowedPaths,...second.allowedPaths,...third.allowedPaths,...fourth.allowedPaths,...fifth.allowedPaths,...sixth.allowedPaths,...seventh.allowedPaths,...eighth.allowedPaths,...as081.allowedPaths,...as082.allowedPaths,...as083.allowedPaths,...as084.allowedPaths,...as085.allowedPaths,...as086.allowedPaths,...as087.allowedPaths,...as088.allowedPaths,...as089.allowedPaths,...as092.allowedPaths,...as093.allowedPaths,...as094.allowedPaths,...as095.allowedPaths,...as096.allowedPaths,...removal.allowedPaths,...visualCaptionRegistry.allowedPaths,...stageA.allowedPaths,...stageB.allowedPaths,...stageC.allowedPaths,...stageD.allowedPaths,...stageE.allowedPaths,...em091.allowedPaths,...em092.allowedPaths])].sort(),'only explicitly authorised live changes');
   const protectedBlobs=protectedTree(phaseVIIIProduction);
   // Narrow EM03 exception: compare the archived byte-identical Archon source in its original slot.
   // All other protected paths and blobs must still match the ER11 baseline exactly.

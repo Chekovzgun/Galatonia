@@ -13,18 +13,20 @@ const list=s=>s?s.split('\n').sort():[];
 const article=s=>'src/content/articles/'+s+'.md';
 const record=JSON.parse(read('sources/editorial/em09-1-loretician-flagship.json'));
 const base='4f8be993c3b8f3e9a2d2d298db1b512d6e52bb20';
+// EM09.1 was accepted at CI #518; retain the exact historical comparison. EM09.2 independently checks the live delta.
+const accepted='4ae8252e722fe8a1c999a96fb8fd7c9bc93ce150';
 test('EM09.1 exact authorised opt-in scope; all 498 article sources, assets and historical records unchanged',()=>{
  assert.equal(record.productionBaseline,'cd9be80907231d0ee98d0e0a60ed4a1d7305dbd0');assert.equal(record.productionTree,base);assert.equal(record.productionCI,517);
  if(process.env.CI)assert.equal(git('rev-parse',record.productionBaseline+'^{tree}'),base);
  const allowed=['.github/workflows/pages.yml','scripts/check-em091-browser.mjs','scripts/check-whole-site-browser.mjs','sources/editorial/em09-1-loretician-flagship.json','src/components/LoreticianNationalReferences.astro','src/components/LoreticianSpecialistGuide.astro','src/lib/loretician-reference-presentation.mjs','src/pages/articles/[...id].astro','tests/archon-flagship-stage-e.test.mjs','tests/em09-1-loretician-flagship.test.mjs'].sort();
- assert.deepEqual(record.allowedPaths,allowed);assert.deepEqual(list(git('diff','--name-only',base,'--')),allowed);
+ assert.deepEqual(record.allowedPaths,allowed);assert.deepEqual(list(git('diff','--name-only',base,accepted,'--')),allowed);
  assert.equal(git('diff','--name-only',base,'--','src/content/articles','public','src/data','phase-viii','sources/master-timeline','src/lib/visual-captions.mjs','src/lib/em06-public-artwork.mjs','src/lib/national-profiles.mjs','src/lib/national-exhibits.mjs','src/lib/archon-reference-presentation.mjs','src/components/NationalProfile.astro','src/components/NationalExhibits.astro','src/components/HistoricalReferenceGuide.astro','sources/editorial/as09-6-master-recovery.json'),'');
  assert.equal(git('ls-tree','-r','--name-only',base,'src/content/articles').split('\n').length,498);
  assert.equal(record.articleBlob,'56a5c2533cb183a1f836275f0dfc9b64eba28653');
  const s=read(article(record.article));assert.equal(blob(s),record.articleBlob);
  assert.equal(s.split('\n').filter(l=>/^#{2,3} /.test(l)).length,23);
  assert.equal(s.split('\n---\n')[0].split('\n').filter(l=>/^  - /.test(l)).length,47);
- const template='src/pages/articles/[...id].astro';let live=read(template).trimEnd();
+ const template='src/pages/articles/[...id].astro';let live=git('show',accepted+':'+template);
  const exactAdds=[
   "import LoreticianNationalReferences from '../../components/LoreticianNationalReferences.astro';\nimport LoreticianSpecialistGuide from '../../components/LoreticianSpecialistGuide.astro';\nimport { loreticianProfile } from '../../lib/loretician-reference-presentation.mjs';\n",
   "{entry.id === 'loretician-empire' && <LoreticianNationalReferences />}",
@@ -37,7 +39,7 @@ test('EM09.1 exact authorised opt-in scope; all 498 article sources, assets and 
  assert.deepEqual([record.canonicalCodices,record.publicRoutes,record.artworkPlacements,record.captionedVisualPlacements],[498,510,145,146]);
  for(const [p,expected] of Object.entries(record.sourceBlobs)){assert.equal(blob(read(p)),expected,p);assert.equal(git('rev-parse',base+':'+p),expected,p);}
  for(const [key,value] of Object.entries({AS10:'closed',newCanon:false,productionUnchanged:true,releaseRequiresSeparateAuthorApproval:true,civilianStateEmblem:'deferred',officialSeal:'deferred',outstandingArtworkMasterRecovery:11}))assert.equal(record.release[key],value);
- const workflow=read('.github/workflows/pages.yml');assert.match(workflow,/run: node scripts\/check-em091-browser\.mjs/);assert.match(workflow,/path: qa-em091\//);assert.equal(workflow.replace(/      - name: Run EM09\.1 Loretician flagship visual checks\n[\s\S]*?(?=      - name: Preserve EM05 national exhibit evidence)/,'' ).trimEnd(),git('show',base+':.github/workflows/pages.yml'),'only additional QA steps');
+ const workflow=git('show',accepted+':.github/workflows/pages.yml');assert.match(workflow,/run: node scripts\/check-em091-browser\.mjs/);assert.match(workflow,/path: qa-em091\//);assert.equal(workflow.replace(/      - name: Run EM09\.1 Loretician flagship visual checks\n[\s\S]*?(?=      - name: Preserve EM05 national exhibit evidence)/,'' ).trimEnd(),git('show',base+':.github/workflows/pages.yml'),'only additional QA steps');
 });
 test('EM09.1 exact source-backed facts, chronology and reference destinations; no invented facts or artwork',()=>{
  assert.equal(loreticianProfile.referenceYear,'1762 A.Di.');assert.equal(loreticianProfile.groups.length,3);assert.equal(loreticianProfile.media.length,0);

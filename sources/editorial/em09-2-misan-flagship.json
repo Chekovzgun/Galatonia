@@ -1,0 +1,435 @@
+{
+  "stage": "EM09.2",
+  "option": "C",
+  "baseline": "854881eacd62e712e972e4116c86193a5803bbaf",
+  "baselineTree": "4ae8252e722fe8a1c999a96fb8fd7c9bc93ce150",
+  "baselineCI": 518,
+  "productionBaseline": "cd9be80907231d0ee98d0e0a60ed4a1d7305dbd0",
+  "article": "misan-republic",
+  "articleBlob": "1da4adc7f7d3c5861a66626fd48b5f34ff8a5d74",
+  "sourceBlobs": {
+    "src/content/articles/age-of-catastrophe.md": "360611f7bcc26b830c056ed8cd5ec8da719a5f8b",
+    "src/content/articles/archon-misan-commercial-and-riverine-relations.md": "eebb3c43894de3f4aef58e0b461182f1c05d1813",
+    "src/content/articles/archon-misan-relations.md": "98b8cdbf6de04c1371b4d81ae28d98f4165bd17d",
+    "src/content/articles/atlas-of-the-known-world.md": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+    "src/content/articles/contemporary-geopolitics-of-the-known-world.md": "512ad1e5cb0ff1f8fb4f9333bed542551557b92f",
+    "src/content/articles/continental-industrial-interdependence.md": "cfdadfb997754801c8aa8d8d2435a230b89fc9de",
+    "src/content/articles/elves.md": "e5837945805bc292e28c9a26ac10ce5de2b7bead",
+    "src/content/articles/geography-of-the-known-world.md": "aebb2bfa3296b0162545bb482cd9ab43fd871320",
+    "src/content/articles/humans.md": "0d7939c8e54edf4b2e7575194fcb5e51fcf62ae6",
+    "src/content/articles/master-historical-chronology.md": "421c0ff53ef2cb0d3c4103cb99d5d796d4c33227",
+    "src/content/articles/misan-military-equipment.md": "de73fba4d26601cb7728a9e0ee4e988f04d42e8b",
+    "src/content/articles/misan-military-institutions.md": "e2c19bd1dc2e3c23cefc886bfd39b7b8be6d67fe",
+    "src/content/articles/misan-republic.md": "1da4adc7f7d3c5861a66626fd48b5f34ff8a5d74",
+    "src/content/articles/misantha-river.md": "2daeab73174d90ef86b94d83e19d122e174cc99a",
+    "src/content/articles/paradisians.md": "8f729196ad4ef826ac2fa9e4a11e261c04495f6f",
+    "src/content/articles/regional-security-and-diplomatic-independence.md": "bf5e7a16ac84ca06ed2ffca333d992613c7ddc5d",
+    "src/content/articles/river-mermaids.md": "eca8612df9f77734d914725d0757b78960b908a0",
+    "src/content/articles/thalassian-concord.md": "8a8ddde096a2b6616d21f48fb0d3999fbaebdc2f",
+    "src/data/timeline.json": "76b205bb4cc583c5b051d2530cda2354e21fa428"
+  },
+  "canonicalCodices": 498,
+  "publicRoutes": 510,
+  "artworkPlacements": 145,
+  "captionedVisualPlacements": 146,
+  "profile": {
+    "referenceYear": "1762 A.Di.",
+    "atlas": "atlas-of-the-known-world",
+    "media": [],
+    "groups": [
+      {
+        "title": "Political organisation",
+        "rows": [
+          {
+            "label": "Established",
+            "value": "761 A.Di.",
+            "source": "misan-republic",
+            "evidence": "\"Established\": \"761 A.Di.\""
+          },
+          {
+            "label": "Government",
+            "value": "Party-based trading democracy",
+            "source": "misan-republic",
+            "evidence": "\"Government\": \"Party-based trading democracy\""
+          },
+          {
+            "label": "Principal office",
+            "value": "Presider",
+            "source": "misan-republic",
+            "evidence": "\"Principal office\": \"Presider\""
+          },
+          {
+            "label": "Selection of officeholders",
+            "value": "Governing political party",
+            "source": "misan-republic",
+            "evidence": "The successful party subsequently determines the appointments of council presiders and the Presider."
+          }
+        ]
+      },
+      {
+        "title": "Geography and society",
+        "rows": [
+          {
+            "label": "Location",
+            "value": "Western continental region",
+            "source": "misan-republic",
+            "evidence": "west of the Archon Sphere within the principal continental region"
+          },
+          {
+            "label": "Principal waterway",
+            "value": "Misantha River",
+            "source": "misan-republic",
+            "evidence": "particularly the historically significant Misantha River"
+          },
+          {
+            "label": "Historical origins",
+            "value": "Elven river-fishing settlements",
+            "source": "misan-republic",
+            "evidence": "Elven river-fishing settlements along the Misantha"
+          },
+          {
+            "label": "Communities",
+            "value": "Elves and Humans, including Paradisians",
+            "source": "misan-republic",
+            "evidence": "The Misan Republic originated from Elven river settlements but encompasses Human communities"
+          }
+        ]
+      },
+      {
+        "title": "Economy and institutions",
+        "rows": [
+          {
+            "label": "Economic system",
+            "value": "Capitalist",
+            "source": "misan-republic",
+            "evidence": "\"Economic structure\": \"Capitalist\""
+          },
+          {
+            "label": "Commercial identity",
+            "value": "Riverine trade and merchant services",
+            "source": "archon-misan-commercial-and-riverine-relations",
+            "evidence": "Inland freight, agricultural commerce, merchant services and river transportation"
+          },
+          {
+            "label": "Military tradition",
+            "value": "Substantial reliance on mercenaries",
+            "source": "misan-republic",
+            "evidence": "\"Military tradition\": \"Substantial reliance on mercenaries\""
+          },
+          {
+            "label": "Social traditions",
+            "value": "Communal households and childrearing",
+            "source": "misan-republic",
+            "evidence": "communal households and shared responsibilities"
+          }
+        ]
+      }
+    ]
+  },
+  "chronology": [
+    {
+      "date": "3500–2900 B.A.",
+      "title": "Growth of the Misantha settlements",
+      "note": "Fishing, agriculture and commerce supported the development of the river communities.",
+      "events": [
+        {
+          "id": "event-020",
+          "title": "The Growth of the Misantha Settlements",
+          "date": "3500–2900 B.A."
+        }
+      ]
+    },
+    {
+      "date": "1100–950 B.A.; 900 B.A.",
+      "title": "Misantha Passage Conflicts",
+      "note": "Disputes over navigation, fishing rights and river passages preceded the growth of mixed markets.",
+      "events": [
+        {
+          "id": "event-043",
+          "title": "The Misantha Passage Conflicts",
+          "date": "1100–950 B.A."
+        },
+        {
+          "id": "event-044",
+          "title": "The Establishment of Mixed River Markets",
+          "date": "900 B.A."
+        }
+      ]
+    },
+    {
+      "date": "45 B.A.",
+      "title": "Misantha Crisis",
+      "note": "Terrestrial defenders and River Mermaid Matriarchies cooperated against the Demons.",
+      "events": [
+        {
+          "id": "event-054",
+          "title": "The Misantha Crisis",
+          "date": "45 B.A."
+        }
+      ]
+    },
+    {
+      "date": "431–490 A.Di.",
+      "title": "Expansion of the Misantha trading cities",
+      "note": "Commercial networks and civic institutions developed along the river.",
+      "events": [
+        {
+          "id": "event-086",
+          "title": "The Expansion of the Misantha Trading Cities",
+          "date": "431–490 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "751–761 A.Di.",
+      "title": "Second Demonic Incursion",
+      "note": "The defence of the Misantha in 751–760 A.Di. preceded the foundation of the Republic in 761 A.Di.",
+      "events": [
+        {
+          "id": "event-106",
+          "title": "The Second Demonic Incursion",
+          "date": "751–760 A.Di."
+        },
+        {
+          "id": "event-107",
+          "title": "The Foundation of the Misan Republic",
+          "date": "761 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "762–810 A.Di.",
+      "title": "Consolidation of the Republic",
+      "note": "Political parties, merchant associations and Paradisian mercenary companies acquired influence.",
+      "events": [
+        {
+          "id": "event-108",
+          "title": "The Consolidation of the Misan Republic",
+          "date": "762–810 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "829 A.Di.",
+      "title": "Confluence Trade Agreements",
+      "note": "Commercial exchange expanded with participating Thalassian Matriarchies.",
+      "events": [
+        {
+          "id": "event-112",
+          "title": "The Confluence Trade Agreements",
+          "date": "829 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "981–1014 A.Di.",
+      "title": "River Wars of Three Currents",
+      "note": "The Republic supported selected Mermaid allies while opposing others.",
+      "events": [
+        {
+          "id": "event-125",
+          "title": "The River Wars of Three Currents",
+          "date": "981–1014 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "1757 A.Di.",
+      "title": "Misantha Border Incidents",
+      "note": "Local disputes coexisted with trade and alliances maintained by other communities.",
+      "events": [
+        {
+          "id": "event-196",
+          "title": "The Misantha Border Incidents",
+          "date": "1757 A.Di."
+        }
+      ]
+    }
+  ],
+  "government": {
+    "electorate": "Electorate",
+    "election": "Elects",
+    "party": "Governing political party",
+    "selection": "Selects",
+    "offices": [
+      "Council presiders",
+      "Presider"
+    ],
+    "note": "The electorate chooses the governing political party, which selects the council presiders and the Presider. The Presider is not necessarily elected by a separate popular vote.",
+    "source": {
+      "source": "misan-republic",
+      "label": "Misan Republic",
+      "href": "/Galatonia/articles/misan-republic/"
+    }
+  },
+  "geography": {
+    "note": "The Misan Republic occupies the western continental region, west of the Archon Sphere. The Misantha River and the surrounding inland waterways support both terrestrial settlements and autonomous River Mermaid communities of the Thalassian Concord. Their geographical overlap does not establish common sovereignty, citizenship or political subordination.",
+    "links": [
+      {
+        "source": "atlas-of-the-known-world",
+        "label": "Atlas of the Known World",
+        "href": "/Galatonia/articles/atlas-of-the-known-world/"
+      },
+      {
+        "source": "misantha-river",
+        "label": "Misantha River",
+        "href": "/Galatonia/articles/misantha-river/"
+      },
+      {
+        "source": "thalassian-concord",
+        "label": "Thalassian Concord",
+        "href": "/Galatonia/articles/thalassian-concord/"
+      }
+    ]
+  },
+  "guide": [
+    {
+      "title": "Historical foundations",
+      "links": [
+        {
+          "source": "age-of-catastrophe",
+          "label": "The Age of Catastrophe",
+          "href": "/Galatonia/articles/age-of-catastrophe/"
+        },
+        {
+          "source": "master-historical-chronology",
+          "label": "The Definitive Historical Timeline of the Amalgamated World",
+          "href": "/Galatonia/articles/master-historical-chronology/"
+        }
+      ]
+    },
+    {
+      "title": "Peoples and society",
+      "links": [
+        {
+          "source": "elves",
+          "label": "Elves",
+          "href": "/Galatonia/articles/elves/"
+        },
+        {
+          "source": "humans",
+          "label": "Humans",
+          "href": "/Galatonia/articles/humans/"
+        },
+        {
+          "source": "paradisians",
+          "label": "Paradisians",
+          "href": "/Galatonia/articles/paradisians/"
+        },
+        {
+          "source": "river-mermaids",
+          "label": "River Mermaids",
+          "href": "/Galatonia/articles/river-mermaids/"
+        }
+      ]
+    },
+    {
+      "title": "Regional geography",
+      "links": [
+        {
+          "source": "misantha-river",
+          "label": "Misantha River",
+          "href": "/Galatonia/articles/misantha-river/"
+        },
+        {
+          "source": "atlas-of-the-known-world",
+          "label": "Atlas of the Known World",
+          "href": "/Galatonia/articles/atlas-of-the-known-world/"
+        },
+        {
+          "source": "geography-of-the-known-world",
+          "label": "Geography of the Known World",
+          "href": "/Galatonia/articles/geography-of-the-known-world/"
+        }
+      ]
+    },
+    {
+      "title": "Diplomatic relations",
+      "links": [
+        {
+          "source": "thalassian-concord",
+          "label": "Thalassian Concord",
+          "href": "/Galatonia/articles/thalassian-concord/"
+        },
+        {
+          "source": "archon-misan-relations",
+          "label": "Archon–Misan Relations",
+          "href": "/Galatonia/articles/archon-misan-relations/"
+        },
+        {
+          "source": "regional-security-and-diplomatic-independence",
+          "label": "Regional Security and Diplomatic Independence",
+          "href": "/Galatonia/articles/regional-security-and-diplomatic-independence/"
+        }
+      ]
+    },
+    {
+      "title": "Commerce",
+      "links": [
+        {
+          "source": "archon-misan-commercial-and-riverine-relations",
+          "label": "Archon–Misan Commercial and Riverine Relations",
+          "href": "/Galatonia/articles/archon-misan-commercial-and-riverine-relations/"
+        },
+        {
+          "source": "continental-industrial-interdependence",
+          "label": "Continental Industrial Interdependence",
+          "href": "/Galatonia/articles/continental-industrial-interdependence/"
+        },
+        {
+          "source": "contemporary-geopolitics-of-the-known-world",
+          "label": "Contemporary Geopolitics of the Known World",
+          "href": "/Galatonia/articles/contemporary-geopolitics-of-the-known-world/"
+        }
+      ]
+    },
+    {
+      "title": "Military institutions",
+      "links": [
+        {
+          "source": "misan-military-institutions",
+          "label": "Misan Military Institutions",
+          "href": "/Galatonia/articles/misan-military-institutions/"
+        },
+        {
+          "source": "misan-military-equipment",
+          "label": "Misan Military Equipment",
+          "href": "/Galatonia/articles/misan-military-equipment/"
+        }
+      ]
+    }
+  ],
+  "renderedPreservation": {
+    "unchangedRoutes": 509,
+    "unchangedRouteSHA256": "50180dd752c31f890752b679fa19ee07e92c0e76d168e4a40c55abf9ffeeb88a",
+    "originalRouteSHA256": "fc311a6f33daaea227e99b2cb637594224ed3c1711c01b59bc1ab502115b4022",
+    "articleOriginalMarkupSHA256": {
+      "prose": "cea63fdd398eb84549f607f0b9854cfe695dfc175f40cf50ef583666830b1175",
+      "infobox": "1517a7d5704466d62cd10702de695999ac4da0aefe2cb991c76e95fc38001154",
+      "contents": "d2694aecf99bc4a7c5a21f36357714e8ce902e771a3ea84c332730a92e031f7e"
+    },
+    "loreticianRouteSHA256": "5841b21cd0b0663863523984b11426ecfc45de460bf8d76d56b359f3bbc4085e"
+  },
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-em091-browser.mjs",
+    "scripts/check-em092-browser.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/em09-2-misan-flagship.json",
+    "src/components/MisanNationalReferences.astro",
+    "src/components/MisanSpecialistGuide.astro",
+    "src/lib/misan-reference-presentation.mjs",
+    "src/pages/articles/[...id].astro",
+    "tests/em09-1-loretician-flagship.test.mjs",
+    "tests/em09-2-misan-flagship.test.mjs"
+  ],
+  "release": {
+    "AS10": "closed",
+    "newCanon": false,
+    "productionUnchanged": true,
+    "releaseRequiresSeparateAuthorApproval": true,
+    "civilianStateEmblem": "deferred",
+    "officialSeal": "deferred",
+    "outstandingArtworkMasterRecovery": 11
+  }
+}
