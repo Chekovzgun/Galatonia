@@ -106,6 +106,16 @@ jobs:
           path: qa-em094/
           if-no-files-found: error
           retention-days: 90
+      - name: Run EM09.5 League flagship visual checks
+        run: node scripts/check-em095-browser.mjs
+      - name: Preserve EM09.5 League flagship evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em09-5-league-flagship-${{ github.run_id }}
+          path: qa-em095/
+          if-no-files-found: error
+          retention-days: 90
       - name: Preserve EM05 national exhibit evidence
         if: always()
         uses: actions/upload-artifact@v4

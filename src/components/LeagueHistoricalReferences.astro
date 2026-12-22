@@ -1,0 +1,57 @@
+---
+import { leagueChronology, leagueOrganisation, leagueTransformation } from '../lib/league-reference-presentation.mjs';
+---
+<section class="national-exhibits-collection" aria-label="Supplementary historical references" data-pagefind-ignore="all">
+  <section class="national-exhibit" id="exhibit-lp-iv01" data-exhibit-id="LP-IV01" data-exhibit-target="historical-origins" aria-labelledby="label-lp-iv01" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-lp-iv01">Selected historical chronology</div>
+    <div class="exhibit-context"><a href="#historical-origins">Historical origins</a></div>
+    <div class="exhibit-note">Selected events in the history of the League of Principalities.</div>
+    <div class="exhibit-table-wrap article-table-scroll" role="region" tabindex="0" aria-label="Selected League historical events">
+      <table class="exhibit-table">
+        <caption>Selected League historical events</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Event</th></tr></thead>
+        <tbody>{leagueChronology.map(row=><tr>
+          <th scope="row">{row.date}</th>
+          <td><a href={'/Galatonia/history/#'+row.events[0].id}>{row.title}</a><div>{row.note}</div>{row.events.slice(1).map(event=><div><a href={'/Galatonia/history/#'+event.id}>{event.title}</a></div>)}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+    <div class="exhibit-sources">Reference: <a href="/Galatonia/history/">History and Chronology</a></div>
+  </section>
+  <section class="national-exhibit" id="exhibit-lp-organisation" data-exhibit-id="LP-ORG" data-exhibit-target="political-organisation" aria-labelledby="label-lp-organisation" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-lp-organisation">{leagueOrganisation.title}</div>
+    <div class="exhibit-context"><a href="#political-organisation">Political organisation</a></div>
+    <div class="exhibit-note">{leagueOrganisation.note}</div>
+    <div class="league-structure" aria-label="Collective coordination and retained local authority">
+      <div class="exhibit-node league-assembly"><strong>{leagueOrganisation.assembly}</strong><div>{leagueOrganisation.assemblyRole}</div></div>
+      <div class="exhibit-edge">{leagueOrganisation.relationship}</div>
+      <div class="exhibit-node league-princes"><strong>{leagueOrganisation.princes}</strong><div>{leagueOrganisation.princesRole}</div></div>
+    </div>
+    <div class="exhibit-note league-caveat">{leagueOrganisation.caveat}</div>
+    <div class="exhibit-sources">References: {leagueOrganisation.links.map((link,i)=><>{i>0?' · ':''}<a href={link.href}>{link.label}</a></>)}</div>
+    <style is:inline>
+      .league-structure{max-width:36rem;margin:.75rem auto;text-align:center}
+      .league-structure .exhibit-node{overflow-wrap:anywhere;min-width:0}
+      .league-structure .exhibit-node div{font:.86rem/1.5 var(--sans)}
+      .league-structure .league-assembly,.league-structure .league-princes{max-width:27rem;margin-inline:auto}
+      .league-outcomes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;list-style:none!important;padding:0!important;margin:0!important}
+      .league-outcomes li{margin:0!important;display:flex;flex-direction:column;gap:.25rem;justify-content:center}
+      @media(max-width:700px){.league-outcomes{grid-template-columns:minmax(0,1fr)}}
+    </style>
+  </section>
+  <section class="national-exhibit" id="exhibit-lp-transformation" data-exhibit-id="LP-TRANS" data-exhibit-target="decline-and-dissolution" aria-labelledby="label-lp-transformation" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-lp-transformation">{leagueTransformation.title}</div>
+    <div class="exhibit-context"><a href="#decline-and-dissolution">Decline and dissolution</a></div>
+    <div class="exhibit-note">{leagueTransformation.note}</div>
+    <div class="league-structure" aria-label="Historical territorial transformation and successor kingdom">
+      <div class="exhibit-node league-origin"><strong>{leagueTransformation.origin}</strong><div>{leagueTransformation.originRole}</div></div>
+      <div class="exhibit-edge" aria-hidden="true">↓</div>
+      <div class="exhibit-node league-turning-point"><strong><a href="/Galatonia/history/#event-097">{leagueTransformation.turningPoint}</a></strong><div>{leagueTransformation.turningPointRole}</div></div>
+      <div class="exhibit-edge">Subsequent territorial and political developments</div>
+      <ul class="league-outcomes">{leagueTransformation.outcomes.map(outcome=><li class="exhibit-node"><strong><a href={outcome.href}>{outcome.label}</a></strong><div>{outcome.role}</div></li>)}</ul>
+    </div>
+    <div class="exhibit-note league-atlas-note">{leagueTransformation.atlasNote}</div>
+    <div class="exhibit-atlas"><a href={leagueTransformation.links[0].href}>Consult the Atlas of the Known World</a></div>
+    <div class="exhibit-sources">References: {leagueTransformation.links.map((link,i)=><>{i>0?' · ':''}<a href={link.href}>{link.label}</a></>)}</div>
+  </section>
+</section>

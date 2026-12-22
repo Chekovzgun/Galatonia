@@ -1,0 +1,495 @@
+{
+  "stage": "EM09.5 League of Principalities Flagship Enhancement",
+  "option": "C",
+  "baseline": "badf2b310d47406ca7388a3d021b652727e28d27",
+  "baselineTree": "1c9848fa5d0946b21cd71c0522477b778684db0e",
+  "baselineCI": 522,
+  "productionBaseline": "cd9be80907231d0ee98d0e0a60ed4a1d7305dbd0",
+  "article": "league-of-principalities",
+  "articleBlob": "2ee73e06941a6f4ca8ad00c7aef1643f8ebac83b",
+  "sourceBlobs": {
+    "src/content/articles/algion.md": "6ef7719822909f80d9d44b90f231866f49a42724",
+    "src/content/articles/algonian-tri-city-kingdom.md": "5b3e0de86f8c28ebc250e0802ed4bd55d5008f48",
+    "src/content/articles/arkos-empire.md": "4b74e9f3aef26dae603ac0b3496fc885ef6b34e5",
+    "src/content/articles/atlas-of-the-known-world.md": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+    "src/content/articles/church-of-the-one-eyed-serpent.md": "c6ddf32440d61e912bae7e98d948c3e4470ff782",
+    "src/content/articles/geography-of-the-known-world.md": "aebb2bfa3296b0162545bb482cd9ab43fd871320",
+    "src/content/articles/great-human-diaspora.md": "b10c96a350fbb1cce6f1288d47676c232e4ab796",
+    "src/content/articles/human-historical-chronology.md": "579a759996cac83d056772a19f6865bfc3367072",
+    "src/content/articles/humans.md": "0d7939c8e54edf4b2e7575194fcb5e51fcf62ae6",
+    "src/content/articles/league-of-principalities.md": "2ee73e06941a6f4ca8ad00c7aef1643f8ebac83b",
+    "src/content/articles/mermaid-historical-chronology.md": "5ff9879c4663aa13aef21e2b2d954e0d0210096b",
+    "src/content/articles/mermaids.md": "f8c8ebdcf30f4a91b99d7017a74a504b2f612455",
+    "src/content/articles/mesomaic-coastal-territories.md": "4e5c807a02820eb12243551f2f8c16259bb18fbf",
+    "src/content/articles/mesomaic-matriarchy.md": "64ae3bbcc30db55564c316be2b8909f47b62758d",
+    "src/content/articles/oceanic-mermaids.md": "642aa40af2128214e7e351d8b4f6d30414192bc2",
+    "src/content/articles/revitide.md": "a7cc96f1dbb35bd86125b8581c3b7ceff48b5d52",
+    "src/content/articles/rukia.md": "2a32b6f7486cc07d002756119b2619883af32d7f",
+    "src/content/articles/seleminism.md": "4d832f215576f3feddf222a6693f5b49f9db07d3",
+    "src/content/articles/sodono.md": "92b836a2945a0e8a1f714bc62c4e460860ebe755",
+    "src/content/articles/sofogos.md": "0adcff2b06b4e8df9f916fc354769320b62cf1eb",
+    "src/data/timeline.json": "76b205bb4cc583c5b051d2530cda2354e21fa428"
+  },
+  "canonicalCodices": 498,
+  "publicRoutes": 510,
+  "artworkPlacements": 145,
+  "captionedVisualPlacements": 146,
+  "profile": {
+    "referenceYear": "Dissolved by 719 A.Di.",
+    "atlas": "atlas-of-the-known-world",
+    "media": [],
+    "groups": [
+      {
+        "title": "Historical and political identity",
+        "rows": [
+          {
+            "label": "Formation",
+            "value": "2900–2500 B.A.",
+            "source": "league-of-principalities",
+            "evidence": "in 2900–2500 B.A."
+          },
+          {
+            "label": "Dissolution",
+            "value": "715–719 A.Di.",
+            "source": "league-of-principalities",
+            "evidence": "dissolved in 715–719 A.Di."
+          },
+          {
+            "label": "State structure",
+            "value": "Confederation",
+            "source": "league-of-principalities",
+            "evidence": "\"Government\": \"Principality of Princes; confederation\""
+          },
+          {
+            "label": "Assembly",
+            "value": "Principality of Princes",
+            "source": "league-of-principalities",
+            "evidence": "The League operated through an arrangement described as a **Principality of Princes**."
+          }
+        ]
+      },
+      {
+        "title": "Authority and society",
+        "rows": [
+          {
+            "label": "Local authority",
+            "value": "Individual princes",
+            "source": "league-of-principalities",
+            "evidence": "Individual princes retained authority over their respective principalities"
+          },
+          {
+            "label": "People",
+            "value": "Humans",
+            "source": "league-of-principalities",
+            "evidence": "\"Principal people\": \"Humans\""
+          },
+          {
+            "label": "Cultural heritage",
+            "value": "Sofogos",
+            "source": "league-of-principalities",
+            "evidence": "\"Ethnocultural association\": \"Sofogos\""
+          },
+          {
+            "label": "Historical region",
+            "value": "Coastal principalities",
+            "source": "league-of-principalities",
+            "evidence": "along the coastal regions of the Known World"
+          }
+        ]
+      },
+      {
+        "title": "Purpose and legacy",
+        "rows": [
+          {
+            "label": "Founding purpose",
+            "value": "Collective defence",
+            "source": "league-of-principalities",
+            "evidence": "framework for collective defence"
+          },
+          {
+            "label": "Religious tradition",
+            "value": "Seleminism",
+            "source": "seleminism",
+            "evidence": "title: \"Seleminism\""
+          },
+          {
+            "label": "Major conflict",
+            "value": "War of the Seas (676 A.Di.)",
+            "source": "league-of-principalities",
+            "evidence": "\"Major conflict\": \"War of the Seas (676 A.Di.)\""
+          },
+          {
+            "label": "Successor",
+            "value": "Algonian Tri-City Kingdom",
+            "source": "league-of-principalities",
+            "evidence": "\"Successor\": \"Algonian Tri-City Kingdom (719 A.Di.)\""
+          }
+        ]
+      }
+    ]
+  },
+  "chronology": [
+    {
+      "date": "3600–2900 B.A.",
+      "title": "The Development of the Sofogos Principalities",
+      "note": "Sofogos coastal settlements developed into fortified principalities with maritime commerce and naval traditions.",
+      "events": [
+        {
+          "id": "event-019",
+          "date": "3600–2900 B.A.",
+          "title": "The Development of the Sofogos Principalities"
+        }
+      ]
+    },
+    {
+      "date": "2900–2500 B.A.",
+      "title": "The Formation of the Sofogos League",
+      "note": "The principalities formed the League to coordinate collective defence through the Principality of Princes.",
+      "events": [
+        {
+          "id": "event-024",
+          "date": "2900–2500 B.A.",
+          "title": "The Formation of the Sofogos League"
+        }
+      ]
+    },
+    {
+      "date": "2450 B.A.",
+      "title": "The Beginning of Organised League–Mermaid Warfare",
+      "note": "Maritime rivalry centred on navigation, fisheries, harbours and coastal territories; neither side achieved lasting supremacy.",
+      "events": [
+        {
+          "id": "event-027",
+          "date": "2450 B.A.",
+          "title": "The Beginning of Organised League–Mermaid Warfare"
+        }
+      ]
+    },
+    {
+      "date": "18 A.Di.",
+      "title": "The First Oceanic Coastal Occupations",
+      "note": "Oceanic Mermaid forces occupied coastal territories held by Sofogos principalities, beginning prolonged coastal warfare.",
+      "events": [
+        {
+          "id": "event-063",
+          "date": "18 A.Di.",
+          "title": "The First Oceanic Coastal Occupations"
+        }
+      ]
+    },
+    {
+      "date": "318 A.Di.",
+      "title": "The Foundation of the Mesomaic Matriarchy",
+      "note": "The Oceanic Mermaid confederations formed the Mesomaic Matriarchy, a more organised maritime political power.",
+      "events": [
+        {
+          "id": "event-077",
+          "date": "318 A.Di.",
+          "title": "The Foundation of the Mesomaic Matriarchy"
+        }
+      ]
+    },
+    {
+      "date": "676 A.Di.",
+      "title": "The War of the Seas",
+      "note": "The League suffered a decisive defeat, loss of naval power, reparations and extensive coastal territorial concessions.",
+      "events": [
+        {
+          "id": "event-097",
+          "date": "676 A.Di.",
+          "title": "The War of the Seas"
+        }
+      ]
+    },
+    {
+      "date": "677–690 A.Di.",
+      "title": "The Great Coastal Displacement",
+      "note": "Many Sofogos fled the lost coastal territories; others remained under Mesomaic authority.",
+      "events": [
+        {
+          "id": "event-098",
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement"
+        }
+      ]
+    },
+    {
+      "date": "691–705 A.Di.",
+      "title": "The Inland Encroachment Wars",
+      "note": "Displaced Sofogos populations faced conflict with Elven and Gnomish powers over settlement rights and territory.",
+      "events": [
+        {
+          "id": "event-101",
+          "date": "691–705 A.Di.",
+          "title": "The Inland Encroachment Wars"
+        }
+      ]
+    },
+    {
+      "date": "706–714 A.Di.",
+      "title": "The Campaigns of Algion",
+      "note": "Algion united substantial portions of the displaced population and laid the foundations of a new sovereign kingdom.",
+      "events": [
+        {
+          "id": "event-103",
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion"
+        }
+      ]
+    },
+    {
+      "date": "715–719 A.Di.",
+      "title": "The Dissolution of the League and Foundation of Algonia",
+      "note": "The surviving League institutions dissolved, and Algion established the Algonian Tri-City Kingdom in 719 A.Di.",
+      "events": [
+        {
+          "id": "event-104",
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia"
+        }
+      ]
+    }
+  ],
+  "organisation": {
+    "title": "Confederative political organisation",
+    "note": "The Principality of Princes coordinated common political and military interests. Individual princes retained authority over their respective principalities. Competition for leadership and differing local interests complicated collective decision-making, particularly during territorial pressure and military crisis.",
+    "assembly": "Principality of Princes",
+    "assemblyRole": "Collective political and military coordination",
+    "relationship": "Participating principalities",
+    "princes": "Constituent princes",
+    "princesRole": "Retained local authority",
+    "caveat": "The arrangement represents the relationship between the assembly and constituent princes; the number and names of the principalities are not established.",
+    "links": [
+      {
+        "label": "Principality of Princes",
+        "href": "#principality-of-princes"
+      },
+      {
+        "label": "Political instability",
+        "href": "#political-instability"
+      }
+    ]
+  },
+  "transformation": {
+    "title": "Territorial transformation and succession",
+    "note": "The defeat in 676 A.Di. weakened the League but did not immediately end its existence. Many Sofogos fled former coastal territories, while others remained under Mesomaic authority. The surviving League institutions dissolved in 715–719 A.Di.; Algion founded the Algonian Tri-City Kingdom in 719 A.Di. The League and Algonia had distinct political structures and territories. Shared Sofogos heritage did not establish common citizenship or political allegiance.",
+    "origin": "Historical League of Principalities",
+    "originRole": "Coastal Human confederation",
+    "turningPoint": "War of the Seas — 676 A.Di.",
+    "turningPointRole": "Coastal concessions, reparations and displacement",
+    "outcomes": [
+      {
+        "source": "mesomaic-coastal-territories",
+        "label": "Mesomaic Coastal Territories",
+        "href": "/Galatonia/articles/mesomaic-coastal-territories/",
+        "role": "Former League coastal lands under Mesomaic authority"
+      },
+      {
+        "source": "algonian-tri-city-kingdom",
+        "label": "Algonian Tri-City Kingdom",
+        "href": "/Galatonia/articles/algonian-tri-city-kingdom/",
+        "role": "Successor kingdom established in 719 A.Di."
+      }
+    ],
+    "atlasNote": "The Atlas of the Known World depicts contemporary political geography, not a reconstruction of historical League boundaries.",
+    "links": [
+      {
+        "source": "atlas-of-the-known-world",
+        "label": "Atlas of the Known World",
+        "href": "/Galatonia/articles/atlas-of-the-known-world/"
+      },
+      {
+        "source": "mesomaic-coastal-territories",
+        "label": "Mesomaic Coastal Territories",
+        "href": "/Galatonia/articles/mesomaic-coastal-territories/"
+      },
+      {
+        "source": "algonian-tri-city-kingdom",
+        "label": "Algonian Tri-City Kingdom",
+        "href": "/Galatonia/articles/algonian-tri-city-kingdom/"
+      },
+      {
+        "source": "sofogos",
+        "label": "Sofogos",
+        "href": "/Galatonia/articles/sofogos/"
+      },
+      {
+        "source": "algion",
+        "label": "Algion",
+        "href": "/Galatonia/articles/algion/"
+      }
+    ]
+  },
+  "guide": [
+    {
+      "title": "History and origins",
+      "links": [
+        {
+          "source": "human-historical-chronology",
+          "label": "Human Historical Chronology",
+          "href": "/Galatonia/articles/human-historical-chronology/"
+        },
+        {
+          "source": "mermaid-historical-chronology",
+          "label": "Mermaid Historical Chronology",
+          "href": "/Galatonia/articles/mermaid-historical-chronology/"
+        },
+        {
+          "source": "great-human-diaspora",
+          "label": "The Great Human Diaspora",
+          "href": "/Galatonia/articles/great-human-diaspora/"
+        }
+      ]
+    },
+    {
+      "title": "Peoples and society",
+      "links": [
+        {
+          "source": "humans",
+          "label": "Humans",
+          "href": "/Galatonia/articles/humans/"
+        },
+        {
+          "source": "sofogos",
+          "label": "Sofogos",
+          "href": "/Galatonia/articles/sofogos/"
+        },
+        {
+          "source": "mermaids",
+          "label": "Mermaids",
+          "href": "/Galatonia/articles/mermaids/"
+        },
+        {
+          "source": "oceanic-mermaids",
+          "label": "Oceanic Mermaids",
+          "href": "/Galatonia/articles/oceanic-mermaids/"
+        }
+      ]
+    },
+    {
+      "title": "International relations",
+      "links": [
+        {
+          "source": "arkos-empire",
+          "label": "Arkos Empire",
+          "href": "/Galatonia/articles/arkos-empire/"
+        },
+        {
+          "source": "mesomaic-matriarchy",
+          "label": "Mesomaic Matriarchy",
+          "href": "/Galatonia/articles/mesomaic-matriarchy/"
+        }
+      ]
+    },
+    {
+      "title": "Religion",
+      "links": [
+        {
+          "source": "seleminism",
+          "label": "Seleminism",
+          "href": "/Galatonia/articles/seleminism/"
+        },
+        {
+          "source": "church-of-the-one-eyed-serpent",
+          "label": "Church of the One-Eyed Serpent",
+          "href": "/Galatonia/articles/church-of-the-one-eyed-serpent/"
+        }
+      ]
+    },
+    {
+      "title": "Historical geography",
+      "links": [
+        {
+          "source": "atlas-of-the-known-world",
+          "label": "Atlas of the Known World",
+          "href": "/Galatonia/articles/atlas-of-the-known-world/"
+        },
+        {
+          "source": "geography-of-the-known-world",
+          "label": "Geography of the Known World",
+          "href": "/Galatonia/articles/geography-of-the-known-world/"
+        },
+        {
+          "source": "mesomaic-coastal-territories",
+          "label": "Mesomaic Coastal Territories",
+          "href": "/Galatonia/articles/mesomaic-coastal-territories/"
+        }
+      ]
+    },
+    {
+      "title": "Algonian succession and legacy",
+      "links": [
+        {
+          "source": "algion",
+          "label": "Algion",
+          "href": "/Galatonia/articles/algion/"
+        },
+        {
+          "source": "algonian-tri-city-kingdom",
+          "label": "Algonian Tri-City Kingdom",
+          "href": "/Galatonia/articles/algonian-tri-city-kingdom/"
+        },
+        {
+          "source": "rukia",
+          "label": "Rukia",
+          "href": "/Galatonia/articles/rukia/"
+        },
+        {
+          "source": "sodono",
+          "label": "Sodono",
+          "href": "/Galatonia/articles/sodono/"
+        },
+        {
+          "source": "revitide",
+          "label": "Revitide",
+          "href": "/Galatonia/articles/revitide/"
+        }
+      ]
+    }
+  ],
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-em02-browser.mjs",
+    "scripts/check-em05-browser.mjs",
+    "scripts/check-em091-browser.mjs",
+    "scripts/check-em092-browser.mjs",
+    "scripts/check-em093-browser.mjs",
+    "scripts/check-em094-browser.mjs",
+    "scripts/check-em095-browser.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/em09-5-league-flagship.json",
+    "src/components/LeagueHistoricalProfile.astro",
+    "src/components/LeagueHistoricalReferences.astro",
+    "src/components/LeagueSpecialistGuide.astro",
+    "src/lib/league-reference-presentation.mjs",
+    "src/pages/articles/[...id].astro",
+    "tests/em09-4-algonian-flagship.test.mjs",
+    "tests/em09-5-league-flagship.test.mjs"
+  ],
+  "release": {
+    "AS10": "closed",
+    "newCanon": false,
+    "productionUnchanged": true,
+    "releaseRequiresSeparateAuthorApproval": true,
+    "civilianStateEmblem": "deferred",
+    "officialSeal": "deferred",
+    "outstandingArtworkMasterRecovery": 11
+  },
+  "renderedPreservation": {
+    "unchangedRoutes": 509,
+    "unchangedRouteSHA256": "e45946997f87e95ae01d881f33cf9f11b26fd2a86c36a0a97c825bc3659e9348",
+    "originalRouteSHA256": "a5cc363682fc497623d2615080417c31dd352c95069d4fe80ef90e902d5f551d",
+    "loreticianRouteSHA256": "5841b21cd0b0663863523984b11426ecfc45de460bf8d76d56b359f3bbc4085e",
+    "misanRouteSHA256": "d2f7f0eb3c0fbc26cf1a6a536bca24e12785198de28341ccdb60d7e4921d7db4",
+    "cradleRouteSHA256": "accdbf5caa637d10484a3a9bb9126af048619eb439bd18e27f46074c03710b24",
+    "algonianRouteSHA256": "d4bd45ef9cac6ec0a22b32b5f667eb68066f66428be9f104622c4b2727bffe7b",
+    "archonRouteSHA256": "b891e3d1aff715ff36347dc7b6a1b25173217c12892a07900b04c5a047eba238",
+    "articleOriginalMarkupSHA256": {
+      "prose": "a332fa03d5514de32f3f22baba4159ce9a41f1b65adf8f67f90df6c6e52b76af",
+      "infobox": "68e8fa41b1b6f8918cab63d5757deeb670f2ddd4a4fb490bdb0b29d8725c227f",
+      "contents": "190eea8171dd919a12e951dad3fc2b063846d2ebc91b71c8c296695b6e6275a6",
+      "lead": "8c58a19499ad0a728d4ce1fecb6c8333b50d4231db82f78d7e6dedd4092149b2",
+      "related": "62c03ecdeb99bafe5f49edd6db6995c16c64ecac37e0c92dbbe00fbf47bffe81"
+    }
+  }
+}
