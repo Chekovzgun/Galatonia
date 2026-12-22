@@ -1,0 +1,23 @@
+---
+import { algonianGuide } from '../lib/algonian-reference-presentation.mjs';
+---
+<section class="article-reference-section algonian-specialist-guide" id="algonian-specialist-guide" aria-labelledby="algonian-specialist-guide-heading" data-pagefind-ignore="all">
+  <h2 id="algonian-specialist-guide-heading">Specialist references</h2>
+  <div class="algonian-reference-grid">
+    {algonianGuide.map(group=><div class="algonian-reference-group">
+      <h3>{group.title}</h3>
+      <ul>{group.links.map(link=><li><a href={link.href}>{link.label}</a></li>)}</ul>
+    </div>)}
+  </div>
+  <style is:inline>
+   .algonian-specialist-guide{min-width:0;max-width:100%;break-inside:auto}
+   .algonian-reference-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}
+   .algonian-reference-group{min-width:0;padding:.8rem .9rem;border:1px solid var(--rule);background:var(--tint);break-inside:avoid}
+   .algonian-reference-group h3{margin:0 0 .55rem;font:600 .95rem/1.4 var(--sans);overflow-wrap:anywhere}
+   .algonian-reference-group ul{margin:0;padding-inline-start:1.15rem}
+   .algonian-reference-group li{margin:.3rem 0;line-height:1.5;overflow-wrap:anywhere}
+   .algonian-reference-group a{overflow-wrap:anywhere}
+   @media(max-width:700px){.algonian-reference-grid{grid-template-columns:minmax(0,1fr)}}
+   @media print{.algonian-reference-group{background:transparent}}
+  </style>
+</section>

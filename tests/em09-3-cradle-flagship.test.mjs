@@ -10,25 +10,27 @@ const blob=s=>createHash('sha1').update('blob '+Buffer.byteLength(s)+'\0').updat
 const article=s=>'src/content/articles/'+s+'.md';
 const record=JSON.parse(read('sources/editorial/em09-3-cradle-flagship.json'));
 const baseline='d1df57aef199b89836fca6ed845edc7edd78204e';
+// CI 521 accepted; preserve historical comparison; EM09.4 independently tests the live delta.
+const accepted='6ba5fc9f88bf10bdb9d86178f33edae04b5e17fb';
 test('EM09.3 exact authorised Cradle-only scope, all original sources and accepted flagships preserved',()=>{
  assert.equal(record.baseline,'35c7101fc77a0af21223d394a82f1b4b3c2b7805');assert.equal(record.baselineTree,baseline);assert.equal(record.baselineCI,520);
  if(process.env.CI)assert.equal(git('rev-parse',record.baseline+'^{tree}'),baseline);
  const allowed=['.github/workflows/pages.yml','scripts/check-em091-browser.mjs','scripts/check-em092-browser.mjs','scripts/check-em093-browser.mjs','scripts/check-whole-site-browser.mjs','sources/editorial/em09-3-cradle-flagship.json','src/components/CradleInstitutionalProfile.astro','src/components/CradleNationalReferences.astro','src/components/CradleSpecialistGuide.astro','src/lib/cradle-reference-presentation.mjs','src/pages/articles/[...id].astro','tests/em09-2-misan-flagship.test.mjs','tests/em09-3-cradle-flagship.test.mjs'].sort();
- assert.deepEqual(record.allowedPaths,allowed);assert.deepEqual(git('diff','--name-only',baseline,'--').split('\n').sort(),allowed);
+ assert.deepEqual(record.allowedPaths,allowed);assert.deepEqual(git('diff','--name-only',baseline,accepted,'--').split('\n').sort(),allowed);
  assert.equal(git('diff','--name-only',baseline,'--','src/content/articles','public','src/data','phase-viii','sources/master-timeline','src/components/NationalProfile.astro','src/components/LoreticianNationalReferences.astro','src/components/LoreticianSpecialistGuide.astro','src/lib/loretician-reference-presentation.mjs','sources/editorial/em09-1-loretician-flagship.json','src/components/MisanNationalReferences.astro','src/components/MisanSpecialistGuide.astro','src/lib/misan-reference-presentation.mjs','sources/editorial/em09-2-misan-flagship.json'),'');
  assert.equal(git('ls-tree','-r','--name-only',baseline,'src/content/articles').split('\n').length,498);
  const source=read(article(record.article));assert.equal(blob(source),record.articleBlob);assert.equal(record.articleBlob,'9766d67b193df6e8a2503076d0c9fdc5be26698d');
  assert.equal(source.split('\n').filter(l=>/^#{2,3} /.test(l)).length,15);assert.equal(source.split('\n---\n')[0].split('\n').filter(l=>/^  - /.test(l)).length,34);
  for(const [p,expected] of Object.entries(record.sourceBlobs)){assert.equal(blob(read(p)),expected,p);assert.equal(git('rev-parse',baseline+':'+p),expected,p);}
- const template='src/pages/articles/[...id].astro';let live=read(template).trimEnd();
+ const template='src/pages/articles/[...id].astro';let live=git('show',accepted+':'+template);
  const additions=["import CradleInstitutionalProfile from '../../components/CradleInstitutionalProfile.astro';\nimport CradleNationalReferences from '../../components/CradleNationalReferences.astro';\nimport CradleSpecialistGuide from '../../components/CradleSpecialistGuide.astro';\nimport { cradleProfile } from '../../lib/cradle-reference-presentation.mjs';\n","{entry.id === 'cradle-parliament' && <CradleNationalReferences />}","{entry.id === 'cradle-parliament' && <CradleSpecialistGuide />}"];
  for(const a of additions){assert.equal(live.split(a).length,2);live=live.replace(a,'');}
  live=live.replace("entry.id === 'misan-republic' ? misanProfile : entry.id === 'cradle-parliament' ? cradleProfile : undefined","entry.id === 'misan-republic' ? misanProfile : undefined");
  live=live.replace("{nationalProfile && (entry.id === 'cradle-parliament' ? <CradleInstitutionalProfile profile={nationalProfile} /> : <NationalProfile profile={nationalProfile} />)}","{nationalProfile && <NationalProfile profile={nationalProfile} />}");
  assert.equal(live,git('show',baseline+':'+template),'only approved Cradle opt-in');
- const workflow=read('.github/workflows/pages.yml');assert.match(workflow,/run: node scripts\/check-em093-browser\.mjs/);assert.match(workflow,/path: qa-em093\//);
+ const workflow=git('show',accepted+':.github/workflows/pages.yml');assert.match(workflow,/run: node scripts\/check-em093-browser\.mjs/);assert.match(workflow,/path: qa-em093\//);
  assert.equal(workflow.replace(/      - name: Run EM09\.3 Cradle flagship visual checks\n[\s\S]*?(?=      - name: Preserve EM05 national exhibit evidence)/,'').trimEnd(),git('show',baseline+':.github/workflows/pages.yml'),'only additional QA stages');
- const whole=read('scripts/check-whole-site-browser.mjs');
+ const whole=git('show',accepted+':scripts/check-whole-site-browser.mjs');
  assert.equal(whole.replace("  const em093=JSON.parse(await readFile(new URL('../sources/editorial/em09-3-cradle-flagship.json',import.meta.url),'utf8'));\n",'').replace('...em092.allowedPaths,...em093.allowedPaths','...em092.allowedPaths').replace("'misan-republic','cradle-parliament','mermaids'","'misan-republic','mermaids'").trimEnd(),git('show',baseline+':scripts/check-whole-site-browser.mjs'),'only add approved allowlist and risk sample');
  assert.deepEqual([record.canonicalCodices,record.publicRoutes,record.artworkPlacements,record.captionedVisualPlacements],[498,510,145,146]);
  assert.deepEqual(record.release,{AS10:'closed',newCanon:false,productionUnchanged:true,releaseRequiresSeparateAuthorApproval:true,civilianStateEmblem:'deferred',officialSeal:'deferred',outstandingArtworkMasterRecovery:11});

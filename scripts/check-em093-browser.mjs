@@ -7,6 +7,7 @@ import {createHash} from 'node:crypto';
 import {parse,serializeOuter} from 'parse5';
 import record from '../sources/editorial/em09-3-cradle-flagship.json' with { type:'json' };
 import {chromium} from 'playwright';
+import em094 from '../sources/editorial/em09-4-algonian-flagship.json' with { type:'json' };
 import {cradleProfile,cradleChronology,cradleGovernment,cradleGeography,cradleGuide} from '../src/lib/cradle-reference-presentation.mjs';
 const root=resolve('dist'),output=resolve('qa-em093'),base='/Galatonia/',slug='cradle-parliament';
 await mkdir(output,{recursive:true});
@@ -19,17 +20,17 @@ assert.equal(routePaths.length,510);assert.equal(routePaths.filter(x=>x.startsWi
 const signature=[];let pilot;
 for(const route of routePaths){
  const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');
- if(route===target)pilot=body;else signature.push(route+'\t'+sha(bytes)+'\n');
+ if(route===target)pilot=body;else signature.push(route+'\t'+(route==='articles/algonian-tri-city-kingdom/index.html'?em094.renderedPreservation.originalRouteSHA256:sha(bytes))+'\n');
  for(const [prior,key] of [['loretician-empire','loreticianRouteSHA256'],['misan-republic','misanRouteSHA256'],['archon-sphere','archonRouteSHA256']])if(route==='articles/'+prior+'/index.html')assert.equal(sha(bytes),record.renderedPreservation[key],'accepted '+prior+' page byte-identical');
  for(const marker of ['id="cradle-specialist-guide"','id="exhibit-cp-iv01"','id="exhibit-cp-organisation"','id="exhibit-cp-iv02"','data-national-profile="cradle-parliament"'])assert.equal(body.split(marker).length-1,route===target?1:0,route+' exact scope '+marker);
 }
 assert.equal(signature.length,record.renderedPreservation.unchangedRoutes);
-assert.equal(sha(signature.join('')),record.renderedPreservation.unchangedRouteSHA256,'509 unaffected HTML pages byte-identical');
+assert.equal(sha(signature.join('')),record.renderedPreservation.unchangedRouteSHA256,'508 unaffected HTML pages plus authorised Algonian baseline hash preserve EM09.3 signature');
 const find=(n,fn)=>fn(n)?n:(n.childNodes??[]).map(x=>find(x,fn)).find(Boolean);
 const doc=parse(pilot);const cls=(n,c)=>n.attrs?.find(a=>a.name==='class')?.value.split(' ').includes(c);
 const part={prose:find(doc,n=>n.tagName==='div'&&cls(n,'prose')),infobox:find(find(doc,n=>n.tagName==='aside'&&cls(n,'article-side')),n=>n.tagName==='dl'),contents:find(doc,n=>n.tagName==='nav'&&cls(n,'article-contents')),lead:find(doc,n=>n.tagName==='div'&&cls(n,'article-lead')),related:find(doc,n=>n.tagName==='section'&&n.attrs?.some(a=>a.name==='aria-labelledby'&&a.value==='related-heading'))};
 assert.deepEqual(Object.fromEntries(Object.entries(part).map(([k,v])=>[k,sha(serializeOuter(v))])),record.renderedPreservation.articleOriginalMarkupSHA256);
-console.log('EM09.3: 509 unchanged public HTML pages and original Cradle prose, infobox, contents, lead and related markup verified.');
+console.log('EM09.3: 508 unchanged public HTML pages plus authorised Algonian baseline hash and original Cradle markup verified; EM09.4 verifies all other routes.');
 if(process.argv.includes('--static-only'))process.exit(0);
 const server=createServer(async(req,res)=>{
  try{const url=new URL(req.url,'http://localhost');if(!url.pathname.startsWith(base))return res.writeHead(404).end();
