@@ -229,7 +229,9 @@ try{
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
  await settleExhibitImages(page);
  const noJavaScriptCapture=await captureExhibit(page,page.locator('.national-exhibits-collection'),'no-js-320.png');
- await page.goto(origin+base+'articles/misan-republic/');assert.equal(await page.locator('.national-exhibit').count(),0);await plain.close();
+ // EM09.2 author-approved Misan exhibits; retain the negative control on an untouched national article.
+ await page.goto(origin+base+'articles/misan-republic/');assert.deepEqual(await page.locator('.national-exhibit').evaluateAll(ns=>ns.map(n=>n.dataset.exhibitId)),['MR-IV01','MR-GOV','MR-IV02']);
+ await page.goto(origin+base+'articles/algonian-tri-city-kingdom/');assert.equal(await page.locator('.national-exhibit').count(),0);await plain.close();
  for(const viewport of widths)for(const theme of ['light','dark']){
   const context=await browser.newContext({viewport,colorScheme:theme,deviceScaleFactor:1});await context.addInitScript(t=>localStorage.setItem('galatonia-theme',t),theme);const p=await context.newPage();const errors=[];p.on('pageerror',e=>errors.push(e.message));
   await p.goto(origin+base+'articles/archon-sphere/');await p.locator('[data-exhibits-ready="true"][data-references-ready="true"]').waitFor();await p.evaluate(()=>document.fonts.ready);await p.locator('details.article-section,details.article-long-table').evaluateAll(ns=>ns.forEach(n=>n.open=true));

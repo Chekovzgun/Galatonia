@@ -412,6 +412,8 @@
   },
   "allowedPaths": [
     ".github/workflows/pages.yml",
+    "scripts/check-em02-browser.mjs",
+    "scripts/check-em05-browser.mjs",
     "scripts/check-em091-browser.mjs",
     "scripts/check-em092-browser.mjs",
     "scripts/check-whole-site-browser.mjs",
@@ -431,5 +433,21 @@
     "civilianStateEmblem": "deferred",
     "officialSeal": "deferred",
     "outstandingArtworkMasterRecovery": 11
+  },
+  "correctiveValidation": {
+    "failedHead": "b47b60f03ca55f22ecd5ebc33eaecfa6ae1ea614",
+    "failedCI": 519,
+    "failedRun": 51035448028,
+    "cause": "Legacy EM02 no-JavaScript negative control expected no Misan profile; EM05 had the analogous pre-EM09.2 exhibit assertion. Both are reconciled with exact positive Misan assertions plus an unchanged Algonian negative control. The independent EM09.2 509-route signature and full focused browser gate are retained.",
+    "changes": {
+      "scripts/check-em02-browser.mjs": {
+        "before": " await page.goto(origin+base+'articles/misan-republic/');assert.equal(await page.locator('.national-profile').count(),0);",
+        "after": " // EM09.2 author-approved Misan profile; keep a negative control on an untouched national article.\n await page.goto(origin+base+'articles/misan-republic/');assert.equal(await page.locator('.article-layout').getAttribute('data-national-profile'),'misan-republic');assert.equal(await page.locator('.national-profile').count(),1);assert.equal(await page.locator('.national-fact-list th[scope=\"row\"]').count(),12);assert.equal(await page.locator('.national-fact-list[aria-labelledby]').count(),3);\n await page.goto(origin+base+'articles/algonian-tri-city-kingdom/');assert.equal(await page.locator('.national-profile').count(),0);"
+      },
+      "scripts/check-em05-browser.mjs": {
+        "before": " await page.goto(origin+base+'articles/misan-republic/');assert.equal(await page.locator('.national-exhibit').count(),0);await plain.close();",
+        "after": " // EM09.2 author-approved Misan exhibits; retain the negative control on an untouched national article.\n await page.goto(origin+base+'articles/misan-republic/');assert.deepEqual(await page.locator('.national-exhibit').evaluateAll(ns=>ns.map(n=>n.dataset.exhibitId)),['MR-IV01','MR-GOV','MR-IV02']);\n await page.goto(origin+base+'articles/algonian-tri-city-kingdom/');assert.equal(await page.locator('.national-exhibit').count(),0);await plain.close();"
+      }
+    }
   }
 }
