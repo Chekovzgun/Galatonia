@@ -116,6 +116,16 @@ jobs:
           path: qa-em095/
           if-no-files-found: error
           retention-days: 90
+      - name: Run EM09.6 Dwarven flagship visual checks
+        run: node scripts/check-em096-browser.mjs
+      - name: Preserve EM09.6 Dwarven flagship evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em09-6-dwarven-flagship-${{ github.run_id }}
+          path: qa-em096/
+          if-no-files-found: error
+          retention-days: 90
       - name: Preserve EM05 national exhibit evidence
         if: always()
         uses: actions/upload-artifact@v4

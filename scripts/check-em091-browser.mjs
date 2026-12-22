@@ -7,6 +7,7 @@ import {createHash} from 'node:crypto';
 import {parse,serializeOuter} from 'parse5';
 import record from '../sources/editorial/em09-1-loretician-flagship.json' with { type:'json' };
 import {chromium} from 'playwright';
+import em096 from '../sources/editorial/em09-6-dwarven-flagship.json' with { type:'json' };
 import em095 from '../sources/editorial/em09-5-league-flagship.json' with { type:'json' };
 import em094 from '../sources/editorial/em09-4-algonian-flagship.json' with { type:'json' };
 import {loreticianProfile,loreticianChronology,loreticianGeography,loreticianGuide} from '../src/lib/loretician-reference-presentation.mjs';
@@ -23,7 +24,7 @@ assert.equal(routePaths.length,510);assert.equal(routePaths.filter(x=>x.startsWi
 const signature=[];let pilot;
 for(const route of routePaths){
  const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');
- if(route===target)pilot=body;else signature.push(route+'\t'+(route==='articles/league-of-principalities/index.html'?em095.renderedPreservation.originalRouteSHA256:route==='articles/algonian-tri-city-kingdom/index.html'?em094.renderedPreservation.originalRouteSHA256:route==='articles/misan-republic/index.html'?em092.renderedPreservation.originalRouteSHA256:route==='articles/cradle-parliament/index.html'?em093.renderedPreservation.originalRouteSHA256:sha(bytes))+'\n');
+ if(route===target)pilot=body;else signature.push(route+'\t'+(route==='articles/dwarven-city-states/index.html'?em096.renderedPreservation.originalRouteSHA256:route==='articles/league-of-principalities/index.html'?em095.renderedPreservation.originalRouteSHA256:route==='articles/algonian-tri-city-kingdom/index.html'?em094.renderedPreservation.originalRouteSHA256:route==='articles/misan-republic/index.html'?em092.renderedPreservation.originalRouteSHA256:route==='articles/cradle-parliament/index.html'?em093.renderedPreservation.originalRouteSHA256:sha(bytes))+'\n');
  for(const marker of ['id="loretician-specialist-guide"','id="exhibit-le-iv01"','id="exhibit-le-iv02"','data-national-profile="loretician-empire"'])assert.equal(body.split(marker).length-1,route===target?1:0,route+' exact scope '+marker);
 }
 assert.equal(signature.length,record.renderedPreservation.unchangedRoutes);
@@ -32,7 +33,7 @@ const find=(n,fn)=>fn(n)?n:(n.childNodes??[]).map(x=>find(x,fn)).find(Boolean);
 const doc=parse(pilot);const cls=(n,c)=>n.attrs?.find(a=>a.name==='class')?.value.split(' ').includes(c);
 const part={prose:find(doc,n=>n.tagName==='div'&&cls(n,'prose')),infobox:find(find(doc,n=>n.tagName==='aside'&&cls(n,'article-side')),n=>n.tagName==='dl'),contents:find(doc,n=>n.tagName==='nav'&&cls(n,'article-contents'))};
 assert.deepEqual(Object.fromEntries(Object.entries(part).map(([k,v])=>[k,sha(serializeOuter(v))])),record.renderedPreservation.articleOriginalMarkupSHA256);
-console.log('EM09.1: 505 unchanged public HTML pages plus authorised subsequent baseline hashes and original pilot markup verified; EM09.5 checks all other 509 routes.');
+console.log('EM09.1: 504 unchanged public HTML pages plus authorised subsequent baseline hashes and original pilot markup verified; EM09.6 checks all other 509 routes.');
 if(process.argv.includes('--static-only'))process.exit(0);
 const server=createServer(async(req,res)=>{
  try{const url=new URL(req.url,'http://localhost');if(!url.pathname.startsWith(base))return res.writeHead(404).end();

@@ -10,25 +10,27 @@ const blob=s=>createHash('sha1').update('blob '+Buffer.byteLength(s)+'\0').updat
 const article=s=>'src/content/articles/'+s+'.md';
 const record=JSON.parse(read('sources/editorial/em09-5-league-flagship.json'));
 const baseline='1c9848fa5d0946b21cd71c0522477b778684db0e';
+const accepted='a2f929c4665916c66ea2c1af5d68d023f9acb97d';
+// CI 523 accepted; EM09.6 independently tests the entire live delta.
 test('EM09.5 exact authorised historical League-only scope, original sources, artwork and all previous flagships preserved',()=>{
  assert.equal(record.baseline,'badf2b310d47406ca7388a3d021b652727e28d27');assert.equal(record.baselineTree,baseline);assert.equal(record.baselineCI,522);
  if(process.env.CI)assert.equal(git('rev-parse',record.baseline+'^{tree}'),baseline);
  const allowed=['.github/workflows/pages.yml','scripts/check-em02-browser.mjs','scripts/check-em05-browser.mjs','scripts/check-em091-browser.mjs','scripts/check-em092-browser.mjs','scripts/check-em093-browser.mjs','scripts/check-em094-browser.mjs','scripts/check-em095-browser.mjs','scripts/check-whole-site-browser.mjs','sources/editorial/em09-5-league-flagship.json','src/components/LeagueHistoricalProfile.astro','src/components/LeagueHistoricalReferences.astro','src/components/LeagueSpecialistGuide.astro','src/lib/league-reference-presentation.mjs','src/pages/articles/[...id].astro','tests/em09-4-algonian-flagship.test.mjs','tests/em09-5-league-flagship.test.mjs'].sort();
- assert.deepEqual(record.allowedPaths,allowed);assert.deepEqual(git('diff','--name-only',baseline,'--').split('\n').sort(),allowed);
- assert.equal(git('diff','--name-only',baseline,'--','src/content/articles','public','src/data','phase-viii','sources/master-timeline','src/components/NationalProfile.astro','src/components/LoreticianNationalReferences.astro','src/components/LoreticianSpecialistGuide.astro','src/lib/loretician-reference-presentation.mjs','sources/editorial/em09-1-loretician-flagship.json','src/components/MisanNationalReferences.astro','src/components/MisanSpecialistGuide.astro','src/lib/misan-reference-presentation.mjs','sources/editorial/em09-2-misan-flagship.json','src/components/CradleInstitutionalProfile.astro','src/components/CradleNationalReferences.astro','src/components/CradleSpecialistGuide.astro','src/lib/cradle-reference-presentation.mjs','sources/editorial/em09-3-cradle-flagship.json','src/components/AlgonianNationalReferences.astro','src/components/AlgonianSpecialistGuide.astro','src/lib/algonian-reference-presentation.mjs','sources/editorial/em09-4-algonian-flagship.json'),'');
+ assert.deepEqual(record.allowedPaths,allowed);assert.deepEqual(git('diff','--name-only',baseline,accepted,'--').split('\n').sort(),allowed);
+ assert.equal(git('diff','--name-only',baseline,accepted,'--','src/content/articles','public','src/data','phase-viii','sources/master-timeline','src/components/NationalProfile.astro','src/components/LoreticianNationalReferences.astro','src/components/LoreticianSpecialistGuide.astro','src/lib/loretician-reference-presentation.mjs','sources/editorial/em09-1-loretician-flagship.json','src/components/MisanNationalReferences.astro','src/components/MisanSpecialistGuide.astro','src/lib/misan-reference-presentation.mjs','sources/editorial/em09-2-misan-flagship.json','src/components/CradleInstitutionalProfile.astro','src/components/CradleNationalReferences.astro','src/components/CradleSpecialistGuide.astro','src/lib/cradle-reference-presentation.mjs','sources/editorial/em09-3-cradle-flagship.json','src/components/AlgonianNationalReferences.astro','src/components/AlgonianSpecialistGuide.astro','src/lib/algonian-reference-presentation.mjs','sources/editorial/em09-4-algonian-flagship.json'),'');
  assert.equal(git('ls-tree','-r','--name-only',baseline,'src/content/articles').split('\n').length,498);
  const source=read(article(record.article));assert.equal(blob(source),record.articleBlob);assert.equal(record.articleBlob,'2ee73e06941a6f4ca8ad00c7aef1643f8ebac83b');
  assert.equal(source.split('\n').filter(l=>/^#{2,3} /.test(l)).length,22);
  for(const [p,expected] of Object.entries(record.sourceBlobs)){assert.equal(blob(read(p)),expected,p);assert.equal(git('rev-parse',baseline+':'+p),expected,p);}
- const template='src/pages/articles/[...id].astro';let live=read(template).trimEnd();
+ const template='src/pages/articles/[...id].astro';let live=git('show',accepted+':'+template);
  const additions=["import LeagueHistoricalProfile from '../../components/LeagueHistoricalProfile.astro';\nimport LeagueHistoricalReferences from '../../components/LeagueHistoricalReferences.astro';\nimport LeagueSpecialistGuide from '../../components/LeagueSpecialistGuide.astro';\nimport { leagueProfile } from '../../lib/league-reference-presentation.mjs';\n","{entry.id === 'league-of-principalities' && <LeagueHistoricalReferences />}","{entry.id === 'league-of-principalities' && <LeagueSpecialistGuide />}"];
  for(const a of additions){assert.equal(live.split(a).length,2);live=live.replace(a,'');}
  live=live.replace("entry.id === 'algonian-tri-city-kingdom' ? algonianProfile : entry.id === 'league-of-principalities' ? leagueProfile : undefined","entry.id === 'algonian-tri-city-kingdom' ? algonianProfile : undefined");
  live=live.replace("entry.id === 'league-of-principalities' ? <LeagueHistoricalProfile profile={nationalProfile} /> : <NationalProfile profile={nationalProfile} />","<NationalProfile profile={nationalProfile} />");
  assert.equal(live,git('show',baseline+':'+template),'only approved League opt-in');
- const workflow=read('.github/workflows/pages.yml');assert.match(workflow,/run: node scripts\/check-em095-browser\.mjs/);assert.match(workflow,/path: qa-em095\//);
+ const workflow=git('show',accepted+':.github/workflows/pages.yml');assert.match(workflow,/run: node scripts\/check-em095-browser\.mjs/);assert.match(workflow,/path: qa-em095\//);
  assert.equal(workflow.replace(/      - name: Run EM09\.5 League flagship visual checks\n[\s\S]*?(?=      - name: Preserve EM05 national exhibit evidence)/,'').trimEnd(),git('show',baseline+':.github/workflows/pages.yml'),'only additional QA stages');
- const whole=read('scripts/check-whole-site-browser.mjs');
+ const whole=git('show',accepted+':scripts/check-whole-site-browser.mjs');
  assert.equal(whole.replace("  const em095=JSON.parse(await readFile(new URL('../sources/editorial/em09-5-league-flagship.json',import.meta.url),'utf8'));\n",'').replace('...em094.allowedPaths,...em095.allowedPaths','...em094.allowedPaths').replace("'algonian-tri-city-kingdom','league-of-principalities','mermaids'","'algonian-tri-city-kingdom','mermaids'").trimEnd(),git('show',baseline+':scripts/check-whole-site-browser.mjs'),'only additional allowlist and risk sample');
  assert.deepEqual([record.canonicalCodices,record.publicRoutes,record.artworkPlacements,record.captionedVisualPlacements],[498,510,145,146]);
  assert.deepEqual(record.release,{AS10:'closed',newCanon:false,productionUnchanged:true,releaseRequiresSeparateAuthorApproval:true,civilianStateEmblem:'deferred',officialSeal:'deferred',outstandingArtworkMasterRecovery:11});
@@ -42,14 +44,14 @@ test('EM09.5 exact authorised historical League-only scope, original sources, ar
    expected=n==='094'?expected.replace("else signature.push(route+'\\t'+sha(bytes)+'\\n');","else signature.push(route+'\\t'+("+substitute+"sha(bytes))+'\\n');"):expected.replace("else signature.push(route+'\\t'+(","else signature.push(route+'\\t'+("+substitute);
    expected=expected.replace(/record\.renderedPreservation\.unchangedRouteSHA256,'[^']+'/, "record.renderedPreservation.unchangedRouteSHA256,'EM09."+n.at(-1)+" historical signature preserved with approved subsequent pilot baseline hashes'");
    expected=expected.replace(/console\.log\('EM09\.[1234]: [^\n]+original [^\n]+verified[^\n]*'\);/,"console.log('EM09."+n.at(-1)+": "+count+" unchanged public HTML pages plus authorised subsequent baseline hashes and original pilot markup verified; EM09.5 checks all other 509 routes.');");
-   assert.equal(read(p).trimEnd(),expected,p+' earlier gates unchanged');
+   assert.equal(git('show',accepted+':'+p),expected,p+' earlier gates unchanged');
  }
  for(const n of ['02','05']){
    const p='scripts/check-em'+n+'-browser.mjs',prior=git('show',baseline+':'+p);
    const prefix="await page.goto(origin+base+'articles/league-of-principalities/');";
    const next="await page.goto(origin+base+'articles/dwarven-city-states/');";
    const positive=n==='02'?"assert.equal(await page.locator('.article-layout').getAttribute('data-national-profile'),'league-of-principalities');assert.equal(await page.locator('.national-profile').count(),1);assert.equal(await page.locator('.national-fact-list th[scope=\"row\"]').count(),12);":"assert.deepEqual(await page.locator('.national-exhibit').evaluateAll(ns=>ns.map(n=>n.dataset.exhibitId)),['LP-IV01','LP-ORG','LP-TRANS']);";
-   assert.equal(read(p).trimEnd(),prior.replace(prefix,prefix+positive+next),'positive League gate; untouched Dwarven negative control');
+   assert.equal(git('show',accepted+':'+p),prior.replace(prefix,prefix+positive+next),'positive League gate; untouched Dwarven negative control');
  }
 });
 test('EM09.5 12 source-backed facts, 10 canonical chronology anchors, historical territorial distinctions and 19 specialist references',()=>{

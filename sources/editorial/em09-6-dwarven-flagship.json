@@ -1,0 +1,759 @@
+{
+  "stage": "EM09.6 Dwarven City-States Flagship Enhancement",
+  "option": "C",
+  "baseline": "65eae138786804d759db8282d01a0b62ad403a5d",
+  "baselineTree": "a2f929c4665916c66ea2c1af5d68d023f9acb97d",
+  "baselineCI": 523,
+  "productionBaseline": "cd9be80907231d0ee98d0e0a60ed4a1d7305dbd0",
+  "article": "dwarven-city-states",
+  "articleBlob": "60d0d0d803d204cd00124cc0a0d6cd5c6459b584",
+  "sourceBlobs": {
+    "src/content/articles/age-of-catastrophe.md": "360611f7bcc26b830c056ed8cd5ec8da719a5f8b",
+    "src/content/articles/algonian-tri-city-kingdom.md": "5b3e0de86f8c28ebc250e0802ed4bd55d5008f48",
+    "src/content/articles/archon-dwarven-commercial-and-industrial-relations.md": "49080a87f5b982078af62d1c4921ec06cde5b193",
+    "src/content/articles/archon-dwarven-relations.md": "15d3b295dbe98fc42fd15a77b8fe96a50d99a111",
+    "src/content/articles/atlas-of-the-known-world.md": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+    "src/content/articles/automobiles.md": "c1f239c4a61c13ca1067a7ff1317633dfd685ca8",
+    "src/content/articles/continental-industrial-interdependence.md": "cfdadfb997754801c8aa8d8d2435a230b89fc9de",
+    "src/content/articles/council-of-city-elders.md": "71f5500863b1c02cf0c428bda07e4089d05c4335",
+    "src/content/articles/cradle-parliament.md": "9766d67b193df6e8a2503076d0c9fdc5be26698d",
+    "src/content/articles/dwarven-city-states.md": "60d0d0d803d204cd00124cc0a0d6cd5c6459b584",
+    "src/content/articles/dwarven-communal-militias.md": "955c70bdddbcd657c9f2aa893d563e02d4c79b9b",
+    "src/content/articles/dwarven-defensive-equipment.md": "cfc6ccb9ecbd870dafaf1dde6bc30e4e07b72fda",
+    "src/content/articles/dwarven-historical-chronology.md": "124e0c1b4f71661a56b3267e53937b1ae669ef4d",
+    "src/content/articles/dwarven-manufacturing-and-metallurgy.md": "f0c1d3ccd0ccc93987f5ced39cb3769a3760d147",
+    "src/content/articles/dwarven-railways.md": "2d54497b3c80f003d31931b17010f98242f5096e",
+    "src/content/articles/dwarves.md": "e04dd7c8755a02f90719d0c38090f8d538631947",
+    "src/content/articles/forusins.md": "2802d1fe4fc1309b85ea559efa3c7891110fcecf",
+    "src/content/articles/geography-of-the-known-world.md": "aebb2bfa3296b0162545bb482cd9ab43fd871320",
+    "src/content/articles/great-human-diaspora.md": "b10c96a350fbb1cce6f1288d47676c232e4ab796",
+    "src/content/articles/lekoa.md": "43a8dabf857f147f4a58a1130108a8818af051d7",
+    "src/content/articles/misan-republic.md": "1da4adc7f7d3c5861a66626fd48b5f34ff8a5d74",
+    "src/content/articles/ozimanthus.md": "0a10fcc99ca12d963a9f6d60c02b77ff13c57946",
+    "src/content/articles/the-wall.md": "55ee47970daeecc8d0432025613344e297de5fcf",
+    "src/data/timeline.json": "76b205bb4cc583c5b051d2530cda2354e21fa428"
+  },
+  "canonicalCodices": 498,
+  "publicRoutes": 510,
+  "artworkPlacements": 145,
+  "captionedVisualPlacements": 146,
+  "profile": {
+    "referenceYear": "1762 A.Di.",
+    "atlas": "atlas-of-the-known-world",
+    "media": [],
+    "groups": [
+      {
+        "title": "Political organisation",
+        "rows": [
+          {
+            "label": "Political structure",
+            "value": "Autonomous city-states",
+            "source": "dwarven-city-states",
+            "evidence": "Individual Dwarven city-states retain political independence."
+          },
+          {
+            "label": "Local government",
+            "value": "Councils of Elders",
+            "source": "dwarven-city-states",
+            "evidence": "Local Councils of Elders govern individual communities"
+          },
+          {
+            "label": "Inter-city institution",
+            "value": "Council of City Elders",
+            "source": "council-of-city-elders",
+            "evidence": "inter-city deliberative institution of Dwarven civilisation"
+          },
+          {
+            "label": "Collective authority",
+            "value": "Situational; affected cities accept decisions",
+            "source": "council-of-city-elders",
+            "evidence": "A Council's decision applies to the particular situation it was convened to address."
+          }
+        ]
+      },
+      {
+        "title": "Society and geography",
+        "rows": [
+          {
+            "label": "Principal people",
+            "value": "Dwarves",
+            "source": "dwarven-city-states",
+            "evidence": "\"Principal people\": \"Dwarves\""
+          },
+          {
+            "label": "Settlements",
+            "value": "Predominantly subterranean; surface cities",
+            "source": "dwarven-city-states",
+            "evidence": "\"Principal settlements\": \"Predominantly subterranean; additional surface settlements\""
+          },
+          {
+            "label": "Surface emergence",
+            "value": "3000 B.A.",
+            "source": "dwarven-city-states",
+            "evidence": "in 3000 B.A. brought Dwarven communities into the collective historical awareness of surface peoples"
+          },
+          {
+            "label": "Human communities",
+            "value": "Integrated in some cities; local arrangements vary",
+            "source": "dwarven-city-states",
+            "evidence": "Adoption into some communities does not establish a universal legal status for Humans across all Dwarven cities."
+          }
+        ]
+      },
+      {
+        "title": "Economy and external relations",
+        "rows": [
+          {
+            "label": "Smithing traditions",
+            "value": "Ozimanthus, Forusins and Lekoa",
+            "source": "dwarven-city-states",
+            "evidence": "\"Manufacturing traditions\": \"Ozimanthus, Forusins and Lekoa\""
+          },
+          {
+            "label": "Transport",
+            "value": "Underground railways and surface automobiles",
+            "source": "dwarven-city-states",
+            "evidence": "The development of railway engines contributed to the invention of [automobiles]"
+          },
+          {
+            "label": "Defence",
+            "value": "Local communal militias",
+            "source": "dwarven-communal-militias",
+            "evidence": "title: \"Dwarven Communal Militias\""
+          },
+          {
+            "label": "External relations",
+            "value": "Independent commercial and diplomatic relationships",
+            "source": "council-of-city-elders",
+            "evidence": "Individual cities may nevertheless enter contracts, establish diplomatic relationships and participate in foreign affairs independently."
+          }
+        ]
+      }
+    ]
+  },
+  "chronology": [
+    {
+      "date": "c. 7000 B.A.",
+      "title": "The Amalgamation",
+      "events": [
+        {
+          "id": "event-002",
+          "title": "The Amalgamation",
+          "date": "c. 7000 B.A."
+        }
+      ],
+      "note": "The destruction of subterranean cities isolates surviving communities, beginning the Great Dwarven Diaspora."
+    },
+    {
+      "date": "6500–6000 B.A.; 6300–6000 B.A.",
+      "title": "The Reconstruction of Civilisation",
+      "events": [
+        {
+          "id": "event-005",
+          "title": "The Reconstruction of Civilisation",
+          "date": "6500–6000 B.A."
+        },
+        {
+          "id": "event-007",
+          "title": "The First Reconstructed Dwarven Cities",
+          "date": "6300–6000 B.A."
+        }
+      ],
+      "note": "Excavation reunites communities and allows metallurgical knowledge to be shared. Permanent city-states and local Councils of Elders emerge."
+    },
+    {
+      "date": "4500 B.A.",
+      "title": "The Expansion of the Council of City Elders",
+      "events": [
+        {
+          "id": "event-015",
+          "title": "The Expansion of the Council of City Elders",
+          "date": "4500 B.A."
+        }
+      ],
+      "note": "Inter-city assemblies become a recognised institution for deliberation without establishing a central government."
+    },
+    {
+      "date": "3000 B.A.; 2900–2700 B.A.",
+      "title": "The Great Dwarven Emergence",
+      "events": [
+        {
+          "id": "event-023",
+          "title": "The Great Dwarven Emergence",
+          "date": "3000 B.A."
+        },
+        {
+          "id": "event-025",
+          "title": "The First Dwarven Surface City-States",
+          "date": "2900–2700 B.A."
+        }
+      ],
+      "note": "Excavation parties reach the surface in 3000 B.A. Trading outposts later become permanent surface settlements, some attaining political independence."
+    },
+    {
+      "date": "30 B.A.; 25–5 B.A.",
+      "title": "The Formation of Aurora's Alliance",
+      "events": [
+        {
+          "id": "event-055",
+          "title": "The Formation of Aurora's Alliance",
+          "date": "30 B.A."
+        },
+        {
+          "id": "event-058",
+          "title": "The Construction of the Great Wall",
+          "date": "25–5 B.A."
+        }
+      ],
+      "note": "Dwarven communities join Aurora’s alliance and contribute metallurgy, structural materials and specialised components to the Wall."
+    },
+    {
+      "date": "347 A.Di.",
+      "title": "The Expansion of Dwarven Communities Abroad",
+      "events": [
+        {
+          "id": "event-080",
+          "title": "The Expansion of Dwarven Communities Abroad",
+          "date": "347 A.Di."
+        }
+      ],
+      "note": "Artisans and merchants establish communities in Misan and the former Daelilai sphere; these populations are distinct from the independent Dwarven cities."
+    },
+    {
+      "date": "592–648 A.Di.; 704 A.Di.",
+      "title": "The Standardisation of Dwarven Engineering",
+      "events": [
+        {
+          "id": "event-094",
+          "title": "The Standardisation of Dwarven Engineering",
+          "date": "592–648 A.Di."
+        },
+        {
+          "id": "event-102",
+          "title": "The First Dwarven Mechanised Production Complexes",
+          "date": "704 A.Di."
+        }
+      ],
+      "note": "Common measurements and manufacturing standards precede the integration of ordinary industrial processes; extraordinary smithing still requires qualified craftsmen."
+    },
+    {
+      "date": "817 A.Di.; 864–913 A.Di.",
+      "title": "The First Powered Underground Railways",
+      "events": [
+        {
+          "id": "event-111",
+          "title": "The First Powered Underground Railways",
+          "date": "817 A.Di."
+        },
+        {
+          "id": "event-118",
+          "title": "The Expansion of Dwarven Passenger Railways",
+          "date": "864–913 A.Di."
+        }
+      ],
+      "note": "Powered railways initially serve industry. Passenger services subsequently expand, and neighbouring cities negotiate common specifications."
+    },
+    {
+      "date": "890–960 A.Di.",
+      "title": "The Deepening of Algonian–Dwarven Relations",
+      "events": [
+        {
+          "id": "event-120",
+          "title": "The Deepening of Algonian–Dwarven Relations",
+          "date": "890–960 A.Di."
+        }
+      ],
+      "note": "Trade, diplomacy and technical cooperation deepen relations with Algonia."
+    },
+    {
+      "date": "1368 A.Di.",
+      "title": "The First Practical Dwarven Automobile",
+      "events": [
+        {
+          "id": "event-146",
+          "title": "The First Practical Dwarven Automobile",
+          "date": "1368 A.Di."
+        }
+      ],
+      "note": "The first practical Dwarven automobile supports surface travel, trade and engineering expeditions."
+    },
+    {
+      "date": "1734 A.Di.",
+      "title": "The Strengthening of Algonian–Dwarven Friendship",
+      "events": [
+        {
+          "id": "event-188",
+          "title": "The Strengthening of Algonian–Dwarven Friendship",
+          "date": "1734 A.Di."
+        }
+      ],
+      "note": "Diplomatic and commercial friendship with Algonia is reaffirmed."
+    },
+    {
+      "date": "1754 A.Di.",
+      "title": "The Council of Industrial Cooperation",
+      "events": [
+        {
+          "id": "event-194",
+          "title": "The Council of Industrial Cooperation",
+          "date": "1754 A.Di."
+        }
+      ],
+      "note": "City representatives establish agreements on standards, transport compatibility and commerce without diminishing local autonomy."
+    },
+    {
+      "date": "1758 A.Di.",
+      "title": "The Continuing Search",
+      "events": [
+        {
+          "id": "event-197",
+          "title": "The Continuing Search",
+          "date": "1758 A.Di."
+        }
+      ],
+      "note": "Excavation expeditions discover further remains of settlements lost during the Diaspora, continuing the communal obligation to remember the dead."
+    }
+  ],
+  "organisation": {
+    "title": "Local autonomy and collective deliberation",
+    "note": "Local Councils administer individual cities. The Council of City Elders is convened for a particular shared concern rather than functioning as a standing national legislature.",
+    "items": [
+      {
+        "label": "Flag-bearers",
+        "role": "Exemplars rather than rulers; candidates undergo a trial involving communion with stone. Local Councils interpret their actions as guidance."
+      },
+      {
+        "label": "Elders",
+        "role": "Recognised for exceptional mastery, not age alone. Participation in local deliberation is voluntary; unresolved matters are referred to communal consensus."
+      },
+      {
+        "label": "Local Council of Elders",
+        "role": "Governs the individual city according to local arrangements."
+      },
+      {
+        "label": "Council of City Elders",
+        "role": "Any city may convene a Council on a shared matter. Each city has equal speaking rights; attendance is voluntary."
+      }
+    ],
+    "caveat": "Affected cities accept and follow the resulting decision, including cities that decline to attend. Authority applies to the particular matter, not to a permanent chain of command. This differs from the generally advisory recommendations of the Cradle Parliament.",
+    "links": [
+      {
+        "source": "dwarven-city-states",
+        "label": "Dwarven City-States",
+        "href": "/Galatonia/articles/dwarven-city-states/"
+      },
+      {
+        "source": "council-of-city-elders",
+        "label": "Council of City Elders",
+        "href": "/Galatonia/articles/council-of-city-elders/"
+      },
+      {
+        "source": "cradle-parliament",
+        "label": "Cradle Parliament",
+        "href": "/Galatonia/articles/cradle-parliament/"
+      }
+    ],
+    "evidence": [
+      {
+        "source": "dwarven-city-states",
+        "excerpt": "Flag-bearers are exemplars rather than rulers."
+      },
+      {
+        "source": "dwarven-city-states",
+        "excerpt": "Candidates undergo a mysterious trial involving communion with stone"
+      },
+      {
+        "source": "dwarven-city-states",
+        "excerpt": "Eldership rests upon exceptional mastery and recognition of expertise rather than age alone."
+      },
+      {
+        "source": "dwarven-city-states",
+        "excerpt": "when deliberation cannot produce a compromise, a matter is referred to communal consensus."
+      },
+      {
+        "source": "council-of-city-elders",
+        "excerpt": "The local Council of Elders governs a single city, whereas the Council of City Elders deliberates on matters affecting multiple cities."
+      },
+      {
+        "source": "council-of-city-elders",
+        "excerpt": "Every city-state has an equal right to speak, be heard and present its position, regardless of its size or influence."
+      },
+      {
+        "source": "council-of-city-elders",
+        "excerpt": "Voluntary attendance must therefore be distinguished from optional compliance."
+      },
+      {
+        "source": "dwarven-city-states",
+        "excerpt": "generally advisory recommendations of the [Cradle Parliament]"
+      }
+    ]
+  },
+  "manufacturing": {
+    "title": "Smithing, manufacture and transport",
+    "note": "Three ancestral manufacturing disciplines form the basis of Dwarven industry. Their ancestral associations do not restrict practice exclusively to the originating people.",
+    "traditions": [
+      {
+        "source": "ozimanthus",
+        "label": "Ozimanthus",
+        "href": "/Galatonia/articles/ozimanthus/",
+        "role": "Runic Smithing"
+      },
+      {
+        "source": "forusins",
+        "label": "Forusins",
+        "href": "/Galatonia/articles/forusins/",
+        "role": "Mana Imbuement"
+      },
+      {
+        "source": "lekoa",
+        "label": "Lekoa",
+        "href": "/Galatonia/articles/lekoa/",
+        "role": "Composite Smithing"
+      }
+    ],
+    "technology": [
+      {
+        "source": "dwarven-manufacturing-and-metallurgy",
+        "label": "Dwarven Manufacturing and Metallurgy",
+        "href": "/Galatonia/articles/dwarven-manufacturing-and-metallurgy/",
+        "role": "Mechanisation assists ordinary processes; extraordinary materials still require specialised craftsmanship and qualified smiths."
+      },
+      {
+        "source": "dwarven-railways",
+        "label": "Dwarven Railways",
+        "href": "/Galatonia/articles/dwarven-railways/",
+        "role": "Underground railways serve industrial and residential districts. Common inter-city specifications are negotiated between neighbouring cities."
+      },
+      {
+        "source": "automobiles",
+        "label": "Automobiles",
+        "href": "/Galatonia/articles/automobiles/",
+        "role": "Surface vehicles extend commerce and engineering beyond fixed railways."
+      }
+    ],
+    "caveat": "Shared production standards and transport agreements demonstrate cooperation between independent communities, not political union.",
+    "links": [
+      {
+        "source": "ozimanthus",
+        "label": "Ozimanthus",
+        "href": "/Galatonia/articles/ozimanthus/"
+      },
+      {
+        "source": "forusins",
+        "label": "Forusins",
+        "href": "/Galatonia/articles/forusins/"
+      },
+      {
+        "source": "lekoa",
+        "label": "Lekoa",
+        "href": "/Galatonia/articles/lekoa/"
+      },
+      {
+        "source": "dwarven-manufacturing-and-metallurgy",
+        "label": "Dwarven Manufacturing and Metallurgy",
+        "href": "/Galatonia/articles/dwarven-manufacturing-and-metallurgy/"
+      },
+      {
+        "source": "dwarven-railways",
+        "label": "Dwarven Railways",
+        "href": "/Galatonia/articles/dwarven-railways/"
+      },
+      {
+        "source": "automobiles",
+        "label": "Automobiles",
+        "href": "/Galatonia/articles/automobiles/"
+      }
+    ],
+    "evidence": [
+      {
+        "source": "dwarven-city-states",
+        "excerpt": "| [Ozimanthus](/Galatonia/articles/ozimanthus/) | Runic Smithing |"
+      },
+      {
+        "source": "dwarven-city-states",
+        "excerpt": "| [Forusins](/Galatonia/articles/forusins/) | Mana Imbuement |"
+      },
+      {
+        "source": "dwarven-city-states",
+        "excerpt": "| [Lekoa](/Galatonia/articles/lekoa/) | Composite Smithing |"
+      },
+      {
+        "source": "dwarven-city-states",
+        "excerpt": "practice is not restricted exclusively to the originating people."
+      },
+      {
+        "source": "dwarven-city-states",
+        "excerpt": "specialised craftsmanship remains essential"
+      },
+      {
+        "source": "dwarven-city-states",
+        "excerpt": "Neighbouring cities negotiated common specifications for inter-city travel"
+      },
+      {
+        "source": "dwarven-city-states",
+        "excerpt": "which were initially developed for surface transportation."
+      }
+    ]
+  },
+  "geography": {
+    "title": "Regional atlas and settlement networks",
+    "note": "A concentration of Dwarven settlements lies in the southeastern mountains of the documented continent. The city-states remain predominantly subterranean; surface settlements facilitate commerce, transportation and diplomacy with neighbouring peoples.",
+    "items": [
+      {
+        "label": "Surface atlas",
+        "role": "Gold crosses identify individual settlement locations or concentrations, not a unified national territory."
+      },
+      {
+        "label": "Subterranean communities",
+        "role": "The mapped concentration does not establish the full underground extent of Dwarven civilisation."
+      },
+      {
+        "label": "Dwarven communities abroad",
+        "role": "Dwarven populations within other civilisations are distinct from the independent city-states."
+      }
+    ],
+    "links": [
+      {
+        "source": "atlas-of-the-known-world",
+        "label": "Atlas of the Known World",
+        "href": "/Galatonia/articles/atlas-of-the-known-world/"
+      },
+      {
+        "source": "geography-of-the-known-world",
+        "label": "Geography of the Known World",
+        "href": "/Galatonia/articles/geography-of-the-known-world/"
+      },
+      {
+        "source": "dwarven-railways",
+        "label": "Dwarven Railways",
+        "href": "/Galatonia/articles/dwarven-railways/"
+      },
+      {
+        "source": "dwarves",
+        "label": "Dwarves",
+        "href": "/Galatonia/articles/dwarves/"
+      },
+      {
+        "source": "archon-dwarven-relations",
+        "label": "Archon–Dwarven Relations",
+        "href": "/Galatonia/articles/archon-dwarven-relations/"
+      }
+    ],
+    "evidence": [
+      {
+        "source": "geography-of-the-known-world",
+        "excerpt": "A concentration of Dwarven settlements is associated with the southeastern mountainous region of the documented continent."
+      },
+      {
+        "source": "atlas-of-the-known-world",
+        "excerpt": "These symbols identify the locations or concentrations of independent Dwarven settlements rather than the territory of a unified Dwarven nation."
+      },
+      {
+        "source": "geography-of-the-known-world",
+        "excerpt": "the southeastern concentration of mapped cities does not establish the full extent of their underground communities."
+      },
+      {
+        "source": "geography-of-the-known-world",
+        "excerpt": "Surface settlements facilitate trade, transportation and diplomatic interaction with neighbouring civilisations."
+      },
+      {
+        "source": "dwarven-city-states",
+        "excerpt": "Dwarven citizens of the Sphere are distinct from the independent communities of the Dwarven city-states."
+      }
+    ]
+  },
+  "guide": [
+    {
+      "title": "History and peoples",
+      "links": [
+        {
+          "source": "dwarves",
+          "label": "Dwarves",
+          "href": "/Galatonia/articles/dwarves/"
+        },
+        {
+          "source": "dwarven-historical-chronology",
+          "label": "Dwarven Historical Chronology",
+          "href": "/Galatonia/articles/dwarven-historical-chronology/"
+        },
+        {
+          "source": "age-of-catastrophe",
+          "label": "The Age of Catastrophe",
+          "href": "/Galatonia/articles/age-of-catastrophe/"
+        },
+        {
+          "source": "great-human-diaspora",
+          "label": "The Great Human Diaspora",
+          "href": "/Galatonia/articles/great-human-diaspora/"
+        }
+      ]
+    },
+    {
+      "title": "Political institutions",
+      "links": [
+        {
+          "source": "council-of-city-elders",
+          "label": "Council of City Elders",
+          "href": "/Galatonia/articles/council-of-city-elders/"
+        },
+        {
+          "source": "cradle-parliament",
+          "label": "Cradle Parliament",
+          "href": "/Galatonia/articles/cradle-parliament/"
+        }
+      ]
+    },
+    {
+      "title": "Manufacturing and metallurgy",
+      "links": [
+        {
+          "source": "ozimanthus",
+          "label": "Ozimanthus",
+          "href": "/Galatonia/articles/ozimanthus/"
+        },
+        {
+          "source": "forusins",
+          "label": "Forusins",
+          "href": "/Galatonia/articles/forusins/"
+        },
+        {
+          "source": "lekoa",
+          "label": "Lekoa",
+          "href": "/Galatonia/articles/lekoa/"
+        },
+        {
+          "source": "dwarven-manufacturing-and-metallurgy",
+          "label": "Dwarven Manufacturing and Metallurgy",
+          "href": "/Galatonia/articles/dwarven-manufacturing-and-metallurgy/"
+        }
+      ]
+    },
+    {
+      "title": "Geography",
+      "links": [
+        {
+          "source": "atlas-of-the-known-world",
+          "label": "Atlas of the Known World",
+          "href": "/Galatonia/articles/atlas-of-the-known-world/"
+        },
+        {
+          "source": "geography-of-the-known-world",
+          "label": "Geography of the Known World",
+          "href": "/Galatonia/articles/geography-of-the-known-world/"
+        },
+        {
+          "source": "the-wall",
+          "label": "The Wall",
+          "href": "/Galatonia/articles/the-wall/"
+        }
+      ]
+    },
+    {
+      "title": "Transportation",
+      "links": [
+        {
+          "source": "dwarven-railways",
+          "label": "Dwarven Railways",
+          "href": "/Galatonia/articles/dwarven-railways/"
+        },
+        {
+          "source": "automobiles",
+          "label": "Automobiles",
+          "href": "/Galatonia/articles/automobiles/"
+        }
+      ]
+    },
+    {
+      "title": "Defence",
+      "links": [
+        {
+          "source": "dwarven-communal-militias",
+          "label": "Dwarven Communal Militias",
+          "href": "/Galatonia/articles/dwarven-communal-militias/"
+        },
+        {
+          "source": "dwarven-defensive-equipment",
+          "label": "Dwarven Defensive Equipment",
+          "href": "/Galatonia/articles/dwarven-defensive-equipment/"
+        }
+      ]
+    },
+    {
+      "title": "International relations and trade",
+      "links": [
+        {
+          "source": "archon-dwarven-relations",
+          "label": "Archon–Dwarven Relations",
+          "href": "/Galatonia/articles/archon-dwarven-relations/"
+        },
+        {
+          "source": "archon-dwarven-commercial-and-industrial-relations",
+          "label": "Archon–Dwarven Commercial and Industrial Relations",
+          "href": "/Galatonia/articles/archon-dwarven-commercial-and-industrial-relations/"
+        },
+        {
+          "source": "algonian-tri-city-kingdom",
+          "label": "Algonian Tri-City Kingdom",
+          "href": "/Galatonia/articles/algonian-tri-city-kingdom/"
+        },
+        {
+          "source": "misan-republic",
+          "label": "Misan Republic",
+          "href": "/Galatonia/articles/misan-republic/"
+        },
+        {
+          "source": "continental-industrial-interdependence",
+          "label": "Continental Industrial Interdependence",
+          "href": "/Galatonia/articles/continental-industrial-interdependence/"
+        }
+      ]
+    }
+  ],
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-em02-browser.mjs",
+    "scripts/check-em05-browser.mjs",
+    "scripts/check-em091-browser.mjs",
+    "scripts/check-em092-browser.mjs",
+    "scripts/check-em093-browser.mjs",
+    "scripts/check-em094-browser.mjs",
+    "scripts/check-em095-browser.mjs",
+    "scripts/check-em096-browser.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/em09-6-dwarven-flagship.json",
+    "src/components/DwarvenCivilisationProfile.astro",
+    "src/components/DwarvenReferences.astro",
+    "src/components/DwarvenSpecialistGuide.astro",
+    "src/lib/dwarven-reference-presentation.mjs",
+    "src/pages/articles/[...id].astro",
+    "tests/em09-5-league-flagship.test.mjs",
+    "tests/em09-6-dwarven-flagship.test.mjs"
+  ],
+  "release": {
+    "AS10": "closed",
+    "newCanon": false,
+    "productionUnchanged": true,
+    "releaseRequiresSeparateAuthorApproval": true,
+    "civilianStateEmblem": "deferred",
+    "officialSeal": "deferred",
+    "outstandingArtworkMasterRecovery": 11
+  },
+  "renderedPreservation": {
+    "unchangedRoutes": 509,
+    "unchangedRouteSHA256": "4f53b09558b8cc8b0c8c912ae5c759825e0bf23882e62e3bead9e9e08667e273",
+    "originalRouteSHA256": "b239e3f28227643751647cb5330ba8777d817b3ff214769608ab802fe34e0922",
+    "loreticianRouteSHA256": "5841b21cd0b0663863523984b11426ecfc45de460bf8d76d56b359f3bbc4085e",
+    "misanRouteSHA256": "d2f7f0eb3c0fbc26cf1a6a536bca24e12785198de28341ccdb60d7e4921d7db4",
+    "cradleRouteSHA256": "accdbf5caa637d10484a3a9bb9126af048619eb439bd18e27f46074c03710b24",
+    "algonianRouteSHA256": "d4bd45ef9cac6ec0a22b32b5f667eb68066f66428be9f104622c4b2727bffe7b",
+    "leagueRouteSHA256": "9f13c084c3e7101e3e9fdd3f5c3417cb0263a02efe963c8a761a394101143752",
+    "archonRouteSHA256": "b891e3d1aff715ff36347dc7b6a1b25173217c12892a07900b04c5a047eba238",
+    "articleOriginalMarkupSHA256": {
+      "prose": "c631e715f27a4cc3b53cab37fed5ed2f3b5d8ee0231dfc215501f9867b9539b5",
+      "infobox": "ca115beef71d0b0abe6b9e9c69703ef50daf4367d2bd7eecaa6ce621f5e8b257",
+      "contents": "bd824c6696c7e5d995b7d953efd755f56a0d636117c27e6cdf76960240b48846",
+      "lead": "890acd3746e46d46a0e3a6e45cb052c0454a633e80738f9f41ef95ed7bd60e7a",
+      "related": "bb1a8abfdd8a04b121cf6ed3d398164c7f2d60051c5be3c2a8da6fb0f9394089"
+    }
+  }
+}
