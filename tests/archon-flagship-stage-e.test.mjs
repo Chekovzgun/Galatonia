@@ -15,6 +15,7 @@ const blob=s=>createHash('sha1').update('blob '+Buffer.byteLength(s)+'\0').updat
 const names=s=>s.trim()?s.trim().split('\n').sort():[];
 const unique=a=>[...new Set(a)].sort();
 const r=json('sources/editorial/archon-flagship-stage-e.json');
+const acceptedTree='4f8be993c3b8f3e9a2d2d298db1b512d6e52bb20',acceptedHead='ca097e78c5a0895fd51f7434bfe62a2a1016baa2';
 const base='41b80eca42568460689d98226b545031944b9897',head='ac0ac611d11b81afce62ff52aff37feb7088ac90',prod='188377a4a3834da277b3fcd64dcee4667fc41bc3',prodHead='ff550c150e66fb6e4f0bbfd081d1008102aca571';
 test('Flagship Stage E: immutable exact-head acceptance, consolidation of all 38 revision areas, publication unchanged and all protected assets retained',()=>{
  assert.equal(r.stage,'E');assert.equal(r.option,'C');assert.equal(r.baseline,head);assert.equal(r.baselineTree,base);assert.equal(r.baselineCI,515);assert.equal(r.productionBaseline,prodHead);assert.equal(r.productionBaselineTree,prod);
@@ -42,13 +43,14 @@ test('Flagship Stage E: immutable exact-head acceptance, consolidation of all 38
  if(process.env.CI)assert.equal(git('rev-parse',prodHead+'^{tree}').trim(),prod);
  assert.equal(new Set(r.stages.flatMap(s=>s.ids)).size,38);
  const allowed=['scripts/check-em05-browser.mjs','scripts/check-whole-site-browser.mjs','sources/editorial/archon-flagship-stage-e.json','tests/archon-flagship-stage-d.test.mjs','tests/archon-flagship-stage-e.test.mjs'].sort();
- assert.deepEqual(r.allowedPaths,allowed);assert.deepEqual(names(git('diff','--name-only',base,'--')),allowed);
+ if(process.env.CI)assert.equal(git('rev-parse',acceptedHead+'^{tree}').trim(),acceptedTree);
+ assert.deepEqual(r.allowedPaths,allowed);assert.deepEqual(names(git('diff','--name-only',base,acceptedTree,'--')),allowed);
  assert.deepEqual(r.priorAllowedPaths,unique(records.flatMap(v=>v.allowedPaths)));assert.equal(r.priorAllowedPaths.length,23);
  assert.deepEqual(r.priorAllowedPaths,names(git('diff','--name-only',prod,base,'--')));
  assert.deepEqual(r.consolidatedAllowedPaths,unique([...r.priorAllowedPaths,...allowed]));assert.equal(r.consolidatedAllowedPaths.length,25);
- assert.deepEqual(names(git('diff','--name-only',prod,'--')),r.consolidatedAllowedPaths);
+ assert.deepEqual(names(git('diff','--name-only',prod,acceptedTree,'--')),r.consolidatedAllowedPaths);
  assert.deepEqual(r.publicProductPaths,['src/components/HistoricalReferenceGuide.astro','src/components/NationalExhibits.astro','src/content/articles/archon-sphere.md','src/lib/archon-reference-presentation.mjs','src/lib/national-profiles.mjs']);
- assert.equal(git('diff','--name-only',base,'--','src','public','phase-viii','.github'),'','no Stage E product change');
+ assert.equal(git('diff','--name-only',base,acceptedTree,'--','src','public','phase-viii','.github'),'','no Stage E product change');
  const protectedPaths=['public','src/data','phase-viii','sources/master-timeline','src/lib/em06-public-artwork.mjs','src/lib/visual-captions.mjs','sources/editorial/in-world-visual-captions.json','sources/editorial/as09-6-master-recovery.json','sources/editorial/as09-post-release-removal.json'];
  assert.deepEqual(r.protectedSnapshotPaths,protectedPaths);
  const protectedTree=git('ls-tree','-r',base,'--',...protectedPaths);

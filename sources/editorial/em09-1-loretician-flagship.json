@@ -1,0 +1,392 @@
+{
+  "stage": "EM09.1",
+  "option": "C",
+  "productionBaseline": "cd9be80907231d0ee98d0e0a60ed4a1d7305dbd0",
+  "productionTree": "4f8be993c3b8f3e9a2d2d298db1b512d6e52bb20",
+  "productionCI": 517,
+  "productionRun": 50999088278,
+  "article": "loretician-empire",
+  "articleBlob": "56a5c2533cb183a1f836275f0dfc9b64eba28653",
+  "sourceBlobs": {
+    "src/content/articles/aglecian-mountain-range.md": "58220113dfb7a2d4a3aaa220ed761b8f9090036d",
+    "src/content/articles/archon-loretician-frontier-disputes.md": "a19a0ade706e5e62db4f24e32b4ba2f250cbfeac",
+    "src/content/articles/archon-loretician-relations.md": "1108f49b9247a109ab55734022359a88e0adcf0b",
+    "src/content/articles/armistice-of-1620.md": "796c77f4b67874d857e70cc1d8c98a5bd1fdcb22",
+    "src/content/articles/atlas-of-the-known-world.md": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+    "src/content/articles/daelilai.md": "464ee76276596f136ec7487f5719edf469e7217d",
+    "src/content/articles/direwolf-forests.md": "485c0b9054ab69212e79ec0407fc29c1a041eac9",
+    "src/content/articles/elves.md": "e5837945805bc292e28c9a26ac10ce5de2b7bead",
+    "src/content/articles/formulaic-magic.md": "79dbb077743e98db833d217f4678a2995908b0e6",
+    "src/content/articles/geography-of-the-known-world.md": "aebb2bfa3296b0162545bb482cd9ab43fd871320",
+    "src/content/articles/gorgonian-faith.md": "5e9e6e80bd7f8f824b86b7811f354526945818ec",
+    "src/content/articles/incantation-magic.md": "24e8ef8f0ab2a84d995bad3bcbf97ed17d3fd17e",
+    "src/content/articles/inked-magic.md": "5576c91a2f3df1fa52283e02d8fafb54b95ba261",
+    "src/content/articles/lorelei-conclaves.md": "882e069a74617803c8567e26a475c4e261f7e545",
+    "src/content/articles/loretician-archon-arms-race.md": "685a80c742db4025051e8acc6e9fcc8f3068e6b2",
+    "src/content/articles/loretician-empire.md": "56a5c2533cb183a1f836275f0dfc9b64eba28653",
+    "src/content/articles/loretician-military-institutions.md": "22da3ffe11c7ac79a7561d806e9daff9787cc139",
+    "src/content/articles/lumos.md": "bb8929392e9ac4e6ced291ec9d14fad65bb5b559",
+    "src/content/articles/mana-density-mapping.md": "910d24a8ca859c437df0161b7ef373874f860068",
+    "src/content/articles/post-war-archon-loretician-relations.md": "f5d49646f0a8b39dacf5580da585ff00e5d74c0a",
+    "src/data/timeline.json": "76b205bb4cc583c5b051d2530cda2354e21fa428"
+  },
+  "canonicalCodices": 498,
+  "publicRoutes": 510,
+  "artworkPlacements": 145,
+  "captionedVisualPlacements": 146,
+  "profile": {
+    "referenceYear": "1762 A.Di.",
+    "groups": [
+      {
+        "title": "Political organisation",
+        "rows": [
+          {
+            "label": "Established",
+            "value": "567 A.Di.",
+            "source": "loretician-empire",
+            "evidence": "\"Established\": \"567 A.Di.\""
+          },
+          {
+            "label": "Predecessor",
+            "value": "Lorelei Conclaves",
+            "source": "loretician-empire",
+            "evidence": "\"Predecessor\": \"Lorelei Conclaves\""
+          },
+          {
+            "label": "Head of state",
+            "value": "Hereditary Imperial Matriarch",
+            "source": "loretician-empire",
+            "evidence": "under a hereditary Imperial Matriarch"
+          },
+          {
+            "label": "Aristocracy",
+            "value": "Influential noble houses",
+            "source": "loretician-empire",
+            "evidence": "Its noble houses retain considerable territorial and military influence."
+          }
+        ]
+      },
+      {
+        "title": "Geography and society",
+        "rows": [
+          {
+            "label": "Location",
+            "value": "Northern continental region",
+            "source": "geography-of-the-known-world",
+            "evidence": "occupies the northern portion of the documented continental region."
+          },
+          {
+            "label": "Principal people",
+            "value": "Elves",
+            "source": "loretician-empire",
+            "evidence": "\"Principal people\": \"Elves\""
+          },
+          {
+            "label": "Human communities",
+            "value": "Lumos",
+            "source": "lumos",
+            "evidence": "\"Principal contemporary home\": \"Loretician Empire\""
+          },
+          {
+            "label": "Geographical landmarks",
+            "value": "Direwolf Forests; Aglecian Mountain Range",
+            "source": "geography-of-the-known-world",
+            "evidence": "associated with the Lorelei Frontier Campaigns of 491–540 A.Di."
+          }
+        ]
+      },
+      {
+        "title": "Technology and institutions",
+        "rows": [
+          {
+            "label": "Magical traditions",
+            "value": "Incantation, Formulaic and Inked Magic",
+            "source": "loretician-empire",
+            "evidence": "### Formulaic Magic",
+            "additionalEvidence": [
+              "### Incantation Magic",
+              "### Inked Magic"
+            ]
+          },
+          {
+            "label": "Distinctive military institution",
+            "value": "Mage Corps",
+            "source": "loretician-military-institutions",
+            "evidence": "\"Distinctive institution\": \"Mage Corps\""
+          },
+          {
+            "label": "Scientific tradition",
+            "value": "Mana Density Mapping",
+            "source": "mana-density-mapping",
+            "evidence": "a geographical surveying technique developed within the Loretician magical tradition."
+          }
+        ]
+      }
+    ],
+    "atlas": "atlas-of-the-known-world",
+    "media": []
+  },
+  "chronology": [
+    {
+      "date": "25–5 B.A.",
+      "title": "Construction of the Great Wall",
+      "note": "Lumos engineers participate in the allied undertaking.",
+      "events": [
+        {
+          "id": "event-058",
+          "title": "The Construction of the Great Wall",
+          "date": "25–5 B.A."
+        }
+      ]
+    },
+    {
+      "date": "491–540 A.Di.",
+      "title": "Lorelei Frontier Campaigns",
+      "note": "Expansion into the northern forests and mountain ranges.",
+      "events": [
+        {
+          "id": "event-089",
+          "title": "The Lorelei Frontier Campaigns",
+          "date": "491–540 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "567 A.Di.",
+      "title": "Foundation of the Empire",
+      "note": "Consolidation under a hereditary Imperial Matriarch.",
+      "events": [
+        {
+          "id": "event-092",
+          "title": "The Foundation of the Loretician Empire",
+          "date": "567 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "1274–1282 A.Di.",
+      "title": "First Loretician–Archon War",
+      "note": "Concluded through a negotiated settlement.",
+      "events": [
+        {
+          "id": "event-140",
+          "title": "The First Loretician–Archon War",
+          "date": "1274–1282 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "1471–1476 A.Di.",
+      "title": "Bushfire War",
+      "note": "Concluded with Loretician withdrawal from contested Gnomish territories.",
+      "events": [
+        {
+          "id": "event-151",
+          "title": "The Outbreak of the Bushfire War",
+          "date": "1471 A.Di."
+        },
+        {
+          "id": "event-154",
+          "title": "The Conclusion of the Bushfire War",
+          "date": "1476 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "1612–1620 A.Di.",
+      "title": "Second Loretician–Archon War",
+      "note": "Concluded through the Armistice of 1620.",
+      "events": [
+        {
+          "id": "event-167",
+          "title": "The Second Loretician–Archon War",
+          "date": "1612 A.Di."
+        },
+        {
+          "id": "event-174",
+          "title": "The Armistice",
+          "date": "1620 A.Di."
+        }
+      ]
+    }
+  ],
+  "geography": {
+    "note": "The northern continental region includes the Direwolf Forests and Aglecian Mountain Range, associated with the Lorelei Frontier Campaigns. The atlas provides regional geographical context, not measured boundaries or settlement coordinates.",
+    "links": [
+      {
+        "label": "Atlas of the Known World",
+        "href": "/Galatonia/articles/atlas-of-the-known-world/",
+        "source": "atlas-of-the-known-world"
+      },
+      {
+        "label": "Direwolf Forests",
+        "href": "/Galatonia/articles/direwolf-forests/",
+        "source": "direwolf-forests"
+      },
+      {
+        "label": "Aglecian Mountain Range",
+        "href": "/Galatonia/articles/aglecian-mountain-range/",
+        "source": "aglecian-mountain-range"
+      }
+    ]
+  },
+  "guide": [
+    {
+      "title": "Origins and imperial heritage",
+      "links": [
+        {
+          "label": "Lorelei Conclaves",
+          "href": "/Galatonia/articles/lorelei-conclaves/",
+          "source": "lorelei-conclaves"
+        },
+        {
+          "label": "Daelilai",
+          "href": "/Galatonia/articles/daelilai/",
+          "source": "daelilai"
+        }
+      ]
+    },
+    {
+      "title": "Peoples and religion",
+      "links": [
+        {
+          "label": "Elves",
+          "href": "/Galatonia/articles/elves/",
+          "source": "elves"
+        },
+        {
+          "label": "Lumos",
+          "href": "/Galatonia/articles/lumos/",
+          "source": "lumos"
+        },
+        {
+          "label": "Gorgos and the Gorgonian Faith",
+          "href": "/Galatonia/articles/gorgonian-faith/",
+          "source": "gorgonian-faith"
+        }
+      ]
+    },
+    {
+      "title": "Geography",
+      "links": [
+        {
+          "label": "Direwolf Forests",
+          "href": "/Galatonia/articles/direwolf-forests/",
+          "source": "direwolf-forests"
+        },
+        {
+          "label": "Aglecian Mountain Range",
+          "href": "/Galatonia/articles/aglecian-mountain-range/",
+          "source": "aglecian-mountain-range"
+        },
+        {
+          "label": "Atlas of the Known World",
+          "href": "/Galatonia/articles/atlas-of-the-known-world/",
+          "source": "atlas-of-the-known-world"
+        }
+      ]
+    },
+    {
+      "title": "Magical and industrial identity",
+      "links": [
+        {
+          "label": "Incantation Magic",
+          "href": "/Galatonia/articles/incantation-magic/",
+          "source": "incantation-magic"
+        },
+        {
+          "label": "Formulaic Magic",
+          "href": "/Galatonia/articles/formulaic-magic/",
+          "source": "formulaic-magic"
+        },
+        {
+          "label": "Inked Magic",
+          "href": "/Galatonia/articles/inked-magic/",
+          "source": "inked-magic"
+        },
+        {
+          "label": "Mana Density Mapping",
+          "href": "/Galatonia/articles/mana-density-mapping/",
+          "source": "mana-density-mapping"
+        }
+      ]
+    },
+    {
+      "title": "Military institutions",
+      "links": [
+        {
+          "label": "Loretician Military Institutions and Mage Corps",
+          "href": "/Galatonia/articles/loretician-military-institutions/",
+          "source": "loretician-military-institutions"
+        }
+      ]
+    },
+    {
+      "title": "International relations",
+      "links": [
+        {
+          "label": "Archon–Loretician Relations",
+          "href": "/Galatonia/articles/archon-loretician-relations/",
+          "source": "archon-loretician-relations"
+        },
+        {
+          "label": "Loretician–Archon Arms Race",
+          "href": "/Galatonia/articles/loretician-archon-arms-race/",
+          "source": "loretician-archon-arms-race"
+        },
+        {
+          "label": "Archon–Loretician Frontier Disputes",
+          "href": "/Galatonia/articles/archon-loretician-frontier-disputes/",
+          "source": "archon-loretician-frontier-disputes"
+        },
+        {
+          "label": "Post-war Archon–Loretician Relations",
+          "href": "/Galatonia/articles/post-war-archon-loretician-relations/",
+          "source": "post-war-archon-loretician-relations"
+        }
+      ]
+    }
+  ],
+  "withheld": [
+    "Capital and major cities",
+    "Population and area",
+    "Precise boundaries and coordinates",
+    "Imperial administration and noble-house authority",
+    "Citizenship and legal arrangements",
+    "New military establishments",
+    "Flag and heraldry",
+    "New artwork"
+  ],
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-em091-browser.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/em09-1-loretician-flagship.json",
+    "src/components/LoreticianNationalReferences.astro",
+    "src/components/LoreticianSpecialistGuide.astro",
+    "src/lib/loretician-reference-presentation.mjs",
+    "src/pages/articles/[...id].astro",
+    "tests/archon-flagship-stage-e.test.mjs",
+    "tests/em09-1-loretician-flagship.test.mjs"
+  ],
+  "release": {
+    "AS10": "closed",
+    "newCanon": false,
+    "productionUnchanged": true,
+    "releaseRequiresSeparateAuthorApproval": true,
+    "civilianStateEmblem": "deferred",
+    "officialSeal": "deferred",
+    "outstandingArtworkMasterRecovery": 11
+  },
+  "renderedPreservation": {
+    "unchangedRoutes": 509,
+    "unchangedRouteSHA256": "ca0bc13bc79dc71d7265140324869bacf047b1eb79c1833a57c1180f82458d81",
+    "articleOriginalMarkupSHA256": {
+      "prose": "5cf299f7798b88b431d2049f0859ad1ad58515fca601e5e8f07fdc4139ab9441",
+      "infobox": "d420a5f119efdd0fceb3e28d7aed78a379ce13c30eb76bdff7b651127a44b01b",
+      "contents": "d7003d554b8d193766e3c6b3a68fc7dc003ee41990f5472d2759e7e1f8630ce0"
+    },
+    "originalHeadings": 23,
+    "originalRelatedDestinations": 47
+  }
+}

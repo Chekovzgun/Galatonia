@@ -66,6 +66,16 @@ jobs:
         run: node scripts/check-em02-browser.mjs
       - name: Run EM05 national exhibit visual checks
         run: node scripts/check-em05-browser.mjs
+      - name: Run EM09.1 Loretician flagship visual checks
+        run: node scripts/check-em091-browser.mjs
+      - name: Preserve EM09.1 Loretician flagship evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em09-1-loretician-flagship-${{ github.run_id }}
+          path: qa-em091/
+          if-no-files-found: error
+          retention-days: 90
       - name: Preserve EM05 national exhibit evidence
         if: always()
         uses: actions/upload-artifact@v4
