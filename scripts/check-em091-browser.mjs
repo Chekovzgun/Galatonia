@@ -9,6 +9,7 @@ import record from '../sources/editorial/em09-1-loretician-flagship.json' with {
 import {chromium} from 'playwright';
 import {loreticianProfile,loreticianChronology,loreticianGeography,loreticianGuide} from '../src/lib/loretician-reference-presentation.mjs';
 import em092 from '../sources/editorial/em09-2-misan-flagship.json' with { type:'json' };
+import em093 from '../sources/editorial/em09-3-cradle-flagship.json' with { type:'json' };
 const root=resolve('dist'),output=resolve('qa-em091'),base='/Galatonia/',slug='loretician-empire';
 await mkdir(output,{recursive:true});
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.mjs':'text/javascript','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.svg':'image/svg+xml'};
@@ -20,16 +21,16 @@ assert.equal(routePaths.length,510);assert.equal(routePaths.filter(x=>x.startsWi
 const signature=[];let pilot;
 for(const route of routePaths){
  const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');
- if(route===target)pilot=body;else signature.push(route+'\t'+(route==='articles/misan-republic/index.html'?em092.renderedPreservation.originalRouteSHA256:sha(bytes))+'\n');
+ if(route===target)pilot=body;else signature.push(route+'\t'+(route==='articles/misan-republic/index.html'?em092.renderedPreservation.originalRouteSHA256:route==='articles/cradle-parliament/index.html'?em093.renderedPreservation.originalRouteSHA256:sha(bytes))+'\n');
  for(const marker of ['id="loretician-specialist-guide"','id="exhibit-le-iv01"','id="exhibit-le-iv02"','data-national-profile="loretician-empire"'])assert.equal(body.split(marker).length-1,route===target?1:0,route+' exact scope '+marker);
 }
 assert.equal(signature.length,record.renderedPreservation.unchangedRoutes);
-assert.equal(sha(signature.join('')),record.renderedPreservation.unchangedRouteSHA256,'508 unaffected HTML pages and authorised Misan baseline hash preserve EM09.1 signature');
+assert.equal(sha(signature.join('')),record.renderedPreservation.unchangedRouteSHA256,'507 unaffected HTML pages and authorised Misan and Cradle baseline hashes preserve EM09.1 signature');
 const find=(n,fn)=>fn(n)?n:(n.childNodes??[]).map(x=>find(x,fn)).find(Boolean);
 const doc=parse(pilot);const cls=(n,c)=>n.attrs?.find(a=>a.name==='class')?.value.split(' ').includes(c);
 const part={prose:find(doc,n=>n.tagName==='div'&&cls(n,'prose')),infobox:find(find(doc,n=>n.tagName==='aside'&&cls(n,'article-side')),n=>n.tagName==='dl'),contents:find(doc,n=>n.tagName==='nav'&&cls(n,'article-contents'))};
 assert.deepEqual(Object.fromEntries(Object.entries(part).map(([k,v])=>[k,sha(serializeOuter(v))])),record.renderedPreservation.articleOriginalMarkupSHA256);
-console.log('EM09.1: 508 unchanged public HTML pages, authorised Misan baseline hash and original Loretician markup verified; EM09.2 verifies the entire other 509-page corpus.');
+console.log('EM09.1: 507 unchanged public HTML pages, authorised Misan and Cradle baseline hashes and original Loretician markup verified; EM09.3 verifies the entire other 509-page corpus.');
 if(process.argv.includes('--static-only'))process.exit(0);
 const server=createServer(async(req,res)=>{
  try{const url=new URL(req.url,'http://localhost');if(!url.pathname.startsWith(base))return res.writeHead(404).end();

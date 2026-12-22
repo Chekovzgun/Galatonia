@@ -10,6 +10,8 @@ const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:20*1024*
 const blob=s=>createHash('sha1').update('blob '+Buffer.byteLength(s)+'\0').update(s).digest('hex');
 const article=s=>'src/content/articles/'+s+'.md';
 const baseline='4ae8252e722fe8a1c999a96fb8fd7c9bc93ce150';
+// Accepted at CI #520: retain exact historical scope; EM09.3 checks the entire live delta.
+const accepted='d1df57aef199b89836fca6ed845edc7edd78204e';
 test('EM09.2 exact approved incremental scope, with original sources and all previous flagships protected',()=>{
  assert.equal(record.baseline,'854881eacd62e712e972e4116c86193a5803bbaf');
  assert.equal(record.baselineTree,baseline);assert.equal(record.baselineCI,518);
@@ -19,19 +21,19 @@ test('EM09.2 exact approved incremental scope, with original sources and all pre
  assert.equal(record.correctiveValidation.failedHead,'b47b60f03ca55f22ecd5ebc33eaecfa6ae1ea614');assert.equal(record.correctiveValidation.failedCI,519);
  assert.deepEqual(Object.keys(record.correctiveValidation.changes).sort(),['scripts/check-em02-browser.mjs','scripts/check-em05-browser.mjs']);
  for(const [p,edit] of Object.entries(record.correctiveValidation.changes)){const prior=git('show',baseline+':'+p);assert.equal(prior.split(edit.before).length,2);assert.equal(read(p).trimEnd(),prior.replace(edit.before,edit.after),'exact legacy negative-control reconciliation only: '+p);assert.match(edit.after,/articles\/algonian-tri-city-kingdom\//);assert.match(edit.after,/articles\/misan-republic\//);}
- assert.deepEqual(git('diff','--name-only',baseline,'--').split('\n').sort(),allowed);
+ assert.deepEqual(git('diff','--name-only',baseline,accepted,'--').split('\n').sort(),allowed);
  assert.equal(git('diff','--name-only',baseline,'--','src/content/articles','public','src/data','phase-viii','sources/master-timeline','src/components/LoreticianNationalReferences.astro','src/components/LoreticianSpecialistGuide.astro','src/lib/loretician-reference-presentation.mjs','sources/editorial/em09-1-loretician-flagship.json'),'');
  assert.equal(git('ls-tree','-r','--name-only',baseline,'src/content/articles').split('\n').length,498);
  const source=read(article(record.article));assert.equal(blob(source),record.articleBlob);assert.equal(record.articleBlob,'1da4adc7f7d3c5861a66626fd48b5f34ff8a5d74');
  assert.equal(source.split('\n').filter(l=>/^#{2,3} /.test(l)).length,22);
  assert.equal(source.split('\n---\n')[0].split('\n').filter(l=>/^  - /.test(l)).length,39);
  for(const [p,expected] of Object.entries(record.sourceBlobs)){assert.equal(blob(read(p)),expected,p);assert.equal(git('rev-parse',baseline+':'+p),expected,p);}
- const t='src/pages/articles/[...id].astro';let live=read(t).trimEnd();
+ const t='src/pages/articles/[...id].astro';let live=git('show',accepted+':'+t);
  const additions=["import MisanNationalReferences from '../../components/MisanNationalReferences.astro';\nimport MisanSpecialistGuide from '../../components/MisanSpecialistGuide.astro';\nimport { misanProfile } from '../../lib/misan-reference-presentation.mjs';\n","{entry.id === 'misan-republic' && <MisanNationalReferences />}","{entry.id === 'misan-republic' && <MisanSpecialistGuide />}"];
  for(const a of additions){assert.equal(live.split(a).length,2);live=live.replace(a,'');}
  live=live.replace("entry.id === 'loretician-empire' ? loreticianProfile : entry.id === 'misan-republic' ? misanProfile : undefined","entry.id === 'loretician-empire' ? loreticianProfile : undefined");
  assert.equal(live,git('show',baseline+':'+t),'only three gated Misan panels and profile opt-in');
- const workflow=read('.github/workflows/pages.yml');
+ const workflow=git('show',accepted+':.github/workflows/pages.yml');
  assert.match(workflow,/run: node scripts\/check-em092-browser\.mjs/);assert.match(workflow,/path: qa-em092\//);
  assert.equal(workflow.replace(/      - name: Run EM09\.2 Misan flagship visual checks\n[\s\S]*?(?=      - name: Preserve EM05 national exhibit evidence)/,'').trimEnd(),git('show',baseline+':.github/workflows/pages.yml'),'only additional QA stages');
  assert.deepEqual([record.canonicalCodices,record.publicRoutes,record.artworkPlacements,record.captionedVisualPlacements],[498,510,145,146]);

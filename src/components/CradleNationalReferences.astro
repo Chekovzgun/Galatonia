@@ -1,0 +1,50 @@
+---
+import { cradleChronology, cradleGovernment, cradleGeography } from '../lib/cradle-reference-presentation.mjs';
+---
+<section class="national-exhibits-collection" aria-label="Supplementary institutional references" data-pagefind-ignore="all">
+  <section class="national-exhibit" id="exhibit-cp-iv01" data-exhibit-id="CP-IV01" data-exhibit-target="historical-origins" aria-labelledby="label-cp-iv01" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-cp-iv01">Selected historical chronology</div>
+    <div class="exhibit-context"><a href="#historical-origins">Historical origins</a></div>
+    <div class="exhibit-note">Selected events in the history of the Cradle Parliament.</div>
+    <div class="exhibit-table-wrap article-table-scroll" role="region" tabindex="0" aria-label="Selected Gnomish historical events">
+      <table class="exhibit-table">
+        <caption>Selected Gnomish historical events</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Event</th></tr></thead>
+        <tbody>{cradleChronology.map(row=><tr>
+          <th scope="row">{row.date}</th>
+          <td><a href={'/Galatonia/history/#'+row.events[0].id}>{row.title}</a><div>{row.note}</div>{row.events.slice(1).map(event=><div><a href={'/Galatonia/history/#'+event.id}>{event.title}</a></div>)}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+    <div class="exhibit-sources">Reference: <a href="/Galatonia/history/">History and Chronology</a></div>
+  </section>
+  <section class="national-exhibit" id="exhibit-cp-organisation" data-exhibit-id="CP-ORG" data-exhibit-target="political-organisation" aria-labelledby="label-cp-organisation" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-cp-organisation">{cradleGovernment.title}</div>
+    <div class="exhibit-context"><a href="#political-organisation">Political organisation</a></div>
+    <div class="exhibit-note">{cradleGovernment.note}</div>
+    <div class="cradle-deliberation" aria-label="Voluntary association and professional deliberation">
+      <div class="exhibit-node"><strong>{cradleGovernment.individuals}</strong></div>
+      <div class="exhibit-edge"><span aria-hidden="true">↓ </span>{cradleGovernment.association}</div>
+      <div class="exhibit-node"><strong>{cradleGovernment.parties}</strong></div>
+      <div class="exhibit-edge"><span aria-hidden="true">↓ </span>{cradleGovernment.coordination}</div>
+      <ul class="cradle-blocs">{cradleGovernment.blocs.map(bloc=><li class="exhibit-node"><strong>{bloc}</strong></li>)}</ul>
+      <div class="exhibit-edge"><span aria-hidden="true">↓ </span>{cradleGovernment.deliberation}</div>
+      <div class="exhibit-node"><strong>{cradleGovernment.parliament}</strong></div>
+    </div>
+    <div class="exhibit-sources">References: <a href="#formation-of-blocs">Formation of blocs</a> · <a href="#authority-and-decision-making">Authority and decision-making</a></div>
+    <style is:inline>
+      .cradle-deliberation{max-width:30rem;margin:.75rem auto;text-align:center}
+      .cradle-blocs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;list-style:none!important;padding:0!important;margin:0!important}
+      .cradle-deliberation .exhibit-node{overflow-wrap:anywhere;min-width:0}
+      .cradle-blocs li{margin:0!important}
+      @media(max-width:350px){.cradle-blocs{grid-template-columns:minmax(0,1fr)}}
+    </style>
+  </section>
+  <section class="national-exhibit" id="exhibit-cp-iv02" data-exhibit-id="CP-IV02" data-exhibit-target="society-and-economic-relations" aria-labelledby="label-cp-iv02" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-cp-iv02">Regional atlas</div>
+    <div class="exhibit-context"><a href="#society-and-economic-relations">Society and economic relations</a></div>
+    <div class="exhibit-note">{cradleGeography.note}</div>
+    <div class="exhibit-atlas"><a href={cradleGeography.links[0].href}>Consult the Atlas of the Known World</a></div>
+    <div class="exhibit-sources">References: {cradleGeography.links.map((link,i)=><>{i>0?' · ':''}<a href={link.href}>{link.label}</a></>)}</div>
+  </section>
+</section>

@@ -12,6 +12,10 @@ import { loreticianProfile } from '../../lib/loretician-reference-presentation.m
 import MisanNationalReferences from '../../components/MisanNationalReferences.astro';
 import MisanSpecialistGuide from '../../components/MisanSpecialistGuide.astro';
 import { misanProfile } from '../../lib/misan-reference-presentation.mjs';
+import CradleInstitutionalProfile from '../../components/CradleInstitutionalProfile.astro';
+import CradleNationalReferences from '../../components/CradleNationalReferences.astro';
+import CradleSpecialistGuide from '../../components/CradleSpecialistGuide.astro';
+import { cradleProfile } from '../../lib/cradle-reference-presentation.mjs';
 import { artworkByArticle } from '../../lib/em06-public-artwork.mjs';
 import { nationalExhibits } from '../../lib/national-exhibits.mjs';
 import { nationalProfiles } from '../../lib/national-profiles.mjs';
@@ -51,7 +55,7 @@ if (artwork) for (const item of artwork) if (!headings.some(h=>h.slug===item.tar
 const contents = headings.filter(heading => heading.depth === 2 || heading.depth === 3 || (entry.id === 'archon-armed-forces' && heading.depth === 4));
 const section = sections.find(section => section.slug === data.section)!;
 const facts = Object.entries(data.infobox ?? {});
-const nationalProfile = nationalProfiles[entry.id] ?? (entry.id === 'loretician-empire' ? loreticianProfile : entry.id === 'misan-republic' ? misanProfile : undefined);
+const nationalProfile = nationalProfiles[entry.id] ?? (entry.id === 'loretician-empire' ? loreticianProfile : entry.id === 'misan-republic' ? misanProfile : entry.id === 'cradle-parliament' ? cradleProfile : undefined);
 const hasSide = Boolean(data.figure || facts.length);
 ---
 <Site title={data.title} description={data.summary} active={section.slug}>
@@ -79,13 +83,13 @@ const hasSide = Boolean(data.figure || facts.length);
       {facts.length > 0 && <dl>
         {facts.map(([key, value]) => <div><dt>{key}</dt><dd>{value}</dd></div>)}
       </dl>}
-      {nationalProfile && <NationalProfile profile={nationalProfile} />}
+      {nationalProfile && (entry.id === 'cradle-parliament' ? <CradleInstitutionalProfile profile={nationalProfile} /> : <NationalProfile profile={nationalProfile} />)}
     </aside>}
     <div class="article-body">
       <div class="prose"><Content /></div>
-      {nationalExhibits[entry.id] && <NationalExhibits exhibits={nationalExhibits[entry.id]} />}{entry.id === 'loretician-empire' && <LoreticianNationalReferences />}{entry.id === 'misan-republic' && <MisanNationalReferences />}
+      {nationalExhibits[entry.id] && <NationalExhibits exhibits={nationalExhibits[entry.id]} />}{entry.id === 'loretician-empire' && <LoreticianNationalReferences />}{entry.id === 'misan-republic' && <MisanNationalReferences />}{entry.id === 'cradle-parliament' && <CradleNationalReferences />}
       {artwork && <ContextualArtwork artwork={artwork} />}
-      {entry.id === 'archon-sphere' && <HistoricalReferenceGuide />}{entry.id === 'loretician-empire' && <LoreticianSpecialistGuide />}{entry.id === 'misan-republic' && <MisanSpecialistGuide />}
+      {entry.id === 'archon-sphere' && <HistoricalReferenceGuide />}{entry.id === 'loretician-empire' && <LoreticianSpecialistGuide />}{entry.id === 'misan-republic' && <MisanSpecialistGuide />}{entry.id === 'cradle-parliament' && <CradleSpecialistGuide />}
       {visualReferences.length > 0 && <section class="article-reference-section" aria-labelledby="visual-references-heading" data-pagefind-ignore="all">
         <h2 id="visual-references-heading">Visual archives</h2>
         <p>Related collections in the visual archives.</p>

@@ -6,6 +6,7 @@ import {resolve,extname,sep,relative,join} from 'node:path';
 import {createHash} from 'node:crypto';
 import {parse,serializeOuter} from 'parse5';
 import record from '../sources/editorial/em09-2-misan-flagship.json' with { type:'json' };
+import em093 from '../sources/editorial/em09-3-cradle-flagship.json' with { type:'json' };
 import {chromium} from 'playwright';
 import {misanProfile,misanChronology,misanGovernment,misanGeography,misanGuide} from '../src/lib/misan-reference-presentation.mjs';
 const root=resolve('dist'),output=resolve('qa-em092'),base='/Galatonia/',slug='misan-republic';
@@ -19,17 +20,17 @@ assert.equal(routePaths.length,510);assert.equal(routePaths.filter(x=>x.startsWi
 const signature=[];let pilot;
 for(const route of routePaths){
  const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');
- if(route===target)pilot=body;else signature.push(route+'\t'+sha(bytes)+'\n');
+ if(route===target)pilot=body;else signature.push(route+'\t'+(route==='articles/cradle-parliament/index.html'?em093.renderedPreservation.originalRouteSHA256:sha(bytes))+'\n');
  if(route==='articles/loretician-empire/index.html')assert.equal(sha(bytes),record.renderedPreservation.loreticianRouteSHA256,'accepted EM09.1 page byte-identical');
  for(const marker of ['id="misan-specialist-guide"','id="exhibit-mr-iv01"','id="exhibit-mr-government"','id="exhibit-mr-iv02"','data-national-profile="misan-republic"'])assert.equal(body.split(marker).length-1,route===target?1:0,route+' exact scope '+marker);
 }
 assert.equal(signature.length,record.renderedPreservation.unchangedRoutes);
-assert.equal(sha(signature.join('')),record.renderedPreservation.unchangedRouteSHA256,'509 unaffected HTML pages byte identical');
+assert.equal(sha(signature.join('')),record.renderedPreservation.unchangedRouteSHA256,'508 unaffected HTML pages and authorised Cradle baseline hash preserve EM09.2 signature');
 const find=(n,fn)=>fn(n)?n:(n.childNodes??[]).map(x=>find(x,fn)).find(Boolean);
 const doc=parse(pilot);const cls=(n,c)=>n.attrs?.find(a=>a.name==='class')?.value.split(' ').includes(c);
 const part={prose:find(doc,n=>n.tagName==='div'&&cls(n,'prose')),infobox:find(find(doc,n=>n.tagName==='aside'&&cls(n,'article-side')),n=>n.tagName==='dl'),contents:find(doc,n=>n.tagName==='nav'&&cls(n,'article-contents'))};
 assert.deepEqual(Object.fromEntries(Object.entries(part).map(([k,v])=>[k,sha(serializeOuter(v))])),record.renderedPreservation.articleOriginalMarkupSHA256);
-console.log('EM09.2: 509 unchanged public HTML pages and original pilot markup verified.');
+console.log('EM09.2: 508 unchanged public HTML pages, authorised Cradle baseline hash and original pilot markup verified; EM09.3 verifies the entire other 509-page corpus.');
 if(process.argv.includes('--static-only'))process.exit(0);
 const server=createServer(async(req,res)=>{
  try{const url=new URL(req.url,'http://localhost');if(!url.pathname.startsWith(base))return res.writeHead(404).end();

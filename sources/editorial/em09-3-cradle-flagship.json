@@ -1,0 +1,506 @@
+{
+  "stage": "EM09.3",
+  "option": "C",
+  "baseline": "35c7101fc77a0af21223d394a82f1b4b3c2b7805",
+  "baselineTree": "d1df57aef199b89836fca6ed845edc7edd78204e",
+  "baselineCI": 520,
+  "productionBaseline": "cd9be80907231d0ee98d0e0a60ed4a1d7305dbd0",
+  "article": "cradle-parliament",
+  "articleBlob": "9766d67b193df6e8a2503076d0c9fdc5be26698d",
+  "sourceBlobs": {
+    "src/content/articles/age-of-catastrophe.md": "360611f7bcc26b830c056ed8cd5ec8da719a5f8b",
+    "src/content/articles/age-of-gunpowder.md": "6de1d8857eb0c2144994518fe8f5481eae4fc936",
+    "src/content/articles/archon-gnomish-relations.md": "5fea98ad10198b4d8e21569d7189b707483d0fa9",
+    "src/content/articles/archon-gnomish-technological-and-industrial-relations.md": "6221d5dc3480876cd0fbb8c18afc7a908d22d2e0",
+    "src/content/articles/atlas-of-the-known-world.md": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+    "src/content/articles/aux-communications-networks.md": "0e59fea627be191ddb85fd21f6cdcb0196b7a5d6",
+    "src/content/articles/aux-computer.md": "d3194dabca85c7fe26c5a88b15b4f9d80d715f35",
+    "src/content/articles/aux-letter-sender.md": "467eea643341991d4d392590ebb4a50778d2309a",
+    "src/content/articles/continental-industrial-interdependence.md": "cfdadfb997754801c8aa8d8d2435a230b89fc9de",
+    "src/content/articles/cradle-parliament.md": "9766d67b193df6e8a2503076d0c9fdc5be26698d",
+    "src/content/articles/gnomes.md": "3e61b3300d5c7a6b2cb786c3db4cd73d1beed358",
+    "src/content/articles/gnomish-historical-chronology.md": "0915723b29064dad12f5b8f20f9c3bab0cc1e170",
+    "src/content/articles/gnomish-magi-technology.md": "b90584965bc7299d431abf2a342ad3622e5c5117",
+    "src/content/articles/gnomish-military-institutions.md": "c65c8b8314a37f23e7c38925267efb4c23ee0895",
+    "src/content/articles/golems.md": "afcd2496d079f3354d067efa16d35004b2ae566b",
+    "src/content/articles/paradisians.md": "8f729196ad4ef826ac2fa9e4a11e261c04495f6f",
+    "src/content/articles/the-cradle.md": "4a7aa0a4f8f0759cbf2257cfbf51aa5f0985a469",
+    "src/content/articles/the-wall.md": "55ee47970daeecc8d0432025613344e297de5fcf",
+    "src/content/articles/war-munition-bloc-intervention.md": "333164292fd2fa8e6ff8529481160ca2fa39a51d",
+    "src/data/timeline.json": "76b205bb4cc583c5b051d2530cda2354e21fa428"
+  },
+  "canonicalCodices": 498,
+  "publicRoutes": 510,
+  "artworkPlacements": 145,
+  "captionedVisualPlacements": 146,
+  "profile": {
+    "referenceYear": "1762 A.Di.",
+    "atlas": "atlas-of-the-known-world",
+    "media": [],
+    "groups": [
+      {
+        "title": "Political organisation",
+        "rows": [
+          {
+            "label": "Institutionalisation",
+            "value": "400–480 A.Di.",
+            "source": "cradle-parliament",
+            "evidence": "becoming institutionalised between 400 and 480 A.Di."
+          },
+          {
+            "label": "Predecessor",
+            "value": "Cradle Forum",
+            "source": "cradle-parliament",
+            "evidence": "\"Predecessor\": \"Cradle Forum\""
+          },
+          {
+            "label": "Representation",
+            "value": "Professional parties and specialist blocs",
+            "source": "cradle-parliament",
+            "evidence": "\"Organisation\": \"Professional parties and specialist blocs\""
+          },
+          {
+            "label": "Authority",
+            "value": "Generally advisory",
+            "source": "cradle-parliament",
+            "evidence": "\"Authority\": \"Generally advisory; constituent communities retain autonomy\""
+          }
+        ]
+      },
+      {
+        "title": "Geography and society",
+        "rows": [
+          {
+            "label": "Homeland",
+            "value": "The Cradle",
+            "source": "the-cradle",
+            "evidence": "the principal geographical homeland of Gnomish civilisation"
+          },
+          {
+            "label": "Principal people",
+            "value": "Gnomes",
+            "source": "the-cradle",
+            "evidence": "\"Principal people\": \"Gnomes\""
+          },
+          {
+            "label": "Human communities",
+            "value": "Including Paradisians",
+            "source": "the-cradle",
+            "evidence": "Human populations within Gnomish territories include numerous [Paradisian]"
+          },
+          {
+            "label": "Local administration",
+            "value": "Autonomous communities",
+            "source": "the-cradle",
+            "evidence": "these communities retain considerable autonomy"
+          }
+        ]
+      },
+      {
+        "title": "Economy and institutions",
+        "rows": [
+          {
+            "label": "Economic culture",
+            "value": "Competitive capitalism",
+            "source": "gnomes",
+            "evidence": "Their intensely competitive capitalist culture"
+          },
+          {
+            "label": "Cultural emphasis",
+            "value": "Merit and professional expertise",
+            "source": "gnomes",
+            "evidence": "individual competence, merit, expertise and economic competition"
+          },
+          {
+            "label": "Technological traditions",
+            "value": "Magi-technology, golems and Aux systems",
+            "source": "gnomes",
+            "evidence": "\"Technological traditions\": \"Magi-technology, golems and Aux systems\""
+          },
+          {
+            "label": "Military coordination",
+            "value": "War Bloc and specialist associations",
+            "source": "gnomish-military-institutions",
+            "evidence": "\"Relevant Bloc\": \"War Bloc\""
+          }
+        ]
+      }
+    ]
+  },
+  "chronology": [
+    {
+      "date": "5000–4600 B.A.; 4200–3800 B.A.",
+      "title": "The Arrival of Paradisian Refugees in the Cradle",
+      "note": "Protection and subsistence in exchange for labour developed into enduring arrangements of restricted freedom in numerous communities.",
+      "events": [
+        {
+          "id": "event-012",
+          "title": "The Arrival of Paradisian Refugees in the Cradle",
+          "date": "5000–4600 B.A."
+        },
+        {
+          "id": "event-016",
+          "title": "The Institutionalisation of Human Indentured Servitude",
+          "date": "4200–3800 B.A."
+        }
+      ]
+    },
+    {
+      "date": "2300–2000 B.A.",
+      "title": "The First Cradle Diplomatic Forum",
+      "note": "Written consultation addressed shared concerns and foreign exploitation without creating a permanent central authority.",
+      "events": [
+        {
+          "id": "event-029",
+          "title": "The First Cradle Diplomatic Forum",
+          "date": "2300–2000 B.A."
+        }
+      ]
+    },
+    {
+      "date": "2000–1600 B.A.; 1300–1000 B.A.",
+      "title": "The Rise of Gnomish Voluntary Unions",
+      "note": "Professional associations developed; foreign recognition did not make collective agreements binding upon every Gnome.",
+      "events": [
+        {
+          "id": "event-033",
+          "title": "The Rise of Gnomish Voluntary Unions",
+          "date": "2000–1600 B.A."
+        },
+        {
+          "id": "event-041",
+          "title": "The Cradle's Diplomatic Recognition",
+          "date": "1300–1000 B.A."
+        }
+      ]
+    },
+    {
+      "date": "30–20 B.A.; 25–5 B.A.",
+      "title": "The Gnomish Military Forum",
+      "note": "Specialist deliberation supported Aurora’s alliance; Gnomish engineers and Dwarven contributors helped construct the Wall.",
+      "events": [
+        {
+          "id": "event-056",
+          "title": "The Gnomish Military Forum",
+          "date": "30–20 B.A."
+        },
+        {
+          "id": "event-058",
+          "title": "The Construction of the Great Wall",
+          "date": "25–5 B.A."
+        }
+      ]
+    },
+    {
+      "date": "180–260 A.Di.",
+      "title": "The Rise of Gnomish Ideological Unions",
+      "note": "Enduring ideological unions brought together individuals with shared professional and political interests.",
+      "events": [
+        {
+          "id": "event-071",
+          "title": "The Rise of Gnomish Ideological Unions",
+          "date": "180–260 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "260–340 A.Di.",
+      "title": "The Invention of the Aux Letter Sender",
+      "note": "Linked written communication enabled cooperation between geographically separated associations.",
+      "events": [
+        {
+          "id": "event-074",
+          "title": "The Invention of the Aux Letter Sender",
+          "date": "260–340 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "340–400 A.Di.; 400–480 A.Di.",
+      "title": "The Emergence of Gnomish Parties",
+      "note": "Permanent parties emerged and the Parliament became institutionalised as a framework for deliberation.",
+      "events": [
+        {
+          "id": "event-079",
+          "title": "The Emergence of Gnomish Parties",
+          "date": "340–400 A.Di."
+        },
+        {
+          "id": "event-083",
+          "title": "The Institutionalisation of the Cradle Parliament",
+          "date": "400–480 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "480–560 A.Di.",
+      "title": "The Emergence of Specialist Blocs",
+      "note": "Parties with complementary expertise formed specialist blocs while retaining control over their own representatives.",
+      "events": [
+        {
+          "id": "event-088",
+          "title": "The Emergence of Specialist Blocs",
+          "date": "480–560 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "1127 A.Di.; 1180–1220 A.Di.",
+      "title": "The Invention of Gunpowder",
+      "note": "Independent Gnomish enterprises developed applications and pursued technological exchange despite disagreements over exports.",
+      "events": [
+        {
+          "id": "event-131",
+          "title": "The Invention of Gunpowder",
+          "date": "1127 A.Di."
+        },
+        {
+          "id": "event-135",
+          "title": "The International Spread of Gunpowder",
+          "date": "1180–1220 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "1471 A.Di.; 1476 A.Di.",
+      "title": "The Outbreak of the Bushfire War",
+      "note": "Specialist blocs coordinated defensive recommendations, production and logistics; the Cradle retained political independence.",
+      "events": [
+        {
+          "id": "event-151",
+          "title": "The Outbreak of the Bushfire War",
+          "date": "1471 A.Di."
+        },
+        {
+          "id": "event-154",
+          "title": "The Conclusion of the Bushfire War",
+          "date": "1476 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "1612 A.Di.; 1620 A.Di.",
+      "title": "The Second Loretician–Archon War",
+      "note": "The War Munition Bloc’s provisional cooperation with the Archon Sphere did not make the wider Cradle a principal belligerent.",
+      "events": [
+        {
+          "id": "event-167",
+          "title": "The Second Loretician–Archon War",
+          "date": "1612 A.Di."
+        },
+        {
+          "id": "event-174",
+          "title": "The Armistice",
+          "date": "1620 A.Di."
+        }
+      ]
+    }
+  ],
+  "government": {
+    "title": "Professional representation and deliberation",
+    "note": "Individuals associate voluntarily through professional and ideological parties; party speakers represent their positions. Parties coordinate within specialist blocs, and the Parliament facilitates collective deliberation. These are relationships of cooperation, not a chain of command. Historical unions are not a mandatory administrative tier, and autonomous communities may reject parliamentary recommendations.",
+    "individuals": "Individual Gnomes",
+    "association": "Voluntary association",
+    "parties": "Political parties",
+    "coordination": "Coordinate complementary expertise",
+    "blocs": [
+      "Economist Bloc",
+      "War Bloc",
+      "Farmers Bloc",
+      "Enterprise Bloc"
+    ],
+    "deliberation": "Collective deliberation",
+    "parliament": "Cradle Parliament",
+    "source": {
+      "source": "cradle-parliament",
+      "label": "Cradle Parliament",
+      "href": "/Galatonia/articles/cradle-parliament/"
+    }
+  },
+  "geography": {
+    "note": "The Cradle is the mountainous eastern homeland of Gnomish civilisation, east of the Archon Sphere and associated with the mountainous frontier of the Wall. Its communities retain considerable autonomy. The Cradle denotes a geographical and cultural region, whereas the Cradle Parliament denotes a representative institution; neither implies uniform territorial administration. Human communities include Paradisians whose historical circumstances include indentured servitude and economic dependence.",
+    "links": [
+      {
+        "source": "atlas-of-the-known-world",
+        "label": "Atlas of the Known World",
+        "href": "/Galatonia/articles/atlas-of-the-known-world/"
+      },
+      {
+        "source": "the-cradle",
+        "label": "The Cradle",
+        "href": "/Galatonia/articles/the-cradle/"
+      },
+      {
+        "source": "the-wall",
+        "label": "The Wall",
+        "href": "/Galatonia/articles/the-wall/"
+      },
+      {
+        "source": "paradisians",
+        "label": "Paradisians",
+        "href": "/Galatonia/articles/paradisians/"
+      }
+    ]
+  },
+  "guide": [
+    {
+      "title": "History",
+      "links": [
+        {
+          "source": "gnomish-historical-chronology",
+          "label": "Gnomish Historical Chronology",
+          "href": "/Galatonia/articles/gnomish-historical-chronology/"
+        },
+        {
+          "source": "age-of-catastrophe",
+          "label": "The Age of Catastrophe",
+          "href": "/Galatonia/articles/age-of-catastrophe/"
+        },
+        {
+          "source": "age-of-gunpowder",
+          "label": "The Age of Gunpowder",
+          "href": "/Galatonia/articles/age-of-gunpowder/"
+        }
+      ]
+    },
+    {
+      "title": "Peoples and society",
+      "links": [
+        {
+          "source": "gnomes",
+          "label": "Gnomes",
+          "href": "/Galatonia/articles/gnomes/"
+        },
+        {
+          "source": "paradisians",
+          "label": "Paradisians",
+          "href": "/Galatonia/articles/paradisians/"
+        }
+      ]
+    },
+    {
+      "title": "Geography",
+      "links": [
+        {
+          "source": "the-cradle",
+          "label": "The Cradle",
+          "href": "/Galatonia/articles/the-cradle/"
+        },
+        {
+          "source": "the-wall",
+          "label": "The Wall",
+          "href": "/Galatonia/articles/the-wall/"
+        },
+        {
+          "source": "atlas-of-the-known-world",
+          "label": "Atlas of the Known World",
+          "href": "/Galatonia/articles/atlas-of-the-known-world/"
+        }
+      ]
+    },
+    {
+      "title": "Science and technology",
+      "links": [
+        {
+          "source": "gnomish-magi-technology",
+          "label": "Gnomish Magi-Technology",
+          "href": "/Galatonia/articles/gnomish-magi-technology/"
+        },
+        {
+          "source": "golems",
+          "label": "Golems",
+          "href": "/Galatonia/articles/golems/"
+        },
+        {
+          "source": "aux-letter-sender",
+          "label": "Aux Letter Sender",
+          "href": "/Galatonia/articles/aux-letter-sender/"
+        },
+        {
+          "source": "aux-computer",
+          "label": "Aux Computer",
+          "href": "/Galatonia/articles/aux-computer/"
+        },
+        {
+          "source": "aux-communications-networks",
+          "label": "Aux Communications Networks",
+          "href": "/Galatonia/articles/aux-communications-networks/"
+        }
+      ]
+    },
+    {
+      "title": "Foreign relations",
+      "links": [
+        {
+          "source": "archon-gnomish-relations",
+          "label": "Archon–Gnomish Relations",
+          "href": "/Galatonia/articles/archon-gnomish-relations/"
+        },
+        {
+          "source": "archon-gnomish-technological-and-industrial-relations",
+          "label": "Archon–Gnomish Technological and Industrial Relations",
+          "href": "/Galatonia/articles/archon-gnomish-technological-and-industrial-relations/"
+        },
+        {
+          "source": "continental-industrial-interdependence",
+          "label": "Continental Industrial Interdependence",
+          "href": "/Galatonia/articles/continental-industrial-interdependence/"
+        }
+      ]
+    },
+    {
+      "title": "Military institutions",
+      "links": [
+        {
+          "source": "gnomish-military-institutions",
+          "label": "Gnomish Military Institutions",
+          "href": "/Galatonia/articles/gnomish-military-institutions/"
+        },
+        {
+          "source": "war-munition-bloc-intervention",
+          "label": "The War Munition Bloc Intervention",
+          "href": "/Galatonia/articles/war-munition-bloc-intervention/"
+        }
+      ]
+    }
+  ],
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-em091-browser.mjs",
+    "scripts/check-em092-browser.mjs",
+    "scripts/check-em093-browser.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/em09-3-cradle-flagship.json",
+    "src/components/CradleInstitutionalProfile.astro",
+    "src/components/CradleNationalReferences.astro",
+    "src/components/CradleSpecialistGuide.astro",
+    "src/lib/cradle-reference-presentation.mjs",
+    "src/pages/articles/[...id].astro",
+    "tests/em09-2-misan-flagship.test.mjs",
+    "tests/em09-3-cradle-flagship.test.mjs"
+  ],
+  "release": {
+    "AS10": "closed",
+    "newCanon": false,
+    "productionUnchanged": true,
+    "releaseRequiresSeparateAuthorApproval": true,
+    "civilianStateEmblem": "deferred",
+    "officialSeal": "deferred",
+    "outstandingArtworkMasterRecovery": 11
+  },
+  "renderedPreservation": {
+    "unchangedRoutes": 509,
+    "unchangedRouteSHA256": "6007a8f94de062623fa7d54ae8d61ab259aefcafa1c643dd026a9b27af1f9278",
+    "originalRouteSHA256": "868f1949f0d5f558e9408ca0b2ed7a808965eae37255739741a909add792530f",
+    "loreticianRouteSHA256": "5841b21cd0b0663863523984b11426ecfc45de460bf8d76d56b359f3bbc4085e",
+    "misanRouteSHA256": "d2f7f0eb3c0fbc26cf1a6a536bca24e12785198de28341ccdb60d7e4921d7db4",
+    "archonRouteSHA256": "b891e3d1aff715ff36347dc7b6a1b25173217c12892a07900b04c5a047eba238",
+    "articleOriginalMarkupSHA256": {
+      "prose": "a67cc5d4a5817d26d12f804637b4741ba6d298975518d3e1e4f55f0b45f0ed5b",
+      "infobox": "f625b86a2971da60af44ec6d0b6b1d4355ef5e3fed9a289b7b65c7bfcfcf1201",
+      "contents": "aa2dd7e1e89d6a1f39afcd93cd2735161335d0d6282830e819ea7e505a8acdd2",
+      "lead": "f4d8520c4ab01dc3ed4162015c3a4b56d763510d47408cb91cad0566c72006c9",
+      "related": "734198e1ae3864603ae2eb43dcb11554b2ed577afbd8bb670d7438852d9c2355"
+    }
+  }
+}
