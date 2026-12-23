@@ -8,6 +8,7 @@ import {parse,serializeOuter} from 'parse5';
 import record from '../sources/editorial/em09-7-mesomaic-flagship.json' with { type:'json' };
 import {chromium} from 'playwright';
 import {historicalMapHash,reconciliation} from './em09-map-reconciliation.mjs';
+import {historicalThalassianHash} from './em09-thalassian-preservation.mjs';
 import {mesomaicProfile,mesomaicChronology,mesomaicOrganisation,mesomaicTechnology,mesomaicGeography,mesomaicGuide} from '../src/lib/mesomaic-reference-presentation.mjs';
 const root=resolve('dist'),output=resolve('qa-em097'),base='/Galatonia/',slug='mesomaic-matriarchy';
 await mkdir(output,{recursive:true});
@@ -19,8 +20,8 @@ const routePaths=(await readdir(root,{recursive:true,withFileTypes:true})).filte
 assert.equal(routePaths.length,510);assert.equal(routePaths.filter(x=>x.startsWith('articles/')).length,498);
 const signature=[],reconciledSignature=[];let pilot;
 for(const route of routePaths){
- const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');const historicalHash=historicalMapHash(route,sha(bytes));
- reconciledSignature.push(route+'\t'+sha(bytes)+'\n');
+ const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');const mapHash=historicalMapHash(route,sha(bytes));const historicalHash=historicalThalassianHash(route,mapHash);
+ reconciledSignature.push(route+'\t'+historicalThalassianHash(route,sha(bytes))+'\n');
  if(route===target)pilot=body;else signature.push(route+'\t'+historicalHash+'\n');
  for(const [prior,key] of [['loretician-empire','loreticianRouteSHA256'],['misan-republic','misanRouteSHA256'],['cradle-parliament','cradleRouteSHA256'],['algonian-tri-city-kingdom','algonianRouteSHA256'],['league-of-principalities','leagueRouteSHA256'],['dwarven-city-states','dwarvenRouteSHA256'],['archon-sphere','archonRouteSHA256']])if(route==='articles/'+prior+'/index.html')assert.equal(historicalHash,record.renderedPreservation[key],'accepted '+prior+' page exact historic signature (map separately validated)');
  for(const marker of ['id="mesomaic-specialist-guide"','id="exhibit-mm-iv01"','id="exhibit-mm-organisation"','id="exhibit-mm-technology"','id="exhibit-mm-geography"','data-national-profile="mesomaic-matriarchy"'])assert.equal(body.split(marker).length-1,route===target?1:0,route+' exact scope '+marker);

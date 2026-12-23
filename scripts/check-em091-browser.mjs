@@ -8,6 +8,7 @@ import {parse,serializeOuter} from 'parse5';
 import record from '../sources/editorial/em09-1-loretician-flagship.json' with { type:'json' };
 import {chromium} from 'playwright';
 import {historicalMapHash} from './em09-map-reconciliation.mjs';
+import {historicalThalassianHash} from './em09-thalassian-preservation.mjs';
 import em097 from '../sources/editorial/em09-7-mesomaic-flagship.json' with { type:'json' };
 import em096 from '../sources/editorial/em09-6-dwarven-flagship.json' with { type:'json' };
 import em095 from '../sources/editorial/em09-5-league-flagship.json' with { type:'json' };
@@ -25,7 +26,7 @@ const routePaths=(await readdir(root,{recursive:true,withFileTypes:true})).filte
 assert.equal(routePaths.length,510);assert.equal(routePaths.filter(x=>x.startsWith('articles/')).length,498);
 const signature=[];let pilot;
 for(const route of routePaths){
- const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');const historicalHash=historicalMapHash(route,sha(bytes));
+ const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');const mapHash=historicalMapHash(route,sha(bytes));const historicalHash=historicalThalassianHash(route,mapHash);
  if(route===target)pilot=body;else signature.push(route+'\t'+(route==='articles/mesomaic-matriarchy/index.html'?em097.renderedPreservation.originalRouteSHA256:route==='articles/dwarven-city-states/index.html'?em096.renderedPreservation.originalRouteSHA256:route==='articles/league-of-principalities/index.html'?em095.renderedPreservation.originalRouteSHA256:route==='articles/algonian-tri-city-kingdom/index.html'?em094.renderedPreservation.originalRouteSHA256:route==='articles/misan-republic/index.html'?em092.renderedPreservation.originalRouteSHA256:route==='articles/cradle-parliament/index.html'?em093.renderedPreservation.originalRouteSHA256:historicalHash)+'\n');
  for(const marker of ['id="loretician-specialist-guide"','id="exhibit-le-iv01"','id="exhibit-le-iv02"','data-national-profile="loretician-empire"'])assert.equal(body.split(marker).length-1,route===target?1:0,route+' exact scope '+marker);
 }

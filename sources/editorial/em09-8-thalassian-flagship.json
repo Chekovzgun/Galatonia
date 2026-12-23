@@ -1,0 +1,795 @@
+{
+  "stage": "EM09.8 Thalassian Concord Flagship Enhancement",
+  "option": "C",
+  "baseline": "642ee7dcb79651c2ecfa407f467dd585ade0547b",
+  "baselineTree": "c7c62205310b0709987d0c65ae7d05ab923220f4",
+  "baselineCI": 528,
+  "productionBaseline": "99cfa3a2018f782048c58f25e5e64902b4623bc7",
+  "productionCI": 527,
+  "article": "thalassian-concord",
+  "articleBlob": "8a8ddde096a2b6616d21f48fb0d3999fbaebdc2f",
+  "sourceBlobs": {
+    "src/content/articles/age-of-catastrophe.md": "360611f7bcc26b830c056ed8cd5ec8da719a5f8b",
+    "src/content/articles/atlas-of-the-known-world.md": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+    "src/content/articles/aurora.md": "58f95ed7aa8bf8cc95a7542afde66ddf796fc983",
+    "src/content/articles/beginning-of-recorded-history.md": "0aadfe5dd48758b57817cee87a5533dbb40a1072",
+    "src/content/articles/contemporary-geopolitics-of-the-known-world.md": "512ad1e5cb0ff1f8fb4f9333bed542551557b92f",
+    "src/content/articles/geography-of-the-known-world.md": "aebb2bfa3296b0162545bb482cd9ab43fd871320",
+    "src/content/articles/master-historical-chronology.md": "421c0ff53ef2cb0d3c4103cb99d5d796d4c33227",
+    "src/content/articles/mermaid-aquatic-military-equipment.md": "6bbb410026cf1ab9749de86620608e49fbdf129b",
+    "src/content/articles/mermaid-biological-technology.md": "a908f94b467dc079ea53f9de026179fe1bc00ef9",
+    "src/content/articles/mermaid-historical-chronology.md": "5ff9879c4663aa13aef21e2b2d954e0d0210096b",
+    "src/content/articles/mermaids.md": "f8c8ebdcf30f4a91b99d7017a74a504b2f612455",
+    "src/content/articles/mesomaic-matriarchy.md": "64ae3bbcc30db55564c316be2b8909f47b62758d",
+    "src/content/articles/misan-military-institutions.md": "e2c19bd1dc2e3c23cefc886bfd39b7b8be6d67fe",
+    "src/content/articles/misan-republic.md": "1da4adc7f7d3c5861a66626fd48b5f34ff8a5d74",
+    "src/content/articles/misantha-river.md": "2daeab73174d90ef86b94d83e19d122e174cc99a",
+    "src/content/articles/nations-and-civilisations.md": "4f6d2c1a06c336cac4faf73343f47f6478d00453",
+    "src/content/articles/oceanic-mermaids.md": "642aa40af2128214e7e351d8b4f6d30414192bc2",
+    "src/content/articles/regional-security-and-diplomatic-independence.md": "bf5e7a16ac84ca06ed2ffca333d992613c7ddc5d",
+    "src/content/articles/river-mermaids.md": "eca8612df9f77734d914725d0757b78960b908a0",
+    "src/content/articles/thalassian-concord.md": "8a8ddde096a2b6616d21f48fb0d3999fbaebdc2f",
+    "src/content/articles/thalassian-military-institutions.md": "f466a594db74feb520e0ce9c2a199799edac6eb9",
+    "src/content/articles/tidal-pantheon.md": "82612a5c801fe53695dec5b1a1b6576c6c68f607",
+    "src/data/timeline.json": "76b205bb4cc583c5b051d2530cda2354e21fa428"
+  },
+  "canonicalCodices": 498,
+  "publicRoutes": 510,
+  "artworkPlacements": 147,
+  "captionedVisualPlacements": 148,
+  "distinctVisuals": 78,
+  "profile": {
+    "referenceYear": "1762 A.Di.",
+    "atlas": "atlas-of-the-known-world",
+    "media": [],
+    "groups": [
+      {
+        "title": "Political identity and authority",
+        "rows": [
+          {
+            "label": "Recognition",
+            "value": "1 B.A. — Great Peace",
+            "source": "thalassian-concord",
+            "evidence": "This date represents formal recognition of the Concord rather than necessarily the first emergence of cooperation"
+          },
+          {
+            "label": "Political order",
+            "value": "Loose confederation",
+            "source": "thalassian-concord",
+            "evidence": "associated through a loose confederation"
+          },
+          {
+            "label": "Local authority",
+            "value": "Pack Matriarchs",
+            "source": "thalassian-concord",
+            "evidence": "Each constituent pack remains governed by its respective Matriarch."
+          },
+          {
+            "label": "Assembly",
+            "value": "Consultative Confluence Assembly",
+            "source": "thalassian-concord",
+            "evidence": "The Confluence Assembly serves as a forum for negotiation among autonomous Matriarchies."
+          },
+          {
+            "label": "Succession",
+            "value": "Traditional pack arrangements",
+            "source": "thalassian-concord",
+            "evidence": "Traditional Mermaid succession involves challenges to the authority of existing Matriarchs."
+          }
+        ]
+      },
+      {
+        "title": "People and geography",
+        "rows": [
+          {
+            "label": "Principal people",
+            "value": "River Mermaids",
+            "source": "thalassian-concord",
+            "evidence": "River Mermaid communities principally inhabit freshwater environments"
+          },
+          {
+            "label": "Environment",
+            "value": "Freshwater rivers and inland waterways",
+            "source": "thalassian-concord",
+            "evidence": "freshwater environments, including rivers and interconnected inland waterways"
+          },
+          {
+            "label": "Regional setting",
+            "value": "Waterways of the Misan Republic",
+            "source": "thalassian-concord",
+            "evidence": "Its contemporary association with the Misan Republic is the most prominent example"
+          }
+        ]
+      },
+      {
+        "title": "Society and institutions",
+        "rows": [
+          {
+            "label": "Religion",
+            "value": "Tidal Pantheon; personal devotion",
+            "source": "thalassian-concord",
+            "evidence": "provides a shared ancestral religious foundation for River and Oceanic Mermaids"
+          },
+          {
+            "label": "Technology",
+            "value": "Biological husbandry and local hybrid infrastructure",
+            "source": "thalassian-concord",
+            "evidence": "The resulting hybrid infrastructure varied according to wealth, geography and political priorities."
+          },
+          {
+            "label": "Trade and diplomacy",
+            "value": "Individual Matriarchies",
+            "source": "thalassian-concord",
+            "evidence": "Matriarchies negotiated commercial and diplomatic agreements with neighbouring terrestrial powers."
+          },
+          {
+            "label": "Military authority",
+            "value": "No unified command",
+            "source": "thalassian-concord",
+            "evidence": "likewise do not constitute a unified military command."
+          }
+        ]
+      }
+    ]
+  },
+  "chronology": [
+    {
+      "date": "4800–4200 B.A.",
+      "title": "The Expansion of Regional Communities",
+      "note": "Temporary leagues of River Mermaid packs develop around waterways and breeding grounds.",
+      "events": [
+        {
+          "id": "event-013",
+          "title": "The Expansion of Regional Communities",
+          "date": "4800–4200 B.A."
+        }
+      ]
+    },
+    {
+      "date": "1900 B.A.",
+      "title": "The Riverine Trading Passages",
+      "note": "Regular trade exchanges aquatic products and craftsmanship for terrestrial goods under local agreements.",
+      "events": [
+        {
+          "id": "event-034",
+          "title": "The Riverine Trading Passages",
+          "date": "1900 B.A."
+        }
+      ]
+    },
+    {
+      "date": "1750–1550 B.A.",
+      "title": "The First Estuary Disputes",
+      "note": "Competition over estuaries leads to a customary distinction between oceanic and riverine spheres of influence.",
+      "events": [
+        {
+          "id": "event-036",
+          "title": "The First Estuary Disputes",
+          "date": "1750–1550 B.A."
+        }
+      ]
+    },
+    {
+      "date": "1100–950 B.A.; 900 B.A.",
+      "title": "The Misantha Passage Conflicts",
+      "note": "Passage disputes precede the Misan Republic; mixed markets demonstrate the benefits of voluntary local trade.",
+      "events": [
+        {
+          "id": "event-043",
+          "title": "The Misantha Passage Conflicts",
+          "date": "1100–950 B.A."
+        },
+        {
+          "id": "event-044",
+          "title": "The Establishment of Mixed River Markets",
+          "date": "900 B.A."
+        }
+      ]
+    },
+    {
+      "date": "45 B.A.; 30 B.A.",
+      "title": "The Misantha Crisis",
+      "note": "The Misantha crisis prompts cooperation; numerous River Matriarchies later join Aurora’s alliance, while Oceanic powers fight independently.",
+      "events": [
+        {
+          "id": "event-054",
+          "title": "The Misantha Crisis",
+          "date": "45 B.A."
+        },
+        {
+          "id": "event-055",
+          "title": "The Formation of Aurora's Alliance",
+          "date": "30 B.A."
+        }
+      ]
+    },
+    {
+      "date": "1 B.A.",
+      "title": "The Great Peace",
+      "note": "The Concord receives formal diplomatic recognition; the Assembly provides a forum for autonomous Matriarchies.",
+      "events": [
+        {
+          "id": "event-061",
+          "title": "The Great Peace",
+          "date": "1 B.A."
+        }
+      ]
+    },
+    {
+      "date": "405–450 A.Di.",
+      "title": "The Riverine Alliance Period",
+      "note": "Individual Matriarchies negotiate commercial and diplomatic agreements; the Assembly remains consultative.",
+      "events": [
+        {
+          "id": "event-084",
+          "title": "The Riverine Alliance Period",
+          "date": "405–450 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "503–529 A.Di.",
+      "title": "The Wars of the Broken Confluence",
+      "note": "Resistance to attempts at greater central authority reaffirms the independence of constituent communities.",
+      "events": [
+        {
+          "id": "event-090",
+          "title": "The Wars of the Broken Confluence",
+          "date": "503–529 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "783–816 A.Di.; 829 A.Di.",
+      "title": "The Republican River Skirmishes",
+      "note": "Local conflicts coexist with commercial agreements; the latter bind only participating Matriarchies.",
+      "events": [
+        {
+          "id": "event-109",
+          "title": "The Republican River Skirmishes",
+          "date": "783–816 A.Di."
+        },
+        {
+          "id": "event-112",
+          "title": "The Confluence Trade Agreements",
+          "date": "829 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "981–1014 A.Di.",
+      "title": "The River Wars of Three Currents",
+      "note": "Rival Matriarchies compete over river junctions; Misan supports selected allies and opposes others.",
+      "events": [
+        {
+          "id": "event-125",
+          "title": "The River Wars of Three Currents",
+          "date": "981–1014 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "1290–1340 A.Di.",
+      "title": "The Mechanisation of Riverine Settlements",
+      "note": "Prosperous settlements adapt machinery to freshwater conditions alongside biological husbandry.",
+      "events": [
+        {
+          "id": "event-142",
+          "title": "The Mechanisation of Riverine Settlements",
+          "date": "1290–1340 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "1362 A.Di.",
+      "title": "The War of the Five Tributaries",
+      "note": "The Assembly attempts mediation but cannot impose a settlement; local negotiations end the conflict.",
+      "events": [
+        {
+          "id": "event-145",
+          "title": "The War of the Five Tributaries",
+          "date": "1362 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "1547 A.Di.; 1572–1596 A.Di.",
+      "title": "The Confluence Industrial Disputes",
+      "note": "Competition for industrial goods and trade accompanies uneven integration of machinery and biological cultivation.",
+      "events": [
+        {
+          "id": "event-160",
+          "title": "The Confluence Industrial Disputes",
+          "date": "1547 A.Di."
+        },
+        {
+          "id": "event-162",
+          "title": "The Riverine Mechanisation Period",
+          "date": "1572–1596 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "1674 A.Di.",
+      "title": "The Second Confluence Trade Expansion",
+      "note": "New agreements expand local trade, prosperity and technological access without a unified commercial policy.",
+      "events": [
+        {
+          "id": "event-181",
+          "title": "The Second Confluence Trade Expansion",
+          "date": "1674 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "1691–1703 A.Di.",
+      "title": "The Northern Tributary Conflicts",
+      "note": "Territorial disputes and local terrestrial alliances illustrate the limits of Assembly mediation.",
+      "events": [
+        {
+          "id": "event-183",
+          "title": "The Northern Tributary Conflicts",
+          "date": "1691–1703 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "1738 A.Di.",
+      "title": "The Confluence Neutrality Disputes",
+      "note": "The Assembly fails to establish a common foreign policy; individual Matriarchies negotiate alliances independently.",
+      "events": [
+        {
+          "id": "event-189",
+          "title": "The Confluence Neutrality Disputes",
+          "date": "1738 A.Di."
+        }
+      ]
+    },
+    {
+      "date": "1757 A.Di.",
+      "title": "The Misantha Border Incidents",
+      "note": "Local skirmishes with Misanese authorities coexist with peaceful trade and established alliances elsewhere.",
+      "events": [
+        {
+          "id": "event-196",
+          "title": "The Misantha Border Incidents",
+          "date": "1757 A.Di."
+        }
+      ]
+    }
+  ],
+  "organisation": {
+    "title": "Confederative political organisation",
+    "note": "The Concord represents autonomous River Mermaid packs collectively without establishing a sovereign central government.",
+    "items": [
+      {
+        "label": "Confluence Assembly",
+        "role": "Consultative forum for negotiation; it cannot impose a collective settlement."
+      },
+      {
+        "label": "Pack Matriarchs",
+        "role": "Independent local leaders who retain authority over their own communities."
+      }
+    ],
+    "caveat": "Collective representation does not subordinate one Matriarch to another. Unlike the centralised Mesomaic Matriarchy, the Concord has no permanent supreme ruler or unified military command.",
+    "succession": [
+      {
+        "label": "Leadership challenges",
+        "role": "Local traditional succession retains the importance of strength and martial accomplishment."
+      },
+      {
+        "label": "Voluntary departure",
+        "role": "An ageing Matriarch may announce her intention to leave, allowing prospective successors to compete."
+      },
+      {
+        "label": "Local arrangements",
+        "role": "Traditional pack succession is distinct from the Mesomaic Vote of Pursuance."
+      }
+    ],
+    "links": [
+      {
+        "label": "Thalassian Concord",
+        "href": "/Galatonia/articles/thalassian-concord/",
+        "source": "thalassian-concord"
+      },
+      {
+        "label": "River Mermaids",
+        "href": "/Galatonia/articles/river-mermaids/",
+        "source": "river-mermaids"
+      },
+      {
+        "label": "Mesomaic Matriarchy",
+        "href": "/Galatonia/articles/mesomaic-matriarchy/",
+        "source": "mesomaic-matriarchy"
+      },
+      {
+        "label": "Thalassian Military Institutions",
+        "href": "/Galatonia/articles/thalassian-military-institutions/",
+        "source": "thalassian-military-institutions"
+      }
+    ],
+    "evidence": [
+      {
+        "source": "thalassian-concord",
+        "excerpt": "It is not a sovereign authority and cannot impose a collective settlement."
+      },
+      {
+        "source": "thalassian-concord",
+        "excerpt": "Their participation in the Concord does not inherently subordinate them to another Matriarch."
+      },
+      {
+        "source": "thalassian-concord",
+        "excerpt": "has no permanent supreme ruler."
+      },
+      {
+        "source": "thalassian-concord",
+        "excerpt": "likewise do not constitute a unified military command."
+      },
+      {
+        "source": "thalassian-concord",
+        "excerpt": "The regulated Mesomaic Vote of Pursuance is distinct from the traditional succession arrangements of River Mermaid packs."
+      },
+      {
+        "source": "thalassian-concord",
+        "excerpt": "Ageing Matriarchs may announce their intention to depart"
+      }
+    ]
+  },
+  "geography": {
+    "title": "Freshwater geography and regional coexistence",
+    "note": "The Concord’s communities inhabit freshwater waterways, notably within the geographical boundaries of the Misan Republic. Political identity and geographical association are distinct.",
+    "items": [
+      {
+        "label": "Freshwater settlements",
+        "role": "Autonomous packs maintain territories associated with their own rivers and interconnected inland waterways."
+      },
+      {
+        "label": "Misantha River",
+        "role": "Aquatic communities and terrestrial settlements share the river environment."
+      },
+      {
+        "label": "Overlapping geography",
+        "role": "The Concord’s presence within Misan does not itself establish political subordination."
+      }
+    ],
+    "society": [
+      {
+        "label": "Navigation and fishing",
+        "role": "Local disputes concern access to river passages, navigation and fishing rights."
+      },
+      {
+        "label": "Local agreements",
+        "role": "Trade and alliances depend on individual Matriarchies rather than a common foreign policy."
+      },
+      {
+        "label": "Riverine and oceanic spheres",
+        "role": "Customary distinctions developed following estuary disputes; local conflict did not disappear."
+      }
+    ],
+    "caveat": "The independence of particular Matriarchies does not establish a single territorial boundary for the Concord. The Atlas provides broader geographic context.",
+    "links": [
+      {
+        "label": "Atlas of the Known World",
+        "href": "/Galatonia/articles/atlas-of-the-known-world/",
+        "source": "atlas-of-the-known-world"
+      },
+      {
+        "label": "Geography of the Known World",
+        "href": "/Galatonia/articles/geography-of-the-known-world/",
+        "source": "geography-of-the-known-world"
+      },
+      {
+        "label": "Misantha River",
+        "href": "/Galatonia/articles/misantha-river/",
+        "source": "misantha-river"
+      },
+      {
+        "label": "Misan Republic",
+        "href": "/Galatonia/articles/misan-republic/",
+        "source": "misan-republic"
+      },
+      {
+        "label": "Mesomaic Matriarchy",
+        "href": "/Galatonia/articles/mesomaic-matriarchy/",
+        "source": "mesomaic-matriarchy"
+      },
+      {
+        "label": "Thalassian Concord",
+        "href": "/Galatonia/articles/thalassian-concord/",
+        "source": "thalassian-concord"
+      }
+    ],
+    "evidence": [
+      {
+        "source": "thalassian-concord",
+        "excerpt": "The independence of particular Matriarchies does not imply a single territorial boundary for the whole Concord."
+      },
+      {
+        "source": "thalassian-concord",
+        "excerpt": "The presence of the Concord within Misan's geographical boundaries does not, by itself, establish political subordination to the Republic."
+      },
+      {
+        "source": "thalassian-concord",
+        "excerpt": "Territorial disputes therefore concern access to river passages, navigation and fishing rights"
+      },
+      {
+        "source": "thalassian-concord",
+        "excerpt": "A customary distinction between oceanic and riverine spheres of influence developed"
+      }
+    ]
+  },
+  "technology": {
+    "title": "Riverine civilisation and industrial development",
+    "note": "River Mermaid communities retain distinctive freshwater biological traditions alongside local exchanges with neighbouring terrestrial peoples.",
+    "items": [
+      {
+        "label": "Pack society",
+        "role": "Local leadership, survival and martial achievement remain central traditions; internal arrangements vary between communities."
+      },
+      {
+        "label": "Religious devotion",
+        "role": "The ancestral Tidal Pantheon provides a shared foundation; individual conviction and intention give activities devotional significance."
+      },
+      {
+        "label": "Aquatic husbandry",
+        "role": "Freshwater communities employ and cultivate specialised aquatic organisms using locally available biological resources."
+      },
+      {
+        "label": "Hybrid infrastructure",
+        "role": "Pumps, construction machinery and transport equipment are adapted to freshwater environments alongside biological cultivation."
+      },
+      {
+        "label": "Trade and industry",
+        "role": "Mixed river markets and later commercial agreements provide access to goods, craftsmanship and machinery."
+      }
+    ],
+    "caveat": "Industrial development varies with wealth, geography and political priorities; technological exchange has not established a unified commercial policy.",
+    "links": [
+      {
+        "label": "River Mermaids",
+        "href": "/Galatonia/articles/river-mermaids/",
+        "source": "river-mermaids"
+      },
+      {
+        "label": "Mermaids",
+        "href": "/Galatonia/articles/mermaids/",
+        "source": "mermaids"
+      },
+      {
+        "label": "Tidal Pantheon",
+        "href": "/Galatonia/articles/tidal-pantheon/",
+        "source": "tidal-pantheon"
+      },
+      {
+        "label": "Mermaid Biological Technology",
+        "href": "/Galatonia/articles/mermaid-biological-technology/",
+        "source": "mermaid-biological-technology"
+      },
+      {
+        "label": "Mermaid Historical Chronology",
+        "href": "/Galatonia/articles/mermaid-historical-chronology/",
+        "source": "mermaid-historical-chronology"
+      },
+      {
+        "label": "Thalassian Concord",
+        "href": "/Galatonia/articles/thalassian-concord/",
+        "source": "thalassian-concord"
+      }
+    ],
+    "evidence": [
+      {
+        "source": "thalassian-concord",
+        "excerpt": "These shared traditions coexist with variation in the internal arrangements of individual Matriarchies."
+      },
+      {
+        "source": "thalassian-concord",
+        "excerpt": "Individual conviction and intention, rather than a compulsory uniform ritual, determine the devotional significance of an activity."
+      },
+      {
+        "source": "thalassian-concord",
+        "excerpt": "specialised employment and husbandry of aquatic organisms."
+      },
+      {
+        "source": "thalassian-concord",
+        "excerpt": "prosperous communities acquired pumps, construction machinery and transport systems adapted to freshwater environments."
+      },
+      {
+        "source": "thalassian-concord",
+        "excerpt": "The resulting hybrid infrastructure varied according to wealth, geography and political priorities."
+      },
+      {
+        "source": "thalassian-concord",
+        "excerpt": "without producing a unified commercial policy."
+      }
+    ]
+  },
+  "guide": [
+    {
+      "title": "History and origins",
+      "links": [
+        {
+          "label": "Mermaid Historical Chronology",
+          "href": "/Galatonia/articles/mermaid-historical-chronology/",
+          "source": "mermaid-historical-chronology"
+        },
+        {
+          "label": "The Definitive Historical Timeline of the Amalgamated World",
+          "href": "/Galatonia/articles/master-historical-chronology/",
+          "source": "master-historical-chronology"
+        },
+        {
+          "label": "The Age of Catastrophe",
+          "href": "/Galatonia/articles/age-of-catastrophe/",
+          "source": "age-of-catastrophe"
+        },
+        {
+          "label": "Aurora",
+          "href": "/Galatonia/articles/aurora/",
+          "source": "aurora"
+        },
+        {
+          "label": "The Beginning of Recorded History",
+          "href": "/Galatonia/articles/beginning-of-recorded-history/",
+          "source": "beginning-of-recorded-history"
+        }
+      ]
+    },
+    {
+      "title": "Peoples and society",
+      "links": [
+        {
+          "label": "Mermaids",
+          "href": "/Galatonia/articles/mermaids/",
+          "source": "mermaids"
+        },
+        {
+          "label": "River Mermaids",
+          "href": "/Galatonia/articles/river-mermaids/",
+          "source": "river-mermaids"
+        },
+        {
+          "label": "Oceanic Mermaids",
+          "href": "/Galatonia/articles/oceanic-mermaids/",
+          "source": "oceanic-mermaids"
+        }
+      ]
+    },
+    {
+      "title": "Comparative political institutions",
+      "links": [
+        {
+          "label": "Nations and Civilisations",
+          "href": "/Galatonia/articles/nations-and-civilisations/",
+          "source": "nations-and-civilisations"
+        },
+        {
+          "label": "Misan Republic",
+          "href": "/Galatonia/articles/misan-republic/",
+          "source": "misan-republic"
+        },
+        {
+          "label": "Mesomaic Matriarchy",
+          "href": "/Galatonia/articles/mesomaic-matriarchy/",
+          "source": "mesomaic-matriarchy"
+        }
+      ]
+    },
+    {
+      "title": "Geography and territory",
+      "links": [
+        {
+          "label": "Geography of the Known World",
+          "href": "/Galatonia/articles/geography-of-the-known-world/",
+          "source": "geography-of-the-known-world"
+        },
+        {
+          "label": "Atlas of the Known World",
+          "href": "/Galatonia/articles/atlas-of-the-known-world/",
+          "source": "atlas-of-the-known-world"
+        },
+        {
+          "label": "Misantha River",
+          "href": "/Galatonia/articles/misantha-river/",
+          "source": "misantha-river"
+        }
+      ]
+    },
+    {
+      "title": "Religion",
+      "links": [
+        {
+          "label": "Tidal Pantheon",
+          "href": "/Galatonia/articles/tidal-pantheon/",
+          "source": "tidal-pantheon"
+        }
+      ]
+    },
+    {
+      "title": "Technology and defence",
+      "links": [
+        {
+          "label": "Mermaid Biological Technology",
+          "href": "/Galatonia/articles/mermaid-biological-technology/",
+          "source": "mermaid-biological-technology"
+        },
+        {
+          "label": "Thalassian Military Institutions",
+          "href": "/Galatonia/articles/thalassian-military-institutions/",
+          "source": "thalassian-military-institutions"
+        },
+        {
+          "label": "Misan Military Institutions",
+          "href": "/Galatonia/articles/misan-military-institutions/",
+          "source": "misan-military-institutions"
+        },
+        {
+          "label": "Mermaid Aquatic Military Equipment",
+          "href": "/Galatonia/articles/mermaid-aquatic-military-equipment/",
+          "source": "mermaid-aquatic-military-equipment"
+        }
+      ]
+    },
+    {
+      "title": "Diplomacy and regional relations",
+      "links": [
+        {
+          "label": "Contemporary Geopolitics of the Known World",
+          "href": "/Galatonia/articles/contemporary-geopolitics-of-the-known-world/",
+          "source": "contemporary-geopolitics-of-the-known-world"
+        },
+        {
+          "label": "Regional Security and Diplomatic Independence",
+          "href": "/Galatonia/articles/regional-security-and-diplomatic-independence/",
+          "source": "regional-security-and-diplomatic-independence"
+        }
+      ]
+    }
+  ],
+  "renderedPreservation": {
+    "originalRouteSHA256": "e26c08e5c7341e634696d61d3aa330da0034b3193eb8065ca558288d129efa5e",
+    "unchangedRouteSHA256": "1256755748a89c1b63d31dbb3dfd0b2619e4dea09b9455bd9e449bed5f105587",
+    "baselineAllRoutesSHA256": "1729b504c297b35633566a7e0354f606d9109d1f557c03dd4febe592df775c02",
+    "articleOriginalMarkupSHA256": {
+      "prose": "76273eb66156b862df572a41bf889e546e05677850f2dd60de2c553764c29325",
+      "infobox": "2f08d792e127d1651882f392572ec9e0567287ce41d2d4809057a4e378f9e824",
+      "contents": "882edb63b4f0e3be3ae584707a651648f898e86037da125d0a013914387242d4",
+      "lead": "4bbd5054c24d948167b4fc1eef0974583ba5c520852f5e4ee98bd54dd137d3a5",
+      "related": "53dc1f6278f87320659218dc064e3e08d6c78becc7acf53b7d8041e3d773f5dc"
+    },
+    "unchangedRoutes": 509,
+    "newRouteSHA256": "0db76ee7daaf01c29321aa21669dcbb41dab8a79ffb478c22e8886dc9c232f9f",
+    "allRoutesSHA256": "897c61dd91206550a6c3122771a344eb870645757331f66a68c72d5bac2ac84b"
+  },
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-em02-browser.mjs",
+    "scripts/check-em05-browser.mjs",
+    "scripts/check-em091-browser.mjs",
+    "scripts/check-em092-browser.mjs",
+    "scripts/check-em093-browser.mjs",
+    "scripts/check-em094-browser.mjs",
+    "scripts/check-em095-browser.mjs",
+    "scripts/check-em096-browser.mjs",
+    "scripts/check-em097-browser.mjs",
+    "scripts/check-em098-browser.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "scripts/em09-thalassian-preservation.mjs",
+    "sources/editorial/em09-8-thalassian-flagship.json",
+    "src/components/ThalassianReferences.astro",
+    "src/components/ThalassianSpecialistGuide.astro",
+    "src/lib/thalassian-reference-presentation.mjs",
+    "src/pages/articles/[...id].astro",
+    "tests/em09-8-thalassian-flagship.test.mjs",
+    "tests/em09-production-reconciliation.test.mjs"
+  ],
+  "release": {
+    "AS10": "closed",
+    "newCanon": false,
+    "productionUnchanged": true,
+    "releaseRequiresSeparateAuthorApproval": true,
+    "civilianStateEmblem": "deferred",
+    "officialSeal": "deferred",
+    "outstandingArtworkMasterRecovery": 11,
+    "draftPR": 32
+  }
+}

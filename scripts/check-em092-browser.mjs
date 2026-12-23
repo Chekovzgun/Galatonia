@@ -9,6 +9,7 @@ import record from '../sources/editorial/em09-2-misan-flagship.json' with { type
 import em093 from '../sources/editorial/em09-3-cradle-flagship.json' with { type:'json' };
 import {chromium} from 'playwright';
 import {historicalMapHash} from './em09-map-reconciliation.mjs';
+import {historicalThalassianHash} from './em09-thalassian-preservation.mjs';
 import em097 from '../sources/editorial/em09-7-mesomaic-flagship.json' with { type:'json' };
 import em096 from '../sources/editorial/em09-6-dwarven-flagship.json' with { type:'json' };
 import em095 from '../sources/editorial/em09-5-league-flagship.json' with { type:'json' };
@@ -24,7 +25,7 @@ const routePaths=(await readdir(root,{recursive:true,withFileTypes:true})).filte
 assert.equal(routePaths.length,510);assert.equal(routePaths.filter(x=>x.startsWith('articles/')).length,498);
 const signature=[];let pilot;
 for(const route of routePaths){
- const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');const historicalHash=historicalMapHash(route,sha(bytes));
+ const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');const mapHash=historicalMapHash(route,sha(bytes));const historicalHash=historicalThalassianHash(route,mapHash);
  if(route===target)pilot=body;else signature.push(route+'\t'+(route==='articles/mesomaic-matriarchy/index.html'?em097.renderedPreservation.originalRouteSHA256:route==='articles/dwarven-city-states/index.html'?em096.renderedPreservation.originalRouteSHA256:route==='articles/league-of-principalities/index.html'?em095.renderedPreservation.originalRouteSHA256:route==='articles/algonian-tri-city-kingdom/index.html'?em094.renderedPreservation.originalRouteSHA256:route==='articles/cradle-parliament/index.html'?em093.renderedPreservation.originalRouteSHA256:historicalHash)+'\n');
  if(route==='articles/loretician-empire/index.html')assert.equal(sha(bytes),record.renderedPreservation.loreticianRouteSHA256,'accepted EM09.1 page byte-identical');
  for(const marker of ['id="misan-specialist-guide"','id="exhibit-mr-iv01"','id="exhibit-mr-government"','id="exhibit-mr-iv02"','data-national-profile="misan-republic"'])assert.equal(body.split(marker).length-1,route===target?1:0,route+' exact scope '+marker);
