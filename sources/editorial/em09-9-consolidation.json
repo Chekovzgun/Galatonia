@@ -1,0 +1,755 @@
+{
+  "stage": "EM09.9 — Consolidation and release review",
+  "option": "C",
+  "status": "development-consolidation-pending-exact-head-acceptance",
+  "acceptedDevelopment": {
+    "commit": "fcf32884e73eab1f609295a36d174096a7a5c391",
+    "tree": "493b1aacfe4d63fe48716f4533ee98e64fdab0cc",
+    "ci": 529,
+    "runId": 51354419360,
+    "mergeSnapshot": "9c54368",
+    "acceptanceCommentId": 7996874767,
+    "tests": 74,
+    "desktopAndPhoneVisits": 1020,
+    "internalLinks": 24713,
+    "fragmentTargets": 5330,
+    "build": "success",
+    "deployment": "skipped"
+  },
+  "production": {
+    "commit": "99cfa3a2018f782048c58f25e5e64902b4623bc7",
+    "tree": "e6f45a41a9c111fd29e9581f13d974a86cf2b501",
+    "ci": 527,
+    "runId": 51334846311,
+    "deployment": "success"
+  },
+  "reconciliation": {
+    "commit": "642ee7dcb79651c2ecfa407f467dd585ade0547b",
+    "tree": "c7c62205310b0709987d0c65ae7d05ab923220f4",
+    "ci": 528,
+    "runId": 51345390330,
+    "originalEM09Head": "0ac3cf9da23688a502dce2f349319c78d04ba4de",
+    "originalProduction": "cd9be80907231d0ee98d0e0a60ed4a1d7305dbd0",
+    "acceptanceCommentId": 7994998533,
+    "recordBlob": "3c0f716747c6f75abf371b087b525109ce22746d"
+  },
+  "acceptedFlagships": [
+    {
+      "stage": "EM09.1",
+      "article": "loretician-empire",
+      "option": "C",
+      "record": "sources/editorial/em09-1-loretician-flagship.json",
+      "recordBlob": "57b176c4d6432f1945baca020d5c5975bac710d2",
+      "acceptedHead": "854881eacd62e712e972e4116c86193a5803bbaf",
+      "acceptedCI": 518,
+      "acceptedRunId": 51010137891,
+      "acceptanceCommentId": 7943594511,
+      "revalidatedCI": 529,
+      "revalidatedArtifact": {
+        "id": 17673165918,
+        "name": "em09-1-loretician-flagship-51354419360",
+        "size": 2461423,
+        "digest": "sha256:36c738db582556c3e405a8cf7b999f93ccc9f21390cc47a7367ff55135b765f1",
+        "expired": false
+      },
+      "panels": [
+        "profile",
+        "chronology",
+        "geography",
+        "guide"
+      ],
+      "metrics": {
+        "profileFacts": 11,
+        "chronologyRows": 6,
+        "chronologyAnchorReferences": 8,
+        "contextualExhibits": 1,
+        "referencePanels": 2,
+        "specialistLinks": 17,
+        "specialistGroups": 6,
+        "targetedCaptures": 44
+      }
+    },
+    {
+      "stage": "EM09.2",
+      "article": "misan-republic",
+      "option": "C",
+      "record": "sources/editorial/em09-2-misan-flagship.json",
+      "recordBlob": "15e34b65731fd0efeb5e76287aef549ab27ba46f",
+      "acceptedHead": "35c7101fc77a0af21223d394a82f1b4b3c2b7805",
+      "acceptedCI": 520,
+      "acceptedRunId": 51039169140,
+      "acceptanceCommentId": 7950573810,
+      "revalidatedCI": 529,
+      "revalidatedArtifact": {
+        "id": 17672642228,
+        "name": "em09-2-misan-flagship-51354419360",
+        "size": 3571610,
+        "digest": "sha256:622b8e8092aae5a81607d38f46038e4e4fe32ae0868382c1254b68a8a82820a3",
+        "expired": false
+      },
+      "panels": [
+        "profile",
+        "chronology",
+        "government",
+        "geography",
+        "guide"
+      ],
+      "metrics": {
+        "profileFacts": 12,
+        "chronologyRows": 9,
+        "chronologyAnchorReferences": 11,
+        "contextualExhibits": 2,
+        "referencePanels": 3,
+        "specialistLinks": 17,
+        "specialistGroups": 6,
+        "targetedCaptures": 55
+      }
+    },
+    {
+      "stage": "EM09.3",
+      "article": "cradle-parliament",
+      "option": "C",
+      "record": "sources/editorial/em09-3-cradle-flagship.json",
+      "recordBlob": "d488fa6ed44e1367b8f2c934c9b71488cfda3e90",
+      "acceptedHead": "673e92312cfe0c4ae5d8a361b415553e069d2a38",
+      "acceptedCI": 521,
+      "acceptedRunId": 51058972992,
+      "acceptanceCommentId": 7951454724,
+      "revalidatedCI": 529,
+      "revalidatedArtifact": {
+        "id": 17671508469,
+        "name": "em09-3-cradle-flagship-51354419360",
+        "size": 4757552,
+        "digest": "sha256:c01077022fed9d7b21ac7829628acdc5ab401d758e531383928a511ff3b1fad2",
+        "expired": false
+      },
+      "panels": [
+        "profile",
+        "chronology",
+        "government",
+        "geography",
+        "guide"
+      ],
+      "metrics": {
+        "profileFacts": 12,
+        "chronologyRows": 11,
+        "chronologyAnchorReferences": 18,
+        "contextualExhibits": 2,
+        "referencePanels": 3,
+        "specialistLinks": 18,
+        "specialistGroups": 6,
+        "targetedCaptures": 55
+      }
+    },
+    {
+      "stage": "EM09.4",
+      "article": "algonian-tri-city-kingdom",
+      "option": "C",
+      "record": "sources/editorial/em09-4-algonian-flagship.json",
+      "recordBlob": "b15ede4309ea81204725252b284f57efa46b12c6",
+      "acceptedHead": "badf2b310d47406ca7388a3d021b652727e28d27",
+      "acceptedCI": 522,
+      "acceptedRunId": 51068405880,
+      "acceptanceCommentId": 7953055295,
+      "revalidatedCI": 529,
+      "revalidatedArtifact": {
+        "id": 17672301932,
+        "name": "em09-4-algonian-flagship-51354419360",
+        "size": 4226529,
+        "digest": "sha256:7f78a171d903edd8086c13f5f9326b43ef20b3ff79ae26fb176d08b9af45c0c1",
+        "expired": false
+      },
+      "panels": [
+        "profile",
+        "chronology",
+        "cities",
+        "geography",
+        "guide"
+      ],
+      "metrics": {
+        "profileFacts": 12,
+        "chronologyRows": 11,
+        "chronologyAnchorReferences": 13,
+        "contextualExhibits": 2,
+        "referencePanels": 3,
+        "specialistLinks": 19,
+        "specialistGroups": 6,
+        "targetedCaptures": 55
+      }
+    },
+    {
+      "stage": "EM09.5",
+      "article": "league-of-principalities",
+      "option": "C",
+      "record": "sources/editorial/em09-5-league-flagship.json",
+      "recordBlob": "44a32f0bcbb31872e1e796fa23338a8c23492245",
+      "acceptedHead": "65eae138786804d759db8282d01a0b62ad403a5d",
+      "acceptedCI": 523,
+      "acceptedRunId": 51079308438,
+      "acceptanceCommentId": 7954618104,
+      "revalidatedCI": 529,
+      "revalidatedArtifact": {
+        "id": 17673051418,
+        "name": "em09-5-league-flagship-51354419360",
+        "size": 4572180,
+        "digest": "sha256:f61edd319df9a9b69874c93c2cab8dd0a6138bd44504505c2bd8748ad489ae20",
+        "expired": false
+      },
+      "panels": [
+        "profile",
+        "chronology",
+        "organisation",
+        "transformation",
+        "guide"
+      ],
+      "metrics": {
+        "profileFacts": 12,
+        "chronologyRows": 10,
+        "chronologyAnchorReferences": 10,
+        "contextualExhibits": 2,
+        "referencePanels": 3,
+        "specialistLinks": 19,
+        "specialistGroups": 6,
+        "targetedCaptures": 55
+      }
+    },
+    {
+      "stage": "EM09.6",
+      "article": "dwarven-city-states",
+      "option": "C",
+      "record": "sources/editorial/em09-6-dwarven-flagship.json",
+      "recordBlob": "1617c90c318122a0a68e099d54608332188c2588",
+      "acceptedHead": "3e30a4f8a5c7b4d6cfb9ce10679703d4c08a7629",
+      "acceptedCI": 524,
+      "acceptedRunId": 51099284370,
+      "acceptanceCommentId": 7975814304,
+      "revalidatedCI": 529,
+      "revalidatedArtifact": {
+        "id": 17673535374,
+        "name": "em09-6-dwarven-flagship-51354419360",
+        "size": 6696898,
+        "digest": "sha256:df07b31576e973c5ce9593d5069c9cb48cf0f098610b63110d9548a7fc020a0f",
+        "expired": false
+      },
+      "panels": [
+        "profile",
+        "chronology",
+        "organisation",
+        "manufacturing",
+        "geography",
+        "guide"
+      ],
+      "metrics": {
+        "profileFacts": 12,
+        "chronologyRows": 13,
+        "chronologyAnchorReferences": 18,
+        "contextualExhibits": 3,
+        "referencePanels": 4,
+        "specialistLinks": 22,
+        "specialistGroups": 7,
+        "targetedCaptures": 66
+      }
+    },
+    {
+      "stage": "EM09.7",
+      "article": "mesomaic-matriarchy",
+      "option": "C",
+      "record": "sources/editorial/em09-7-mesomaic-flagship.json",
+      "recordBlob": "7a4d0c15b038d419bf86d17f2edf38e5e93a81f3",
+      "acceptedHead": "642ee7dcb79651c2ecfa407f467dd585ade0547b",
+      "acceptedCI": 528,
+      "acceptedRunId": 51345390330,
+      "acceptanceCommentId": 7994998533,
+      "revalidatedCI": 529,
+      "revalidatedArtifact": {
+        "id": 17672841043,
+        "name": "em09-7-mesomaic-flagship-51354419360",
+        "size": 8947101,
+        "digest": "sha256:01c28dc03c6df5d08f742538b3a37f4820a32d8662ae0a754638ac2856f3611e",
+        "expired": false
+      },
+      "panels": [
+        "profile",
+        "chronology",
+        "organisation",
+        "geography",
+        "technology",
+        "guide"
+      ],
+      "metrics": {
+        "profileFacts": 12,
+        "chronologyRows": 18,
+        "chronologyAnchorReferences": 25,
+        "contextualExhibits": 3,
+        "referencePanels": 4,
+        "specialistLinks": 24,
+        "specialistGroups": 7,
+        "targetedCaptures": 66
+      }
+    },
+    {
+      "stage": "EM09.8",
+      "article": "thalassian-concord",
+      "option": "C",
+      "record": "sources/editorial/em09-8-thalassian-flagship.json",
+      "recordBlob": "4ce37d6796d24d8a14513fdd25998dde4ba6cbec",
+      "acceptedHead": "fcf32884e73eab1f609295a36d174096a7a5c391",
+      "acceptedCI": 529,
+      "acceptedRunId": 51354419360,
+      "acceptanceCommentId": 7996874767,
+      "revalidatedCI": 529,
+      "revalidatedArtifact": {
+        "id": 17673345381,
+        "name": "em09-8-thalassian-flagship-51354419360",
+        "size": 7454938,
+        "digest": "sha256:7d954dee84058e413a6dd4da0c2a050929ed54a486a2c58ec3927c9ddc7ccac6",
+        "expired": false
+      },
+      "panels": [
+        "profile",
+        "chronology",
+        "organisation",
+        "geography",
+        "technology",
+        "guide"
+      ],
+      "metrics": {
+        "profileFacts": 12,
+        "chronologyRows": 17,
+        "chronologyAnchorReferences": 21,
+        "contextualExhibits": 3,
+        "referencePanels": 4,
+        "specialistLinks": 21,
+        "specialistGroups": 7,
+        "targetedCaptures": 66
+      }
+    }
+  ],
+  "totals": {
+    "flagships": 8,
+    "profileFacts": 95,
+    "chronologyRows": 95,
+    "chronologyAnchorReferences": 124,
+    "contextualExhibits": 18,
+    "referencePanels": 26,
+    "specialistLinks": 157,
+    "specialistGroups": 51,
+    "targetedCaptures": 462,
+    "canonicalCodices": 498,
+    "publicRoutes": 510,
+    "artworkPlacements": 147,
+    "captionedVisualPlacements": 148,
+    "distinctVisuals": 78,
+    "contextualPlacements": 128,
+    "contextualArticles": 52,
+    "contextualDerivatives": 126,
+    "codicesAdded": 0,
+    "codicesRewritten": 0,
+    "artworkAdded": 0,
+    "changedProductionHTMLRoutes": 8,
+    "unchangedProductionHTMLRoutes": 502
+  },
+  "preservation": {
+    "protectedTrees": {
+      "src/content/articles": "23aeae11bbc25f90326f66627d52e6d38eb88d4f",
+      "public": "b1d17bcd3ecb39e8f8cd392637fea1d59843ff5a",
+      "src/data": "150d84702fa95fc9798577290dbc35b554043ebf",
+      "phase-viii": "f0f6dba59658aee8b2b7e0fc65222f7c9873fb89",
+      "sources/master-timeline": "efe355cfde5f50b098951e4eeb3a92da9abd12f2"
+    },
+    "acceptedDevelopmentDelta": [
+      {
+        "path": ".github/workflows/pages.yml",
+        "productionBlob": "76a546656d4a44eb3c4908b010d87b64ca6c5353",
+        "developmentBlob": "cd47e2ecb56e5aa9d83f0834ad2e4e20639d5c1e"
+      },
+      {
+        "path": "scripts/check-em02-browser.mjs",
+        "productionBlob": "8a546c31a468265033da4682bd40fccf2fb5280d",
+        "developmentBlob": "8e93790469dd53e34393f96133d9591077300e8e"
+      },
+      {
+        "path": "scripts/check-em05-browser.mjs",
+        "productionBlob": "7595ae3c9925e170e9cfcec060b24846ef723540",
+        "developmentBlob": "eab6fe0c5d918811db82bc6776a409791e50784a"
+      },
+      {
+        "path": "scripts/check-em091-browser.mjs",
+        "productionBlob": null,
+        "developmentBlob": "f4a7a28cbc02811d809b869c882a35d60bc538c8"
+      },
+      {
+        "path": "scripts/check-em092-browser.mjs",
+        "productionBlob": null,
+        "developmentBlob": "6580d92e4729bd4059f6551a696b63e5f98c6c63"
+      },
+      {
+        "path": "scripts/check-em093-browser.mjs",
+        "productionBlob": null,
+        "developmentBlob": "ca614dcf0edee0c1f98483ea7189ce5dacb95c88"
+      },
+      {
+        "path": "scripts/check-em094-browser.mjs",
+        "productionBlob": null,
+        "developmentBlob": "f4b0162705b9e8a7e3723122ea32eebf9855adb3"
+      },
+      {
+        "path": "scripts/check-em095-browser.mjs",
+        "productionBlob": null,
+        "developmentBlob": "88ad0eee22823e42cf41a175dd6b80559df97e64"
+      },
+      {
+        "path": "scripts/check-em096-browser.mjs",
+        "productionBlob": null,
+        "developmentBlob": "b8c8c15ed1bde0f40e8905f3c77b6219167380bb"
+      },
+      {
+        "path": "scripts/check-em097-browser.mjs",
+        "productionBlob": null,
+        "developmentBlob": "ba42c704b439498f3deef47ed691fe432e815ad6"
+      },
+      {
+        "path": "scripts/check-em098-browser.mjs",
+        "productionBlob": null,
+        "developmentBlob": "f18b33ca25311975f31447eeeee4d7f69c9caa98"
+      },
+      {
+        "path": "scripts/check-whole-site-browser.mjs",
+        "productionBlob": "3b8d878e45a479091708467129a01850c084e76d",
+        "developmentBlob": "26f59c0f3a045494c7851a1d3fafd0b33ce99852"
+      },
+      {
+        "path": "scripts/em09-map-reconciliation.mjs",
+        "productionBlob": null,
+        "developmentBlob": "1ab353283f1740276ed35b808853057f9a53897e"
+      },
+      {
+        "path": "scripts/em09-thalassian-preservation.mjs",
+        "productionBlob": null,
+        "developmentBlob": "a7f9aa2d417825b022abe75c1cf7490e9ebb7f2e"
+      },
+      {
+        "path": "sources/editorial/em09-1-loretician-flagship.json",
+        "productionBlob": null,
+        "developmentBlob": "57b176c4d6432f1945baca020d5c5975bac710d2"
+      },
+      {
+        "path": "sources/editorial/em09-2-misan-flagship.json",
+        "productionBlob": null,
+        "developmentBlob": "15e34b65731fd0efeb5e76287aef549ab27ba46f"
+      },
+      {
+        "path": "sources/editorial/em09-3-cradle-flagship.json",
+        "productionBlob": null,
+        "developmentBlob": "d488fa6ed44e1367b8f2c934c9b71488cfda3e90"
+      },
+      {
+        "path": "sources/editorial/em09-4-algonian-flagship.json",
+        "productionBlob": null,
+        "developmentBlob": "b15ede4309ea81204725252b284f57efa46b12c6"
+      },
+      {
+        "path": "sources/editorial/em09-5-league-flagship.json",
+        "productionBlob": null,
+        "developmentBlob": "44a32f0bcbb31872e1e796fa23338a8c23492245"
+      },
+      {
+        "path": "sources/editorial/em09-6-dwarven-flagship.json",
+        "productionBlob": null,
+        "developmentBlob": "1617c90c318122a0a68e099d54608332188c2588"
+      },
+      {
+        "path": "sources/editorial/em09-7-mesomaic-flagship.json",
+        "productionBlob": null,
+        "developmentBlob": "7a4d0c15b038d419bf86d17f2edf38e5e93a81f3"
+      },
+      {
+        "path": "sources/editorial/em09-8-thalassian-flagship.json",
+        "productionBlob": null,
+        "developmentBlob": "4ce37d6796d24d8a14513fdd25998dde4ba6cbec"
+      },
+      {
+        "path": "sources/editorial/em09-production-reconciliation.json",
+        "productionBlob": null,
+        "developmentBlob": "3c0f716747c6f75abf371b087b525109ce22746d"
+      },
+      {
+        "path": "src/components/AlgonianNationalReferences.astro",
+        "productionBlob": null,
+        "developmentBlob": "c12a682d21177475dedd3fb6029151eddd3830c1"
+      },
+      {
+        "path": "src/components/AlgonianSpecialistGuide.astro",
+        "productionBlob": null,
+        "developmentBlob": "d97bb4b08df6ad49e30a0bf127a23224b7c79bfd"
+      },
+      {
+        "path": "src/components/CradleInstitutionalProfile.astro",
+        "productionBlob": null,
+        "developmentBlob": "e06038bcb1d37470358a8dccb3b26adabf16c167"
+      },
+      {
+        "path": "src/components/CradleNationalReferences.astro",
+        "productionBlob": null,
+        "developmentBlob": "bafe701b2c7ef0cd70cf6db3d6d56dad8a12a26a"
+      },
+      {
+        "path": "src/components/CradleSpecialistGuide.astro",
+        "productionBlob": null,
+        "developmentBlob": "e8a6ce2d1259b6076b471b9395400e260f317779"
+      },
+      {
+        "path": "src/components/DwarvenCivilisationProfile.astro",
+        "productionBlob": null,
+        "developmentBlob": "1d678dba2c281cb0d300ad9573517f48480197eb"
+      },
+      {
+        "path": "src/components/DwarvenReferences.astro",
+        "productionBlob": null,
+        "developmentBlob": "2d619dc679276df2d25934e7650fb3ecc5e149f2"
+      },
+      {
+        "path": "src/components/DwarvenSpecialistGuide.astro",
+        "productionBlob": null,
+        "developmentBlob": "bcdb3d18e4798a2418fbae4b8683016050b28c88"
+      },
+      {
+        "path": "src/components/LeagueHistoricalProfile.astro",
+        "productionBlob": null,
+        "developmentBlob": "b2a7dd5358f71f7707921f256d475b82ced1beb3"
+      },
+      {
+        "path": "src/components/LeagueHistoricalReferences.astro",
+        "productionBlob": null,
+        "developmentBlob": "e008acebba33720a673188779ee0d808c217e5c7"
+      },
+      {
+        "path": "src/components/LeagueSpecialistGuide.astro",
+        "productionBlob": null,
+        "developmentBlob": "80ae137fc021e25c091513a8d4f827c6ce3f4dde"
+      },
+      {
+        "path": "src/components/LoreticianNationalReferences.astro",
+        "productionBlob": null,
+        "developmentBlob": "4a9de1b3776cd4d1a748c4fa226efa21db2c7e05"
+      },
+      {
+        "path": "src/components/LoreticianSpecialistGuide.astro",
+        "productionBlob": null,
+        "developmentBlob": "3cd5ffdbc30f53df8d2b6440483020b053db6ea8"
+      },
+      {
+        "path": "src/components/MesomaicReferences.astro",
+        "productionBlob": null,
+        "developmentBlob": "b12942c7171095718ada59deca31d49219ea8b54"
+      },
+      {
+        "path": "src/components/MesomaicSpecialistGuide.astro",
+        "productionBlob": null,
+        "developmentBlob": "91a8baeeb5ea45cbe3240fd7f84ce5c73d10b0a8"
+      },
+      {
+        "path": "src/components/MisanNationalReferences.astro",
+        "productionBlob": null,
+        "developmentBlob": "6d613a405d29fae2ea40d1a184344536542528c0"
+      },
+      {
+        "path": "src/components/MisanSpecialistGuide.astro",
+        "productionBlob": null,
+        "developmentBlob": "896c687d78b939073b297977bd01213f5692e4fb"
+      },
+      {
+        "path": "src/components/ThalassianReferences.astro",
+        "productionBlob": null,
+        "developmentBlob": "a64a4b7992a197999edd4eea4050b850df50e531"
+      },
+      {
+        "path": "src/components/ThalassianSpecialistGuide.astro",
+        "productionBlob": null,
+        "developmentBlob": "4033e750fc60d00e2badba7cb8f7cc669241fb8c"
+      },
+      {
+        "path": "src/lib/algonian-reference-presentation.mjs",
+        "productionBlob": null,
+        "developmentBlob": "201d6332a9d1ab8a97fb4562a8758c092a751e0a"
+      },
+      {
+        "path": "src/lib/cradle-reference-presentation.mjs",
+        "productionBlob": null,
+        "developmentBlob": "1d527687c77e9cd5e64db340915aa20271bff8f4"
+      },
+      {
+        "path": "src/lib/dwarven-reference-presentation.mjs",
+        "productionBlob": null,
+        "developmentBlob": "c9271fc531aed630f0d291c88f141a9c20a5f775"
+      },
+      {
+        "path": "src/lib/league-reference-presentation.mjs",
+        "productionBlob": null,
+        "developmentBlob": "83660916a54d08be3a761754eae664e5adf5cd6f"
+      },
+      {
+        "path": "src/lib/loretician-reference-presentation.mjs",
+        "productionBlob": null,
+        "developmentBlob": "7ecb68466ab8e4c275726a682bb1e3d147f1035e"
+      },
+      {
+        "path": "src/lib/mesomaic-reference-presentation.mjs",
+        "productionBlob": null,
+        "developmentBlob": "c1c66b3138ddb80f048062cb75e2e5765688e65a"
+      },
+      {
+        "path": "src/lib/misan-reference-presentation.mjs",
+        "productionBlob": null,
+        "developmentBlob": "5b15afb96c1164cccddaa10b4dee3630dcf54413"
+      },
+      {
+        "path": "src/lib/thalassian-reference-presentation.mjs",
+        "productionBlob": null,
+        "developmentBlob": "c8398c8e4416d258b06550ab9a8583e0ba134c5b"
+      },
+      {
+        "path": "src/pages/articles/[...id].astro",
+        "productionBlob": "86e59074f6a3a920d722989de568bd96c71bbc8e",
+        "developmentBlob": "d173fe3a2e665efe1549325a7c07583ae6576df4"
+      },
+      {
+        "path": "tests/archon-regional-map.test.mjs",
+        "productionBlob": "bf2465688ec925adc7fcf72a73692e12d61176c3",
+        "developmentBlob": "f209979749ddaf5719c7cd843585f45129579835"
+      },
+      {
+        "path": "tests/em09-1-loretician-flagship.test.mjs",
+        "productionBlob": null,
+        "developmentBlob": "0f985f8134c09ccd362588ed37830e7891ee2af8"
+      },
+      {
+        "path": "tests/em09-2-misan-flagship.test.mjs",
+        "productionBlob": null,
+        "developmentBlob": "3dbb5766cf3c4cc820740e25c28770219f47127b"
+      },
+      {
+        "path": "tests/em09-3-cradle-flagship.test.mjs",
+        "productionBlob": null,
+        "developmentBlob": "2df0a59302ff009ef0fcc06d12930fa20e12f630"
+      },
+      {
+        "path": "tests/em09-4-algonian-flagship.test.mjs",
+        "productionBlob": null,
+        "developmentBlob": "87aad30243cda71e42f6ac1caa96f096bb4fc882"
+      },
+      {
+        "path": "tests/em09-5-league-flagship.test.mjs",
+        "productionBlob": null,
+        "developmentBlob": "e662499b0dab73ad164e0dd538692b2963eaf0ac"
+      },
+      {
+        "path": "tests/em09-6-dwarven-flagship.test.mjs",
+        "productionBlob": null,
+        "developmentBlob": "bb96c78bedea5d93da3ac954043d8d201588d7ae"
+      },
+      {
+        "path": "tests/em09-7-mesomaic-flagship.test.mjs",
+        "productionBlob": null,
+        "developmentBlob": "16cbc2ff327df007b7ad41ee9a3da6c534f3fcdb"
+      },
+      {
+        "path": "tests/em09-8-thalassian-flagship.test.mjs",
+        "productionBlob": null,
+        "developmentBlob": "040701feb998231a5524fbf23575ec3918489b0f"
+      },
+      {
+        "path": "tests/em09-production-reconciliation.test.mjs",
+        "productionBlob": null,
+        "developmentBlob": "8c5c76ad8aa10a9fcf77b66906477cd63e9345bb"
+      }
+    ],
+    "productionAllRoutesSHA256": "8a1616cbce2792cc49bd6250f3d5e83dbfefe25ffa899ee21169189c4e7872ec",
+    "acceptedAllRoutesSHA256": "897c61dd91206550a6c3122771a344eb870645757331f66a68c72d5bac2ac84b",
+    "unchangedProductionRoutesSHA256": "482b864035a8dbaaca4ee7286c997b38ec43d2445179d32a84126b8928d4b4b1",
+    "flagshipRoutes": {
+      "articles/algonian-tri-city-kingdom/index.html": {
+        "productionSHA256": "9f7e29f3cf7ac52ed7ac2f1dd001479cc09e7f0b151abf3a51aa0ddb4d0e40bb",
+        "developmentSHA256": "d4bd45ef9cac6ec0a22b32b5f667eb68066f66428be9f104622c4b2727bffe7b"
+      },
+      "articles/cradle-parliament/index.html": {
+        "productionSHA256": "868f1949f0d5f558e9408ca0b2ed7a808965eae37255739741a909add792530f",
+        "developmentSHA256": "accdbf5caa637d10484a3a9bb9126af048619eb439bd18e27f46074c03710b24"
+      },
+      "articles/dwarven-city-states/index.html": {
+        "productionSHA256": "b239e3f28227643751647cb5330ba8777d817b3ff214769608ab802fe34e0922",
+        "developmentSHA256": "868d0e1eaaa3dcad633c0f7ef4258e0c3f854bd0625dbba012efb27d1156208d"
+      },
+      "articles/league-of-principalities/index.html": {
+        "productionSHA256": "a5cc363682fc497623d2615080417c31dd352c95069d4fe80ef90e902d5f551d",
+        "developmentSHA256": "9f13c084c3e7101e3e9fdd3f5c3417cb0263a02efe963c8a761a394101143752"
+      },
+      "articles/loretician-empire/index.html": {
+        "productionSHA256": "2dc7934f3b0da6e1eea138361411911f60de2b9d10d8860977a00d687c703a57",
+        "developmentSHA256": "5841b21cd0b0663863523984b11426ecfc45de460bf8d76d56b359f3bbc4085e"
+      },
+      "articles/mesomaic-matriarchy/index.html": {
+        "productionSHA256": "607b733c172f6ce6a7c6516d4f728933da25541ccd4dee410e6bf09f11e40d33",
+        "developmentSHA256": "8c380e7f8e2c40a6136f873bdc25cee0dfedcd66ef900c627e3fd3a3653dd57e"
+      },
+      "articles/misan-republic/index.html": {
+        "productionSHA256": "fc311a6f33daaea227e99b2cb637594224ed3c1711c01b59bc1ab502115b4022",
+        "developmentSHA256": "d2f7f0eb3c0fbc26cf1a6a536bca24e12785198de28341ccdb60d7e4921d7db4"
+      },
+      "articles/thalassian-concord/index.html": {
+        "productionSHA256": "e26c08e5c7341e634696d61d3aa330da0034b3193eb8065ca558288d129efa5e",
+        "developmentSHA256": "0db76ee7daaf01c29321aa21669dcbb41dab8a79ffb478c22e8886dc9c232f9f"
+      }
+    },
+    "mapRoutes": {
+      "articles/archon-sphere/index.html": "5ea23b202c4a045e0093fd35ed1f35ba0f09eb8a49e268cbff522bd0126f8540",
+      "articles/archon-territories/index.html": "e907686f4fd62b3e016bde8b34e98d4a1065ed85b9a0ef9ca35ea544cc045cac"
+    }
+  },
+  "priorEvidence": {
+    "wholeSite": {
+      "id": 17670864413,
+      "name": "final-regression-51354419360",
+      "size": 278879004,
+      "digest": "sha256:015da5ea71a106561434d2ec9afa8b1e77cc6bc65d5dfeace0af98f0b41da420",
+      "expired": false
+    },
+    "regionalMap": {
+      "id": 17672660986,
+      "name": "archon-regional-map-51354419360",
+      "size": 4078287,
+      "digest": "sha256:6f794a63df64d03623dd965b7e54f90868c4bef668ba7f5673eea529e809802b",
+      "expired": false
+    },
+    "thoroughVisualInspection": "Focus artifacts reviewed in their acceptance stages; final-regression archive existence and CI logs verified, not downloaded in full.",
+    "focusedArchiveAudit": {
+      "ci": 529,
+      "archives": 8,
+      "zipDigestAndCRC": "passed",
+      "manifestRosterAndCaptureDimensions": "passed",
+      "targetedCaptureSHA256Count": 462,
+      "localConsolidationRehearsal": "passed",
+      "freshExactHeadEvidenceStillRequired": true
+    }
+  },
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-em099-consolidation.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/em09-9-consolidation.json",
+    "tests/em09-8-thalassian-flagship.test.mjs",
+    "tests/em09-9-consolidation.test.mjs"
+  ],
+  "release": {
+    "draftPR": 32,
+    "productionUnchanged": true,
+    "productionReleaseAuthorised": false,
+    "requiresFreshExactHeadCI": true,
+    "requiresRenderedAcceptance": true,
+    "requiresSeparateAuthorReleaseApproval": true,
+    "AS10": "closed",
+    "civilianStateEmblem": "deferred",
+    "officialSeal": "deferred",
+    "outstandingArtworkMasterRecovery": 11
+  }
+}

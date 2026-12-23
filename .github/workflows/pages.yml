@@ -154,6 +154,16 @@ jobs:
           path: qa-em098/
           if-no-files-found: error
           retention-days: 90
+      - name: Run EM09.9 consolidation and evidence reconciliation
+        run: node scripts/check-em099-consolidation.mjs
+      - name: Preserve EM09.9 consolidation manifest
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em09-9-consolidation-${{ github.run_id }}
+          path: qa-em099/
+          if-no-files-found: error
+          retention-days: 90
       - name: Preserve EM05 national exhibit evidence
         if: always()
         uses: actions/upload-artifact@v4

@@ -12,6 +12,9 @@ const git=(...a)=>execFileSync('git',a,{encoding:'utf8',maxBuffer:30*1024*1024})
 const article=s=>'src/content/articles/'+s+'.md';
 const baseline='c7c62205310b0709987d0c65ae7d05ab923220f4';
 const prior=p=>git('show',baseline+':'+p);
+// Preserve the complete accepted CI #529 stage. EM09.9 independently pins its live delta.
+const accepted='493b1aacfe4d63fe48716f4533ee98e64fdab0cc';
+const acceptedRead=p=>git('show',accepted+':'+p);
 test('EM09.8 exact reconciled baseline, only authorised additive presentation and QA, all original codices and artwork preserved',()=>{
  assert.deepEqual([record.baseline,record.baselineTree,record.baselineCI,record.productionBaseline,record.productionCI],['642ee7dcb79651c2ecfa407f467dd585ade0547b',baseline,528,'99cfa3a2018f782048c58f25e5e64902b4623bc7',527]);
  if(process.env.CI){
@@ -21,7 +24,7 @@ test('EM09.8 exact reconciled baseline, only authorised additive presentation an
  }
  const allowed=['.github/workflows/pages.yml','scripts/check-em02-browser.mjs','scripts/check-em05-browser.mjs',...Array.from({length:8},(_,i)=>'scripts/check-em09'+(i+1)+'-browser.mjs'),'scripts/check-whole-site-browser.mjs','scripts/em09-thalassian-preservation.mjs','sources/editorial/em09-8-thalassian-flagship.json','src/components/ThalassianReferences.astro','src/components/ThalassianSpecialistGuide.astro','src/lib/thalassian-reference-presentation.mjs','src/pages/articles/[...id].astro','tests/em09-production-reconciliation.test.mjs','tests/em09-8-thalassian-flagship.test.mjs'].sort();
  assert.deepEqual(record.allowedPaths,allowed);
- assert.deepEqual(git('diff','--name-only',baseline,'--').split('\n').sort(),allowed);
+ assert.deepEqual(git('diff','--name-only',baseline,accepted,'--').split('\n').sort(),allowed);
  assert.equal(git('diff','--name-only',baseline,'--','src/content/articles','public','src/data','phase-viii','sources/master-timeline','src/lib/archon-regional-map.mjs','sources/editorial/em09-production-reconciliation.json'),'');
  assert.equal(git('ls-tree','-r','--name-only',baseline,'src/content/articles').split('\n').length,498);
  for(const [p,v] of Object.entries(record.sourceBlobs)){assert.equal(git('hash-object',p),v,p);assert.equal(git('rev-parse',baseline+':'+p),v,p);}
@@ -33,11 +36,11 @@ test('EM09.8 exact reconciled baseline, only authorised additive presentation an
  const additions=["import ThalassianReferences from '../../components/ThalassianReferences.astro';\nimport ThalassianSpecialistGuide from '../../components/ThalassianSpecialistGuide.astro';\nimport { thalassianProfile } from '../../lib/thalassian-reference-presentation.mjs';\n","{entry.id === 'thalassian-concord' && <ThalassianReferences />}","{entry.id === 'thalassian-concord' && <ThalassianSpecialistGuide />}"];
  let t=read(template);for(const a of additions){assert.equal(t.split(a).length,2);t=t.replace(a,'');}
  assert.equal(t.replace("entry.id === 'mesomaic-matriarchy' ? mesomaicProfile : entry.id === 'thalassian-concord' ? thalassianProfile : undefined","entry.id === 'mesomaic-matriarchy' ? mesomaicProfile : undefined"),prior(template));
- const workflow='.github/workflows/pages.yml';const w=read(workflow);
+ const workflow='.github/workflows/pages.yml';const w=acceptedRead(workflow);
  assert.equal(w.replace(/      - name: Run EM09\.8 Thalassian flagship visual checks\n[\s\S]*?(?=      - name: Preserve EM05 national exhibit evidence)/,''),prior(workflow));
  assert.match(w,/run: node scripts\/check-em098-browser\.mjs/);assert.match(w,/path: qa-em098\//);
  const whole='scripts/check-whole-site-browser.mjs';
- assert.equal(read(whole).replace("  const em098=JSON.parse(await readFile(new URL('../sources/editorial/em09-8-thalassian-flagship.json',import.meta.url),'utf8'));\n",'').replace('...em097.allowedPaths,...em098.allowedPaths','...em097.allowedPaths').replace("'mesomaic-matriarchy','thalassian-concord','mermaids'","'mesomaic-matriarchy','mermaids'"),prior(whole));
+ assert.equal(acceptedRead(whole).replace("  const em098=JSON.parse(await readFile(new URL('../sources/editorial/em09-8-thalassian-flagship.json',import.meta.url),'utf8'));\n",'').replace('...em097.allowedPaths,...em098.allowedPaths','...em097.allowedPaths').replace("'mesomaic-matriarchy','thalassian-concord','mermaids'","'mesomaic-matriarchy','mermaids'"),prior(whole));
  for(const n of [1,2,3,4,5,6,7]){
   const p='scripts/check-em09'+n+'-browser.mjs';
   let s=read(p).replace("\nimport {historicalThalassianHash} from './em09-thalassian-preservation.mjs';",'').replace('const mapHash=historicalMapHash(route,sha(bytes));const historicalHash=historicalThalassianHash(route,mapHash);','const historicalHash=historicalMapHash(route,sha(bytes));');
