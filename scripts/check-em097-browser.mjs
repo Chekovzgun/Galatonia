@@ -7,6 +7,7 @@ import {createHash} from 'node:crypto';
 import {parse,serializeOuter} from 'parse5';
 import record from '../sources/editorial/em09-7-mesomaic-flagship.json' with { type:'json' };
 import {chromium} from 'playwright';
+import {historicalMapHash,reconciliation} from './em09-map-reconciliation.mjs';
 import {mesomaicProfile,mesomaicChronology,mesomaicOrganisation,mesomaicTechnology,mesomaicGeography,mesomaicGuide} from '../src/lib/mesomaic-reference-presentation.mjs';
 const root=resolve('dist'),output=resolve('qa-em097'),base='/Galatonia/',slug='mesomaic-matriarchy';
 await mkdir(output,{recursive:true});
@@ -16,20 +17,22 @@ const sha=b=>createHash('sha256').update(b).digest('hex');
 const target='articles/'+slug+'/index.html';
 const routePaths=(await readdir(root,{recursive:true,withFileTypes:true})).filter(x=>x.isFile()&&x.name==='index.html').map(x=>relative(root,join(x.parentPath,x.name))).sort();
 assert.equal(routePaths.length,510);assert.equal(routePaths.filter(x=>x.startsWith('articles/')).length,498);
-const signature=[];let pilot;
+const signature=[],reconciledSignature=[];let pilot;
 for(const route of routePaths){
- const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');
- if(route===target)pilot=body;else signature.push(route+'\t'+sha(bytes)+'\n');
- for(const [prior,key] of [['loretician-empire','loreticianRouteSHA256'],['misan-republic','misanRouteSHA256'],['cradle-parliament','cradleRouteSHA256'],['algonian-tri-city-kingdom','algonianRouteSHA256'],['league-of-principalities','leagueRouteSHA256'],['dwarven-city-states','dwarvenRouteSHA256'],['archon-sphere','archonRouteSHA256']])if(route==='articles/'+prior+'/index.html')assert.equal(sha(bytes),record.renderedPreservation[key],'accepted '+prior+' page byte-identical');
+ const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');const historicalHash=historicalMapHash(route,sha(bytes));
+ reconciledSignature.push(route+'\t'+sha(bytes)+'\n');
+ if(route===target)pilot=body;else signature.push(route+'\t'+historicalHash+'\n');
+ for(const [prior,key] of [['loretician-empire','loreticianRouteSHA256'],['misan-republic','misanRouteSHA256'],['cradle-parliament','cradleRouteSHA256'],['algonian-tri-city-kingdom','algonianRouteSHA256'],['league-of-principalities','leagueRouteSHA256'],['dwarven-city-states','dwarvenRouteSHA256'],['archon-sphere','archonRouteSHA256']])if(route==='articles/'+prior+'/index.html')assert.equal(historicalHash,record.renderedPreservation[key],'accepted '+prior+' page exact historic signature (map separately validated)');
  for(const marker of ['id="mesomaic-specialist-guide"','id="exhibit-mm-iv01"','id="exhibit-mm-organisation"','id="exhibit-mm-technology"','id="exhibit-mm-geography"','data-national-profile="mesomaic-matriarchy"'])assert.equal(body.split(marker).length-1,route===target?1:0,route+' exact scope '+marker);
 }
 assert.equal(signature.length,record.renderedPreservation.unchangedRoutes);
-assert.equal(sha(signature.join('')),record.renderedPreservation.unchangedRouteSHA256,'509 unaffected HTML pages byte-identical');
+assert.equal(sha(signature.join('')),record.renderedPreservation.unchangedRouteSHA256,'original 509-route signature retained with exact historic map hashes');
+assert.equal(sha(reconciledSignature.join('')),reconciliation.renderedPreservation.reconciledAllRoutesSHA256,'all 510 live HTML pages match the approved reconciliation');
 const find=(n,fn)=>fn(n)?n:(n.childNodes??[]).map(x=>find(x,fn)).find(Boolean);
 const doc=parse(pilot);const cls=(n,c)=>n.attrs?.find(a=>a.name==='class')?.value.split(' ').includes(c);
 const part={prose:find(doc,n=>n.tagName==='div'&&cls(n,'prose')),infobox:find(find(doc,n=>n.tagName==='aside'&&cls(n,'article-side')),n=>n.tagName==='dl'),contents:find(doc,n=>n.tagName==='nav'&&cls(n,'article-contents')),lead:find(doc,n=>n.tagName==='div'&&cls(n,'article-lead')),related:find(doc,n=>n.tagName==='section'&&n.attrs?.some(a=>a.name==='aria-labelledby'&&a.value==='related-heading'))};
 assert.deepEqual(Object.fromEntries(Object.entries(part).map(([k,v])=>[k,sha(serializeOuter(v))])),record.renderedPreservation.articleOriginalMarkupSHA256);
-console.log('EM09.7: 509 unchanged public HTML pages and original Mesomaic prose, infobox, contents, lead and related markup verified.');
+console.log('EM09.7: historical 509-route signature, exact two production map routes, full reconciled 510-route signature and original Mesomaic markup verified.');
 if(process.argv.includes('--static-only'))process.exit(0);
 const server=createServer(async(req,res)=>{
  try{const url=new URL(req.url,'http://localhost');if(!url.pathname.startsWith(base))return res.writeHead(404).end();
@@ -115,6 +118,6 @@ try{
   await context.close();
  }
  assert.equal(captures.length,66);
- await writeFile(resolve(output,'manifest.json'),JSON.stringify({article:slug,profileRows:12,profileGroups:3,chronologyRows:18,chronologyAnchors:25,exhibits:3,referencePanels:4,specialistGroups:7,specialistLinks:24,scopeArticles:498,unchangedPublicRoutes:509,originalMarkup:'identical',configurations:10,noJavaScript:'passed',semanticChecks:'passed',captureGeometry:'passed',screenshots:captures.length,captures},null,2)+'\n');
+ await writeFile(resolve(output,'manifest.json'),JSON.stringify({article:slug,profileRows:12,profileGroups:3,chronologyRows:18,chronologyAnchors:25,exhibits:3,referencePanels:4,specialistGroups:7,specialistLinks:24,scopeArticles:498,unchangedPublicRoutes:507,verifiedProductionMapRoutes:2,historicalSignatureRoutes:509,reconciledPublicRoutes:510,originalMarkup:'identical',configurations:10,noJavaScript:'passed',semanticChecks:'passed',captureGeometry:'passed',screenshots:captures.length,captures},null,2)+'\n');
  console.log('EM09.7: 12 facts, 18 chronology rows and 25 anchors, 3 contextual exhibits, 24 guide links, 498-article scope and 66 captures passed.');
 }finally{await browser.close();await new Promise(ok=>server.close(ok));}

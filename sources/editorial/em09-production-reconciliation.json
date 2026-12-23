@@ -1,0 +1,146 @@
+{
+  "stage": "EM09.7 production reconciliation",
+  "authorApproval": "Development-only non-rewriting reconciliation of EM09 and author-approved PR #33 regional map; fresh exact-head CI and rendered acceptance mandatory.",
+  "originalProduction": {
+    "commit": "cd9be80907231d0ee98d0e0a60ed4a1d7305dbd0",
+    "tree": "4f8be993c3b8f3e9a2d2d298db1b512d6e52bb20",
+    "ci": 517
+  },
+  "em09Parent": {
+    "commit": "0ac3cf9da23688a502dce2f349319c78d04ba4de",
+    "tree": "d9d2dec61a9f3357ee0fd7cc5fd1c002a87ccc5b",
+    "priorAcceptedCI": 524,
+    "acceptance": "pending"
+  },
+  "productionParent": {
+    "commit": "99cfa3a2018f782048c58f25e5e64902b4623bc7",
+    "tree": "e6f45a41a9c111fd29e9581f13d974a86cf2b501",
+    "ci": 527,
+    "runId": 51334846311,
+    "result": "success",
+    "deployment": "success",
+    "acceptedMapHead": "38298f6b913513c9b0dc79bcb476d3b5d74489e5",
+    "acceptedMapCI": 526
+  },
+  "renderedPreservation": {
+    "publicRoutes": 510,
+    "originalEM09UnchangedRoutes": 508,
+    "productionUnchangedRoutes": 503,
+    "mapRoutes": {
+      "articles/archon-sphere/index.html": {
+        "historicSHA256": "b891e3d1aff715ff36347dc7b6a1b25173217c12892a07900b04c5a047eba238",
+        "productionSHA256": "5ea23b202c4a045e0093fd35ed1f35ba0f09eb8a49e268cbff522bd0126f8540"
+      },
+      "articles/archon-territories/index.html": {
+        "historicSHA256": "2413dddcf1f30188d9ef1f93888ac23bb0f857a0b873c65c614cf19dfa4464f7",
+        "productionSHA256": "e907686f4fd62b3e016bde8b34e98d4a1065ed85b9a0ef9ca35ea544cc045cac"
+      }
+    },
+    "flagshipRoutes": {
+      "articles/algonian-tri-city-kingdom/index.html": {
+        "productionSHA256": "9f7e29f3cf7ac52ed7ac2f1dd001479cc09e7f0b151abf3a51aa0ddb4d0e40bb",
+        "em09SHA256": "d4bd45ef9cac6ec0a22b32b5f667eb68066f66428be9f104622c4b2727bffe7b"
+      },
+      "articles/cradle-parliament/index.html": {
+        "productionSHA256": "868f1949f0d5f558e9408ca0b2ed7a808965eae37255739741a909add792530f",
+        "em09SHA256": "accdbf5caa637d10484a3a9bb9126af048619eb439bd18e27f46074c03710b24"
+      },
+      "articles/dwarven-city-states/index.html": {
+        "productionSHA256": "b239e3f28227643751647cb5330ba8777d817b3ff214769608ab802fe34e0922",
+        "em09SHA256": "868d0e1eaaa3dcad633c0f7ef4258e0c3f854bd0625dbba012efb27d1156208d"
+      },
+      "articles/league-of-principalities/index.html": {
+        "productionSHA256": "a5cc363682fc497623d2615080417c31dd352c95069d4fe80ef90e902d5f551d",
+        "em09SHA256": "9f13c084c3e7101e3e9fdd3f5c3417cb0263a02efe963c8a761a394101143752"
+      },
+      "articles/loretician-empire/index.html": {
+        "productionSHA256": "2dc7934f3b0da6e1eea138361411911f60de2b9d10d8860977a00d687c703a57",
+        "em09SHA256": "5841b21cd0b0663863523984b11426ecfc45de460bf8d76d56b359f3bbc4085e"
+      },
+      "articles/mesomaic-matriarchy/index.html": {
+        "productionSHA256": "607b733c172f6ce6a7c6516d4f728933da25541ccd4dee410e6bf09f11e40d33",
+        "em09SHA256": "8c380e7f8e2c40a6136f873bdc25cee0dfedcd66ef900c627e3fd3a3653dd57e"
+      },
+      "articles/misan-republic/index.html": {
+        "productionSHA256": "fc311a6f33daaea227e99b2cb637594224ed3c1711c01b59bc1ab502115b4022",
+        "em09SHA256": "d2f7f0eb3c0fbc26cf1a6a536bca24e12785198de28341ccdb60d7e4921d7db4"
+      }
+    },
+    "preReconciliationAllRoutesSHA256": "95708984ed4824c1059b39e31f5732495069053fca19a39d6735788ba716ca8f",
+    "productionAllRoutesSHA256": "8a1616cbce2792cc49bd6250f3d5e83dbfefe25ffa899ee21169189c4e7872ec",
+    "reconciledAllRoutesSHA256": "1729b504c297b35633566a7e0354f606d9109d1f557c03dd4febe592df775c02"
+  },
+  "counts": {
+    "canonicalCodices": 498,
+    "publicRoutes": 510,
+    "priorArtworkPlacements": 145,
+    "artworkPlacements": 147,
+    "priorCaptionedVisualPlacements": 146,
+    "captionedVisualPlacements": 148,
+    "priorDistinctVisuals": 77,
+    "distinctVisuals": 78,
+    "contextualPlacements": 128,
+    "contextualArticles": 52,
+    "contextualDerivatives": 126
+  },
+  "additionalQAPaths": [
+    "scripts/check-em091-browser.mjs",
+    "scripts/check-em092-browser.mjs",
+    "scripts/check-em093-browser.mjs",
+    "scripts/check-em094-browser.mjs",
+    "scripts/check-em095-browser.mjs",
+    "scripts/check-em096-browser.mjs",
+    "scripts/check-em097-browser.mjs",
+    "scripts/em09-map-reconciliation.mjs",
+    "sources/editorial/em09-production-reconciliation.json",
+    "tests/em09-1-loretician-flagship.test.mjs",
+    "tests/em09-2-misan-flagship.test.mjs",
+    "tests/em09-3-cradle-flagship.test.mjs",
+    "tests/em09-4-algonian-flagship.test.mjs",
+    "tests/em09-7-mesomaic-flagship.test.mjs",
+    "tests/em09-production-reconciliation.test.mjs"
+  ],
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "public/em06/archon-regional-map-1448w.webp",
+    "public/em06/archon-regional-map-720w.webp",
+    "scripts/check-em06-browser.mjs",
+    "scripts/check-em091-browser.mjs",
+    "scripts/check-em092-browser.mjs",
+    "scripts/check-em093-browser.mjs",
+    "scripts/check-em094-browser.mjs",
+    "scripts/check-em095-browser.mjs",
+    "scripts/check-em096-browser.mjs",
+    "scripts/check-em097-browser.mjs",
+    "scripts/check-er11-illustrations-browser.mjs",
+    "scripts/check-er11-typography-browser.mjs",
+    "scripts/check-in-world-captions.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "scripts/em09-map-reconciliation.mjs",
+    "sources/editorial/archon-regional-map-correction.json",
+    "sources/editorial/em09-production-reconciliation.json",
+    "sources/editorial/maps/archon-regional-map-master.png",
+    "src/lib/archon-regional-map.mjs",
+    "src/pages/articles/[...id].astro",
+    "tests/archon-flagship-stage-e.test.mjs",
+    "tests/archon-regional-map.test.mjs",
+    "tests/em09-1-loretician-flagship.test.mjs",
+    "tests/em09-2-misan-flagship.test.mjs",
+    "tests/em09-3-cradle-flagship.test.mjs",
+    "tests/em09-4-algonian-flagship.test.mjs",
+    "tests/em09-7-mesomaic-flagship.test.mjs",
+    "tests/em09-production-reconciliation.test.mjs"
+  ],
+  "release": {
+    "AS10": "closed",
+    "draftPR": 32,
+    "productionUnchanged": true,
+    "newCanon": false,
+    "releaseRequiresSeparateAuthorApproval": true,
+    "exactHeadCIRequired": true,
+    "renderedAcceptanceRequired": true,
+    "outstandingArtworkMasterRecovery": 11,
+    "civilianStateEmblem": "deferred",
+    "officialSeal": "deferred"
+  }
+}

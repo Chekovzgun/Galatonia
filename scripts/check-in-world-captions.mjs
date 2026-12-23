@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import {readFile,readdir} from 'node:fs/promises';
 import {resolve,relative} from 'node:path';
 import {parse} from 'parse5';
-import {visualCaptionRegistry as registry} from '../src/lib/visual-captions.mjs';
+import {publicVisualCaptionRegistry as registry} from '../src/lib/archon-regional-map.mjs';
 
 export async function checkInWorldCaptions(root=resolve('dist')){
  const images=new Map(), quotes=[];

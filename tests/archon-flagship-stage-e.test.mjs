@@ -56,7 +56,7 @@ test('Flagship Stage E: immutable exact-head acceptance, consolidation of all 38
  const protectedTree=git('ls-tree','-r',base,'--',...protectedPaths);
  assert.equal(protectedTree,git('ls-tree','-r',prod,'--',...protectedPaths));assert.equal(sha256(protectedTree),r.protectedSnapshotSHA256);
  assert.equal(protectedTree.trim().split('\n').length,64);assert.equal(r.protectedSnapshotEntries,64);
- assert.equal(git('diff','--name-only',base,'--',...protectedPaths),'');
+ assert.equal(git('diff','--name-only',base,acceptedTree,'--',...protectedPaths),'');
  const roster=git('ls-tree','-r','--name-only',base,'src/content/articles');
  assert.equal(roster,git('ls-tree','-r','--name-only',prod,'src/content/articles'));assert.equal(roster.trim().split('\n').length,498);assert.equal(sha256(roster),r.articleRosterSHA256);
  const article='src/content/articles/archon-sphere.md',source=read(article);

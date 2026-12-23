@@ -8,6 +8,7 @@ import {parse,serializeOuter} from 'parse5';
 import record from '../sources/editorial/em09-2-misan-flagship.json' with { type:'json' };
 import em093 from '../sources/editorial/em09-3-cradle-flagship.json' with { type:'json' };
 import {chromium} from 'playwright';
+import {historicalMapHash} from './em09-map-reconciliation.mjs';
 import em097 from '../sources/editorial/em09-7-mesomaic-flagship.json' with { type:'json' };
 import em096 from '../sources/editorial/em09-6-dwarven-flagship.json' with { type:'json' };
 import em095 from '../sources/editorial/em09-5-league-flagship.json' with { type:'json' };
@@ -23,8 +24,8 @@ const routePaths=(await readdir(root,{recursive:true,withFileTypes:true})).filte
 assert.equal(routePaths.length,510);assert.equal(routePaths.filter(x=>x.startsWith('articles/')).length,498);
 const signature=[];let pilot;
 for(const route of routePaths){
- const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');
- if(route===target)pilot=body;else signature.push(route+'\t'+(route==='articles/mesomaic-matriarchy/index.html'?em097.renderedPreservation.originalRouteSHA256:route==='articles/dwarven-city-states/index.html'?em096.renderedPreservation.originalRouteSHA256:route==='articles/league-of-principalities/index.html'?em095.renderedPreservation.originalRouteSHA256:route==='articles/algonian-tri-city-kingdom/index.html'?em094.renderedPreservation.originalRouteSHA256:route==='articles/cradle-parliament/index.html'?em093.renderedPreservation.originalRouteSHA256:sha(bytes))+'\n');
+ const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');const historicalHash=historicalMapHash(route,sha(bytes));
+ if(route===target)pilot=body;else signature.push(route+'\t'+(route==='articles/mesomaic-matriarchy/index.html'?em097.renderedPreservation.originalRouteSHA256:route==='articles/dwarven-city-states/index.html'?em096.renderedPreservation.originalRouteSHA256:route==='articles/league-of-principalities/index.html'?em095.renderedPreservation.originalRouteSHA256:route==='articles/algonian-tri-city-kingdom/index.html'?em094.renderedPreservation.originalRouteSHA256:route==='articles/cradle-parliament/index.html'?em093.renderedPreservation.originalRouteSHA256:historicalHash)+'\n');
  if(route==='articles/loretician-empire/index.html')assert.equal(sha(bytes),record.renderedPreservation.loreticianRouteSHA256,'accepted EM09.1 page byte-identical');
  for(const marker of ['id="misan-specialist-guide"','id="exhibit-mr-iv01"','id="exhibit-mr-government"','id="exhibit-mr-iv02"','data-national-profile="misan-republic"'])assert.equal(body.split(marker).length-1,route===target?1:0,route+' exact scope '+marker);
 }
@@ -34,7 +35,7 @@ const find=(n,fn)=>fn(n)?n:(n.childNodes??[]).map(x=>find(x,fn)).find(Boolean);
 const doc=parse(pilot);const cls=(n,c)=>n.attrs?.find(a=>a.name==='class')?.value.split(' ').includes(c);
 const part={prose:find(doc,n=>n.tagName==='div'&&cls(n,'prose')),infobox:find(find(doc,n=>n.tagName==='aside'&&cls(n,'article-side')),n=>n.tagName==='dl'),contents:find(doc,n=>n.tagName==='nav'&&cls(n,'article-contents'))};
 assert.deepEqual(Object.fromEntries(Object.entries(part).map(([k,v])=>[k,sha(serializeOuter(v))])),record.renderedPreservation.articleOriginalMarkupSHA256);
-console.log('EM09.2: 504 unchanged public HTML pages plus authorised subsequent baseline hashes and original pilot markup verified; EM09.7 checks all other 509 routes.');
+console.log('EM09.2: 504 unchanged public HTML pages plus authorised subsequent baseline hashes and original pilot markup verified; two approved map renders verified against production; EM09.7 checks all 510 live routes.');
 if(process.argv.includes('--static-only'))process.exit(0);
 const server=createServer(async(req,res)=>{
  try{const url=new URL(req.url,'http://localhost');if(!url.pathname.startsWith(base))return res.writeHead(404).end();
@@ -105,6 +106,6 @@ try{
   await context.close();
  }
  assert.equal(captures.length,55);
- await writeFile(resolve(output,'manifest.json'),JSON.stringify({article:slug,profileRows:12,profileGroups:3,chronologyRows:9,chronologyAnchors:11,exhibits:2,referencePanels:3,specialistGroups:6,specialistLinks:17,scopeArticles:498,unchangedPublicRoutes:509,originalMarkup:'identical',configurations:10,noJavaScript:'passed',semanticChecks:'passed',captureGeometry:'passed',screenshots:captures.length,captures},null,2)+'\n');
+ await writeFile(resolve(output,'manifest.json'),JSON.stringify({article:slug,profileRows:12,profileGroups:3,chronologyRows:9,chronologyAnchors:11,exhibits:2,referencePanels:3,specialistGroups:6,specialistLinks:17,scopeArticles:498,historicalSignatureRoutes:509,verifiedProductionMapRoutes:2,originalMarkup:'identical',configurations:10,noJavaScript:'passed',semanticChecks:'passed',captureGeometry:'passed',screenshots:captures.length,captures},null,2)+'\n');
  console.log('EM09.2: 12 facts, 9 chronology rows, 2 contextual exhibits, 17 guide links, 498-article scope and 55 captures passed.');
 }finally{await browser.close();await new Promise(ok=>server.close(ok));}

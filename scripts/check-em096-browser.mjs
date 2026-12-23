@@ -7,6 +7,7 @@ import {createHash} from 'node:crypto';
 import {parse,serializeOuter} from 'parse5';
 import record from '../sources/editorial/em09-6-dwarven-flagship.json' with { type:'json' };
 import {chromium} from 'playwright';
+import {historicalMapHash} from './em09-map-reconciliation.mjs';
 import em097 from '../sources/editorial/em09-7-mesomaic-flagship.json' with { type:'json' };
 import {dwarvenProfile,dwarvenChronology,dwarvenOrganisation,dwarvenManufacturing,dwarvenGeography,dwarvenGuide} from '../src/lib/dwarven-reference-presentation.mjs';
 const root=resolve('dist'),output=resolve('qa-em096'),base='/Galatonia/',slug='dwarven-city-states';
@@ -19,9 +20,9 @@ const routePaths=(await readdir(root,{recursive:true,withFileTypes:true})).filte
 assert.equal(routePaths.length,510);assert.equal(routePaths.filter(x=>x.startsWith('articles/')).length,498);
 const signature=[];let pilot;
 for(const route of routePaths){
- const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');
- if(route===target)pilot=body;else signature.push(route+'\t'+(route==='articles/mesomaic-matriarchy/index.html'?em097.renderedPreservation.originalRouteSHA256:sha(bytes))+'\n');
- for(const [prior,key] of [['loretician-empire','loreticianRouteSHA256'],['misan-republic','misanRouteSHA256'],['cradle-parliament','cradleRouteSHA256'],['algonian-tri-city-kingdom','algonianRouteSHA256'],['league-of-principalities','leagueRouteSHA256'],['archon-sphere','archonRouteSHA256']])if(route==='articles/'+prior+'/index.html')assert.equal(sha(bytes),record.renderedPreservation[key],'accepted '+prior+' page byte-identical');
+ const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');const historicalHash=historicalMapHash(route,sha(bytes));
+ if(route===target)pilot=body;else signature.push(route+'\t'+(route==='articles/mesomaic-matriarchy/index.html'?em097.renderedPreservation.originalRouteSHA256:historicalHash)+'\n');
+ for(const [prior,key] of [['loretician-empire','loreticianRouteSHA256'],['misan-republic','misanRouteSHA256'],['cradle-parliament','cradleRouteSHA256'],['algonian-tri-city-kingdom','algonianRouteSHA256'],['league-of-principalities','leagueRouteSHA256'],['archon-sphere','archonRouteSHA256']])if(route==='articles/'+prior+'/index.html')assert.equal(historicalHash,record.renderedPreservation[key],'accepted '+prior+' page exact historic signature (map separately validated)');
  for(const marker of ['id="dwarven-specialist-guide"','id="exhibit-dcs-iv01"','id="exhibit-dcs-organisation"','id="exhibit-dcs-manufacturing"','id="exhibit-dcs-geography"','data-national-profile="dwarven-city-states"'])assert.equal(body.split(marker).length-1,route===target?1:0,route+' exact scope '+marker);
 }
 assert.equal(signature.length,record.renderedPreservation.unchangedRoutes);
@@ -30,7 +31,7 @@ const find=(n,fn)=>fn(n)?n:(n.childNodes??[]).map(x=>find(x,fn)).find(Boolean);
 const doc=parse(pilot);const cls=(n,c)=>n.attrs?.find(a=>a.name==='class')?.value.split(' ').includes(c);
 const part={prose:find(doc,n=>n.tagName==='div'&&cls(n,'prose')),infobox:find(find(doc,n=>n.tagName==='aside'&&cls(n,'article-side')),n=>n.tagName==='dl'),contents:find(doc,n=>n.tagName==='nav'&&cls(n,'article-contents')),lead:find(doc,n=>n.tagName==='div'&&cls(n,'article-lead')),related:find(doc,n=>n.tagName==='section'&&n.attrs?.some(a=>a.name==='aria-labelledby'&&a.value==='related-heading'))};
 assert.deepEqual(Object.fromEntries(Object.entries(part).map(([k,v])=>[k,sha(serializeOuter(v))])),record.renderedPreservation.articleOriginalMarkupSHA256);
-console.log('EM09.6: 508 unchanged public HTML pages plus authorised subsequent baseline hashes and original pilot markup verified; EM09.7 checks all other 509 routes.');
+console.log('EM09.6: 508 unchanged public HTML pages plus authorised subsequent baseline hashes and original pilot markup verified; two approved map renders verified against production; EM09.7 checks all 510 live routes.');
 if(process.argv.includes('--static-only'))process.exit(0);
 const server=createServer(async(req,res)=>{
  try{const url=new URL(req.url,'http://localhost');if(!url.pathname.startsWith(base))return res.writeHead(404).end();
@@ -118,6 +119,6 @@ try{
   await context.close();
  }
  assert.equal(captures.length,66);
- await writeFile(resolve(output,'manifest.json'),JSON.stringify({article:slug,profileRows:12,profileGroups:3,chronologyRows:13,chronologyAnchors:18,exhibits:3,referencePanels:4,specialistGroups:7,specialistLinks:22,scopeArticles:498,unchangedPublicRoutes:509,originalMarkup:'identical',configurations:10,noJavaScript:'passed',semanticChecks:'passed',captureGeometry:'passed',screenshots:captures.length,captures},null,2)+'\n');
+ await writeFile(resolve(output,'manifest.json'),JSON.stringify({article:slug,profileRows:12,profileGroups:3,chronologyRows:13,chronologyAnchors:18,exhibits:3,referencePanels:4,specialistGroups:7,specialistLinks:22,scopeArticles:498,historicalSignatureRoutes:509,verifiedProductionMapRoutes:2,originalMarkup:'identical',configurations:10,noJavaScript:'passed',semanticChecks:'passed',captureGeometry:'passed',screenshots:captures.length,captures},null,2)+'\n');
  console.log('EM09.6: 12 facts, 13 chronology rows and 18 anchors, 3 contextual exhibits, 22 guide links, 498-article scope and 66 captures passed.');
 }finally{await browser.close();await new Promise(ok=>server.close(ok));}
