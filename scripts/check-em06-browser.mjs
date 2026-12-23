@@ -89,7 +89,7 @@ try{
  assert.equal(mapRows.length,8);
  // Narrow viewport and no-JavaScript fallback must retain a readable, linked map.
  for(const javascriptEnabled of [true,false]){
-  const c=await browser.newContext({javaScriptEnabled,viewport:{width:320,height:720},colorScheme:'light',deviceScaleFactor:1});
+  const c=await browser.newContext({javaScriptEnabled:javascriptEnabled,viewport:{width:320,height:720},colorScheme:'light',deviceScaleFactor:1});
   try{
    const p=await c.newPage();
    for(const {article:id,target} of regionalMapCorrection.placements){
