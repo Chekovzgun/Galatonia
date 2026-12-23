@@ -126,6 +126,16 @@ jobs:
           path: qa-em096/
           if-no-files-found: error
           retention-days: 90
+      - name: Run EM09.7 Mesomaic flagship visual checks
+        run: node scripts/check-em097-browser.mjs
+      - name: Preserve EM09.7 Mesomaic flagship evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em09-7-mesomaic-flagship-${{ github.run_id }}
+          path: qa-em097/
+          if-no-files-found: error
+          retention-days: 90
       - name: Preserve EM05 national exhibit evidence
         if: always()
         uses: actions/upload-artifact@v4

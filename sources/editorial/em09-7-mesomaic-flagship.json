@@ -1,0 +1,901 @@
+{
+  "stage": "EM09.7 Mesomaic Matriarchy Flagship Enhancement",
+  "option": "C",
+  "baseline": "3e30a4f8a5c7b4d6cfb9ce10679703d4c08a7629",
+  "baselineTree": "33cdbfb1470b4d56796be5fa65affafaf044d4cb",
+  "baselineCI": 524,
+  "productionBaseline": "cd9be80907231d0ee98d0e0a60ed4a1d7305dbd0",
+  "article": "mesomaic-matriarchy",
+  "articleBlob": "64ae3bbcc30db55564c316be2b8909f47b62758d",
+  "sourceBlobs": {
+    "src/content/articles/age-of-catastrophe.md": "360611f7bcc26b830c056ed8cd5ec8da719a5f8b",
+    "src/content/articles/algonian-tri-city-kingdom.md": "5b3e0de86f8c28ebc250e0802ed4bd55d5008f48",
+    "src/content/articles/archon-mesomaic-ideological-and-diplomatic-relations.md": "eb1c46d921424963986b7b18e4aa95dc01fc2d26",
+    "src/content/articles/archon-mesomaic-relations.md": "95e1bad120ce5fa2e953afc97b380811e38394db",
+    "src/content/articles/atlas-of-the-known-world.md": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+    "src/content/articles/church-of-the-one-eyed-serpent.md": "c6ddf32440d61e912bae7e98d948c3e4470ff782",
+    "src/content/articles/contemporary-geopolitics-of-the-known-world.md": "512ad1e5cb0ff1f8fb4f9333bed542551557b92f",
+    "src/content/articles/continental-industrial-interdependence.md": "cfdadfb997754801c8aa8d8d2435a230b89fc9de",
+    "src/content/articles/geography-of-the-known-world.md": "aebb2bfa3296b0162545bb482cd9ab43fd871320",
+    "src/content/articles/human-historical-chronology.md": "579a759996cac83d056772a19f6865bfc3367072",
+    "src/content/articles/league-of-principalities.md": "2ee73e06941a6f4ca8ad00c7aef1643f8ebac83b",
+    "src/content/articles/mermaid-aquatic-military-equipment.md": "6bbb410026cf1ab9749de86620608e49fbdf129b",
+    "src/content/articles/mermaid-biological-technology.md": "a908f94b467dc079ea53f9de026179fe1bc00ef9",
+    "src/content/articles/mermaid-historical-chronology.md": "5ff9879c4663aa13aef21e2b2d954e0d0210096b",
+    "src/content/articles/mermaids.md": "f8c8ebdcf30f4a91b99d7017a74a504b2f612455",
+    "src/content/articles/mesomaic-coastal-commerce.md": "2442870f09c81f9ed214aa43e9c95adb93e71870",
+    "src/content/articles/mesomaic-coastal-territories.md": "4e5c807a02820eb12243551f2f8c16259bb18fbf",
+    "src/content/articles/mesomaic-matriarchy.md": "64ae3bbcc30db55564c316be2b8909f47b62758d",
+    "src/content/articles/mesomaic-military-institutions.md": "0b6563fa0368ac83222e05cdfa26b438ee273d5f",
+    "src/content/articles/oceanic-mermaids.md": "642aa40af2128214e7e351d8b4f6d30414192bc2",
+    "src/content/articles/river-mermaids.md": "eca8612df9f77734d914725d0757b78960b908a0",
+    "src/content/articles/sofogos.md": "0adcff2b06b4e8df9f916fc354769320b62cf1eb",
+    "src/content/articles/southern-continental-strategic-relations.md": "3bae5699919b3b37eef18584a2ea467614bd6da0",
+    "src/content/articles/thalassian-concord.md": "8a8ddde096a2b6616d21f48fb0d3999fbaebdc2f",
+    "src/content/articles/tidal-pantheon.md": "82612a5c801fe53695dec5b1a1b6576c6c68f607",
+    "src/data/timeline.json": "76b205bb4cc583c5b051d2530cda2354e21fa428"
+  },
+  "canonicalCodices": 498,
+  "publicRoutes": 510,
+  "artworkPlacements": 145,
+  "captionedVisualPlacements": 146,
+  "profile": {
+    "referenceYear": "1762 A.Di.",
+    "atlas": "atlas-of-the-known-world",
+    "media": [],
+    "groups": [
+      {
+        "title": "Political identity and authority",
+        "rows": [
+          {
+            "label": "Establishment",
+            "value": "318 A.Di.",
+            "source": "mesomaic-matriarchy",
+            "evidence": "\"Established\": \"318 A.Di.\""
+          },
+          {
+            "label": "Political organisation",
+            "value": "Centralised matriarchal hierarchy",
+            "source": "mesomaic-matriarchy",
+            "evidence": "centralised matriarchal hierarchy"
+          },
+          {
+            "label": "Supreme authority",
+            "value": "Quintessa",
+            "source": "mesomaic-matriarchy",
+            "evidence": "The Quintessa is the highest governing authority"
+          },
+          {
+            "label": "Subordinate authorities",
+            "value": "Hexadoras, Quadridoras and Matriarchs",
+            "source": "mesomaic-matriarchy",
+            "evidence": "\"Subordinate ranks\": \"Hexadoras, Quadridoras and Matriarchs\""
+          }
+        ]
+      },
+      {
+        "title": "Succession and society",
+        "rows": [
+          {
+            "label": "Succession",
+            "value": "Vote of Pursuance; regulated martial succession",
+            "source": "mesomaic-matriarchy",
+            "evidence": "The Vote of Pursuance therefore regulates the exercise of martial succession rather than replacing it with an electoral system."
+          },
+          {
+            "label": "Challenge authorisation",
+            "value": "Two-thirds majority of eligible peers",
+            "source": "mesomaic-matriarchy",
+            "evidence": "A two-thirds majority is required for the challenge to proceed."
+          },
+          {
+            "label": "Principal people",
+            "value": "Oceanic Mermaids",
+            "source": "mesomaic-matriarchy",
+            "evidence": "\"Principal people\": \"Oceanic Mermaids\""
+          },
+          {
+            "label": "Human populations",
+            "value": "Politically subordinate communities",
+            "source": "mesomaic-matriarchy",
+            "evidence": "Human populations inhabiting conquered territories occupy a subordinate position within Mesomaic society."
+          }
+        ]
+      },
+      {
+        "title": "Territory, technology and religion",
+        "rows": [
+          {
+            "label": "Territorial domain",
+            "value": "Maritime territories and coastal buffers",
+            "source": "mesomaic-matriarchy",
+            "evidence": "\"Territorial policy\": \"Maritime territories and coastal defensive buffers\""
+          },
+          {
+            "label": "Contemporary doctrine",
+            "value": "Doctrine of Established Waters (1712 A.Di.)",
+            "source": "mesomaic-matriarchy",
+            "evidence": "adopted in 1712 A.Di., formally prioritised defence and administration of existing territories."
+          },
+          {
+            "label": "Technology",
+            "value": "Biological and mechanical-industrial systems",
+            "source": "mesomaic-matriarchy",
+            "evidence": "incorporation of mechanical and industrial technologies alongside traditional biological systems."
+          },
+          {
+            "label": "Religion",
+            "value": "Tidal Pantheon and One-Eyed Serpent worship",
+            "source": "mesomaic-matriarchy",
+            "evidence": "Traditional Mesomaic religion is associated with tidal cycles and the Mermaid pantheon."
+          }
+        ]
+      }
+    ]
+  },
+  "chronology": [
+    {
+      "date": "6650 B.A.",
+      "title": "The Wars of the Broken Reefs",
+      "events": [
+        {
+          "id": "event-004",
+          "title": "The Wars of the Broken Reefs",
+          "date": "6650 B.A."
+        }
+      ],
+      "note": "Competition over underwater settlements, breeding territories and food reinforces martial supremacy among Oceanic packs."
+    },
+    {
+      "date": "5800 B.A.",
+      "title": "The First Great Reef Cities",
+      "events": [
+        {
+          "id": "event-009",
+          "title": "The First Great Reef Cities",
+          "date": "5800 B.A."
+        }
+      ],
+      "note": "Permanent underwater cities develop through coral cultivation, living construction and specialised husbandry."
+    },
+    {
+      "date": "4000–3850 B.A.; 3700–3450 B.A.",
+      "title": "The First Great Oceanic Confederations",
+      "events": [
+        {
+          "id": "event-017",
+          "title": "The First Great Oceanic Confederations",
+          "date": "4000–3850 B.A."
+        },
+        {
+          "id": "event-018",
+          "title": "The Wars of the Hundred Matriarchs",
+          "date": "3700–3450 B.A."
+        }
+      ],
+      "note": "Oceanic confederations incorporate subordinate packs, and rivalry between dominions produces more durable hierarchies."
+    },
+    {
+      "date": "1500 B.A.",
+      "title": "The Rise of the Great Deepwater Houses",
+      "events": [
+        {
+          "id": "event-038",
+          "title": "The Rise of the Great Deepwater Houses",
+          "date": "1500 B.A."
+        }
+      ],
+      "note": "Deepwater Houses provide political continuity while legitimacy remains dependent on martial authority."
+    },
+    {
+      "date": "12–5 B.A.",
+      "title": "The Final Oceanic Campaigns",
+      "events": [
+        {
+          "id": "event-059",
+          "title": "The Final Oceanic Campaigns",
+          "date": "12–5 B.A."
+        }
+      ],
+      "note": "Oceanic powers continue independent resistance to the Demons; wartime hierarchies later inform maritime consolidation."
+    },
+    {
+      "date": "18 A.Di.; 74 A.Di.",
+      "title": "The First Oceanic Coastal Occupations",
+      "events": [
+        {
+          "id": "event-063",
+          "title": "The First Oceanic Coastal Occupations",
+          "date": "18 A.Di."
+        },
+        {
+          "id": "event-066",
+          "title": "The Establishment of the Coastal Labour Legions",
+          "date": "74 A.Di."
+        }
+      ],
+      "note": "Oceanic rulers occupy coastal territories and establish labour and military formations among conquered Humans before the foundation of the Matriarchy."
+    },
+    {
+      "date": "175–220 A.Di.",
+      "title": "The Emergence of Mesomaic Human Identity",
+      "events": [
+        {
+          "id": "event-070",
+          "title": "The Emergence of Mesomaic Human Identity",
+          "date": "175–220 A.Di."
+        }
+      ],
+      "note": "Generations of Humans born under Mermaid rule develop a distinctive Mesomaic identity without political equality."
+    },
+    {
+      "date": "238 A.Di.; 271–305 A.Di.",
+      "title": "The Pact of the Great Depths",
+      "events": [
+        {
+          "id": "event-073",
+          "title": "The Pact of the Great Depths",
+          "date": "238 A.Di."
+        },
+        {
+          "id": "event-075",
+          "title": "The War of the Seven Deepwater Thrones",
+          "date": "271–305 A.Di."
+        }
+      ],
+      "note": "Recognition of a common supreme authority precedes the emergence of a more durable territorial hierarchy."
+    },
+    {
+      "date": "318 A.Di.",
+      "title": "The Foundation of the Mesomaic Matriarchy",
+      "events": [
+        {
+          "id": "event-077",
+          "title": "The Foundation of the Mesomaic Matriarchy",
+          "date": "318 A.Di."
+        }
+      ],
+      "note": "The principal Oceanic confederations establish the Matriarchy under the Quintessa and its subordinate authorities."
+    },
+    {
+      "date": "342 A.Di.; 371 A.Di.",
+      "title": "The Vote of Pursuance",
+      "events": [
+        {
+          "id": "event-078",
+          "title": "The Vote of Pursuance",
+          "date": "342 A.Di."
+        },
+        {
+          "id": "event-081",
+          "title": "The First Great Mesomaic Census",
+          "date": "371 A.Di."
+        }
+      ],
+      "note": "The Vote of Pursuance regulates challenges; a census of territories and Human populations strengthens administration."
+    },
+    {
+      "date": "676 A.Di.; 677–690 A.Di.",
+      "title": "The War of the Seas",
+      "events": [
+        {
+          "id": "event-097",
+          "title": "The War of the Seas",
+          "date": "676 A.Di."
+        },
+        {
+          "id": "event-098",
+          "title": "The Great Coastal Displacement",
+          "date": "677–690 A.Di."
+        }
+      ],
+      "note": "The League loses naval power and coastal territories. Many Sofogos flee inland; others remain under Mermaid authority."
+    },
+    {
+      "date": "886–921 A.Di.; 947 A.Di.",
+      "title": "The Mesomaic Administrative Reforms",
+      "events": [
+        {
+          "id": "event-119",
+          "title": "The Mesomaic Administrative Reforms",
+          "date": "886–921 A.Di."
+        },
+        {
+          "id": "event-122",
+          "title": "The Debate of the Worthy Challenger",
+          "date": "947 A.Di."
+        }
+      ],
+      "note": "Human commanders receive more defined responsibilities; theoretical challenges to Mermaid authorities remain subject to controlled eligibility and authorisation."
+    },
+    {
+      "date": "1042 A.Di.",
+      "title": "The Great Coral Restoration",
+      "events": [
+        {
+          "id": "event-129",
+          "title": "The Great Coral Restoration",
+          "date": "1042 A.Di."
+        }
+      ],
+      "note": "Extensive underwater habitat cultivation demonstrates the continuing importance of biological husbandry and coral cultivation."
+    },
+    {
+      "date": "1608 A.Di.; 1656 A.Di.",
+      "title": "The Mesomaic Coastal Settlement Reforms",
+      "events": [
+        {
+          "id": "event-166",
+          "title": "The Mesomaic Coastal Settlement Reforms",
+          "date": "1608 A.Di."
+        },
+        {
+          "id": "event-179",
+          "title": "The Modernisation of the Mesomaic Fleet",
+          "date": "1656 A.Di."
+        }
+      ],
+      "note": "Coastal reforms accommodate growing Human communities and industrial infrastructure. Fleet modernisation expands hybrid systems while retaining living equipment."
+    },
+    {
+      "date": "1712 A.Di.",
+      "title": "The Mesomaic Doctrine of Established Waters",
+      "events": [
+        {
+          "id": "event-185",
+          "title": "The Mesomaic Doctrine of Established Waters",
+          "date": "1712 A.Di."
+        }
+      ],
+      "note": "Defence and administration of established waters and coastal buffers take priority over further inland expansion."
+    },
+    {
+      "date": "1725 A.Di.",
+      "title": "The Growth of Mesomaic Human Communities",
+      "events": [
+        {
+          "id": "event-187",
+          "title": "The Growth of Mesomaic Human Communities",
+          "date": "1725 A.Di."
+        }
+      ],
+      "note": "Mesomaic Human communities contribute soldiers, officers, administrators and industrial workers while remaining politically subordinate."
+    },
+    {
+      "date": "1746 A.Di.",
+      "title": "The Mesomaic Succession Settlement",
+      "events": [
+        {
+          "id": "event-192",
+          "title": "The Mesomaic Succession Settlement",
+          "date": "1746 A.Di."
+        }
+      ],
+      "note": "A senior Matriarch announces her departure; eligible successors follow established political and martial procedures."
+    },
+    {
+      "date": "1760 A.Di.",
+      "title": "The Deepwater Security Assessment",
+      "events": [
+        {
+          "id": "event-198",
+          "title": "The Deepwater Security Assessment",
+          "date": "1760 A.Di."
+        }
+      ],
+      "note": "The Matriarchy reaffirms the defence of its established territories while recognising the capabilities of industrialised terrestrial powers."
+    }
+  ],
+  "organisation": {
+    "title": "Political hierarchy and regulated succession",
+    "note": "The Matriarchy incorporates traditional pack leadership into a centralised maritime hierarchy. Martial legitimacy remains important within the political order.",
+    "items": [
+      {
+        "label": "Quintessa",
+        "role": "Supreme governing authority"
+      },
+      {
+        "label": "Hexadoras",
+        "role": "Senior authorities immediately subordinate to the Quintessa"
+      },
+      {
+        "label": "Quadridoras",
+        "role": "Intermediate authorities linking higher offices with local Matriarchs"
+      },
+      {
+        "label": "Matriarchs",
+        "role": "Traditional leadership of individual communities and packs"
+      }
+    ],
+    "succession": [
+      {
+        "label": "Vote of Pursuance",
+        "role": "Institutionalised in 342 A.Di.; eligible authorities of equivalent rank generally authorise prospective challenges by a two-thirds majority."
+      },
+      {
+        "label": "Authorised challenge",
+        "role": "Once authorised, the challenge retains the traditional character of a duel to the death. The vote regulates martial succession rather than electing a ruler."
+      },
+      {
+        "label": "Voluntary departure",
+        "role": "An ageing Matriarch may announce her intention to relinquish office, allowing eligible successors to follow established political and martial procedures."
+      }
+    ],
+    "caveat": "These are political titles, not a corresponding modern military rank hierarchy. The arrangement identifies relationships of authority rather than the number or identity of officeholders.",
+    "links": [
+      {
+        "source": "mesomaic-matriarchy",
+        "label": "Mesomaic Matriarchy",
+        "href": "/Galatonia/articles/mesomaic-matriarchy/"
+      },
+      {
+        "source": "oceanic-mermaids",
+        "label": "Oceanic Mermaids",
+        "href": "/Galatonia/articles/oceanic-mermaids/"
+      },
+      {
+        "source": "mesomaic-military-institutions",
+        "label": "Mesomaic Military Institutions",
+        "href": "/Galatonia/articles/mesomaic-military-institutions/"
+      },
+      {
+        "source": "thalassian-concord",
+        "label": "Thalassian Concord",
+        "href": "/Galatonia/articles/thalassian-concord/"
+      }
+    ],
+    "evidence": [
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "The Quintessa is the highest governing authority within the Mesomaic Matriarchy."
+      },
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "The Hexadoras occupy the senior rank immediately subordinate to the Quintessa."
+      },
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "Their position connects the higher governing authorities with the traditional Matriarchs responsible for individual communities."
+      },
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "the leadership traditions of individual packs."
+      },
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "A prospective challenge generally requires authorisation through a vote conducted among eligible Matriarchs of equivalent rank."
+      },
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "A two-thirds majority is required for the challenge to proceed."
+      },
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "Once authorised, the challenge retains its traditional character as a duel to the death."
+      },
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "was institutionalised in 342 A.Di."
+      },
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "Ageing Matriarchs may announce their intention to relinquish their position"
+      },
+      {
+        "source": "mesomaic-military-institutions",
+        "excerpt": "These political ranks and succession procedures do not independently establish a corresponding modern military rank hierarchy."
+      }
+    ]
+  },
+  "geography": {
+    "title": "Maritime geography and coastal society",
+    "note": "The Matriarchy exercises authority over maritime territories and mainland coastal possessions. The latter form defensive buffers and only part of its wider maritime domain. The atlas represents these territories in purple.",
+    "items": [
+      {
+        "label": "Maritime domain",
+        "role": "Oceanic settlements and underwater infrastructure constitute the principal environment of Mesomaic civilisation."
+      },
+      {
+        "label": "Mainland coastal territories",
+        "role": "Coastal occupations began in 18 A.Di., before the Matriarchy’s foundation. Concessions after the War of the Seas in 676 A.Di. extended the coastal possessions."
+      },
+      {
+        "label": "Neighbouring terrestrial powers",
+        "role": "The mainland buffers south of the landlocked Archon Sphere separate it from the southern ocean. Algonia emerged from the inland displacement of former League populations."
+      }
+    ],
+    "society": [
+      {
+        "label": "Coastal Human communities",
+        "role": "Conquered Humans undertake terrestrial labour and hold delegated administrative or military responsibilities; some identify culturally as Mesomaic."
+      },
+      {
+        "label": "Political subordination",
+        "role": "Martial recognition and theoretical eligibility to challenge Mermaid authorities do not establish political or social equality."
+      },
+      {
+        "label": "Commerce and jurisdiction",
+        "role": "Regulated commercial access to Mesomaic maritime infrastructure remains subject to Mesomaic jurisdiction; it is not foreign sovereign port ownership or military access."
+      }
+    ],
+    "caveat": "The Doctrine of Established Waters, adopted in 1712 A.Di., prioritises defence and administration of existing territories. Prolonged terrestrial activity causes Mermaids discomfort; amphibious organisms do not remove the constraints on inland operations.",
+    "links": [
+      {
+        "source": "atlas-of-the-known-world",
+        "label": "Atlas of the Known World",
+        "href": "/Galatonia/articles/atlas-of-the-known-world/"
+      },
+      {
+        "source": "geography-of-the-known-world",
+        "label": "Geography of the Known World",
+        "href": "/Galatonia/articles/geography-of-the-known-world/"
+      },
+      {
+        "source": "mesomaic-coastal-territories",
+        "label": "Mesomaic Coastal Territories",
+        "href": "/Galatonia/articles/mesomaic-coastal-territories/"
+      },
+      {
+        "source": "league-of-principalities",
+        "label": "League of Principalities",
+        "href": "/Galatonia/articles/league-of-principalities/"
+      },
+      {
+        "source": "algonian-tri-city-kingdom",
+        "label": "Algonian Tri-City Kingdom",
+        "href": "/Galatonia/articles/algonian-tri-city-kingdom/"
+      },
+      {
+        "source": "archon-mesomaic-relations",
+        "label": "Archon–Mesomaic Relations",
+        "href": "/Galatonia/articles/archon-mesomaic-relations/"
+      },
+      {
+        "source": "mesomaic-coastal-commerce",
+        "label": "Mesomaic Coastal Commerce",
+        "href": "/Galatonia/articles/mesomaic-coastal-commerce/"
+      },
+      {
+        "source": "mesomaic-military-institutions",
+        "label": "Mesomaic Military Institutions",
+        "href": "/Galatonia/articles/mesomaic-military-institutions/"
+      }
+    ],
+    "evidence": [
+      {
+        "source": "atlas-of-the-known-world",
+        "excerpt": "The Mesomaic Matriarchy is represented by purple maritime and coastal territories."
+      },
+      {
+        "source": "atlas-of-the-known-world",
+        "excerpt": "The coastal territories constitute only part of the Matriarchy's wider maritime influence."
+      },
+      {
+        "source": "geography-of-the-known-world",
+        "excerpt": "with the Mesomaic buffer zone and coastal possessions separating it from the southern ocean."
+      },
+      {
+        "source": "mesomaic-coastal-territories",
+        "excerpt": "preceding the foundation of the Mesomaic Matriarchy in 318 A.Di."
+      },
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "Many Sofogos fled inland, while others remained under Mermaid authority."
+      },
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "such recognition does not establish political or social equality with Mermaids."
+      },
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "Mesomaic cultural identity is therefore distinct from Oceanic Mermaid ancestry."
+      },
+      {
+        "source": "archon-mesomaic-relations",
+        "excerpt": "This relationship is distinct from sovereign port ownership or military access."
+      },
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "prolonged terrestrial activity causes considerable discomfort."
+      },
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "does not eliminate the limitations associated with extensive inland operations."
+      },
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "adopted in 1712 A.Di., formally prioritised defence and administration of existing territories."
+      }
+    ]
+  },
+  "technology": {
+    "title": "Biological civilisation and industrial development",
+    "note": "Mesomaic technology combines established marine husbandry and living infrastructure with selected mechanical and industrial technologies. The introduction of machinery did not displace the older biological traditions.",
+    "items": [
+      {
+        "label": "Biological husbandry",
+        "role": "Cultivation and specialised employment of aquatic organisms support food production and living infrastructure."
+      },
+      {
+        "label": "Coral architecture",
+        "role": "Coral cultivation and biological construction support permanent underwater settlements, including the reef cities."
+      },
+      {
+        "label": "Living transportation",
+        "role": "Aquatic and amphibious organisms support travel in maritime and coastal environments."
+      },
+      {
+        "label": "Hybrid industrial systems",
+        "role": "Mechanical components are incorporated alongside living systems; modernisation retains traditional biological equipment."
+      },
+      {
+        "label": "Coastal industry",
+        "role": "Human communities contribute to terrestrial industries, commerce and infrastructure under Mesomaic authority."
+      }
+    ],
+    "caveat": "Aquatic adaptation remains fundamental. Hybrid technology and Human terrestrial labour supplement, rather than erase, the physiological limitations of Mermaids away from water.",
+    "links": [
+      {
+        "source": "mermaid-biological-technology",
+        "label": "Mermaid Biological Technology",
+        "href": "/Galatonia/articles/mermaid-biological-technology/"
+      },
+      {
+        "source": "oceanic-mermaids",
+        "label": "Oceanic Mermaids",
+        "href": "/Galatonia/articles/oceanic-mermaids/"
+      },
+      {
+        "source": "mesomaic-military-institutions",
+        "label": "Mesomaic Military Institutions",
+        "href": "/Galatonia/articles/mesomaic-military-institutions/"
+      },
+      {
+        "source": "mermaid-aquatic-military-equipment",
+        "label": "Mermaid Aquatic Military Equipment",
+        "href": "/Galatonia/articles/mermaid-aquatic-military-equipment/"
+      },
+      {
+        "source": "mesomaic-coastal-commerce",
+        "label": "Mesomaic Coastal Commerce",
+        "href": "/Galatonia/articles/mesomaic-coastal-commerce/"
+      },
+      {
+        "source": "tidal-pantheon",
+        "label": "Tidal Pantheon",
+        "href": "/Galatonia/articles/tidal-pantheon/"
+      }
+    ],
+    "evidence": [
+      {
+        "source": "mermaid-biological-technology",
+        "excerpt": "These systems support food production, settlement construction, transportation and defence."
+      },
+      {
+        "source": "mermaid-biological-technology",
+        "excerpt": "Coral cultivation and biological construction support the development of permanent underwater settlements."
+      },
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "The employment of amphibious organisms and biological transportation systems allows Mesomaic forces to operate within coastal environments"
+      },
+      {
+        "source": "mermaid-biological-technology",
+        "excerpt": "Mermaid specialists incorporated selected technologies into their existing biological systems rather than abandoning biological husbandry."
+      },
+      {
+        "source": "mesomaic-coastal-commerce",
+        "excerpt": "Human communities contribute substantially to terrestrial industry and commercial administration while remaining under Mermaid political authority."
+      },
+      {
+        "source": "mesomaic-matriarchy",
+        "excerpt": "These developments have not eliminated the Matriarchy's distinctive reliance upon living organisms."
+      }
+    ]
+  },
+  "guide": [
+    {
+      "title": "History and origins",
+      "links": [
+        {
+          "source": "mermaid-historical-chronology",
+          "label": "Mermaid Historical Chronology",
+          "href": "/Galatonia/articles/mermaid-historical-chronology/"
+        },
+        {
+          "source": "human-historical-chronology",
+          "label": "Human Historical Chronology",
+          "href": "/Galatonia/articles/human-historical-chronology/"
+        },
+        {
+          "source": "age-of-catastrophe",
+          "label": "The Age of Catastrophe",
+          "href": "/Galatonia/articles/age-of-catastrophe/"
+        },
+        {
+          "source": "league-of-principalities",
+          "label": "League of Principalities",
+          "href": "/Galatonia/articles/league-of-principalities/"
+        }
+      ]
+    },
+    {
+      "title": "Peoples and society",
+      "links": [
+        {
+          "source": "mermaids",
+          "label": "Mermaids",
+          "href": "/Galatonia/articles/mermaids/"
+        },
+        {
+          "source": "oceanic-mermaids",
+          "label": "Oceanic Mermaids",
+          "href": "/Galatonia/articles/oceanic-mermaids/"
+        },
+        {
+          "source": "river-mermaids",
+          "label": "River Mermaids",
+          "href": "/Galatonia/articles/river-mermaids/"
+        },
+        {
+          "source": "sofogos",
+          "label": "Sofogos",
+          "href": "/Galatonia/articles/sofogos/"
+        }
+      ]
+    },
+    {
+      "title": "Comparative political institutions",
+      "links": [
+        {
+          "source": "thalassian-concord",
+          "label": "Thalassian Concord",
+          "href": "/Galatonia/articles/thalassian-concord/"
+        },
+        {
+          "source": "algonian-tri-city-kingdom",
+          "label": "Algonian Tri-City Kingdom",
+          "href": "/Galatonia/articles/algonian-tri-city-kingdom/"
+        }
+      ]
+    },
+    {
+      "title": "Geography and territory",
+      "links": [
+        {
+          "source": "atlas-of-the-known-world",
+          "label": "Atlas of the Known World",
+          "href": "/Galatonia/articles/atlas-of-the-known-world/"
+        },
+        {
+          "source": "geography-of-the-known-world",
+          "label": "Geography of the Known World",
+          "href": "/Galatonia/articles/geography-of-the-known-world/"
+        },
+        {
+          "source": "mesomaic-coastal-territories",
+          "label": "Mesomaic Coastal Territories",
+          "href": "/Galatonia/articles/mesomaic-coastal-territories/"
+        }
+      ]
+    },
+    {
+      "title": "Technology and defence",
+      "links": [
+        {
+          "source": "mermaid-biological-technology",
+          "label": "Mermaid Biological Technology",
+          "href": "/Galatonia/articles/mermaid-biological-technology/"
+        },
+        {
+          "source": "mesomaic-military-institutions",
+          "label": "Mesomaic Military Institutions",
+          "href": "/Galatonia/articles/mesomaic-military-institutions/"
+        },
+        {
+          "source": "mermaid-aquatic-military-equipment",
+          "label": "Mermaid Aquatic Military Equipment",
+          "href": "/Galatonia/articles/mermaid-aquatic-military-equipment/"
+        }
+      ]
+    },
+    {
+      "title": "Religion",
+      "links": [
+        {
+          "source": "tidal-pantheon",
+          "label": "Tidal Pantheon",
+          "href": "/Galatonia/articles/tidal-pantheon/"
+        },
+        {
+          "source": "church-of-the-one-eyed-serpent",
+          "label": "Church of the One-Eyed Serpent",
+          "href": "/Galatonia/articles/church-of-the-one-eyed-serpent/"
+        }
+      ]
+    },
+    {
+      "title": "International relations and trade",
+      "links": [
+        {
+          "source": "archon-mesomaic-relations",
+          "label": "Archon–Mesomaic Relations",
+          "href": "/Galatonia/articles/archon-mesomaic-relations/"
+        },
+        {
+          "source": "mesomaic-coastal-commerce",
+          "label": "Mesomaic Coastal Commerce",
+          "href": "/Galatonia/articles/mesomaic-coastal-commerce/"
+        },
+        {
+          "source": "archon-mesomaic-ideological-and-diplomatic-relations",
+          "label": "Archon–Mesomaic Ideological and Diplomatic Relations",
+          "href": "/Galatonia/articles/archon-mesomaic-ideological-and-diplomatic-relations/"
+        },
+        {
+          "source": "southern-continental-strategic-relations",
+          "label": "Southern Continental Strategic Relations",
+          "href": "/Galatonia/articles/southern-continental-strategic-relations/"
+        },
+        {
+          "source": "continental-industrial-interdependence",
+          "label": "Continental Industrial Interdependence",
+          "href": "/Galatonia/articles/continental-industrial-interdependence/"
+        },
+        {
+          "source": "contemporary-geopolitics-of-the-known-world",
+          "label": "Contemporary Geopolitics of the Known World",
+          "href": "/Galatonia/articles/contemporary-geopolitics-of-the-known-world/"
+        }
+      ]
+    }
+  ],
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-em02-browser.mjs",
+    "scripts/check-em05-browser.mjs",
+    "scripts/check-em091-browser.mjs",
+    "scripts/check-em092-browser.mjs",
+    "scripts/check-em093-browser.mjs",
+    "scripts/check-em094-browser.mjs",
+    "scripts/check-em095-browser.mjs",
+    "scripts/check-em096-browser.mjs",
+    "scripts/check-em097-browser.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/em09-7-mesomaic-flagship.json",
+    "src/components/MesomaicReferences.astro",
+    "src/components/MesomaicSpecialistGuide.astro",
+    "src/lib/mesomaic-reference-presentation.mjs",
+    "src/pages/articles/[...id].astro",
+    "tests/em09-6-dwarven-flagship.test.mjs",
+    "tests/em09-7-mesomaic-flagship.test.mjs"
+  ],
+  "release": {
+    "AS10": "closed",
+    "newCanon": false,
+    "productionUnchanged": true,
+    "releaseRequiresSeparateAuthorApproval": true,
+    "civilianStateEmblem": "deferred",
+    "officialSeal": "deferred",
+    "outstandingArtworkMasterRecovery": 11
+  },
+  "renderedPreservation": {
+    "unchangedRoutes": 509,
+    "unchangedRouteSHA256": "a2381ce8460c8d44eba735ac9f33982b1fcf7d51de9707fb347c72521d9dfcfe",
+    "originalRouteSHA256": "607b733c172f6ce6a7c6516d4f728933da25541ccd4dee410e6bf09f11e40d33",
+    "loreticianRouteSHA256": "5841b21cd0b0663863523984b11426ecfc45de460bf8d76d56b359f3bbc4085e",
+    "misanRouteSHA256": "d2f7f0eb3c0fbc26cf1a6a536bca24e12785198de28341ccdb60d7e4921d7db4",
+    "cradleRouteSHA256": "accdbf5caa637d10484a3a9bb9126af048619eb439bd18e27f46074c03710b24",
+    "algonianRouteSHA256": "d4bd45ef9cac6ec0a22b32b5f667eb68066f66428be9f104622c4b2727bffe7b",
+    "leagueRouteSHA256": "9f13c084c3e7101e3e9fdd3f5c3417cb0263a02efe963c8a761a394101143752",
+    "dwarvenRouteSHA256": "868d0e1eaaa3dcad633c0f7ef4258e0c3f854bd0625dbba012efb27d1156208d",
+    "archonRouteSHA256": "b891e3d1aff715ff36347dc7b6a1b25173217c12892a07900b04c5a047eba238",
+    "articleOriginalMarkupSHA256": {
+      "prose": "dbf8f5b48bde5400f3ba9a88864f93c0fbc8c05a464aebdda8d55a6ef1679b00",
+      "infobox": "243863c79db926f3093be6c3ca780b8f225134f6b08e81a25c3f082ae8cb19f2",
+      "contents": "9f9271d32a9b949f6d8f6f151ee605df0019afb3698f82a7cba68a0bc4e74f20",
+      "lead": "f808435a413c718a5d8eaacc64e9c63ca41a2741b04a2f1ce9b18e0e261ec1ef",
+      "related": "c269af34ed52a335ccc05a23457dfc62c8d87fac64a07fd5c4029764781427ad"
+    }
+  }
+}

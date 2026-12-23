@@ -1,0 +1,75 @@
+---
+import { mesomaicChronology, mesomaicOrganisation, mesomaicGeography, mesomaicTechnology } from '../lib/mesomaic-reference-presentation.mjs';
+---
+<section class="national-exhibits-collection" aria-label="Supplementary national references" data-pagefind-ignore="all">
+  <section class="national-exhibit" id="exhibit-mm-iv01" data-exhibit-id="MM-IV01" data-exhibit-target="historical-origins" aria-labelledby="label-mm-iv01" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-mm-iv01">Selected historical chronology</div>
+    <div class="exhibit-context"><a href="#historical-origins">Historical origins</a></div>
+    <div class="exhibit-note">Selected events in the history of the Mesomaic Matriarchy.</div>
+    <div class="exhibit-table-wrap article-table-scroll" role="region" tabindex="0" aria-label="Selected Mesomaic historical events">
+      <table class="exhibit-table">
+        <caption>Selected Mesomaic historical events</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Event</th></tr></thead>
+        <tbody>{mesomaicChronology.map(row=><tr>
+          <th scope="row">{row.date}</th>
+          <td><a href={'/Galatonia/history/#'+row.events[0].id}>{row.title}</a><div>{row.note}</div>{row.events.slice(1).map(event=><div><a href={'/Galatonia/history/#'+event.id}>{event.title}</a></div>)}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+    <div class="exhibit-sources">Reference: <a href="/Galatonia/history/">History and Chronology</a></div>
+  </section>
+  <section class="national-exhibit" id="exhibit-mm-organisation" data-exhibit-id="MM-ORG" data-exhibit-target="political-organisation" aria-labelledby="label-mm-organisation" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-mm-organisation">{mesomaicOrganisation.title}</div>
+    <div class="exhibit-context"><a href="#political-organisation">Political organisation</a> · <a href="#succession-and-the-right-to-challenge">Succession and the right to challenge</a></div>
+    <div class="exhibit-note mesomaic-intro">{mesomaicOrganisation.note}</div>
+    <ol class="mesomaic-hierarchy" aria-label="Political hierarchy, from supreme authority to community leadership">
+      {mesomaicOrganisation.items.map((item,i)=><li>{i>0&&<div class="exhibit-edge" aria-hidden="true">↓</div>}<div class="exhibit-node"><strong>{item.label}</strong><div class="mesomaic-role">{item.role}</div></div></li>)}
+    </ol>
+    <div class="exhibit-note mesomaic-caveat">{mesomaicOrganisation.caveat}</div>
+    <div class="mesomaic-subheading">Succession and the right to challenge</div>
+    <dl class="mesomaic-exhibit-list mesomaic-succession">
+      {mesomaicOrganisation.succession.map(item=><div class="exhibit-node"><dt>{item.label}</dt><dd>{item.role}</dd></div>)}
+    </dl>
+    <div class="exhibit-sources">References: {mesomaicOrganisation.links.map((link,i)=><>{i>0?' · ':''}<a href={link.href}>{link.label}</a></>)}</div>
+    <style is:inline>
+      .mesomaic-hierarchy{list-style:none!important;padding:0!important;margin:.75rem auto!important;max-width:27rem;text-align:center}
+      .mesomaic-hierarchy li{list-style:none!important;margin:0!important;padding:0!important}
+      .mesomaic-hierarchy strong{display:block;margin-bottom:.25rem}
+      .mesomaic-hierarchy .exhibit-edge{margin:.15rem 0}
+      .mesomaic-exhibit-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin:.75rem 0!important;padding:0!important}
+      .mesomaic-exhibit-list .exhibit-node,.mesomaic-hierarchy .exhibit-node{min-width:0;margin:0!important;overflow-wrap:anywhere}
+      .mesomaic-exhibit-list .exhibit-node{text-align:left}
+      .mesomaic-exhibit-list dt{font-weight:700;margin:0 0 .3rem}
+      .mesomaic-exhibit-list dd,.mesomaic-role{margin:0!important;font:.86rem/1.5 var(--sans)}
+      .mesomaic-exhibit-list>div:last-child:nth-child(odd){grid-column:1/-1}
+      .mesomaic-subheading{font:600 .9rem/1.5 var(--sans);margin:.8rem 0 .3rem}
+      @media(max-width:700px){.mesomaic-exhibit-list{grid-template-columns:minmax(0,1fr)}}
+      @media print{.mesomaic-exhibit-list .exhibit-node,.mesomaic-hierarchy .exhibit-node{break-inside:avoid}}
+    </style>
+  </section>
+  <section class="national-exhibit" id="exhibit-mm-geography" data-exhibit-id="MM-GEO" data-exhibit-target="maritime-territorial-policy" aria-labelledby="label-mm-geography" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-mm-geography">{mesomaicGeography.title}</div>
+    <div class="exhibit-context"><a href="#maritime-territorial-policy">Maritime territorial policy</a> · <a href="#conquered-human-populations">Conquered Human populations</a></div>
+    <div class="exhibit-note mesomaic-intro">{mesomaicGeography.note}</div>
+    <dl class="mesomaic-exhibit-list mesomaic-territories">
+      {mesomaicGeography.items.map(item=><div class="exhibit-node"><dt>{item.label}</dt><dd>{item.role}</dd></div>)}
+    </dl>
+    <div class="mesomaic-subheading">Coastal society and relations</div>
+    <dl class="mesomaic-exhibit-list mesomaic-society">
+      {mesomaicGeography.society.map(item=><div class="exhibit-node"><dt>{item.label}</dt><dd>{item.role}</dd></div>)}
+    </dl>
+    <div class="exhibit-note mesomaic-caveat">{mesomaicGeography.caveat}</div>
+    <div class="exhibit-atlas"><a href={mesomaicGeography.links[0].href}>Consult the Atlas of the Known World</a></div>
+    <div class="exhibit-sources">References: {mesomaicGeography.links.map((link,i)=><>{i>0?' · ':''}<a href={link.href}>{link.label}</a></>)}</div>
+  </section>
+  <section class="national-exhibit" id="exhibit-mm-technology" data-exhibit-id="MM-TECH" data-exhibit-target="technology-and-industry" aria-labelledby="label-mm-technology" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-mm-technology">{mesomaicTechnology.title}</div>
+    <div class="exhibit-context"><a href="#technology-and-industry">Technology and industry</a></div>
+    <div class="exhibit-note mesomaic-intro">{mesomaicTechnology.note}</div>
+    <dl class="mesomaic-exhibit-list mesomaic-technology">
+      {mesomaicTechnology.items.map(item=><div class="exhibit-node"><dt>{item.label}</dt><dd>{item.role}</dd></div>)}
+    </dl>
+    <div class="exhibit-note mesomaic-caveat">{mesomaicTechnology.caveat}</div>
+    <div class="exhibit-sources">References: {mesomaicTechnology.links.map((link,i)=><>{i>0?' · ':''}<a href={link.href}>{link.label}</a></>)}</div>
+  </section>
+</section>

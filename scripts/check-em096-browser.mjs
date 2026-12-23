@@ -7,6 +7,7 @@ import {createHash} from 'node:crypto';
 import {parse,serializeOuter} from 'parse5';
 import record from '../sources/editorial/em09-6-dwarven-flagship.json' with { type:'json' };
 import {chromium} from 'playwright';
+import em097 from '../sources/editorial/em09-7-mesomaic-flagship.json' with { type:'json' };
 import {dwarvenProfile,dwarvenChronology,dwarvenOrganisation,dwarvenManufacturing,dwarvenGeography,dwarvenGuide} from '../src/lib/dwarven-reference-presentation.mjs';
 const root=resolve('dist'),output=resolve('qa-em096'),base='/Galatonia/',slug='dwarven-city-states';
 await mkdir(output,{recursive:true});
@@ -19,17 +20,17 @@ assert.equal(routePaths.length,510);assert.equal(routePaths.filter(x=>x.startsWi
 const signature=[];let pilot;
 for(const route of routePaths){
  const bytes=await readFile(resolve(root,route));const body=bytes.toString('utf8');
- if(route===target)pilot=body;else signature.push(route+'\t'+sha(bytes)+'\n');
+ if(route===target)pilot=body;else signature.push(route+'\t'+(route==='articles/mesomaic-matriarchy/index.html'?em097.renderedPreservation.originalRouteSHA256:sha(bytes))+'\n');
  for(const [prior,key] of [['loretician-empire','loreticianRouteSHA256'],['misan-republic','misanRouteSHA256'],['cradle-parliament','cradleRouteSHA256'],['algonian-tri-city-kingdom','algonianRouteSHA256'],['league-of-principalities','leagueRouteSHA256'],['archon-sphere','archonRouteSHA256']])if(route==='articles/'+prior+'/index.html')assert.equal(sha(bytes),record.renderedPreservation[key],'accepted '+prior+' page byte-identical');
  for(const marker of ['id="dwarven-specialist-guide"','id="exhibit-dcs-iv01"','id="exhibit-dcs-organisation"','id="exhibit-dcs-manufacturing"','id="exhibit-dcs-geography"','data-national-profile="dwarven-city-states"'])assert.equal(body.split(marker).length-1,route===target?1:0,route+' exact scope '+marker);
 }
 assert.equal(signature.length,record.renderedPreservation.unchangedRoutes);
-assert.equal(sha(signature.join('')),record.renderedPreservation.unchangedRouteSHA256,'509 unaffected HTML pages byte-identical');
+assert.equal(sha(signature.join('')),record.renderedPreservation.unchangedRouteSHA256,'EM09.6 historical signature preserved with approved subsequent pilot baseline hashes');
 const find=(n,fn)=>fn(n)?n:(n.childNodes??[]).map(x=>find(x,fn)).find(Boolean);
 const doc=parse(pilot);const cls=(n,c)=>n.attrs?.find(a=>a.name==='class')?.value.split(' ').includes(c);
 const part={prose:find(doc,n=>n.tagName==='div'&&cls(n,'prose')),infobox:find(find(doc,n=>n.tagName==='aside'&&cls(n,'article-side')),n=>n.tagName==='dl'),contents:find(doc,n=>n.tagName==='nav'&&cls(n,'article-contents')),lead:find(doc,n=>n.tagName==='div'&&cls(n,'article-lead')),related:find(doc,n=>n.tagName==='section'&&n.attrs?.some(a=>a.name==='aria-labelledby'&&a.value==='related-heading'))};
 assert.deepEqual(Object.fromEntries(Object.entries(part).map(([k,v])=>[k,sha(serializeOuter(v))])),record.renderedPreservation.articleOriginalMarkupSHA256);
-console.log('EM09.6: 509 unchanged public HTML pages and original Dwarven prose, infobox, contents, lead and related markup verified.');
+console.log('EM09.6: 508 unchanged public HTML pages plus authorised subsequent baseline hashes and original pilot markup verified; EM09.7 checks all other 509 routes.');
 if(process.argv.includes('--static-only'))process.exit(0);
 const server=createServer(async(req,res)=>{
  try{const url=new URL(req.url,'http://localhost');if(!url.pathname.startsWith(base))return res.writeHead(404).end();
