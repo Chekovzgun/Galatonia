@@ -53,6 +53,14 @@ jobs:
           path: qa-em06/
           if-no-files-found: error
           retention-days: 90
+      - name: Preserve Archon regional cartography evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: archon-regional-map-${{ github.run_id }}
+          path: qa-regional-map/
+          if-no-files-found: error
+          retention-days: 90
       - run: node scripts/check-search-browser.mjs
       - name: Build immutable ER02 visual comparison baseline
         run: |

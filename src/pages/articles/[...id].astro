@@ -6,7 +6,7 @@ import NationalProfile from '../../components/NationalProfile.astro';
 import NationalExhibits from '../../components/NationalExhibits.astro';
 import ContextualArtwork from '../../components/ContextualArtwork.astro';
 import HistoricalReferenceGuide from '../../components/HistoricalReferenceGuide.astro';
-import { artworkByArticle } from '../../lib/em06-public-artwork.mjs';
+import { publicArtworkByArticle as artworkByArticle, publicVisualCaption } from '../../lib/archon-regional-map.mjs';
 import { nationalExhibits } from '../../lib/national-exhibits.mjs';
 import { nationalProfiles } from '../../lib/national-profiles.mjs';
 import { planArticleLead, presentationPilots } from '../../lib/article-presentation.mjs';
@@ -40,7 +40,7 @@ if (groupedRelated.reduce((count, group) => count + group.articles.length, 0) !=
 const leadPlan = planArticleLead(data.summary, entry.body, presentationPilots.includes(entry.id));
 const visualReferences = visualCollections.filter(collection => collection.articles.includes(entry.id));
 const { Content, headings } = await render(entry);
-const artwork = artworkByArticle[entry.id]?.map(item=>({...item,caption:visualCaption(sitePath('em06/'+item.derivatives[0].path.split('/').at(-1)),item.caption)}));
+const artwork = artworkByArticle[entry.id]?.map(item=>({...item,caption:publicVisualCaption(sitePath('em06/'+item.derivatives[0].path.split('/').at(-1)),item.caption)}));
 if (artwork) for (const item of artwork) if (!headings.some(h=>h.slug===item.target)) throw new Error('Unresolved artwork section: '+entry.id+' '+item.target);
 const contents = headings.filter(heading => heading.depth === 2 || heading.depth === 3 || (entry.id === 'archon-armed-forces' && heading.depth === 4));
 const section = sections.find(section => section.slug === data.section)!;

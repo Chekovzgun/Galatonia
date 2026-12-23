@@ -1,0 +1,107 @@
+{
+  "package": "EM06 cartographical correction",
+  "option": "C",
+  "date": "2026-12-23",
+  "authorApproval": "Author selected Option C and approved the corrected proof; indicative cartography, not new surveyed coordinates or boundaries.",
+  "baseline": "cd9be80907231d0ee98d0e0a60ed4a1d7305dbd0",
+  "baselineTree": "4f8be993c3b8f3e9a2d2d298db1b512d6e52bb20",
+  "baselineCI": 517,
+  "sourceRegister": "phase-viii/em06-map-register.json",
+  "sourceMap": {
+    "id": "AS-AV04-003",
+    "sha256": "2fbef2aad0fcc8c95aa5aca818379bcd8dfa8debda569ec8af65f7595007f173"
+  },
+  "adjacentMap": {
+    "id": "AS-AV04-002",
+    "sha256": "79e400314e398b4abed8dcb1061b5d87cd75ebc986f3930a92ab96a2bd3dd0a2",
+    "status": "unpublished original; preserved"
+  },
+  "continentalReference": {
+    "id": "AS-AV01-002",
+    "sha256": "15b2c5a1cff986b08a0e2707291aa2b4bb66878aa34c726aebdfb6c06c7b14ac",
+    "status": "unchanged"
+  },
+  "asset": {
+    "id": "AS-AV04-003-R01",
+    "title": "Archon Sphere: regions and principal settlements",
+    "caption": "Archon Sphere: regions and principal settlements, 1762 A.Di. Regional tints denote geographical identities, not administrative divisions; settlement positions are indicative and the map is not to scale.",
+    "alt": "Parchment regional map of the landlocked Archon Sphere with its five geographical regions: Northgarde in the Northern Frontier, Rosenfeld in the Central Heartland, Stillbank in the Western Waterways, Eisenbruck in the Eastern Highlands, Marenthal in the Southern Territories, and Fornstein as capital. Algonia is a separate state to the southeast; Misan lies west, Loreticia north, the Cradle east, and the Mesomaic buffer zone south. Positions are indicative; not to scale.",
+    "master": {
+      "path": "sources/editorial/maps/archon-regional-map-master.png",
+      "sha256": "476bbad873a157ba9b402a81fa3dbce36f8cbee6de038093eb70b2745f04e29c",
+      "gitBlob": "c31b9e85e2177571babd077dfabdb740ca766a4c",
+      "bytes": 3686692,
+      "width": 1448,
+      "height": 1086
+    },
+    "derivatives": [
+      {
+        "path": "public/em06/archon-regional-map-720w.webp",
+        "sha256": "918481d2d7acffbe7169af298af8f028e796b8ccffc7d17ecd3c0e4b6d025c6c",
+        "gitBlob": "dab5927ff81b285e0a748d449eb0e7d6ef5574c7",
+        "bytes": 191774,
+        "width": 720,
+        "height": 540
+      },
+      {
+        "path": "public/em06/archon-regional-map-1448w.webp",
+        "sha256": "ca92b35e16fab69d36d1a68515fcff9ce839550e3762faf6b155daee40e68272",
+        "gitBlob": "9af8d0b55db42c5cad67afd7727ea3a924602092",
+        "bytes": 741204,
+        "width": 1448,
+        "height": 1086
+      }
+    ]
+  },
+  "placements": [
+    {
+      "article": "archon-sphere",
+      "target": "regions-and-settlements"
+    },
+    {
+      "article": "archon-territories",
+      "target": "regional-identities"
+    }
+  ],
+  "limits": [
+    "The existing continental atlas remains the controlling geographical reference; the corrected regional outline is an artistic rendition, not a geometric tracing.",
+    "No measured scale, coordinates, exact settlement positions, legal internal territorial borders or territorial areas are established.",
+    "All original articles, artwork and atlas data remain byte-for-byte unchanged."
+  ],
+  "counts": {
+    "canonicalCodices": 498,
+    "publicRoutes": 510,
+    "priorArtworkPlacements": 145,
+    "artworkPlacements": 147,
+    "priorCaptionedVisualPlacements": 146,
+    "captionedVisualPlacements": 148,
+    "priorDistinctVisuals": 77,
+    "distinctVisuals": 78,
+    "contextualPlacements": 128,
+    "contextualArticles": 52,
+    "contextualDerivatives": 126
+  },
+  "release": {
+    "productionUnchanged": true,
+    "EM09": "separate draft PR #32 unchanged; reconcile and revalidate shared integration paths before either release",
+    "AS10": "closed",
+    "exactHeadCIRequired": true,
+    "renderedAcceptanceRequired": true
+  },
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "public/em06/archon-regional-map-1448w.webp",
+    "public/em06/archon-regional-map-720w.webp",
+    "scripts/check-em06-browser.mjs",
+    "scripts/check-er11-illustrations-browser.mjs",
+    "scripts/check-er11-typography-browser.mjs",
+    "scripts/check-in-world-captions.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/archon-regional-map-correction.json",
+    "sources/editorial/maps/archon-regional-map-master.png",
+    "src/lib/archon-regional-map.mjs",
+    "src/pages/articles/[...id].astro",
+    "tests/archon-flagship-stage-e.test.mjs",
+    "tests/archon-regional-map.test.mjs"
+  ]
+}

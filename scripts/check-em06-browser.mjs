@@ -1,4 +1,4 @@
-import { visualCaption } from '../src/lib/visual-captions.mjs';
+import { publicVisualCaption as visualCaption, regionalMapCorrection } from '../src/lib/archon-regional-map.mjs';
 // EM06 exact rendered image coverage, including no-script fallback.
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
@@ -6,7 +6,7 @@ import { readFile, stat, mkdir, writeFile } from 'node:fs/promises';
 import { resolve, extname, sep } from 'node:path';
 import { chromium } from 'playwright';
 import { createHash } from 'node:crypto';
-import { artworkByArticle, artworkAssets } from '../src/lib/em06-public-artwork.mjs';
+import { publicArtworkByArticle as artworkByArticle, publicArtworkAssets as artworkAssets } from '../src/lib/archon-regional-map.mjs';
 const root=resolve('dist'),out=resolve('qa-em06'),base='/Galatonia/';
 await mkdir(out,{recursive:true});
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.mjs':'text/javascript','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.svg':'image/svg+xml','.woff2':'font/woff2','.json':'application/json'};
@@ -23,6 +23,9 @@ await new Promise(ok=>server.listen(0,'127.0.0.1',ok));
 const origin='http://127.0.0.1:'+server.address().port+base;
 const browser=await chromium.launch({headless:true});
 const rows=[];
+const mapOut=resolve('qa-regional-map');
+await mkdir(mapOut,{recursive:true});
+const mapRows=[];
 try{
  for(const name of Object.keys(artworkAssets)){
   const response=await fetch(origin+'em06/'+name);assert.equal(response.status,200);
@@ -56,6 +59,14 @@ try{
     const file=id+'-'+item.id+'-'+width+'-'+theme+'.png';
     await figure.screenshot({path:resolve(out,file),animations:'disabled'});
     rows.push({id,asset:item.id,width,theme,file,target:item.target});
+    if(item.id===regionalMapCorrection.asset.id){
+     assert.equal(await figure.locator(':scope > a').getAttribute('href'),base+'em06/'+regionalMapCorrection.asset.derivatives[1].path.split('/').at(-1));
+     // Stabilise map geometry after all preceding visible images decode.
+     await figure.evaluate(async f=>{await Promise.all([...f.closest('details.article-section').querySelectorAll('img')].filter(img=>img.getClientRects().length).map(img=>img.decode()));});
+     await figure.scrollIntoViewIfNeeded();
+     await figure.screenshot({path:resolve(mapOut,file),animations:'disabled'});
+     mapRows.push({id,target:item.target,width,theme,file,mode:'enhanced'});
+    }
    }
    assert.deepEqual(errors,[]);
   }
@@ -74,6 +85,37 @@ try{
   }
  }
  await nojs.close();
- assert.equal(rows.length,504);
- await writeFile(resolve(out,'manifest.json'),JSON.stringify({placements:126,articles:52,derivatives:124,screenshots:rows.length,noJavaScript:'passed',rows},null,2)+'\n');
+ assert.equal(rows.length,512);
+ assert.equal(mapRows.length,8);
+ // Narrow viewport and no-JavaScript fallback must retain a readable, linked map.
+ for(const javascriptEnabled of [true,false]){
+  const c=await browser.newContext({javaScriptEnabled,viewport:{width:320,height:720},colorScheme:'light',deviceScaleFactor:1});
+  try{
+   const p=await c.newPage();
+   for(const {article:id,target} of regionalMapCorrection.placements){
+    await p.goto(origin+'articles/'+id+'/');
+    const figure=p.locator('[data-artwork-id="'+regionalMapCorrection.asset.id+'"]');
+    assert.equal(await figure.count(),1);
+    if(javascriptEnabled){
+     await p.locator('.article-layout[data-artwork-ready="true"]').waitFor();
+     await figure.evaluate(f=>{const panel=f.closest('details.article-section');if(panel)panel.open=true;});
+    }else{
+     assert.equal(await p.locator('.contextual-artwork-collection [data-artwork-id="'+regionalMapCorrection.asset.id+'"]').count(),1);
+     assert.equal(await figure.locator('.contextual-artwork-context a').getAttribute('href'),'#'+target);
+    }
+    await figure.scrollIntoViewIfNeeded();
+    await figure.locator('img').evaluate(img=>img.decode());
+    const info=await figure.evaluate(f=>({width:f.getBoundingClientRect().width,left:f.getBoundingClientRect().left,right:f.getBoundingClientRect().right,documentWidth:document.documentElement.scrollWidth,alt:f.querySelector('img').alt,caption:f.querySelector('figcaption').childNodes[0].textContent.trim()}));
+    assert(info.width>0&&info.left>=-1&&info.right<=321&&info.documentWidth<=322,id+' 320px containment');
+    assert.equal(info.alt,regionalMapCorrection.asset.alt);assert.equal(info.caption,regionalMapCorrection.asset.caption);
+    const mode=javascriptEnabled?'enhanced':'no-js';
+    const file=id+'-'+mode+'-320-light.png';
+    await figure.screenshot({path:resolve(mapOut,file),animations:'disabled'});
+    mapRows.push({id,target,width:320,theme:'light',file,mode});
+   }
+  }finally{await c.close();}
+ }
+ assert.equal(mapRows.length,12);
+ await writeFile(resolve(mapOut,'manifest.json'),JSON.stringify({asset:regionalMapCorrection.asset.id,masterSha256:regionalMapCorrection.asset.master.sha256,placements:2,screenshots:mapRows.length,noJavaScript:'passed',rows:mapRows},null,2)+'\n');
+ await writeFile(resolve(out,'manifest.json'),JSON.stringify({placements:128,articles:52,derivatives:126,screenshots:rows.length,noJavaScript:'passed',rows},null,2)+'\n');
 }finally{await browser.close();await new Promise(ok=>server.close(ok));}
