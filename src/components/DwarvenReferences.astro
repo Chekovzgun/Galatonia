@@ -1,0 +1,63 @@
+---
+import { dwarvenChronology, dwarvenOrganisation, dwarvenManufacturing, dwarvenGeography } from '../lib/dwarven-reference-presentation.mjs';
+---
+<section class="national-exhibits-collection" aria-label="Supplementary civilisation references" data-pagefind-ignore="all">
+  <section class="national-exhibit" id="exhibit-dcs-iv01" data-exhibit-id="DCS-IV01" data-exhibit-target="historical-origins" aria-labelledby="label-dcs-iv01" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-dcs-iv01">Selected historical chronology</div>
+    <div class="exhibit-context"><a href="#historical-origins">Historical origins</a></div>
+    <div class="exhibit-note">Selected events in the history of the Dwarven City-States.</div>
+    <div class="exhibit-table-wrap article-table-scroll" role="region" tabindex="0" aria-label="Selected Dwarven historical events">
+      <table class="exhibit-table">
+        <caption>Selected Dwarven historical events</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Event</th></tr></thead>
+        <tbody>{dwarvenChronology.map(row=><tr>
+          <th scope="row">{row.date}</th>
+          <td><a href={'/Galatonia/history/#'+row.events[0].id}>{row.title}</a><div>{row.note}</div>{row.events.slice(1).map(event=><div><a href={'/Galatonia/history/#'+event.id}>{event.title}</a></div>)}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+    <div class="exhibit-sources">Reference: <a href="/Galatonia/history/">History and Chronology</a></div>
+  </section>
+  <section class="national-exhibit" id="exhibit-dcs-organisation" data-exhibit-id="DCS-ORG" data-exhibit-target="political-organisation" aria-labelledby="label-dcs-organisation" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-dcs-organisation">{dwarvenOrganisation.title}</div>
+    <div class="exhibit-context"><a href="#political-organisation">Political organisation</a></div>
+    <div class="exhibit-note dwarven-intro">{dwarvenOrganisation.note}</div>
+    <dl class="dwarven-institution-list">
+      {dwarvenOrganisation.items.map(item=><div class="exhibit-node"><dt>{item.label}</dt><dd>{item.role}</dd></div>)}
+    </dl>
+    <div class="exhibit-note dwarven-caveat">{dwarvenOrganisation.caveat}</div>
+    <div class="exhibit-sources">References: {dwarvenOrganisation.links.map((link,i)=><>{i>0?' · ':''}<a href={link.href}>{link.label}</a></>)}</div>
+    <style is:inline>
+      .dwarven-institution-list,.dwarven-exhibit-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin:.75rem 0!important;padding:0!important}
+      .dwarven-exhibit-list{list-style:none!important}
+      .dwarven-traditions{grid-template-columns:repeat(3,minmax(0,1fr))}
+      .dwarven-technology li:last-child,.dwarven-geography>div:last-child{grid-column:1/-1}
+      .dwarven-institution-list .exhibit-node,.dwarven-exhibit-list .exhibit-node{min-width:0;margin:0!important;overflow-wrap:anywhere;text-align:left}
+      .dwarven-institution-list dt,.dwarven-exhibit-list strong{display:block;font-weight:700;margin:0 0 .3rem}
+      .dwarven-institution-list dd,.dwarven-exhibit-list .dwarven-role{margin:0!important;font:.86rem/1.5 var(--sans)}
+      .dwarven-subheading{font:600 .9rem/1.5 var(--sans);margin:.8rem 0 .3rem}
+      @media(max-width:700px){.dwarven-institution-list,.dwarven-exhibit-list{grid-template-columns:minmax(0,1fr)}}
+      @media print{.dwarven-institution-list .exhibit-node,.dwarven-exhibit-list .exhibit-node{break-inside:avoid}}
+    </style>
+  </section>
+  <section class="national-exhibit" id="exhibit-dcs-manufacturing" data-exhibit-id="DCS-IND" data-exhibit-target="economy-and-manufacturing" aria-labelledby="label-dcs-manufacturing" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-dcs-manufacturing">{dwarvenManufacturing.title}</div>
+    <div class="exhibit-context"><a href="#economy-and-manufacturing">Economy and manufacturing</a> · <a href="#transportation-and-infrastructure">Transportation and infrastructure</a></div>
+    <div class="exhibit-note dwarven-intro">{dwarvenManufacturing.note}</div>
+    <ul class="dwarven-exhibit-list dwarven-traditions" aria-label="Ancestral manufacturing disciplines">{dwarvenManufacturing.traditions.map(item=><li class="exhibit-node"><strong><a href={item.href}>{item.label}</a></strong><div class="dwarven-role">{item.role}</div></li>)}</ul>
+    <div class="dwarven-subheading">Industrial and transport systems</div>
+    <ul class="dwarven-exhibit-list dwarven-technology">{dwarvenManufacturing.technology.map(item=><li class="exhibit-node"><strong><a href={item.href}>{item.label}</a></strong><div class="dwarven-role">{item.role}</div></li>)}</ul>
+    <div class="exhibit-note dwarven-caveat">{dwarvenManufacturing.caveat}</div>
+    <div class="exhibit-sources">References: {dwarvenManufacturing.links.map((link,i)=><>{i>0?' · ':''}<a href={link.href}>{link.label}</a></>)}</div>
+  </section>
+  <section class="national-exhibit" id="exhibit-dcs-geography" data-exhibit-id="DCS-GEO" data-exhibit-target="contemporary-significance" aria-labelledby="label-dcs-geography" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-dcs-geography">{dwarvenGeography.title}</div>
+    <div class="exhibit-context"><a href="#contemporary-significance">Contemporary significance</a></div>
+    <div class="exhibit-note dwarven-intro">{dwarvenGeography.note}</div>
+    <dl class="dwarven-institution-list dwarven-geography">
+      {dwarvenGeography.items.map(item=><div class="exhibit-node"><dt>{item.label}</dt><dd>{item.role}</dd></div>)}
+    </dl>
+    <div class="exhibit-atlas"><a href={dwarvenGeography.links[0].href}>Consult the Atlas of the Known World</a></div>
+    <div class="exhibit-sources">References: {dwarvenGeography.links.map((link,i)=><>{i>0?' · ':''}<a href={link.href}>{link.label}</a></>)}</div>
+  </section>
+</section>

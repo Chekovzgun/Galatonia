@@ -1,0 +1,23 @@
+---
+import { dwarvenGuide } from '../lib/dwarven-reference-presentation.mjs';
+---
+<section class="article-reference-section dwarven-specialist-guide" id="dwarven-specialist-guide" aria-labelledby="dwarven-specialist-guide-heading" data-pagefind-ignore="all">
+  <h2 id="dwarven-specialist-guide-heading">Specialist references</h2>
+  <div class="dwarven-reference-grid">
+    {dwarvenGuide.map(group=><div class="dwarven-reference-group">
+      <h3>{group.title}</h3>
+      <ul>{group.links.map(link=><li><a href={link.href}>{link.label}</a></li>)}</ul>
+    </div>)}
+  </div>
+  <style is:inline>
+   .dwarven-specialist-guide{min-width:0;max-width:100%;break-inside:auto}
+   .dwarven-reference-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}
+   .dwarven-reference-group{min-width:0;padding:.8rem .9rem;border:1px solid var(--rule);background:var(--tint);break-inside:avoid}
+   .dwarven-reference-group h3{margin:0 0 .55rem;font:600 .95rem/1.4 var(--sans);overflow-wrap:anywhere}
+   .dwarven-reference-group ul{margin:0;padding-inline-start:1.15rem}
+   .dwarven-reference-group li{margin:.3rem 0;line-height:1.5;overflow-wrap:anywhere}
+   .dwarven-reference-group a{overflow-wrap:anywhere}
+   @media(max-width:700px){.dwarven-reference-grid{grid-template-columns:minmax(0,1fr)}}
+   @media print{.dwarven-reference-group{background:transparent}}
+  </style>
+</section>

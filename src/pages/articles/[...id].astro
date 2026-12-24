@@ -6,6 +6,33 @@ import NationalProfile from '../../components/NationalProfile.astro';
 import NationalExhibits from '../../components/NationalExhibits.astro';
 import ContextualArtwork from '../../components/ContextualArtwork.astro';
 import HistoricalReferenceGuide from '../../components/HistoricalReferenceGuide.astro';
+import LoreticianNationalReferences from '../../components/LoreticianNationalReferences.astro';
+import LoreticianSpecialistGuide from '../../components/LoreticianSpecialistGuide.astro';
+import { loreticianProfile } from '../../lib/loretician-reference-presentation.mjs';
+import MisanNationalReferences from '../../components/MisanNationalReferences.astro';
+import MisanSpecialistGuide from '../../components/MisanSpecialistGuide.astro';
+import { misanProfile } from '../../lib/misan-reference-presentation.mjs';
+import CradleInstitutionalProfile from '../../components/CradleInstitutionalProfile.astro';
+import CradleNationalReferences from '../../components/CradleNationalReferences.astro';
+import CradleSpecialistGuide from '../../components/CradleSpecialistGuide.astro';
+import { cradleProfile } from '../../lib/cradle-reference-presentation.mjs';
+import AlgonianNationalReferences from '../../components/AlgonianNationalReferences.astro';
+import AlgonianSpecialistGuide from '../../components/AlgonianSpecialistGuide.astro';
+import { algonianProfile } from '../../lib/algonian-reference-presentation.mjs';
+import LeagueHistoricalProfile from '../../components/LeagueHistoricalProfile.astro';
+import LeagueHistoricalReferences from '../../components/LeagueHistoricalReferences.astro';
+import LeagueSpecialistGuide from '../../components/LeagueSpecialistGuide.astro';
+import { leagueProfile } from '../../lib/league-reference-presentation.mjs';
+import DwarvenCivilisationProfile from '../../components/DwarvenCivilisationProfile.astro';
+import DwarvenReferences from '../../components/DwarvenReferences.astro';
+import DwarvenSpecialistGuide from '../../components/DwarvenSpecialistGuide.astro';
+import { dwarvenProfile } from '../../lib/dwarven-reference-presentation.mjs';
+import MesomaicReferences from '../../components/MesomaicReferences.astro';
+import MesomaicSpecialistGuide from '../../components/MesomaicSpecialistGuide.astro';
+import { mesomaicProfile } from '../../lib/mesomaic-reference-presentation.mjs';
+import ThalassianReferences from '../../components/ThalassianReferences.astro';
+import ThalassianSpecialistGuide from '../../components/ThalassianSpecialistGuide.astro';
+import { thalassianProfile } from '../../lib/thalassian-reference-presentation.mjs';
 import { publicArtworkByArticle as artworkByArticle, publicVisualCaption } from '../../lib/archon-regional-map.mjs';
 import { nationalExhibits } from '../../lib/national-exhibits.mjs';
 import { nationalProfiles } from '../../lib/national-profiles.mjs';
@@ -45,7 +72,7 @@ if (artwork) for (const item of artwork) if (!headings.some(h=>h.slug===item.tar
 const contents = headings.filter(heading => heading.depth === 2 || heading.depth === 3 || (entry.id === 'archon-armed-forces' && heading.depth === 4));
 const section = sections.find(section => section.slug === data.section)!;
 const facts = Object.entries(data.infobox ?? {});
-const nationalProfile = nationalProfiles[entry.id];
+const nationalProfile = nationalProfiles[entry.id] ?? (entry.id === 'loretician-empire' ? loreticianProfile : entry.id === 'misan-republic' ? misanProfile : entry.id === 'cradle-parliament' ? cradleProfile : entry.id === 'algonian-tri-city-kingdom' ? algonianProfile : entry.id === 'league-of-principalities' ? leagueProfile : entry.id === 'dwarven-city-states' ? dwarvenProfile : entry.id === 'mesomaic-matriarchy' ? mesomaicProfile : entry.id === 'thalassian-concord' ? thalassianProfile : undefined);
 const hasSide = Boolean(data.figure || facts.length);
 ---
 <Site title={data.title} description={data.summary} active={section.slug}>
@@ -73,13 +100,13 @@ const hasSide = Boolean(data.figure || facts.length);
       {facts.length > 0 && <dl>
         {facts.map(([key, value]) => <div><dt>{key}</dt><dd>{value}</dd></div>)}
       </dl>}
-      {nationalProfile && <NationalProfile profile={nationalProfile} />}
+      {nationalProfile && (entry.id === 'cradle-parliament' ? <CradleInstitutionalProfile profile={nationalProfile} /> : entry.id === 'league-of-principalities' ? <LeagueHistoricalProfile profile={nationalProfile} /> : entry.id === 'dwarven-city-states' ? <DwarvenCivilisationProfile profile={nationalProfile} /> : <NationalProfile profile={nationalProfile} />)}
     </aside>}
     <div class="article-body">
       <div class="prose"><Content /></div>
-      {nationalExhibits[entry.id] && <NationalExhibits exhibits={nationalExhibits[entry.id]} />}
+      {nationalExhibits[entry.id] && <NationalExhibits exhibits={nationalExhibits[entry.id]} />}{entry.id === 'loretician-empire' && <LoreticianNationalReferences />}{entry.id === 'misan-republic' && <MisanNationalReferences />}{entry.id === 'cradle-parliament' && <CradleNationalReferences />}{entry.id === 'algonian-tri-city-kingdom' && <AlgonianNationalReferences />}{entry.id === 'league-of-principalities' && <LeagueHistoricalReferences />}{entry.id === 'dwarven-city-states' && <DwarvenReferences />}{entry.id === 'mesomaic-matriarchy' && <MesomaicReferences />}{entry.id === 'thalassian-concord' && <ThalassianReferences />}
       {artwork && <ContextualArtwork artwork={artwork} />}
-      {entry.id === 'archon-sphere' && <HistoricalReferenceGuide />}
+      {entry.id === 'archon-sphere' && <HistoricalReferenceGuide />}{entry.id === 'loretician-empire' && <LoreticianSpecialistGuide />}{entry.id === 'misan-republic' && <MisanSpecialistGuide />}{entry.id === 'cradle-parliament' && <CradleSpecialistGuide />}{entry.id === 'algonian-tri-city-kingdom' && <AlgonianSpecialistGuide />}{entry.id === 'league-of-principalities' && <LeagueSpecialistGuide />}{entry.id === 'dwarven-city-states' && <DwarvenSpecialistGuide />}{entry.id === 'mesomaic-matriarchy' && <MesomaicSpecialistGuide />}{entry.id === 'thalassian-concord' && <ThalassianSpecialistGuide />}
       {visualReferences.length > 0 && <section class="article-reference-section" aria-labelledby="visual-references-heading" data-pagefind-ignore="all">
         <h2 id="visual-references-heading">Visual archives</h2>
         <p>Related collections in the visual archives.</p>

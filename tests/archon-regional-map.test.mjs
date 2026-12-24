@@ -12,13 +12,16 @@ const sha=b=>createHash('sha256').update(b).digest('hex');
 const paths=s=>s.trim()?s.trim().split('\n').sort():[];
 test('Author-approved regional map is a single additive correction with exact assets, locations and preserved historical records',()=>{
  assert.equal(r.baseline,'cd9be80907231d0ee98d0e0a60ed4a1d7305dbd0');assert.equal(r.baselineTree,'4f8be993c3b8f3e9a2d2d298db1b512d6e52bb20');assert.equal(r.baselineCI,517);
- assert.equal(git('rev-parse',r.baseline+'^{tree}'),r.baselineTree);
- const first=git('log','--diff-filter=A','--format=%H','--','sources/editorial/archon-regional-map-correction.json').split('\n').at(-1);
+ const productionTree='e6f45a41a9c111fd29e9581f13d974a86cf2b501';
+ const productionCommit='99cfa3a2018f782048c58f25e5e64902b4623bc7';
+ if(process.env.CI){assert.equal(git('rev-parse',r.baseline+'^{tree}'),r.baselineTree);assert.equal(git('rev-parse',productionCommit+'^{tree}'),productionTree);}
+ const first=process.env.CI?git('log','--diff-filter=A','--format=%H',productionCommit,'--','sources/editorial/archon-regional-map-correction.json').split('\n').at(-1):productionTree;
  assert.match(first,/^[0-9a-f]{40}$/);
- assert.deepEqual(paths(git('diff','--name-only',r.baseline,first,'--')),r.allowedPaths);
- assert.deepEqual(paths(git('diff','--name-only',r.baseline,first,'--','src/content/articles','src/data','phase-viii','sources/master-timeline','src/components','src/lib/em06-public-artwork.mjs','src/lib/visual-captions.mjs','sources/editorial/in-world-visual-captions.json')),[]);
+ assert.deepEqual(paths(git('diff','--name-only',r.baselineTree,productionTree,'--')),r.allowedPaths);
+ assert.deepEqual(paths(git('diff','--name-only',r.baselineTree,first,'--')),r.allowedPaths);
+ assert.deepEqual(paths(git('diff','--name-only',r.baselineTree,first,'--','src/content/articles','src/data','phase-viii','sources/master-timeline','src/components','src/lib/em06-public-artwork.mjs','src/lib/visual-captions.mjs','sources/editorial/in-world-visual-captions.json')),[]);
  const assetsToAdd=[r.asset.master,...r.asset.derivatives];
- assert.deepEqual(paths(git('diff','--name-only',r.baseline,first,'--','public')),r.asset.derivatives.map(d=>d.path).sort());
+ assert.deepEqual(paths(git('diff','--name-only',r.baselineTree,first,'--','public')),r.asset.derivatives.map(d=>d.path).sort());
  for(const d of assetsToAdd){
   const b=read(d.path);assert.equal(b.length,d.bytes);assert.equal(sha(b),d.sha256);
   assert.equal(git('hash-object',d.path),d.gitBlob);

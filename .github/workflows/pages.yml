@@ -74,6 +74,96 @@ jobs:
         run: node scripts/check-em02-browser.mjs
       - name: Run EM05 national exhibit visual checks
         run: node scripts/check-em05-browser.mjs
+      - name: Run EM09.1 Loretician flagship visual checks
+        run: node scripts/check-em091-browser.mjs
+      - name: Preserve EM09.1 Loretician flagship evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em09-1-loretician-flagship-${{ github.run_id }}
+          path: qa-em091/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Run EM09.2 Misan flagship visual checks
+        run: node scripts/check-em092-browser.mjs
+      - name: Preserve EM09.2 Misan flagship evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em09-2-misan-flagship-${{ github.run_id }}
+          path: qa-em092/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Run EM09.3 Cradle flagship visual checks
+        run: node scripts/check-em093-browser.mjs
+      - name: Preserve EM09.3 Cradle flagship evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em09-3-cradle-flagship-${{ github.run_id }}
+          path: qa-em093/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Run EM09.4 Algonian flagship visual checks
+        run: node scripts/check-em094-browser.mjs
+      - name: Preserve EM09.4 Algonian flagship evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em09-4-algonian-flagship-${{ github.run_id }}
+          path: qa-em094/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Run EM09.5 League flagship visual checks
+        run: node scripts/check-em095-browser.mjs
+      - name: Preserve EM09.5 League flagship evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em09-5-league-flagship-${{ github.run_id }}
+          path: qa-em095/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Run EM09.6 Dwarven flagship visual checks
+        run: node scripts/check-em096-browser.mjs
+      - name: Preserve EM09.6 Dwarven flagship evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em09-6-dwarven-flagship-${{ github.run_id }}
+          path: qa-em096/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Run EM09.7 Mesomaic flagship visual checks
+        run: node scripts/check-em097-browser.mjs
+      - name: Preserve EM09.7 Mesomaic flagship evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em09-7-mesomaic-flagship-${{ github.run_id }}
+          path: qa-em097/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Run EM09.8 Thalassian flagship visual checks
+        run: node scripts/check-em098-browser.mjs
+      - name: Preserve EM09.8 Thalassian flagship evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em09-8-thalassian-flagship-${{ github.run_id }}
+          path: qa-em098/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Run EM09.9 consolidation and evidence reconciliation
+        run: node scripts/check-em099-consolidation.mjs
+      - name: Preserve EM09.9 consolidation manifest
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: em09-9-consolidation-${{ github.run_id }}
+          path: qa-em099/
+          if-no-files-found: error
+          retention-days: 90
       - name: Preserve EM05 national exhibit evidence
         if: always()
         uses: actions/upload-artifact@v4

@@ -1,0 +1,71 @@
+---
+import { thalassianChronology, thalassianOrganisation, thalassianGeography, thalassianTechnology } from '../lib/thalassian-reference-presentation.mjs';
+---
+<section class="national-exhibits-collection" aria-label="Supplementary national references" data-pagefind-ignore="all">
+  <section class="national-exhibit" id="exhibit-tc-iv01" data-exhibit-id="TC-IV01" data-exhibit-target="historical-origins" aria-labelledby="label-tc-iv01" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-tc-iv01">Selected historical chronology</div>
+    <div class="exhibit-context"><a href="#historical-origins">Historical origins</a></div>
+    <div class="exhibit-note">Selected events in the history of the Thalassian Concord.</div>
+    <div class="exhibit-table-wrap article-table-scroll" role="region" tabindex="0" aria-label="Selected Thalassian historical events">
+      <table class="exhibit-table">
+        <caption>Selected Thalassian historical events</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Event</th></tr></thead>
+        <tbody>{thalassianChronology.map(row=><tr>
+          <th scope="row">{row.date}</th>
+          <td><a href={'/Galatonia/history/#'+row.events[0].id}>{row.title}</a><div>{row.note}</div>{row.events.slice(1).map(event=><div><a href={'/Galatonia/history/#'+event.id}>{event.title}</a></div>)}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+    <div class="exhibit-sources">Reference: <a href="/Galatonia/history/">History and Chronology</a></div>
+  </section>
+  <section class="national-exhibit" id="exhibit-tc-organisation" data-exhibit-id="TC-ORG" data-exhibit-target="political-organisation" aria-labelledby="label-tc-organisation" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-tc-organisation">{thalassianOrganisation.title}</div>
+    <div class="exhibit-context"><a href="#political-organisation">Political organisation</a> · <a href="#succession">Succession</a></div>
+    <div class="exhibit-note thalassian-intro">{thalassianOrganisation.note}</div>
+    <dl class="thalassian-exhibit-list thalassian-institutions" aria-label="Consultative relationships, not a chain of command">
+      {thalassianOrganisation.items.map(item=><div class="exhibit-node"><dt>{item.label}</dt><dd>{item.role}</dd></div>)}
+    </dl>
+    <div class="exhibit-note thalassian-caveat">{thalassianOrganisation.caveat}</div>
+    <div class="thalassian-subheading">Succession</div>
+    <dl class="thalassian-exhibit-list thalassian-succession">
+      {thalassianOrganisation.succession.map(item=><div class="exhibit-node"><dt>{item.label}</dt><dd>{item.role}</dd></div>)}
+    </dl>
+    <div class="exhibit-sources">References: {thalassianOrganisation.links.map((link,i)=><>{i>0?' · ':''}<a href={link.href}>{link.label}</a></>)}</div>
+    <style is:inline>
+      .thalassian-exhibit-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin:.75rem 0!important;padding:0!important}
+      .thalassian-exhibit-list .exhibit-node{min-width:0;margin:0!important;overflow-wrap:anywhere}
+      .thalassian-exhibit-list .exhibit-node{text-align:left}
+      .thalassian-exhibit-list dt{font-weight:700;margin:0 0 .3rem}
+      .thalassian-exhibit-list dd{margin:0!important;font:.86rem/1.5 var(--sans)}
+      .thalassian-exhibit-list>div:last-child:nth-child(odd){grid-column:1/-1}
+      .thalassian-subheading{font:600 .9rem/1.5 var(--sans);margin:.8rem 0 .3rem}
+      @media(max-width:700px){.thalassian-exhibit-list{grid-template-columns:minmax(0,1fr)}}
+      @media print{.thalassian-exhibit-list .exhibit-node{break-inside:avoid}}
+    </style>
+  </section>
+  <section class="national-exhibit" id="exhibit-tc-geography" data-exhibit-id="TC-GEO" data-exhibit-target="territorial-organisation" aria-labelledby="label-tc-geography" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-tc-geography">{thalassianGeography.title}</div>
+    <div class="exhibit-context"><a href="#territorial-organisation">Territorial organisation</a> · <a href="#international-relations">International relations</a></div>
+    <div class="exhibit-note thalassian-intro">{thalassianGeography.note}</div>
+    <dl class="thalassian-exhibit-list thalassian-territories">
+      {thalassianGeography.items.map(item=><div class="exhibit-node"><dt>{item.label}</dt><dd>{item.role}</dd></div>)}
+    </dl>
+    <div class="thalassian-subheading">Local rights and relations</div>
+    <dl class="thalassian-exhibit-list thalassian-society">
+      {thalassianGeography.society.map(item=><div class="exhibit-node"><dt>{item.label}</dt><dd>{item.role}</dd></div>)}
+    </dl>
+    <div class="exhibit-note thalassian-caveat">{thalassianGeography.caveat}</div>
+    <div class="exhibit-atlas"><a href={thalassianGeography.links[0].href}>Consult the Atlas of the Known World</a></div>
+    <div class="exhibit-sources">References: {thalassianGeography.links.map((link,i)=><>{i>0?' · ':''}<a href={link.href}>{link.label}</a></>)}</div>
+  </section>
+  <section class="national-exhibit" id="exhibit-tc-technology" data-exhibit-id="TC-TECH" data-exhibit-target="economy-and-technology" aria-labelledby="label-tc-technology" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-tc-technology">{thalassianTechnology.title}</div>
+    <div class="exhibit-context"><a href="#economy-and-technology">Economy and technology</a></div>
+    <div class="exhibit-note thalassian-intro">{thalassianTechnology.note}</div>
+    <dl class="thalassian-exhibit-list thalassian-technology">
+      {thalassianTechnology.items.map(item=><div class="exhibit-node"><dt>{item.label}</dt><dd>{item.role}</dd></div>)}
+    </dl>
+    <div class="exhibit-note thalassian-caveat">{thalassianTechnology.caveat}</div>
+    <div class="exhibit-sources">References: {thalassianTechnology.links.map((link,i)=><>{i>0?' · ':''}<a href={link.href}>{link.label}</a></>)}</div>
+  </section>
+</section>

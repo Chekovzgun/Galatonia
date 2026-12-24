@@ -50,6 +50,16 @@ export async function checkWholeSite(browser,origin,base) {
   const stageC=JSON.parse(await readFile(new URL('../sources/editorial/archon-flagship-stage-c.json',import.meta.url),'utf8'));
   const stageD=JSON.parse(await readFile(new URL('../sources/editorial/archon-flagship-stage-d.json',import.meta.url),'utf8'));
   const stageE=JSON.parse(await readFile(new URL('../sources/editorial/archon-flagship-stage-e.json',import.meta.url),'utf8'));
+  const em091=JSON.parse(await readFile(new URL('../sources/editorial/em09-1-loretician-flagship.json',import.meta.url),'utf8'));
+  const em092=JSON.parse(await readFile(new URL('../sources/editorial/em09-2-misan-flagship.json',import.meta.url),'utf8'));
+  const em093=JSON.parse(await readFile(new URL('../sources/editorial/em09-3-cradle-flagship.json',import.meta.url),'utf8'));
+  const em094=JSON.parse(await readFile(new URL('../sources/editorial/em09-4-algonian-flagship.json',import.meta.url),'utf8'));
+  const em095=JSON.parse(await readFile(new URL('../sources/editorial/em09-5-league-flagship.json',import.meta.url),'utf8'));
+  const em096=JSON.parse(await readFile(new URL('../sources/editorial/em09-6-dwarven-flagship.json',import.meta.url),'utf8'));
+  const em097=JSON.parse(await readFile(new URL('../sources/editorial/em09-7-mesomaic-flagship.json',import.meta.url),'utf8'));
+  const em098=JSON.parse(await readFile(new URL('../sources/editorial/em09-8-thalassian-flagship.json',import.meta.url),'utf8'));
+  const em099=JSON.parse(await readFile(new URL('../sources/editorial/em09-9-consolidation.json',import.meta.url),'utf8'));
+  const reconciliation=JSON.parse(await readFile(new URL('../sources/editorial/em09-production-reconciliation.json',import.meta.url),'utf8'));
   const removedPlacement=removal.removedPlacement;
   assert.equal(removedPlacement.id,'as094-d03-archon-sphere');
 
@@ -63,7 +73,7 @@ export async function checkWholeSite(browser,origin,base) {
   // Live changes must independently pass the exact AS07 source/allowlist test.
   assert.equal(authorised.baseline,phaseVIIIProduction);
   const liveChanges=execFileSync('git',['diff','--name-only',phaseVIIIProduction,'HEAD','--'],{encoding:'utf8'}).trim().split('\n').sort();
-  assert.deepEqual(liveChanges,[...new Set([...authorised.allowedPaths,...second.allowedPaths,...third.allowedPaths,...fourth.allowedPaths,...fifth.allowedPaths,...sixth.allowedPaths,...seventh.allowedPaths,...eighth.allowedPaths,...as081.allowedPaths,...as082.allowedPaths,...as083.allowedPaths,...as084.allowedPaths,...as085.allowedPaths,...as086.allowedPaths,...as087.allowedPaths,...as088.allowedPaths,...as089.allowedPaths,...as092.allowedPaths,...as093.allowedPaths,...as094.allowedPaths,...as095.allowedPaths,...as096.allowedPaths,...removal.allowedPaths,...visualCaptionRegistry.allowedPaths,...stageA.allowedPaths,...stageB.allowedPaths,...stageC.allowedPaths,...stageD.allowedPaths,...stageE.allowedPaths,...regionalMapCorrection.allowedPaths])].sort(),'only explicitly authorised live changes');
+  assert.deepEqual(liveChanges,[...new Set([...authorised.allowedPaths,...second.allowedPaths,...third.allowedPaths,...fourth.allowedPaths,...fifth.allowedPaths,...sixth.allowedPaths,...seventh.allowedPaths,...eighth.allowedPaths,...as081.allowedPaths,...as082.allowedPaths,...as083.allowedPaths,...as084.allowedPaths,...as085.allowedPaths,...as086.allowedPaths,...as087.allowedPaths,...as088.allowedPaths,...as089.allowedPaths,...as092.allowedPaths,...as093.allowedPaths,...as094.allowedPaths,...as095.allowedPaths,...as096.allowedPaths,...removal.allowedPaths,...visualCaptionRegistry.allowedPaths,...stageA.allowedPaths,...stageB.allowedPaths,...stageC.allowedPaths,...stageD.allowedPaths,...stageE.allowedPaths,...em091.allowedPaths,...em092.allowedPaths,...em093.allowedPaths,...em094.allowedPaths,...em095.allowedPaths,...em096.allowedPaths,...em097.allowedPaths,...em098.allowedPaths,...em099.allowedPaths,...regionalMapCorrection.allowedPaths,...reconciliation.allowedPaths])].sort(),'only explicitly authorised live changes');
   const protectedBlobs=protectedTree(phaseVIIIProduction);
   // Narrow EM03 exception: compare the archived byte-identical Archon source in its original slot.
   // All other protected paths and blobs must still match the ER11 baseline exactly.
@@ -82,7 +92,7 @@ export async function checkWholeSite(browser,origin,base) {
   assert.deepEqual(protectedBlobs.map(l=>l.endsWith('\t'+em03Path)?'100644 blob '+em03ArchiveBlob+'\t'+em03Path:l),protectedTree(er11Baseline),'ER11 protected source, data, asset and original provenance blobs unchanged (Archon archival baseline substituted)');
   const known=new Set(routes.map(route=>base+route));
   const expandedResults=[],visualRows=[];
-  const riskSamples=new Set(['archon-sphere','archon-armed-forces','misan-republic','mermaids','fornstein','third-arkos-civil-war','lorraine-voltrune','aux-computer','ka12-rica','archonian-public-utilities','archonian-manufacturing-enterprises','fa-97-pattern-landship'].map(id=>'articles/'+id+'/').concat(additions,[...second.revisedArticles,...third.revisedArticles,...fourth.revisedArticles,...fifth.revisedArticles,...sixth.revisedArticles,...seventh.revisedArticles,...eighth.revisedArticles,...as081.revisedArticles,...as082.revisedArticles,...as083.revisedArticles,...as084.revisedArticles,...as085.revisedArticles,...as086.revisedArticles,...as087.revisedArticles,...as088.revisedArticles,...as092.revisedArticles,...as093.revisedArticles,...as094.revisedArticles,...as095.revisedArticles].map(id=>'articles/'+id+'/')));
+  const riskSamples=new Set(['archon-sphere','archon-armed-forces','misan-republic','cradle-parliament','algonian-tri-city-kingdom','league-of-principalities','dwarven-city-states','mesomaic-matriarchy','thalassian-concord','mermaids','fornstein','third-arkos-civil-war','lorraine-voltrune','aux-computer','ka12-rica','archonian-public-utilities','archonian-manufacturing-enterprises','fa-97-pattern-landship'].map(id=>'articles/'+id+'/').concat(additions,[...second.revisedArticles,...third.revisedArticles,...fourth.revisedArticles,...fifth.revisedArticles,...sixth.revisedArticles,...seventh.revisedArticles,...eighth.revisedArticles,...as081.revisedArticles,...as082.revisedArticles,...as083.revisedArticles,...as084.revisedArticles,...as085.revisedArticles,...as086.revisedArticles,...as087.revisedArticles,...as088.revisedArticles,...as092.revisedArticles,...as093.revisedArticles,...as094.revisedArticles,...as095.revisedArticles].map(id=>'articles/'+id+'/')));
   const visualDir=resolve(directory,'er11-representative');
   await mkdir(visualDir,{recursive:true});
   const anchors=new Map(),links=[],results=[],failures=[];

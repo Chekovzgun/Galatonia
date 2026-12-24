@@ -1,0 +1,28 @@
+---
+import { loreticianChronology, loreticianGeography } from '../lib/loretician-reference-presentation.mjs';
+---
+<section class="national-exhibits-collection" aria-label="Supplementary national references" data-pagefind-ignore="all">
+  <section class="national-exhibit" id="exhibit-le-iv01" data-exhibit-id="LE-IV01" data-exhibit-target="historical-overview" aria-labelledby="label-le-iv01" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-le-iv01">Selected historical chronology</div>
+    <div class="exhibit-context"><a href="#historical-overview">Historical overview</a></div>
+    <div class="exhibit-note">Selected events in Loretician history.</div>
+    <div class="exhibit-table-wrap article-table-scroll" role="region" tabindex="0" aria-label="Selected Loretician historical events">
+      <table class="exhibit-table">
+        <caption>Selected Loretician historical events</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Event</th></tr></thead>
+        <tbody>{loreticianChronology.map(row=><tr>
+          <th scope="row">{row.date}</th>
+          <td><a href={'/Galatonia/history/#'+row.events[0].id}>{row.title}</a><div>{row.note}</div>{row.events.slice(1).map(event=><div><a href={'/Galatonia/history/#'+event.id}>{event.title}</a></div>)}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+    <div class="exhibit-sources">Reference: <a href="/Galatonia/history/">History and Chronology</a></div>
+  </section>
+  <section class="national-exhibit" id="exhibit-le-iv02" data-exhibit-id="LE-IV02" data-exhibit-target="geography" aria-labelledby="label-le-iv02" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-le-iv02">Regional atlas</div>
+    <div class="exhibit-context"><a href="#geography">Geography</a></div>
+    <div class="exhibit-note">{loreticianGeography.note}</div>
+    <div class="exhibit-atlas"><a href={loreticianGeography.links[0].href}>Consult the Atlas of the Known World</a></div>
+    <div class="exhibit-sources">References: {loreticianGeography.links.map((link,i)=><>{i>0?' · ':''}<a href={link.href}>{link.label}</a></>)}</div>
+  </section>
+</section>

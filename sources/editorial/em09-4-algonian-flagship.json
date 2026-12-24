@@ -1,0 +1,506 @@
+{
+  "stage": "EM09.4 Algonian Tri-City Kingdom Flagship Enhancement",
+  "option": "C",
+  "baseline": "673e92312cfe0c4ae5d8a361b415553e069d2a38",
+  "baselineTree": "6ba5fc9f88bf10bdb9d86178f33edae04b5e17fb",
+  "baselineCI": 521,
+  "productionBaseline": "cd9be80907231d0ee98d0e0a60ed4a1d7305dbd0",
+  "article": "algonian-tri-city-kingdom",
+  "articleBlob": "5b3e0de86f8c28ebc250e0802ed4bd55d5008f48",
+  "sourceBlobs": {
+    "src/content/articles/algion.md": "6ef7719822909f80d9d44b90f231866f49a42724",
+    "src/content/articles/algonian-assistance-during-the-arkosian-revolution.md": "8b1fff18c8d3b496802931f0ff5e90bc39b9d214",
+    "src/content/articles/algonian-military-equipment.md": "309fb4d7a2783ffac857f74c5a0d125edba6426e",
+    "src/content/articles/algonian-military-institutions.md": "f580763bf3e4ee94bb41a59d78a8c8ee3a2b1f1e",
+    "src/content/articles/algonian-tri-city-kingdom.md": "5b3e0de86f8c28ebc250e0802ed4bd55d5008f48",
+    "src/content/articles/archon-algonian-commercial-and-industrial-relations.md": "a2fe0854d71cbd8a56032f1f4f04d62f40607a04",
+    "src/content/articles/archon-algonian-relations.md": "cb757423f65f9eff8b600deaf7851791c2f5cd14",
+    "src/content/articles/atlas-of-the-known-world.md": "a0f8f9888eee2910a6a4b74c4406a5d0a4dd3e36",
+    "src/content/articles/church-of-the-one-eyed-serpent.md": "c6ddf32440d61e912bae7e98d948c3e4470ff782",
+    "src/content/articles/dwarven-city-states.md": "60d0d0d803d204cd00124cc0a0d6cd5c6459b584",
+    "src/content/articles/human-historical-chronology.md": "579a759996cac83d056772a19f6865bfc3367072",
+    "src/content/articles/humans.md": "0d7939c8e54edf4b2e7575194fcb5e51fcf62ae6",
+    "src/content/articles/league-of-principalities.md": "2ee73e06941a6f4ca8ad00c7aef1643f8ebac83b",
+    "src/content/articles/mesomaic-coastal-territories.md": "4e5c807a02820eb12243551f2f8c16259bb18fbf",
+    "src/content/articles/revitide.md": "a7cc96f1dbb35bd86125b8581c3b7ceff48b5d52",
+    "src/content/articles/rukia.md": "2a32b6f7486cc07d002756119b2619883af32d7f",
+    "src/content/articles/seleminism.md": "4d832f215576f3feddf222a6693f5b49f9db07d3",
+    "src/content/articles/sodono.md": "92b836a2945a0e8a1f714bc62c4e460860ebe755",
+    "src/content/articles/sofogos.md": "0adcff2b06b4e8df9f916fc354769320b62cf1eb",
+    "src/content/articles/southern-continental-strategic-relations.md": "3bae5699919b3b37eef18584a2ea467614bd6da0",
+    "src/data/timeline.json": "76b205bb4cc583c5b051d2530cda2354e21fa428"
+  },
+  "canonicalCodices": 498,
+  "publicRoutes": 510,
+  "artworkPlacements": 145,
+  "captionedVisualPlacements": 146,
+  "profile": {
+    "referenceYear": "1762 A.Di.",
+    "atlas": "atlas-of-the-known-world",
+    "media": [],
+    "groups": [
+      {
+        "title": "Political foundation",
+        "rows": [
+          {
+            "label": "Established",
+            "value": "719 A.Di.",
+            "source": "algonian-tri-city-kingdom",
+            "evidence": "\"Established\": \"719 A.Di.\""
+          },
+          {
+            "label": "Founder",
+            "value": "Hero Algion",
+            "source": "algion",
+            "evidence": "**Algion**"
+          },
+          {
+            "label": "Predecessor",
+            "value": "League of Principalities",
+            "source": "algonian-tri-city-kingdom",
+            "evidence": "\"Predecessor\": \"League of Principalities\""
+          },
+          {
+            "label": "State structure",
+            "value": "Tri-city kingdom",
+            "source": "algonian-tri-city-kingdom",
+            "evidence": "\"Political organisation\": \"Tri-city kingdom\""
+          }
+        ]
+      },
+      {
+        "title": "Geography and people",
+        "rows": [
+          {
+            "label": "Capital",
+            "value": "Rukia",
+            "source": "rukia",
+            "evidence": "**Rukia** is the capital"
+          },
+          {
+            "label": "Cities",
+            "value": "Rukia, Sodono and Revitide",
+            "source": "algonian-tri-city-kingdom",
+            "evidence": "\"Constituent cities\": \"Rukia, Sodono and Revitide\""
+          },
+          {
+            "label": "Location",
+            "value": "Southeast of the Archon Sphere",
+            "source": "algonian-tri-city-kingdom",
+            "evidence": "Algonia lies southeast of the Archon Sphere."
+          },
+          {
+            "label": "People",
+            "value": "Exclusively Human",
+            "source": "algonian-tri-city-kingdom",
+            "evidence": "sole exclusively Human kingdom"
+          }
+        ]
+      },
+      {
+        "title": "Culture and institutions",
+        "rows": [
+          {
+            "label": "Cultural heritage",
+            "value": "Sofogos",
+            "source": "algonian-tri-city-kingdom",
+            "evidence": "Algonian history is closely associated with the Sofogos"
+          },
+          {
+            "label": "Religious tradition",
+            "value": "Seleminism",
+            "source": "algonian-tri-city-kingdom",
+            "evidence": "connects the Kingdom with a religious tradition that predates its foundation"
+          },
+          {
+            "label": "Foreign relations",
+            "value": "Archon Sphere and Dwarven city-states",
+            "source": "algonian-tri-city-kingdom",
+            "evidence": "close diplomatic and commercial relationships with the Archon Sphere and Dwarven city-states"
+          },
+          {
+            "label": "Military tradition",
+            "value": "Specialised forces",
+            "source": "algonian-tri-city-kingdom",
+            "evidence": "Algonian military development emphasises specialised forces"
+          }
+        ]
+      }
+    ]
+  },
+  "chronology": [
+    {
+      "date": "3600–2900 B.A.; 2900–2500 B.A.",
+      "title": "The Development of the Sofogos Principalities",
+      "note": "Coastal Sofogos principalities developed maritime commerce, fortifications and naval traditions before forming the League for collective defence.",
+      "events": [
+        {
+          "id": "event-019",
+          "date": "3600–2900 B.A.",
+          "title": "The Development of the Sofogos Principalities"
+        },
+        {
+          "id": "event-024",
+          "date": "2900–2500 B.A.",
+          "title": "The Formation of the Sofogos League"
+        }
+      ]
+    },
+    {
+      "date": "676 A.Di.",
+      "title": "The War of the Seas",
+      "note": "The League suffered defeat against the Mesomaic Matriarchy; coastal losses and reparations undermined its cohesion.",
+      "events": [
+        {
+          "id": "event-097",
+          "date": "676 A.Di.",
+          "title": "The War of the Seas"
+        }
+      ]
+    },
+    {
+      "date": "677–690 A.Di.",
+      "title": "The Great Coastal Displacement",
+      "note": "Many Sofogos fled lost coastal territories; others remained under Mesomaic authority.",
+      "events": [
+        {
+          "id": "event-098",
+          "date": "677–690 A.Di.",
+          "title": "The Great Coastal Displacement"
+        }
+      ]
+    },
+    {
+      "date": "691–705 A.Di.",
+      "title": "The Inland Encroachment Wars",
+      "note": "Displaced communities faced conflict over territory and settlement rights.",
+      "events": [
+        {
+          "id": "event-101",
+          "date": "691–705 A.Di.",
+          "title": "The Inland Encroachment Wars"
+        }
+      ]
+    },
+    {
+      "date": "706–714 A.Di.",
+      "title": "The Campaigns of Algion",
+      "note": "Algion united substantial portions of the displaced Sofogos population, laying the foundations of the kingdom.",
+      "events": [
+        {
+          "id": "event-103",
+          "date": "706–714 A.Di.",
+          "title": "The Campaigns of Algion"
+        }
+      ]
+    },
+    {
+      "date": "715–719 A.Di.",
+      "title": "The Dissolution of the League and Foundation of Algonia",
+      "note": "The League dissolved and Algion established the kingdom in 719 A.Di.",
+      "events": [
+        {
+          "id": "event-104",
+          "date": "715–719 A.Di.",
+          "title": "The Dissolution of the League and Foundation of Algonia"
+        }
+      ]
+    },
+    {
+      "date": "720–750 A.Di.",
+      "title": "The Consolidation of Algonia",
+      "note": "Algonia strengthened its institutions and fortifications and developed close ties with Dwarven city-states.",
+      "events": [
+        {
+          "id": "event-105",
+          "date": "720–750 A.Di.",
+          "title": "The Consolidation of Algonia"
+        }
+      ]
+    },
+    {
+      "date": "851 A.Di.; 852 A.Di.",
+      "title": "The Great Settlement",
+      "note": "Historical ties founded on Algonian assistance to Human political resistance in Arkos became relations between independent states.",
+      "events": [
+        {
+          "id": "event-115",
+          "date": "851 A.Di.",
+          "title": "The Great Settlement"
+        },
+        {
+          "id": "event-116",
+          "date": "852 A.Di.",
+          "title": "The Foundation of the Archon Sphere"
+        }
+      ]
+    },
+    {
+      "date": "890–960 A.Di.",
+      "title": "The Deepening of Algonian–Dwarven Relations",
+      "note": "Dwarven industrial trade and technical cooperation deepened ties.",
+      "events": [
+        {
+          "id": "event-120",
+          "date": "890–960 A.Di.",
+          "title": "The Deepening of Algonian–Dwarven Relations"
+        }
+      ]
+    },
+    {
+      "date": "960–1040 A.Di.",
+      "title": "The Development of Algonian Specialised Forces",
+      "note": "The kingdom developed specialised forces in response to the limitations of territory and population.",
+      "events": [
+        {
+          "id": "event-124",
+          "date": "960–1040 A.Di.",
+          "title": "The Development of Algonian Specialised Forces"
+        }
+      ]
+    },
+    {
+      "date": "1734 A.Di.",
+      "title": "The Strengthening of Algonian–Dwarven Friendship",
+      "note": "The strengthening of Algonian–Dwarven friendship reaffirmed the importance of these ties to Algonian independence.",
+      "events": [
+        {
+          "id": "event-188",
+          "date": "1734 A.Di.",
+          "title": "The Strengthening of Algonian–Dwarven Friendship"
+        }
+      ]
+    }
+  ],
+  "cities": {
+    "title": "The three constituent cities",
+    "kingdom": "Algonian Tri-City Kingdom",
+    "established": "Established in 719 A.Di.",
+    "note": "Rukia, Sodono and Revitide are fortified hilltop cities of one kingdom, not independent sovereign city-states. The date 719 A.Di. marks their incorporation into the kingdom, not a documented foundation date for each city.",
+    "cities": [
+      {
+        "source": "rukia",
+        "label": "Rukia",
+        "href": "/Galatonia/articles/rukia/",
+        "role": "Capital and holy city of Selemina"
+      },
+      {
+        "source": "sodono",
+        "label": "Sodono",
+        "href": "/Galatonia/articles/sodono/",
+        "role": "Constituent city"
+      },
+      {
+        "source": "revitide",
+        "label": "Revitide",
+        "href": "/Galatonia/articles/revitide/",
+        "role": "Constituent city"
+      }
+    ]
+  },
+  "geography": {
+    "note": "Algonia occupies comparatively small territory southeast of the Archon Sphere. Its political identity centres upon three fortified hilltop cities. Former League coastal territories under Mesomaic authority are distinct from contemporary Algonia; Sofogos heritage does not establish shared citizenship or political allegiance. Algonia maintains independent diplomatic and commercial relations with the Archon Sphere and Dwarven city-states. Historical ties do not establish an unconditional obligation to reclaim former League territories.",
+    "links": [
+      {
+        "source": "atlas-of-the-known-world",
+        "label": "Atlas of the Known World",
+        "href": "/Galatonia/articles/atlas-of-the-known-world/"
+      },
+      {
+        "source": "mesomaic-coastal-territories",
+        "label": "Mesomaic Coastal Territories",
+        "href": "/Galatonia/articles/mesomaic-coastal-territories/"
+      },
+      {
+        "source": "sofogos",
+        "label": "Sofogos",
+        "href": "/Galatonia/articles/sofogos/"
+      },
+      {
+        "source": "archon-algonian-relations",
+        "label": "Archon–Algonian Relations",
+        "href": "/Galatonia/articles/archon-algonian-relations/"
+      },
+      {
+        "source": "dwarven-city-states",
+        "label": "Dwarven City-States",
+        "href": "/Galatonia/articles/dwarven-city-states/"
+      },
+      {
+        "source": "southern-continental-strategic-relations",
+        "label": "Southern Continental Strategic Relations",
+        "href": "/Galatonia/articles/southern-continental-strategic-relations/"
+      }
+    ]
+  },
+  "guide": [
+    {
+      "title": "History and origins",
+      "links": [
+        {
+          "source": "league-of-principalities",
+          "label": "League of Principalities",
+          "href": "/Galatonia/articles/league-of-principalities/"
+        },
+        {
+          "source": "algion",
+          "label": "Algion",
+          "href": "/Galatonia/articles/algion/"
+        },
+        {
+          "source": "human-historical-chronology",
+          "label": "Human Historical Chronology",
+          "href": "/Galatonia/articles/human-historical-chronology/"
+        }
+      ]
+    },
+    {
+      "title": "Cities and geography",
+      "links": [
+        {
+          "source": "rukia",
+          "label": "Rukia",
+          "href": "/Galatonia/articles/rukia/"
+        },
+        {
+          "source": "sodono",
+          "label": "Sodono",
+          "href": "/Galatonia/articles/sodono/"
+        },
+        {
+          "source": "revitide",
+          "label": "Revitide",
+          "href": "/Galatonia/articles/revitide/"
+        },
+        {
+          "source": "atlas-of-the-known-world",
+          "label": "Atlas of the Known World",
+          "href": "/Galatonia/articles/atlas-of-the-known-world/"
+        },
+        {
+          "source": "mesomaic-coastal-territories",
+          "label": "Mesomaic Coastal Territories",
+          "href": "/Galatonia/articles/mesomaic-coastal-territories/"
+        }
+      ]
+    },
+    {
+      "title": "Peoples and society",
+      "links": [
+        {
+          "source": "humans",
+          "label": "Humans",
+          "href": "/Galatonia/articles/humans/"
+        },
+        {
+          "source": "sofogos",
+          "label": "Sofogos",
+          "href": "/Galatonia/articles/sofogos/"
+        }
+      ]
+    },
+    {
+      "title": "Religion",
+      "links": [
+        {
+          "source": "seleminism",
+          "label": "Seleminism",
+          "href": "/Galatonia/articles/seleminism/"
+        },
+        {
+          "source": "church-of-the-one-eyed-serpent",
+          "label": "Church of the One-Eyed Serpent",
+          "href": "/Galatonia/articles/church-of-the-one-eyed-serpent/"
+        }
+      ]
+    },
+    {
+      "title": "Diplomacy",
+      "links": [
+        {
+          "source": "archon-algonian-relations",
+          "label": "Archon–Algonian Relations",
+          "href": "/Galatonia/articles/archon-algonian-relations/"
+        },
+        {
+          "source": "algonian-assistance-during-the-arkosian-revolution",
+          "label": "Algonian Assistance during the Arkosian Revolution",
+          "href": "/Galatonia/articles/algonian-assistance-during-the-arkosian-revolution/"
+        },
+        {
+          "source": "dwarven-city-states",
+          "label": "Dwarven City-States",
+          "href": "/Galatonia/articles/dwarven-city-states/"
+        },
+        {
+          "source": "southern-continental-strategic-relations",
+          "label": "Southern Continental Strategic Relations",
+          "href": "/Galatonia/articles/southern-continental-strategic-relations/"
+        }
+      ]
+    },
+    {
+      "title": "Military and economic institutions",
+      "links": [
+        {
+          "source": "algonian-military-institutions",
+          "label": "Algonian Military Institutions",
+          "href": "/Galatonia/articles/algonian-military-institutions/"
+        },
+        {
+          "source": "algonian-military-equipment",
+          "label": "Algonian Military Equipment",
+          "href": "/Galatonia/articles/algonian-military-equipment/"
+        },
+        {
+          "source": "archon-algonian-commercial-and-industrial-relations",
+          "label": "Archon–Algonian Commercial and Industrial Relations",
+          "href": "/Galatonia/articles/archon-algonian-commercial-and-industrial-relations/"
+        }
+      ]
+    }
+  ],
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-em02-browser.mjs",
+    "scripts/check-em05-browser.mjs",
+    "scripts/check-em091-browser.mjs",
+    "scripts/check-em092-browser.mjs",
+    "scripts/check-em093-browser.mjs",
+    "scripts/check-em094-browser.mjs",
+    "scripts/check-whole-site-browser.mjs",
+    "sources/editorial/em09-4-algonian-flagship.json",
+    "src/components/AlgonianNationalReferences.astro",
+    "src/components/AlgonianSpecialistGuide.astro",
+    "src/lib/algonian-reference-presentation.mjs",
+    "src/pages/articles/[...id].astro",
+    "tests/em09-2-misan-flagship.test.mjs",
+    "tests/em09-3-cradle-flagship.test.mjs",
+    "tests/em09-4-algonian-flagship.test.mjs"
+  ],
+  "release": {
+    "AS10": "closed",
+    "newCanon": false,
+    "productionUnchanged": true,
+    "releaseRequiresSeparateAuthorApproval": true,
+    "civilianStateEmblem": "deferred",
+    "officialSeal": "deferred",
+    "outstandingArtworkMasterRecovery": 11
+  },
+  "renderedPreservation": {
+    "unchangedRoutes": 509,
+    "unchangedRouteSHA256": "9e3cf9069c92f9fba548d0ce419cec4ab666f4b29aeb350f2fdfb97a41360cbe",
+    "originalRouteSHA256": "9f7e29f3cf7ac52ed7ac2f1dd001479cc09e7f0b151abf3a51aa0ddb4d0e40bb",
+    "loreticianRouteSHA256": "5841b21cd0b0663863523984b11426ecfc45de460bf8d76d56b359f3bbc4085e",
+    "misanRouteSHA256": "d2f7f0eb3c0fbc26cf1a6a536bca24e12785198de28341ccdb60d7e4921d7db4",
+    "cradleRouteSHA256": "accdbf5caa637d10484a3a9bb9126af048619eb439bd18e27f46074c03710b24",
+    "archonRouteSHA256": "b891e3d1aff715ff36347dc7b6a1b25173217c12892a07900b04c5a047eba238",
+    "articleOriginalMarkupSHA256": {
+      "prose": "9e27c0cbd193e396e5e8e87eb299b2438593df45b4963db01e718cbade6233ed",
+      "infobox": "c0eb83542624db80a0ae0ed19c18f43e7f7b891c3529988af904794b34b84fb6",
+      "contents": "c3fac961a9c78a412bfc2010dd9e1ac68c4b84802d55187f129ac64bb3b021eb",
+      "lead": "77c8154cdb32fdc7ac45223a116ee07317682717063308f48614cfe8d429d9f3",
+      "related": "60b76a71fa22421e2e1f4a8f59ff028930ae368789ab544ad24d4bef2ab39160"
+    }
+  }
+}

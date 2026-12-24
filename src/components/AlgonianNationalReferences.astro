@@ -1,0 +1,48 @@
+---
+import { algonianChronology, algonianCities, algonianGeography } from '../lib/algonian-reference-presentation.mjs';
+---
+<section class="national-exhibits-collection" aria-label="Supplementary national references" data-pagefind-ignore="all">
+  <section class="national-exhibit" id="exhibit-atk-iv01" data-exhibit-id="ATK-IV01" data-exhibit-target="historical-origins" aria-labelledby="label-atk-iv01" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-atk-iv01">Selected historical chronology</div>
+    <div class="exhibit-context"><a href="#historical-origins">Historical origins</a></div>
+    <div class="exhibit-note">Selected events in the history of the Algonian Tri-City Kingdom.</div>
+    <div class="exhibit-table-wrap article-table-scroll" role="region" tabindex="0" aria-label="Selected Algonian historical events">
+      <table class="exhibit-table">
+        <caption>Selected Algonian historical events</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Event</th></tr></thead>
+        <tbody>{algonianChronology.map(row=><tr>
+          <th scope="row">{row.date}</th>
+          <td><a href={'/Galatonia/history/#'+row.events[0].id}>{row.title}</a><div>{row.note}</div>{row.events.slice(1).map(event=><div><a href={'/Galatonia/history/#'+event.id}>{event.title}</a></div>)}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+    <div class="exhibit-sources">Reference: <a href="/Galatonia/history/">History and Chronology</a></div>
+  </section>
+  <section class="national-exhibit" id="exhibit-atk-cities" data-exhibit-id="ATK-CITIES" data-exhibit-target="geography-and-constituent-cities" aria-labelledby="label-atk-cities" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-atk-cities">{algonianCities.title}</div>
+    <div class="exhibit-context"><a href="#geography-and-constituent-cities">Geography and constituent cities</a></div>
+    <div class="exhibit-note">{algonianCities.note}</div>
+    <div class="algonian-city-structure" aria-label="One kingdom and three constituent cities">
+      <div class="exhibit-node algonian-kingdom"><strong>{algonianCities.kingdom}</strong><div>{algonianCities.established}</div></div>
+      <div class="exhibit-edge">Constituent cities</div>
+      <ul class="algonian-cities">{algonianCities.cities.map(city=><li class="exhibit-node"><strong><a href={city.href}>{city.label}</a></strong><div>{city.role}</div></li>)}</ul>
+    </div>
+    <div class="exhibit-sources">References: {algonianCities.cities.map((city,i)=><>{i>0?' · ':''}<a href={city.href}>{city.label}</a></>)}</div>
+    <style is:inline>
+      .algonian-city-structure{max-width:36rem;margin:.75rem auto;text-align:center}
+      .algonian-kingdom{max-width:27rem;margin-inline:auto}
+      .algonian-cities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;list-style:none!important;padding:0!important;margin:0!important}
+      .algonian-city-structure .exhibit-node{overflow-wrap:anywhere;min-width:0}
+      .algonian-cities li{margin:0!important;display:flex;flex-direction:column;gap:.25rem;justify-content:center}
+      .algonian-city-structure .exhibit-node div{font:.86rem/1.5 var(--sans)}
+      @media(max-width:700px){.algonian-cities{grid-template-columns:minmax(0,1fr)}}
+    </style>
+  </section>
+  <section class="national-exhibit" id="exhibit-atk-iv02" data-exhibit-id="ATK-IV02" data-exhibit-target="international-relations" aria-labelledby="label-atk-iv02" data-pagefind-ignore="all">
+    <div class="exhibit-title" id="label-atk-iv02">Regional atlas</div>
+    <div class="exhibit-context"><a href="#international-relations">International relations</a></div>
+    <div class="exhibit-note">{algonianGeography.note}</div>
+    <div class="exhibit-atlas"><a href={algonianGeography.links[0].href}>Consult the Atlas of the Known World</a></div>
+    <div class="exhibit-sources">References: {algonianGeography.links.map((link,i)=><>{i>0?' · ':''}<a href={link.href}>{link.label}</a></>)}</div>
+  </section>
+</section>
