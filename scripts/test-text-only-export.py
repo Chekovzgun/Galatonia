@@ -34,6 +34,19 @@ class WithdrawalTests(unittest.TestCase):
         text = '<!DOCTYPE html><main><h1 id="title">Title</h1><p>Literal &amp; untouched text.</p></main>'
         self.assertEqual(mod.transform(text)[0], text)
 
+    def test_council_chart_only_exact_allowlist(self):
+        chart = '<div class="exhibit-chart" aria-label="Constitutional allocation"><div class="exhibit-bar-row">Humans 36</div></div>'
+        approved = '<section id="exhibit-as-iv01" data-exhibit-id="AS-IV01">' + chart + '<table><tr><td>36</td></tr></table></section>'
+        raw = approved + '<figure><img src="council.jpg"></figure>' + '<section data-exhibit-id="AS-IV02">' + chart + '</section>'
+        out, counts = mod.transform(raw, mod.COUNCIL_ROUTE)
+        self.assertIn(approved, out)
+        self.assertEqual(counts["retained_data_charts"], 1)
+        self.assertEqual(counts["duplicate_charts"], 1)
+        self.assertEqual(out.count('class="exhibit-chart"'), 1)
+        self.assertNotIn('council.jpg', out)
+        self.assertNotIn('exhibit-chart', mod.transform(raw, 'articles/other/index.html')[0])
+        self.assertEqual(mod.transform(out, mod.COUNCIL_ROUTE)[0], out)
+
     def test_media_variants(self):
         for url in ['a.webp?x=1', '/Galatonia/a.SVG#part', 'data:image/png;base64,AAAA', 'a%2Epng']:
             self.assertTrue(mod.media_url(url), url)

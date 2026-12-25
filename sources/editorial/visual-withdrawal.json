@@ -1,6 +1,6 @@
 {
-  "stage": "Author-directed visual withdrawal — text-only publication",
-  "decision": "Withdraw every visual asset, including maps, flags, heraldry and diagrams. Handle artwork at the end.",
+  "stage": "Author-directed artwork withdrawal — retain factual Council representation",
+  "decision": "Withdraw artwork, maps, flags, heraldry and other diagrams. Retain the existing native Council representation chart as a factual data exhibit, as clarified by the author. Handle artwork at the end.",
   "archive": {
     "commit": "49d5f89ed95f8ae1dbc41e48986e09860076452a",
     "tree": "a0b70149d8f5570fe7398026851532873956811a",
@@ -12,15 +12,30 @@
     "outstandingMasterRecoveries": 11
   },
   "publication": {
-    "mode": "text-only",
+    "mode": "artwork-free-with-data-chart",
     "codices": 498,
     "routes": 510,
     "visualAssets": 0,
     "captionedVisualPlacements": 0,
-    "preserve": ["all original canon and source documents", "all historical artwork masters, derivatives, and provenance", "all accepted flagships", "textual profiles, chronology, tables, references and quotations", "Phase V, VII and VIII safeguards", "historical acceptance records"],
-    "diagramTreatment": "Withdraw binary diagrams and charts; retain existing data tables and textual relationships without graphic diagram styling.",
-    "search": "Rebuild Pagefind from the text-only publication.",
-    "distribution": "Only dist-public may be deployed. The archival build is retained for historical QA and does not deploy."
+    "preserve": [
+      "all original canon and source documents",
+      "all historical artwork masters, derivatives, and provenance",
+      "all accepted flagships",
+      "textual profiles, chronology, tables, references and quotations",
+      "Phase V, VII and VIII safeguards",
+      "historical acceptance records"
+    ],
+    "diagramTreatment": "Withdraw all binary visual assets and other diagrams; retain the original Council representation data chart, existing data tables and textual relationships.",
+    "search": "Rebuild Pagefind from the artwork-free publication.",
+    "distribution": "Only dist-public may be deployed. The archival build is retained for historical QA and does not deploy.",
+    "approvedDataCharts": [
+      {
+        "route": "articles/archon-sphere/index.html",
+        "exhibit": "AS-IV01",
+        "title": "Council representation",
+        "type": "original native HTML/CSS seat-allocation chart"
+      }
+    ]
   },
   "allowedPaths": [
     ".github/workflows/pages.yml",
