@@ -18,6 +18,8 @@ import re
 from urllib.parse import unquote, urljoin, urlsplit
 
 BASE = "/Galatonia/"
+COUNCIL_ROUTE = "articles/archon-sphere/index.html"
+COUNCIL_EXHIBIT = "AS-IV01"
 MEDIA = re.compile(r"\.(?:png|jpe?g|webp|avif|svgz?|gif|ico|bmp|tiff?|heic|heif|apng|mp4|webm|mov)(?:$|[?#])", re.I)
 VOID = set("area base br col embed hr img input link meta param source track wbr".split())
 IMAGE_TAGS = {"img", "picture", "svg", "canvas", "object", "embed", "video"}
@@ -129,13 +131,20 @@ def open_tag(n, attrs):
     ) + ">"
 
 
-def transform(raw):
+def approved_chart(route, n, parent):
+    """This is a native HTML/CSS data chart, not an artwork asset."""
+    return (route == COUNCIL_ROUTE and "exhibit-chart" in n.classes()
+            and parent is not None and parent.attrs.get("data-exhibit-id") == COUNCIL_EXHIBIT
+            and parent.attrs.get("id") == "exhibit-as-iv01")
+
+
+def transform(raw, route=None):
     doc = Document(raw)
     counts = Counter()
     counts["captioned_placements"] = sum(image_figure(n) for n in doc.root.walk())
     edits = []
 
-    def visit(n, in_graph=False):
+    def visit(n, in_graph=False, parent=None):
         cls = n.classes()
         category = None
         if "contextual-artwork-collection" in cls:
@@ -149,7 +158,10 @@ def transform(raw):
         elif visual(n) or n.tag == "source" and media_url(n.attrs.get("src")):
             category = "bare_media"
         elif "exhibit-chart" in cls:
-            category = "duplicate_charts"
+            if approved_chart(route, n, parent):
+                counts["retained_data_charts"] += 1
+            else:
+                category = "duplicate_charts"
         elif "map-tools" in cls or n.attrs.get("id") == "atlas-instructions":
             category = "map_controls"
         elif n.tag in {"a", "link"} and media_url(n.attrs.get("href")):
@@ -182,7 +194,7 @@ def transform(raw):
         if changed:
             edits.append((n.start, n.open_end, open_tag(n, attrs)))
         for c in n.children:
-            visit(c, in_graph or bool(cls & GRAPH_CLASSES))
+            visit(c, in_graph or bool(cls & GRAPH_CLASSES), n)
 
     for n in doc.root.children:
         visit(n)
@@ -211,13 +223,22 @@ def check_public(root):
     ids = {}
     for name, d in html.items():
         ids[name] = {n.attrs["id"] for n in d.root.walk() if n.attrs.get("id")}
-    links = fragments = 0
+    links = fragments = data_charts = 0
     for name, d in html.items():
         here = "https://chekovzgun.github.io" + BASE + name.removesuffix("index.html")
+        chart_parents = {id(c): n for n in d.root.walk() for c in n.children if "exhibit-chart" in c.classes()}
         for n in d.root.walk():
             assert not visual(n), (name, n.tag, "visual markup remains")
             assert not n.classes() & GRAPH_CLASSES, (name, n.classes(), "diagram remains")
-            assert "exhibit-chart" not in n.classes(), (name, "graph remains")
+            if "exhibit-chart" in n.classes():
+                assert approved_chart(name, n, chart_parents.get(id(n))), (name, "unapproved chart")
+                rows = [c for c in n.walk() if "exhibit-bar-row" in c.classes()]
+                assert len(rows) == 5, (name, "incomplete council data")
+                tracks = [c for c in n.walk() if "exhibit-track" in c.classes()]
+                assert len(tracks) == 5, (name, "incomplete council tracks")
+                total = [c for c in n.walk() if "exhibit-total" in c.classes()]
+                assert len(total) == 1 and "120 ordinary voting seats" in d.html[total[0].open_end:total[0].end]
+                data_charts += 1
             for key in ("href", "src", "data", "poster", "content"):
                 assert not media_url(n.attrs.get(key)), (name, key, n.attrs.get(key))
             assert not n.attrs.get("srcset"), (name, "srcset remains")
@@ -248,8 +269,9 @@ def check_public(root):
             if name.endswith(".css") and not name.startswith("pagefind/"):
                 for value in re.findall(r"url\(\s*['\"]?([^)'\"]+)", content, re.I):
                     assert not media_url(value), (name, value)
+    assert data_charts == 1, "expected exactly one approved Council representation chart"
     return {"routes": len(html), "codices": 498, "localLinks": links, "fragmentTargets": fragments,
-            "visualAssets": 0, "visualMarkup": 0}
+            "visualAssets": 0, "visualMarkup": 0, "dataCharts": data_charts}
 
 
 def export(src, dst, evidence):
@@ -271,7 +293,7 @@ def export(src, dst, evidence):
         output = dst / name
         output.parent.mkdir(parents=True, exist_ok=True)
         if name.endswith(".html"):
-            transformed, counts = transform(data.decode("utf8"))
+            transformed, counts = transform(data.decode("utf8"), name)
             newdata = transformed.encode("utf8")
             totals.update(counts)
             routes[name] = {"archiveSHA256": digest(data), "publicSHA256": digest(newdata),
@@ -281,11 +303,13 @@ def export(src, dst, evidence):
             output.write_bytes(data)
     assert len(routes) == 510
     assert totals["captioned_placements"] == 148, totals
+    assert totals["retained_data_charts"] == 1, totals
+    assert totals["duplicate_charts"] == 0, totals
     assert len(removed) > 0
     assert set(roster(src)) == set(original), "archival build changed"
-    record = {"mode": "text-only-publication", "archivalCaptionedPlacements": 148,
+    record = {"mode": "artwork-free-publication-with-data-chart", "archivalCaptionedPlacements": 148,
               "archivalApprovedArtworkPlacements": 147, "archivalDistinctVisuals": 78,
-              "publicCaptionedVisualPlacements": 0, "removedPublicBinaryFiles": removed,
+              "publicCaptionedVisualPlacements": 0, "publicDataCharts": 1, "removedPublicBinaryFiles": removed,
               "totals": dict(totals), "routes": routes}
     (evidence / "withdrawal-manifest.json").write_text(json.dumps(record, indent=2) + "\n")
     print("Exported", len(routes), "routes; withdrew", totals["captioned_placements"],

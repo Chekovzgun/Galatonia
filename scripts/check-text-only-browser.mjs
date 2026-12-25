@@ -32,6 +32,31 @@ const sample=[
 const url=route=>origin+base+route.replace(/index\.html$/,'');
 const browser=await chromium.launch({headless:true});
 const errors=[], mediaRequests=[], captures=[];
+const councilRoute='articles/archon-sphere/index.html';
+const councilChart='#exhibit-as-iv01[data-exhibit-id="AS-IV01"] .exhibit-chart';
+const expectedCouncil=[['Humans','36 · 30%','24','12'],['Ordinary Elves','30 · 25%','20','10'],['High Elves','18 · 15%','12','6'],['Dwarves','18 · 15%','12','6'],['Gnomes','18 · 15%','12','6']];
+async function verifyCouncil(page, route, enhanced=true){
+  assert.equal(await page.locator('.exhibit-chart').count(),route===councilRoute?1:0,route);
+  if(route!==councilRoute)return;
+  if(enhanced){
+    await page.locator('.article-layout[data-exhibits-ready="true"]').waitFor();
+    const section=page.locator('details.article-section').filter({has:page.locator('#exhibit-as-iv01')});
+    assert.equal(await section.count(),1,'Council chart placed in article section');
+    if(await section.getAttribute('open')===null)await section.locator(':scope > summary').click();
+  }
+  const chart=page.locator(councilChart);
+  assert.equal(await chart.count(),1,'exact Council chart');
+  assert.deepEqual(await chart.locator('.exhibit-bar-row').evaluateAll(rows=>rows.map(row=>[
+    row.querySelector('.exhibit-bar-label span').textContent.trim(),
+    row.querySelector('.exhibit-bar-label strong').textContent.trim(),
+    row.querySelector('.exhibit-track .territorial').textContent.trim(),
+    row.querySelector('.exhibit-track .community').textContent.trim()
+  ])),expectedCouncil);
+  assert.equal(await chart.locator('.exhibit-total').textContent(),'120 ordinary voting seats');
+  assert.equal(await page.locator('#exhibit-as-iv01 .exhibit-table').count(),1,'accessible data table');
+  assert.ok(await chart.isVisible(),'Council chart visible');
+  assert.equal(await chart.locator('.exhibit-track').evaluateAll(tracks=>tracks.every(t=>t.getBoundingClientRect().width>0)),true,'bars have rendered widths');
+}
 let visits=0;
 try {
   // Test the actual deployment tree at both phone and desktop widths.
@@ -46,13 +71,14 @@ try {
       const state=await page.evaluate(()=>({
         headings:document.querySelectorAll('h1').length,
         media:document.querySelectorAll('main img, main picture, main svg, main canvas, main object, main embed, main video').length,
-        diagrams:document.querySelectorAll('.exhibit-chart, .exhibit-node, .exhibit-government, .atlas-viewport, .contextual-artwork-collection').length,
+        diagrams:document.querySelectorAll('.exhibit-node, .exhibit-government, .atlas-viewport, .contextual-artwork-collection').length,
         overflow:document.documentElement.scrollWidth>innerWidth+2
       }));
       assert.equal(state.headings,1,route);
       assert.equal(state.media,0,route);
       assert.equal(state.diagrams,0,route);
       assert.equal(state.overflow,false,route+' '+width+'px');
+      await verifyCouncil(page,route);
       visits++;
       if(sample.includes(route)){
         const slug=route.replace(/\/index\.html$/,'').replace(/\//g,'-').replace(/\.html$/,'');
@@ -65,6 +91,11 @@ try {
           const file=slug+'-'+width+'-'+theme+'.png';
           await page.screenshot({path:resolve(evidence,file),fullPage:false,animations:'disabled'});
           captures.push(file);
+          if(route===councilRoute){
+            const chartFile='council-representation-'+width+'-'+theme+'.png';
+            await page.locator('#exhibit-as-iv01').screenshot({path:resolve(evidence,chartFile),animations:'disabled'});
+            captures.push(chartFile);
+          }
         }
       }
     }
@@ -75,6 +106,12 @@ try {
   for(const route of sample){
     assert.equal((await p.goto(url(route))).status(),200);
     assert.equal(await p.locator('main img, main svg, main picture, main canvas, main object, main embed, main video').count(),0,route);
+    await verifyCouncil(p,route,false);
+    if(route===councilRoute){
+      const chartFile='council-representation-390-no-js.png';
+      await p.locator('#exhibit-as-iv01').screenshot({path:resolve(evidence,chartFile)});
+      captures.push(chartFile);
+    }
     const file=route.replace(/\/index\.html$/,'').replace(/\//g,'-').replace(/\.html$/,'')+'-390-no-js.png';
     await p.screenshot({path:resolve(evidence,file),fullPage:false});
     captures.push(file);
@@ -102,7 +139,7 @@ try {
   await search.close();
   assert.deepEqual(errors,[],'browser script errors');
   assert.deepEqual(mediaRequests,[],'browser loaded visual assets');
-  await writeFile(resolve(evidence,'browser-validation.json'),JSON.stringify({visits,noJavaScriptRoutes:sample.length,captures,search:result,mediaRequests,errors},null,2)+'\n');
+  await writeFile(resolve(evidence,'browser-validation.json'),JSON.stringify({visits,noJavaScriptRoutes:sample.length,captures,councilDataChart:{route:councilRoute,rows:expectedCouncil,verifiedAtWidths:[1440,390],noJavaScript:true},search:result,mediaRequests,errors},null,2)+'\n');
   console.log('Verified',visits,'actual publication route visits,',captures.length,'rendered captures, no visual assets, and 498 searchable codices.');
 } finally {
   await browser.close();
