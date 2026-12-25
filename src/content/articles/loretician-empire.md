@@ -66,6 +66,9 @@ related:
   - loretician-imperial-succession-and-regency
   - loretician-aristocracy
   - loretician-territorial-domains
+  - imperial-subjecthood-in-loreticia
+  - loretician-imperial-law-and-courts
+  - civil-and-professional-life-in-loreticia
 ---
 The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.
 
@@ -140,6 +143,8 @@ Their religious traditions centre upon Gorgos, the God of Innovation, whose wors
 The [Gorgonian faith](/Galatonia/articles/gorgonian-faith/) expresses that relationship between religion and technological ingenuity. Gorgonian Priests practise Faith Magic associated with expanded intellectual capabilities and the acceleration of Human processes. The association of this faith with the Lumos does not imply uniform individual adherence or an official imperial religion.
 
 Lumos communities contribute to Loretician technological development without constituting a separate sovereign nation or industrial civilisation.
+
+[Imperial subjecthood](/Galatonia/articles/imperial-subjecthood-in-loreticia/) provides the recognised civil and professional standing of integrated Lumos communities. [Imperial law and courts](/Galatonia/articles/loretician-imperial-law-and-courts/) apply across both Noble and Imperial Domains, while [civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/) provides avenues of acquired distinction separate from hereditary aristocratic privilege.
 
 ## Magic and industry
 

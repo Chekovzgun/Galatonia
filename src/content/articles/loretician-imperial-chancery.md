@@ -17,6 +17,8 @@ related:
   - lumos
   - loretician-imperial-succession-and-regency
   - loretician-territorial-domains
+  - loretician-imperial-law-and-courts
+  - civil-and-professional-life-in-loreticia
 ---
 The **Loretician Imperial Chancery** is the permanent central civilian administration of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Responsible to the [Imperial Matriarch](/Galatonia/articles/imperial-matriarch-of-loreticia/), it administers imperial affairs and implements authorised policy throughout the Empire.
 
@@ -39,6 +41,8 @@ The Chancery maintains the formal records of [imperial succession and regency](/
 ## Professional service
 
 Professional appointments are open to qualified imperial subjects, including the [Lumos](/Galatonia/articles/lumos/). Civilian administrative achievement provides an avenue of professional distinction alongside the hereditary privileges of noble houses.
+
+The Chancery's implementation of [imperial law](/Galatonia/articles/loretician-imperial-law-and-courts/) and maintenance of official records support a common civil framework across the Empire. Its appointments form part of [civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/); administrative responsibilities remain distinct from the adjudication of civil disputes.
 
 The Empire's development of magical engineering, scientific expertise and industrial commerce has increased the importance of specialised knowledge within public administration.
 

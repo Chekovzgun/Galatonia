@@ -17,6 +17,9 @@ related:
   - lorelei-conclaves
   - world-tree
   - lumos
+  - imperial-subjecthood-in-loreticia
+  - loretician-imperial-law-and-courts
+  - civil-and-professional-life-in-loreticia
 ---
 The **Loretician aristocracy** comprises the hereditary noble houses of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Its political standing developed from the martial and matriarchal traditions of the [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/) and the territorial authority retained by powerful houses at the imperial foundation.
 
@@ -35,6 +38,8 @@ Territorial privileges carry corresponding obligations to the Empire: allegiance
 Hereditary privilege remains distinct from private property, professional achievement and public service. A prosperous merchant, accomplished mage or senior administrator may exercise considerable influence through an appointed position without acquiring hereditary territorial authority.
 
 The [Lumos](/Galatonia/articles/lumos/) possess recognised civil and professional rights within Loretician society, including property, commerce, education, religious practice, legal remedies and qualified public service. These rights do not constitute equal hereditary aristocratic privileges. The distinction concerns the constitutional source of authority, rather than the absence of professional standing.
+
+Recognised [imperial subjecthood](/Galatonia/articles/imperial-subjecthood-in-loreticia/) and participation in [civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/) are distinct from hereditary privilege. Noble houses administer local judicial institutions in their territories under [imperial law](/Galatonia/articles/loretician-imperial-law-and-courts/), rather than exercising sovereign jurisdiction.
 
 ## Custodianship of the World Tree
 

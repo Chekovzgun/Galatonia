@@ -23,6 +23,9 @@ related:
   - loretician-imperial-succession-and-regency
   - loretician-aristocracy
   - loretician-territorial-domains
+  - imperial-subjecthood-in-loreticia
+  - loretician-imperial-law-and-courts
+  - civil-and-professional-life-in-loreticia
 ---
 The **Loretician Imperial Government** is the constitutional and administrative order of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Sovereignty is vested in the Imperial House and exercised by the [Imperial Matriarch](/Galatonia/articles/imperial-matriarch-of-loreticia/). Hereditary noble authority coexists with permanent central institutions and professional administration.
 
@@ -59,6 +62,8 @@ The [Imperial House](/Galatonia/articles/loretician-imperial-house/) retains her
 The predominantly Elven Empire incorporates the [Lumos](/Galatonia/articles/lumos/) as integrated imperial subjects. They may own private property, engage in commerce and industry, pursue education and professional qualifications, work in imperial administration, practise the Gorgonian faith, seek legal remedies through imperial courts and receive professional honours.
 
 Civil and professional standing remains distinct from hereditary aristocratic privilege. Wealth, learning, industrial achievement and public service provide avenues of influence within the established social hierarchy.
+
+[Imperial subjecthood](/Galatonia/articles/imperial-subjecthood-in-loreticia/) encompasses recognised civil rights under [imperial law and courts](/Galatonia/articles/loretician-imperial-law-and-courts/), including legal remedies in both forms of territorial domain. [Civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/) provides avenues of influence through acquired expertise and appointed service, distinct from hereditary authority.
 
 ## Political philosophy
 
