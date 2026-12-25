@@ -15,6 +15,8 @@ related:
   - loretician-imperial-council
   - loretician-empire
   - lumos
+  - loretician-imperial-succession-and-regency
+  - loretician-territorial-domains
 ---
 The **Loretician Imperial Chancery** is the permanent central civilian administration of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Responsible to the [Imperial Matriarch](/Galatonia/articles/imperial-matriarch-of-loreticia/), it administers imperial affairs and implements authorised policy throughout the Empire.
 
@@ -31,6 +33,8 @@ The **Loretician Imperial Chancery** is the permanent central civilian administr
 | External affairs | Administration of diplomatic relations |
 
 The Chancery maintains the continuity of central civilian administration. Its officials coordinate with hereditary territorial authorities in the Noble Domains and administer directly governed Imperial Domains on behalf of the sovereign.
+
+The Chancery maintains the formal records of [imperial succession and regency](/Galatonia/articles/loretician-imperial-succession-and-regency/), including recorded designations of successors. Its coordination of [territorial domains](/Galatonia/articles/loretician-territorial-domains/) supports continuity across both hereditary and directly administered territories.
 
 ## Professional service
 

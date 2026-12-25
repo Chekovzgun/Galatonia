@@ -33,6 +33,9 @@ related:
   - loretician-military-institutions
   - loretician-imperial-government
   - imperial-matriarch-of-loreticia
+  - loretician-imperial-house
+  - loretician-aristocracy
+  - loretician-territorial-domains
 ---
 The **Lorelei Conclaves** were a collection of matriarchal Elven communities that emerged during the pre-recorded Age of Clans.
 
@@ -136,6 +139,8 @@ This transformation marked the emergence of a hereditary imperial government und
 The subsequent [Loretician Imperial Government](/Galatonia/articles/loretician-imperial-government/) united the earlier matriarchal communities under the [Imperial Matriarch of Loreticia](/Galatonia/articles/imperial-matriarch-of-loreticia/). Hereditary noble authority continued within the unified imperial order, alongside the central institutions that developed under imperial sovereignty.
 
 The Empire inherited the historical traditions of the Conclaves while developing its own political, magical, industrial and military institutions.
+
+The [Imperial House](/Galatonia/articles/loretician-imperial-house/) and the [Loretician aristocracy](/Galatonia/articles/loretician-aristocracy/) inherited distinct forms of authority from this transition. The consolidation of the Conclaves under imperial sovereignty retained established hereditary influence in the subsequent [territorial domains](/Galatonia/articles/loretician-territorial-domains/).
 
 The establishment of the Empire marked the political transformation of an existing civilisation, not the emergence of an entirely new Elven people.
 

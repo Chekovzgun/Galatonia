@@ -24,8 +24,10 @@ jobs:
           cache: npm
       - name: Verify visual withdrawal scope and select archival checkpoint
         run: |
-          node scripts/check-le01-1-scope.mjs
+          node scripts/check-le01-2-scope.mjs
           echo "TEXT_ONLY_CANDIDATE=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          git checkout --detach 6e7c56a33a15d4d76cb9e26a046503d0d2f69de1
+          node scripts/check-le01-1-scope.mjs
           git checkout --detach 64adf9425c3d96b48cc27536932b7ac6e3d94e5d
           node scripts/check-text-only-scope.mjs
           git checkout --detach 49d5f89ed95f8ae1dbc41e48986e09860076452a
@@ -228,23 +230,34 @@ jobs:
           path: qa-final/
           if-no-files-found: ignore
           retention-days: 14
-      - name: Restore exact publication candidate
+      - name: Restore exact publication candidate baseline
         run: |
-          git checkout --detach "$TEXT_ONLY_CANDIDATE"
-          test "$(git rev-parse HEAD)" = "$TEXT_ONLY_CANDIDATE"
+          git checkout --detach 6e7c56a33a15d4d76cb9e26a046503d0d2f69de1
+          test "$(git rev-parse HEAD)" = "6e7c56a33a15d4d76cb9e26a046503d0d2f69de1"
           node scripts/check-le01-1-scope.mjs
-      - name: Build LE01.1 candidate and compare with archival render
+      - name: Build accepted LE01.1 baseline and compare with archival render
         run: |
           mv dist "$RUNNER_TEMP/le01-archive-dist"
           rm -rf .astro node_modules/.astro
           npm run build
           python3 scripts/check-le01-1-rendered.py "$RUNNER_TEMP/le01-archive-dist" dist
+      - name: Restore exact LE01.2 publication candidate
+        run: |
+          git checkout --detach "$TEXT_ONLY_CANDIDATE"
+          test "$(git rev-parse HEAD)" = "$TEXT_ONLY_CANDIDATE"
+          node scripts/check-le01-2-scope.mjs
+      - name: Build LE01.2 candidate and compare with accepted LE01.1 render
+        run: |
+          mv dist "$RUNNER_TEMP/le01-1-dist"
+          rm -rf .astro node_modules/.astro
+          npm run build
+          python3 scripts/check-le01-2-rendered.py "$RUNNER_TEMP/le01-1-dist" dist
       - name: Build and validate text-only publication
         run: |
           python3 scripts/test-text-only-export.py
-          python3 scripts/export-text-only.py --expected-codices 502
+          python3 scripts/export-text-only.py --expected-codices 506
           ./node_modules/.bin/pagefind --site dist-public
-          python3 scripts/export-text-only.py --verify --expected-codices 502
+          python3 scripts/export-text-only.py --verify --expected-codices 506
           node scripts/check-text-only-browser.mjs
       - name: Preserve text-only publication evidence
         if: always()

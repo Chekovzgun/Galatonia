@@ -16,6 +16,7 @@ related:
   - loretician-imperial-chancery
   - loretician-empire
   - lumos
+  - loretician-imperial-succession-and-regency
 ---
 The **Loretician Imperial Council** is the principal deliberative and advisory institution of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Convened by the [Imperial Matriarch](/Galatonia/articles/imperial-matriarch-of-loreticia/), it brings the territorial influence of the aristocracy into consultation with the professional institutions of imperial government.
 
@@ -36,6 +37,8 @@ Professional expertise and aristocratic standing provide distinct grounds for pa
 | Industrial development | Coordination of major industrial and infrastructure programmes |
 
 The Council provides a forum for deliberation and mediation; final executive authority rests with the Imperial Matriarch. Its membership derives from aristocratic representation and imperial appointment rather than popular election or guaranteed racial representation.
+
+During a disputed [imperial succession](/Galatonia/articles/loretician-imperial-succession-and-regency/), the Council may provide advice and mediation concerning the continuity of government. It has no independent authority to confer the throne, which remains a matter of hereditary dynastic procedure.
 
 ## Relationship with the central administration
 

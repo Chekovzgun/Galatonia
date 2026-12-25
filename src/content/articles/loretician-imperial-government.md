@@ -19,6 +19,10 @@ related:
   - lorelei-conclaves
   - lumos
   - loretician-military-institutions
+  - loretician-imperial-house
+  - loretician-imperial-succession-and-regency
+  - loretician-aristocracy
+  - loretician-territorial-domains
 ---
 The **Loretician Imperial Government** is the constitutional and administrative order of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Sovereignty is vested in the Imperial House and exercised by the [Imperial Matriarch](/Galatonia/articles/imperial-matriarch-of-loreticia/). Hereditary noble authority coexists with permanent central institutions and professional administration.
 
@@ -47,6 +51,8 @@ The Matriarch promulgates imperial law, appoints senior officials, convenes the 
 Hereditary houses administer noble territories, collect authorised local revenues and retain recognised titles, estates and aristocratic representation. Historical military responsibilities coexist with the supreme imperial authority of the Matriarch. Some houses hold custodianship of surviving Branches of the World Tree.
 
 Their privileges carry obligations of allegiance, compliance with imperial law, fiscal contribution, public order and protection of their communities. Noble territories belong to the Empire. Imperial Domains are administered directly on behalf of the sovereign rather than through hereditary territorial authority.
+
+The [Imperial House](/Galatonia/articles/loretician-imperial-house/) retains hereditary sovereignty under [designated succession and regency](/Galatonia/articles/loretician-imperial-succession-and-regency/). Its relation to the [aristocracy](/Galatonia/articles/loretician-aristocracy/) and the administration of [Noble and Imperial Domains](/Galatonia/articles/loretician-territorial-domains/) distinguishes the dynastic source of sovereignty from hereditary and appointed territorial authority.
 
 ## Imperial subjecthood
 

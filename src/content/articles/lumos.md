@@ -26,6 +26,7 @@ related:
   - loretician-imperial-government
   - loretician-imperial-council
   - loretician-imperial-chancery
+  - loretician-aristocracy
 ---
 The **Lumos** are one of the three principal Human ethnocultural groups. Their identity developed in the northern regions following the Amalgamation and is associated with technological ingenuity, worship of Gorgos and integration into Loretician civilisation.
 
@@ -60,6 +61,8 @@ Their political assimilation did not eliminate their distinctive ethnocultural a
 Within the [Loretician Imperial Government](/Galatonia/articles/loretician-imperial-government/), the Lumos are integrated imperial subjects with recognised civil and professional standing. They may own private property, conduct commerce, pursue education and professional qualifications, practise the Gorgonian faith, seek legal remedies and receive professional honours.
 
 Qualified Lumos may serve within the [Imperial Chancery](/Galatonia/articles/loretician-imperial-chancery/) and contribute to the [Imperial Council](/Galatonia/articles/loretician-imperial-council/) in appointed or advisory professional capacities. Civil and professional rights remain distinct from equal hereditary aristocratic privileges.
+
+The [Loretician aristocracy](/Galatonia/articles/loretician-aristocracy/) distinguishes hereditary territorial authority from property, professional accomplishment and appointed imperial service. Lumos participation in public and commercial institutions does not confer equal hereditary aristocratic privileges.
 
 ## Technological contributions
 

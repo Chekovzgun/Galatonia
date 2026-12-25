@@ -323,7 +323,7 @@ def main():
     ap.add_argument("--destination", type=Path, default=Path("dist-public"))
     ap.add_argument("--evidence", type=Path, default=Path("qa-text-only"))
     ap.add_argument("--verify", action="store_true")
-    ap.add_argument("--expected-codices", type=int, choices=[498, 502], default=498)
+    ap.add_argument("--expected-codices", type=int, choices=[498, 502, 506], default=498)
     args = ap.parse_args()
     if args.verify:
         result = check_public(args.destination, args.expected_codices)

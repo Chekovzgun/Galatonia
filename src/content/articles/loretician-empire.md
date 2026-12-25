@@ -62,6 +62,10 @@ related:
   - imperial-matriarch-of-loreticia
   - loretician-imperial-council
   - loretician-imperial-chancery
+  - loretician-imperial-house
+  - loretician-imperial-succession-and-regency
+  - loretician-aristocracy
+  - loretician-territorial-domains
 ---
 The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.
 
@@ -104,6 +108,8 @@ The Loretician Empire emerged from the matriarchal traditions of the Lorelei Con
 The [Loretician Imperial Government](/Galatonia/articles/loretician-imperial-government/) is a composite hereditary imperial monarchy. Sovereignty is vested in the Imperial House and exercised by the [Imperial Matriarch](/Galatonia/articles/imperial-matriarch-of-loreticia/). Hereditary succession is open to any eligible female Elf of the Imperial House, whether High Elven or ordinary Elven. The Matriarch promulgates imperial law, appoints senior officials and exercises supreme executive and military authority.
 
 The [Imperial Council](/Galatonia/articles/loretician-imperial-council/) advises the sovereign through aristocratic and professional deliberation. The [Imperial Chancery](/Galatonia/articles/loretician-imperial-chancery/) provides permanent central civilian administration. Noble houses administer hereditary domains under imperial law, while Imperial Domains are administered directly. Imperial continuity, hereditary responsibility, martial distinction and professional excellence shape the political traditions of the Empire.
+
+The [Imperial House](/Galatonia/articles/loretician-imperial-house/) follows [designated hereditary succession](/Galatonia/articles/loretician-imperial-succession-and-regency/), allowing the reigning Imperial Matriarch to designate any eligible female Elf of the dynasty. The [Loretician aristocracy](/Galatonia/articles/loretician-aristocracy/) retains hereditary privileges within the imperial order, including recognised authority in [Noble Domains](/Galatonia/articles/loretician-territorial-domains/). Imperial Domains remain directly administered, and some noble houses retain custodianship of surviving World Tree Branches.
 
 Its imperial institutions developed independently from those of other Elven political entities, particularly the Arkos Empire and its successor, the Archon Sphere.
 

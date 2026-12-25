@@ -18,6 +18,8 @@ related:
   - lorelei-conclaves
   - high-elves
   - loretician-military-institutions
+  - loretician-imperial-house
+  - loretician-imperial-succession-and-regency
 ---
 The **Imperial Matriarch of Loreticia** is the hereditary sovereign of the [Loretician Empire](/Galatonia/articles/loretician-empire/) and the supreme executive authority within its political order. The office embodies the unity of the Imperial House and the territories of the Empire.
 
@@ -28,6 +30,8 @@ The office arose from the matriarchal political tradition of the [Lorelei Concla
 ## Hereditary eligibility
 
 Succession is hereditary within the Imperial House. Any eligible female Elf of the Imperial House may ascend to the throne. Both ordinary Elves and [High Elves](/Galatonia/articles/high-elves/) are eligible; extended longevity is not a constitutional qualification for sovereignty.
+
+Within the [Imperial House](/Galatonia/articles/loretician-imperial-house/), the reigning Matriarch may designate an eligible successor under the procedures of [imperial succession and regency](/Galatonia/articles/loretician-imperial-succession-and-regency/). A designation confers prospective rather than present sovereign authority. Temporary regency preserves the exercise of government without transferring the throne.
 
 ## Imperial authority
 
