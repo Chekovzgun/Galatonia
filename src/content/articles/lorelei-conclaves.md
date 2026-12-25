@@ -31,6 +31,8 @@ related:
   - dwarven-historical-chronology
   - master-historical-chronology
   - loretician-military-institutions
+  - loretician-imperial-government
+  - imperial-matriarch-of-loreticia
 ---
 The **Lorelei Conclaves** were a collection of matriarchal Elven communities that emerged during the pre-recorded Age of Clans.
 
@@ -130,6 +132,8 @@ This territorial expansion preceded their transformation into a more extensive i
 In 567 A.Di., the Lorelei Conclaves developed into the Loretician Empire.
 
 This transformation marked the emergence of a hereditary imperial government under the Imperial Matriarch. The [Lorelei Frontier Campaigns](/Galatonia/history/#event-089) into the Direwolf Forests and Aglecian Mountain Range took place in 491–540 A.Di.
+
+The subsequent [Loretician Imperial Government](/Galatonia/articles/loretician-imperial-government/) united the earlier matriarchal communities under the [Imperial Matriarch of Loreticia](/Galatonia/articles/imperial-matriarch-of-loreticia/). Hereditary noble authority continued within the unified imperial order, alongside the central institutions that developed under imperial sovereignty.
 
 The Empire inherited the historical traditions of the Conclaves while developing its own political, magical, industrial and military institutions.
 

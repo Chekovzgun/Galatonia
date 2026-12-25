@@ -58,6 +58,10 @@ related:
   - the-mechanised-arms-race
   - contemporary-geopolitics-of-the-known-world
   - intensification-of-strategic-competition
+  - loretician-imperial-government
+  - imperial-matriarch-of-loreticia
+  - loretician-imperial-council
+  - loretician-imperial-chancery
 ---
 The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.
 
@@ -96,6 +100,10 @@ The Empire's southern neighbour, the Archon Sphere, occupies the central contine
 ## Political organisation
 
 The Loretician Empire emerged from the matriarchal traditions of the Lorelei Conclaves. Its foundation in 567 A.Di. established a hereditary Imperial Matriarch; powerful noble houses retained considerable territorial and military influence.
+
+The [Loretician Imperial Government](/Galatonia/articles/loretician-imperial-government/) is a composite hereditary imperial monarchy. Sovereignty is vested in the Imperial House and exercised by the [Imperial Matriarch](/Galatonia/articles/imperial-matriarch-of-loreticia/). Hereditary succession is open to any eligible female Elf of the Imperial House, whether High Elven or ordinary Elven. The Matriarch promulgates imperial law, appoints senior officials and exercises supreme executive and military authority.
+
+The [Imperial Council](/Galatonia/articles/loretician-imperial-council/) advises the sovereign through aristocratic and professional deliberation. The [Imperial Chancery](/Galatonia/articles/loretician-imperial-chancery/) provides permanent central civilian administration. Noble houses administer hereditary domains under imperial law, while Imperial Domains are administered directly. Imperial continuity, hereditary responsibility, martial distinction and professional excellence shape the political traditions of the Empire.
 
 Its imperial institutions developed independently from those of other Elven political entities, particularly the Arkos Empire and its successor, the Archon Sphere.
 

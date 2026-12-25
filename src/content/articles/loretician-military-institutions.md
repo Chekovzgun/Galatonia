@@ -26,6 +26,8 @@ related:
   - trench-warfare-of-the-second-loretician-archon-war
   - war-munition-bloc-intervention
   - origins-of-continental-armoured-warfare
+  - loretician-imperial-government
+  - imperial-matriarch-of-loreticia
 ---
 **Loretician military institutions** comprise the armed organisations of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Their distinctive character arises from the integration of magical specialists and magically enhanced equipment into conventional military formations. The Mage Corps occupies a prominent position within this tradition.
 
@@ -34,6 +36,8 @@ The Empire is a predominantly Elven civilisation in which mages are highly respe
 ## Institutional origins
 
 The Empire inherited the martial and territorial traditions of the [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/). Its [foundation in 567 A.Di.](/Galatonia/history/#event-092) established a hereditary Imperial Matriarch, while powerful noble houses retained considerable territorial and military influence.
+
+Supreme authority over the imperial military belongs to the [Imperial Matriarch of Loreticia](/Galatonia/articles/imperial-matriarch-of-loreticia/), within the [Loretician Imperial Government](/Galatonia/articles/loretician-imperial-government/). The historical military responsibilities of noble houses coexist with this imperial authority.
 
 The precise contemporary military authority of the noble houses and their relationship to the Mage Corps remain unconfirmed.
 

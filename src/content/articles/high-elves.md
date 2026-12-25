@@ -23,6 +23,7 @@ related:
   - magic-and-mana
   - incantation-magic
   - arkosian-castle-clans
+  - imperial-matriarch-of-loreticia
 ---
 The **High Elves** are the descendants of the Long-Lived Elves, one of the two ancestral Elven populations brought together by the Amalgamation. Their extended lifespans depend upon their connection to the World Tree, distinguishing them from the naturally century-lived Elves despite their shared physical appearance.
 
@@ -63,5 +64,7 @@ The [Arkosian Castle Clans](/Galatonia/articles/arkosian-castle-clans/) arose ar
 The Arkos Empire developed around a system of High Elven castles and maintained a racial hierarchy privileging Elves over Humans. Its three civil wars culminated in its collapse and the [foundation of the Archon Sphere](/Galatonia/history/#event-116).
 
 In the contemporary Archon Sphere, a council of matriarchs governs under a presiding High Elven Archon.
+
+The hereditary office of the [Imperial Matriarch of Loreticia](/Galatonia/articles/imperial-matriarch-of-loreticia/) follows a distinct constitutional tradition. Eligible female Elves of its Imperial House may ascend to the throne, whether High Elven or ordinary Elven.
 
 These historical institutions do not imply that all High Elves share a political allegiance or occupy positions of authority.

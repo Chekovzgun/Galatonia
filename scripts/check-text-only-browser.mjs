@@ -21,12 +21,16 @@ await new Promise(done=>server.listen(0,'127.0.0.1',done));
 const origin='http://127.0.0.1:'+server.address().port;
 const manifest=JSON.parse(await readFile(resolve(evidence,'withdrawal-manifest.json'),'utf8'));
 const routes=Object.keys(manifest.routes);
+assert.equal(manifest.publicCodices,502);
+assert.equal(routes.length,514);
 const sample=[
   'index.html','geography/index.html','archives/index.html',
   ...['archon-sphere','archon-armed-forces','archon-territories','atlas-of-the-known-world',
       'flag-of-the-archon-sphere','archon-military-ranks-and-uniforms','8th-colour-company',
       'loretician-empire','misan-republic','cradle-parliament','algonian-tri-city-kingdom',
-      'league-of-principalities','dwarven-city-states','mesomaic-matriarchy','thalassian-concord']
+      'league-of-principalities','dwarven-city-states','mesomaic-matriarchy','thalassian-concord',
+      'loretician-imperial-government','imperial-matriarch-of-loreticia','loretician-imperial-council','loretician-imperial-chancery',
+      'lorelei-conclaves','lumos','high-elves','loretician-military-institutions']
     .map(slug=>'articles/'+slug+'/index.html')
 ];
 const url=route=>origin+base+route.replace(/index\.html$/,'');
@@ -91,6 +95,14 @@ try {
           const file=slug+'-'+width+'-'+theme+'.png';
           await page.screenshot({path:resolve(evidence,file),fullPage:false,animations:'disabled'});
           captures.push(file);
+          if(['loretician-imperial-government','imperial-matriarch-of-loreticia','loretician-imperial-council','loretician-imperial-chancery'].some(id=>route==='articles/'+id+'/index.html')){
+            const expand=page.getByRole('button',{name:'Expand all sections'});
+            if(await expand.isVisible()) await expand.click();
+            assert.equal(await page.locator('details.article-section:not([open])').count(),0,'all LE01.1 article sections expanded');
+            const full=slug+'-'+width+'-'+theme+'-full.png';
+            await page.screenshot({path:resolve(evidence,full),fullPage:true,animations:'disabled'});
+            captures.push(full);
+          }
           if(route===councilRoute){
             const chartFile='council-representation-'+width+'-'+theme+'.png';
             await page.locator('#exhibit-as-iv01').screenshot({path:resolve(evidence,chartFile),animations:'disabled'});
@@ -127,20 +139,20 @@ try {
     const catalogue=await pf.search(null,{filters:{Type:'Article'}});
     const docs=await Promise.all(catalogue.results.map(r=>r.data()));
     const hits={};
-    for(const q of ['Archon Sphere','Loretician Empire','Thalassian Concord','Concordant Calendar']){
+    for(const q of ['Archon Sphere','Loretician Empire','Thalassian Concord','Concordant Calendar','Loretician Imperial Government','Imperial Matriarch of Loreticia','Loretician Imperial Council','Loretician Imperial Chancery']){
       const r=await pf.search(q);
       hits[q]=(await Promise.all(r.results.slice(0,10).map(x=>x.data()))).map(x=>x.meta?.title);
     }
     return {count:docs.length,images:docs.filter(d=>d.meta?.image).length,hits};
   });
-  assert.equal(result.count,498);
+  assert.equal(result.count,502);
   assert.equal(result.images,0,'search index contains withdrawn visual metadata');
   for(const [q,hits] of Object.entries(result.hits))assert.ok(hits.includes(q),q+' search result missing');
   await search.close();
   assert.deepEqual(errors,[],'browser script errors');
   assert.deepEqual(mediaRequests,[],'browser loaded visual assets');
   await writeFile(resolve(evidence,'browser-validation.json'),JSON.stringify({visits,noJavaScriptRoutes:sample.length,captures,councilDataChart:{route:councilRoute,rows:expectedCouncil,verifiedAtWidths:[1440,390],noJavaScript:true},search:result,mediaRequests,errors},null,2)+'\n');
-  console.log('Verified',visits,'actual publication route visits,',captures.length,'rendered captures, no visual assets, and 498 searchable codices.');
+  console.log('Verified',visits,'actual publication route visits,',captures.length,'rendered captures, no visual assets, and 502 searchable codices.');
 } finally {
   await browser.close();
   await new Promise(done=>server.close(done));
