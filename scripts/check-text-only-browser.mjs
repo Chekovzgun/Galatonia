@@ -1,0 +1,110 @@
+import assert from 'node:assert/strict';
+import { createServer } from 'node:http';
+import { readFile, stat, writeFile } from 'node:fs/promises';
+import { extname, resolve, sep } from 'node:path';
+import { chromium } from 'playwright';
+
+const root = resolve('dist-public'), evidence = resolve('qa-text-only');
+const base = '/Galatonia/';
+const mime = { '.html':'text/html; charset=utf-8','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.json':'application/json','.wasm':'application/wasm' };
+const server = createServer(async (req,res) => {
+  try {
+    const url = new URL(req.url,'http://localhost');
+    if (!url.pathname.startsWith(base)) return res.writeHead(404).end();
+    let p = resolve(root,decodeURIComponent(url.pathname.slice(base.length)));
+    if (p !== root && !p.startsWith(root+sep)) return res.writeHead(403).end();
+    if ((await stat(p)).isDirectory()) p=resolve(p,'index.html');
+    res.writeHead(200,{'Content-Type':mime[extname(p)]||'application/octet-stream'}).end(await readFile(p));
+  } catch { res.writeHead(404).end(); }
+});
+await new Promise(done=>server.listen(0,'127.0.0.1',done));
+const origin='http://127.0.0.1:'+server.address().port;
+const manifest=JSON.parse(await readFile(resolve(evidence,'withdrawal-manifest.json'),'utf8'));
+const routes=Object.keys(manifest.routes);
+const sample=[
+  'index.html','geography/index.html','archives/index.html',
+  ...['archon-sphere','archon-armed-forces','archon-territories','atlas-of-the-known-world',
+      'flag-of-the-archon-sphere','archon-military-ranks-and-uniforms','8th-colour-company',
+      'loretician-empire','misan-republic','cradle-parliament','algonian-tri-city-kingdom',
+      'league-of-principalities','dwarven-city-states','mesomaic-matriarchy','thalassian-concord']
+    .map(slug=>'articles/'+slug+'/index.html')
+];
+const url=route=>origin+base+route.replace(/index\.html$/,'');
+const browser=await chromium.launch({headless:true});
+const errors=[], mediaRequests=[], captures=[];
+let visits=0;
+try {
+  // Test the actual deployment tree at both phone and desktop widths.
+  for (const width of [1440,390]) {
+    const ctx=await browser.newContext({viewport:{width,height:900}});
+    const page=await ctx.newPage();
+    page.on('pageerror',e=>errors.push(String(e)));
+    page.on('request',r=>{if((r.resourceType()==='image'||r.resourceType()==='media')&&!r.url().startsWith('data:image/svg+xml'))mediaRequests.push(r.url());});
+    for(const route of routes){
+      const res=await page.goto(url(route),{waitUntil:'domcontentloaded'});
+      assert.equal(res.status(),200,route);
+      const state=await page.evaluate(()=>({
+        headings:document.querySelectorAll('h1').length,
+        media:document.querySelectorAll('main img, main picture, main svg, main canvas, main object, main embed, main video').length,
+        diagrams:document.querySelectorAll('.exhibit-chart, .exhibit-node, .exhibit-government, .atlas-viewport, .contextual-artwork-collection').length,
+        overflow:document.documentElement.scrollWidth>innerWidth+2
+      }));
+      assert.equal(state.headings,1,route);
+      assert.equal(state.media,0,route);
+      assert.equal(state.diagrams,0,route);
+      assert.equal(state.overflow,false,route+' '+width+'px');
+      visits++;
+      if(sample.includes(route)){
+        const slug=route.replace(/\/index\.html$/,'').replace(/\//g,'-').replace(/\.html$/,'');
+        for(const theme of ['light','dark']){
+          // The same visible control and persistent preference used by readers.
+          const toggle=page.getByRole('button',{name:'Toggle dark reading mode'});
+          await toggle.waitFor({state:'visible'});
+          if((await toggle.getAttribute('aria-pressed')==='true')!==(theme==='dark')) await toggle.click();
+          assert.equal(await toggle.getAttribute('aria-pressed'),String(theme==='dark'));
+          const file=slug+'-'+width+'-'+theme+'.png';
+          await page.screenshot({path:resolve(evidence,file),fullPage:false,animations:'disabled'});
+          captures.push(file);
+        }
+      }
+    }
+    await ctx.close();
+  }
+  const nojs=await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:900}});
+  const p=await nojs.newPage();
+  for(const route of sample){
+    assert.equal((await p.goto(url(route))).status(),200);
+    assert.equal(await p.locator('main img, main svg, main picture, main canvas, main object, main embed, main video').count(),0,route);
+    const file=route.replace(/\/index\.html$/,'').replace(/\//g,'-').replace(/\.html$/,'')+'-390-no-js.png';
+    await p.screenshot({path:resolve(evidence,file),fullPage:false});
+    captures.push(file);
+  }
+  await nojs.close();
+
+  const search=await browser.newPage();
+  await search.goto(origin+base+'search/');
+  await search.locator('.pagefind-ui__search-input').waitFor({timeout:30000});
+  const result=await search.evaluate(async()=>{
+    const pf=await import('/Galatonia/pagefind/pagefind.js');
+    await pf.options({baseUrl:'/Galatonia/',bundlePath:'/Galatonia/pagefind/'});
+    const catalogue=await pf.search(null,{filters:{Type:'Article'}});
+    const docs=await Promise.all(catalogue.results.map(r=>r.data()));
+    const hits={};
+    for(const q of ['Archon Sphere','Loretician Empire','Thalassian Concord','Concordant Calendar']){
+      const r=await pf.search(q);
+      hits[q]=(await Promise.all(r.results.slice(0,10).map(x=>x.data()))).map(x=>x.meta?.title);
+    }
+    return {count:docs.length,images:docs.filter(d=>d.meta?.image).length,hits};
+  });
+  assert.equal(result.count,498);
+  assert.equal(result.images,0,'search index contains withdrawn visual metadata');
+  for(const [q,hits] of Object.entries(result.hits))assert.ok(hits.includes(q),q+' search result missing');
+  await search.close();
+  assert.deepEqual(errors,[],'browser script errors');
+  assert.deepEqual(mediaRequests,[],'browser loaded visual assets');
+  await writeFile(resolve(evidence,'browser-validation.json'),JSON.stringify({visits,noJavaScriptRoutes:sample.length,captures,search:result,mediaRequests,errors},null,2)+'\n');
+  console.log('Verified',visits,'actual publication route visits,',captures.length,'rendered captures, no visual assets, and 498 searchable codices.');
+} finally {
+  await browser.close();
+  await new Promise(done=>server.close(done));
+}

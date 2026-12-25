@@ -21,6 +21,11 @@ jobs:
         with:
           node-version: '24'
           cache: npm
+      - name: Verify visual withdrawal scope and select archival checkpoint
+        run: |
+          node scripts/check-text-only-scope.mjs
+          echo "TEXT_ONLY_CANDIDATE=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          git checkout --detach 49d5f89ed95f8ae1dbc41e48986e09860076452a
       - run: npm ci
       - run: npm test
       - run: npm run build
@@ -220,10 +225,37 @@ jobs:
           path: qa-final/
           if-no-files-found: ignore
           retention-days: 14
+      - name: Restore exact publication candidate
+        run: |
+          git checkout --detach "$TEXT_ONLY_CANDIDATE"
+          test "$(git rev-parse HEAD)" = "$TEXT_ONLY_CANDIDATE"
+          node scripts/check-text-only-scope.mjs
+      - name: Build and validate text-only publication
+        run: |
+          python3 scripts/test-text-only-export.py
+          python3 scripts/export-text-only.py
+          ./node_modules/.bin/pagefind --site dist-public
+          python3 scripts/export-text-only.py --verify
+          node scripts/check-text-only-browser.mjs
+      - name: Preserve text-only publication evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: text-only-publication-evidence-${{ github.run_id }}
+          path: qa-text-only/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Preserve verified text-only preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: text-only-publication-preview-${{ github.run_id }}
+          path: dist-public/
+          if-no-files-found: error
+          retention-days: 30
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
-          path: dist
+          path: dist-public
 
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'

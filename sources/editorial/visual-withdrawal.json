@@ -1,0 +1,39 @@
+{
+  "stage": "Author-directed visual withdrawal — text-only publication",
+  "decision": "Withdraw every visual asset, including maps, flags, heraldry and diagrams. Handle artwork at the end.",
+  "archive": {
+    "commit": "49d5f89ed95f8ae1dbc41e48986e09860076452a",
+    "tree": "a0b70149d8f5570fe7398026851532873956811a",
+    "ci": 531,
+    "acceptedEM09": true,
+    "approvedArtworkPlacements": 147,
+    "captionedVisualPlacements": 148,
+    "distinctVisuals": 78,
+    "outstandingMasterRecoveries": 11
+  },
+  "publication": {
+    "mode": "text-only",
+    "codices": 498,
+    "routes": 510,
+    "visualAssets": 0,
+    "captionedVisualPlacements": 0,
+    "preserve": ["all original canon and source documents", "all historical artwork masters, derivatives, and provenance", "all accepted flagships", "textual profiles, chronology, tables, references and quotations", "Phase V, VII and VIII safeguards", "historical acceptance records"],
+    "diagramTreatment": "Withdraw binary diagrams and charts; retain existing data tables and textual relationships without graphic diagram styling.",
+    "search": "Rebuild Pagefind from the text-only publication.",
+    "distribution": "Only dist-public may be deployed. The archival build is retained for historical QA and does not deploy."
+  },
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-text-only-browser.mjs",
+    "scripts/check-text-only-scope.mjs",
+    "scripts/export-text-only.py",
+    "scripts/test-text-only-export.py",
+    "sources/editorial/visual-withdrawal.json"
+  ],
+  "release": {
+    "requiresExactHeadCI": true,
+    "requiresRenderedAcceptance": true,
+    "requiresSeparateAuthorReleaseApproval": true,
+    "AS10": "closed"
+  }
+}
