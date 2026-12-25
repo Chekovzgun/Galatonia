@@ -58,6 +58,17 @@ related:
   - the-mechanised-arms-race
   - contemporary-geopolitics-of-the-known-world
   - intensification-of-strategic-competition
+  - loretician-imperial-government
+  - imperial-matriarch-of-loreticia
+  - loretician-imperial-council
+  - loretician-imperial-chancery
+  - loretician-imperial-house
+  - loretician-imperial-succession-and-regency
+  - loretician-aristocracy
+  - loretician-territorial-domains
+  - imperial-subjecthood-in-loreticia
+  - loretician-imperial-law-and-courts
+  - civil-and-professional-life-in-loreticia
 ---
 The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.
 
@@ -97,6 +108,12 @@ The Empire's southern neighbour, the Archon Sphere, occupies the central contine
 
 The Loretician Empire emerged from the matriarchal traditions of the Lorelei Conclaves. Its foundation in 567 A.Di. established a hereditary Imperial Matriarch; powerful noble houses retained considerable territorial and military influence.
 
+The [Loretician Imperial Government](/Galatonia/articles/loretician-imperial-government/) is a composite hereditary imperial monarchy. Sovereignty is vested in the Imperial House and exercised by the [Imperial Matriarch](/Galatonia/articles/imperial-matriarch-of-loreticia/). Hereditary succession is open to any eligible female Elf of the Imperial House, whether High Elven or ordinary Elven. The Matriarch promulgates imperial law, appoints senior officials and exercises supreme executive and military authority.
+
+The [Imperial Council](/Galatonia/articles/loretician-imperial-council/) advises the sovereign through aristocratic and professional deliberation. The [Imperial Chancery](/Galatonia/articles/loretician-imperial-chancery/) provides permanent central civilian administration. Noble houses administer hereditary domains under imperial law, while Imperial Domains are administered directly. Imperial continuity, hereditary responsibility, martial distinction and professional excellence shape the political traditions of the Empire.
+
+The [Imperial House](/Galatonia/articles/loretician-imperial-house/) follows [designated hereditary succession](/Galatonia/articles/loretician-imperial-succession-and-regency/), allowing the reigning Imperial Matriarch to designate any eligible female Elf of the dynasty. The [Loretician aristocracy](/Galatonia/articles/loretician-aristocracy/) retains hereditary privileges within the imperial order, including recognised authority in [Noble Domains](/Galatonia/articles/loretician-territorial-domains/). Imperial Domains remain directly administered, and some noble houses retain custodianship of surviving World Tree Branches.
+
 Its imperial institutions developed independently from those of other Elven political entities, particularly the Arkos Empire and its successor, the Archon Sphere.
 
 Unlike the castle-based racial hierarchy of the [Arkos Empire](/Galatonia/articles/arkos-empire/) or the multiracial council of the [Archon Sphere](/Galatonia/articles/archon-sphere/), Loretician government retains the hereditary imperial office established through the transformation of the Conclaves. Its noble houses are part of this political inheritance; their precise contemporary authority over the Mage Corps is not established.
@@ -126,6 +143,8 @@ Their religious traditions centre upon Gorgos, the God of Innovation, whose wors
 The [Gorgonian faith](/Galatonia/articles/gorgonian-faith/) expresses that relationship between religion and technological ingenuity. Gorgonian Priests practise Faith Magic associated with expanded intellectual capabilities and the acceleration of Human processes. The association of this faith with the Lumos does not imply uniform individual adherence or an official imperial religion.
 
 Lumos communities contribute to Loretician technological development without constituting a separate sovereign nation or industrial civilisation.
+
+[Imperial subjecthood](/Galatonia/articles/imperial-subjecthood-in-loreticia/) provides the recognised civil and professional standing of integrated Lumos communities. [Imperial law and courts](/Galatonia/articles/loretician-imperial-law-and-courts/) apply across both Noble and Imperial Domains, while [civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/) provides avenues of acquired distinction separate from hereditary aristocratic privilege.
 
 ## Magic and industry
 

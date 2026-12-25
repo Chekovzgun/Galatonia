@@ -1,0 +1,299 @@
+{
+  "stage": "LE01.2 — Imperial House, Succession and Aristocracy",
+  "option": "C — designated hereditary succession",
+  "status": "canonised in development; acceptance requires exact-head CI and rendered evidence",
+  "authorDecisions": {
+    "approval": "Author said Go after Option C proposal.",
+    "eligible": "Any eligible female Elf of the Imperial House; no constitutional preference for High Elves.",
+    "designation": "Reigning Matriarch may designate an eligible successor; contested succession and regency governed by the House's dynastic procedures.",
+    "implementationDecisions": [
+      "Formal designation may be revised and recorded by Chancery; no transfer of present power.",
+      "Invalid or absent designation resolved through dynastic procedures; Council advisory only.",
+      "Regency temporarily exercises the office, does not confer a claim or authority to choose a successor independently.",
+      "Noble and Imperial Domains are two forms of administration under unified sovereignty; Branch custodianship is stewardship rather than ownership or sovereign authority."
+    ]
+  },
+  "baseline": {
+    "commit": "6e7c56a33a15d4d76cb9e26a046503d0d2f69de1",
+    "tree": "1982d3df5dca220b868010bb616a03415b58fcd8",
+    "ci": 536,
+    "production": "76e4e9df626ddb29406bd4154b802deb8c444e4d",
+    "acceptedCodices": 502,
+    "acceptedRoutes": 514
+  },
+  "historicalAnchors": [
+    {
+      "event": "event-089",
+      "date": "491–540 A.Di.",
+      "fact": "Lorelei Frontier Campaigns strengthened matriarchal and military authority."
+    },
+    {
+      "event": "event-092",
+      "date": "567 A.Di.",
+      "fact": "Imperial foundation retained noble territorial influence."
+    },
+    {
+      "event": "event-096",
+      "date": "626–685 A.Di.",
+      "fact": "Expansion consolidated settlements and surviving Branches."
+    }
+  ],
+  "deferred": [
+    "Named Imperial House and noble families, sovereigns and reign dates",
+    "Exact voting or decision procedures for disputed succession; no-eligible-claimant contingency",
+    "Detailed marriage, ennoblement or inheritance law",
+    "Named domains, settlements and borders, capital",
+    "Branch locations and access regulations",
+    "Artwork and heraldry"
+  ],
+  "newArticles": [
+    {
+      "id": "loretician-imperial-house",
+      "related": [
+        "loretician-imperial-government",
+        "imperial-matriarch-of-loreticia",
+        "loretician-imperial-succession-and-regency",
+        "loretician-aristocracy",
+        "loretician-empire",
+        "lorelei-conclaves",
+        "high-elves"
+      ],
+      "renderedPhrases": [
+        "Hereditary sovereignty belongs to the Imperial House",
+        "Both ordinary Elves and High Elves",
+        "does not confer sovereignty"
+      ],
+      "blob": "c99bd86bfb059c75c48ed20452ccc13c9307a82e"
+    },
+    {
+      "id": "loretician-imperial-succession-and-regency",
+      "related": [
+        "loretician-imperial-house",
+        "imperial-matriarch-of-loreticia",
+        "loretician-imperial-government",
+        "loretician-imperial-council",
+        "loretician-imperial-chancery",
+        "loretician-empire"
+      ],
+      "renderedPhrases": [
+        "designate an eligible female Elf of the Imperial House",
+        "Neither seniority nor High Elven longevity",
+        "The Imperial Council has no independent power to confer the throne",
+        "A regent holds no independent claim"
+      ],
+      "blob": "fcdb0cccd088d90acf7cbd5953f056ad3492bd30"
+    },
+    {
+      "id": "loretician-aristocracy",
+      "related": [
+        "loretician-imperial-house",
+        "loretician-territorial-domains",
+        "loretician-imperial-government",
+        "loretician-empire",
+        "lorelei-conclaves",
+        "world-tree",
+        "lumos"
+      ],
+      "renderedPhrases": [
+        "Hereditary privilege remains distinct from private property",
+        "The Lumos possess recognised civil and professional rights",
+        "Custodianship is a responsibility rather than a qualification for sovereignty"
+      ],
+      "blob": "9e77c4fcdab07d6947e4ab282aeb627bd1d69314"
+    },
+    {
+      "id": "loretician-territorial-domains",
+      "related": [
+        "loretician-aristocracy",
+        "loretician-imperial-government",
+        "loretician-imperial-chancery",
+        "loretician-empire",
+        "lorelei-conclaves",
+        "world-tree"
+      ],
+      "renderedPhrases": [
+        "Noble Domains and Imperial Domains",
+        "Noble Domains remain territories of the Empire",
+        "The custody of a Branch does not establish ownership of High Elven longevity"
+      ],
+      "blob": "c56d194eca0ece0b394f8acb852deff32c7eb939"
+    }
+  ],
+  "revisions": [
+    {
+      "id": "loretician-imperial-government",
+      "beforeBlob": "be567d179311f7b888d23f49a7c739bfe2208530",
+      "anchor": "Their privileges carry obligations of allegiance, compliance with imperial law, fiscal contribution, public order and protection of their communities. Noble territories belong to the Empire. Imperial Domains are administered directly on behalf of the sovereign rather than through hereditary territorial authority.",
+      "insertion": "The [Imperial House](/Galatonia/articles/loretician-imperial-house/) retains hereditary sovereignty under [designated succession and regency](/Galatonia/articles/loretician-imperial-succession-and-regency/). Its relation to the [aristocracy](/Galatonia/articles/loretician-aristocracy/) and the administration of [Noble and Imperial Domains](/Galatonia/articles/loretician-territorial-domains/) distinguishes the dynastic source of sovereignty from hereditary and appointed territorial authority.",
+      "related": [
+        "loretician-imperial-house",
+        "loretician-imperial-succession-and-regency",
+        "loretician-aristocracy",
+        "loretician-territorial-domains"
+      ],
+      "renderedPhrases": [
+        "designated succession and regency",
+        "dynastic source of sovereignty"
+      ],
+      "blob": "4d9b5485dc4bb57425a0034c33b359b48853b019"
+    },
+    {
+      "id": "imperial-matriarch-of-loreticia",
+      "beforeBlob": "e947777a99f2eaf93d657eae960c3715dbea32a5",
+      "anchor": "Succession is hereditary within the Imperial House. Any eligible female Elf of the Imperial House may ascend to the throne. Both ordinary Elves and [High Elves](/Galatonia/articles/high-elves/) are eligible; extended longevity is not a constitutional qualification for sovereignty.",
+      "insertion": "Within the [Imperial House](/Galatonia/articles/loretician-imperial-house/), the reigning Matriarch may designate an eligible successor under the procedures of [imperial succession and regency](/Galatonia/articles/loretician-imperial-succession-and-regency/). A designation confers prospective rather than present sovereign authority. Temporary regency preserves the exercise of government without transferring the throne.",
+      "related": [
+        "loretician-imperial-house",
+        "loretician-imperial-succession-and-regency"
+      ],
+      "renderedPhrases": [
+        "may designate an eligible successor",
+        "Temporary regency preserves the exercise of government"
+      ],
+      "blob": "d3baaacb434037bffd4c0a1746612b6ce13ab5b1"
+    },
+    {
+      "id": "loretician-imperial-council",
+      "beforeBlob": "7d9ee198eafe1a395f36bf662293fd9969be408f",
+      "anchor": "The Council provides a forum for deliberation and mediation; final executive authority rests with the Imperial Matriarch. Its membership derives from aristocratic representation and imperial appointment rather than popular election or guaranteed racial representation.",
+      "insertion": "During a disputed [imperial succession](/Galatonia/articles/loretician-imperial-succession-and-regency/), the Council may provide advice and mediation concerning the continuity of government. It has no independent authority to confer the throne, which remains a matter of hereditary dynastic procedure.",
+      "related": [
+        "loretician-imperial-succession-and-regency"
+      ],
+      "renderedPhrases": [
+        "no independent authority to confer the throne"
+      ],
+      "blob": "ccba509baa70aa2932463a37099396de438e6de4"
+    },
+    {
+      "id": "loretician-imperial-chancery",
+      "beforeBlob": "b18007a4b3cc7de90e56935efde08f642500218d",
+      "anchor": "The Chancery maintains the continuity of central civilian administration. Its officials coordinate with hereditary territorial authorities in the Noble Domains and administer directly governed Imperial Domains on behalf of the sovereign.",
+      "insertion": "The Chancery maintains the formal records of [imperial succession and regency](/Galatonia/articles/loretician-imperial-succession-and-regency/), including recorded designations of successors. Its coordination of [territorial domains](/Galatonia/articles/loretician-territorial-domains/) supports continuity across both hereditary and directly administered territories.",
+      "related": [
+        "loretician-imperial-succession-and-regency",
+        "loretician-territorial-domains"
+      ],
+      "renderedPhrases": [
+        "recorded designations of successors",
+        "continuity across both hereditary and directly administered territories"
+      ],
+      "blob": "b701aa020c2a49356099db8c2f18ffe5f9eed8d5"
+    },
+    {
+      "id": "loretician-empire",
+      "beforeBlob": "11904506f799decb0aad6375b2e62db2b6305a76",
+      "anchor": "Imperial continuity, hereditary responsibility, martial distinction and professional excellence shape the political traditions of the Empire.",
+      "insertion": "The [Imperial House](/Galatonia/articles/loretician-imperial-house/) follows [designated hereditary succession](/Galatonia/articles/loretician-imperial-succession-and-regency/), allowing the reigning Imperial Matriarch to designate any eligible female Elf of the dynasty. The [Loretician aristocracy](/Galatonia/articles/loretician-aristocracy/) retains hereditary privileges within the imperial order, including recognised authority in [Noble Domains](/Galatonia/articles/loretician-territorial-domains/). Imperial Domains remain directly administered, and some noble houses retain custodianship of surviving World Tree Branches.",
+      "related": [
+        "loretician-imperial-house",
+        "loretician-imperial-succession-and-regency",
+        "loretician-aristocracy",
+        "loretician-territorial-domains"
+      ],
+      "renderedPhrases": [
+        "designated hereditary succession",
+        "some noble houses retain custodianship"
+      ],
+      "blob": "738bf6e1a2d92ff663bb831a8444a5f4e20a7edb"
+    },
+    {
+      "id": "lorelei-conclaves",
+      "beforeBlob": "d240468d1fc76972cfad413fb651e8e352ce7ea4",
+      "anchor": "The Empire inherited the historical traditions of the Conclaves while developing its own political, magical, industrial and military institutions.",
+      "insertion": "The [Imperial House](/Galatonia/articles/loretician-imperial-house/) and the [Loretician aristocracy](/Galatonia/articles/loretician-aristocracy/) inherited distinct forms of authority from this transition. The consolidation of the Conclaves under imperial sovereignty retained established hereditary influence in the subsequent [territorial domains](/Galatonia/articles/loretician-territorial-domains/).",
+      "related": [
+        "loretician-imperial-house",
+        "loretician-aristocracy",
+        "loretician-territorial-domains"
+      ],
+      "renderedPhrases": [
+        "inherited distinct forms of authority"
+      ],
+      "blob": "11207cbe4b46e6b6c76614e8cf69f84125141e8f"
+    },
+    {
+      "id": "world-tree",
+      "beforeBlob": "0e508dc79659e29653bac6965e77a03a62e5fff1",
+      "anchor": "High Elven communities maintain the surviving branches to preserve their longevity. This dependence gives the branches enduring significance for the continuity of the High Elven population.",
+      "insertion": "In the Loretician Empire, some houses of the [aristocracy](/Galatonia/articles/loretician-aristocracy/) retain custodianship of surviving Branches. Within the system of [territorial domains](/Galatonia/articles/loretician-territorial-domains/), stewardship of a Branch concerns its preservation and the continuity of High Elven connection, rather than a separate claim to sovereignty.",
+      "related": [
+        "loretician-aristocracy",
+        "loretician-territorial-domains"
+      ],
+      "renderedPhrases": [
+        "stewardship of a Branch concerns its preservation"
+      ],
+      "blob": "f20f69d6e1a7901295b871f4766c70199032c7aa"
+    },
+    {
+      "id": "high-elves",
+      "beforeBlob": "6bd8a4522f6869646d14abb3cf6a1f55c3fb3a09",
+      "anchor": "The hereditary office of the [Imperial Matriarch of Loreticia](/Galatonia/articles/imperial-matriarch-of-loreticia/) follows a distinct constitutional tradition. Eligible female Elves of its Imperial House may ascend to the throne, whether High Elven or ordinary Elven.",
+      "insertion": "Within the [Loretician Imperial House](/Galatonia/articles/loretician-imperial-house/), the extended longevity associated with High Elven ancestry confers no automatic priority in the designation of a successor.",
+      "related": [
+        "loretician-imperial-house"
+      ],
+      "renderedPhrases": [
+        "confers no automatic priority"
+      ],
+      "blob": "b5f4544431916ace92892f05da2ab551d72b5dea"
+    },
+    {
+      "id": "lumos",
+      "beforeBlob": "17e5135d777e65f571fefd7cf95458654a9ad421",
+      "anchor": "Qualified Lumos may serve within the [Imperial Chancery](/Galatonia/articles/loretician-imperial-chancery/) and contribute to the [Imperial Council](/Galatonia/articles/loretician-imperial-council/) in appointed or advisory professional capacities. Civil and professional rights remain distinct from equal hereditary aristocratic privileges.",
+      "insertion": "The [Loretician aristocracy](/Galatonia/articles/loretician-aristocracy/) distinguishes hereditary territorial authority from property, professional accomplishment and appointed imperial service. Lumos participation in public and commercial institutions does not confer equal hereditary aristocratic privileges.",
+      "related": [
+        "loretician-aristocracy"
+      ],
+      "renderedPhrases": [
+        "distinguishes hereditary territorial authority from property"
+      ],
+      "blob": "4526de69aabf611a8f3787f3481242585f3b6912"
+    }
+  ],
+  "publication": {
+    "codices": 506,
+    "routes": 518,
+    "visualAssets": 0,
+    "dataCharts": 1,
+    "archivalVisualPlacements": 148
+  },
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-le01-2-rendered.py",
+    "scripts/check-le01-2-scope.mjs",
+    "scripts/check-text-only-browser.mjs",
+    "scripts/export-text-only.py",
+    "sources/editorial/le01-2-imperial-house.json",
+    "src/content/articles/high-elves.md",
+    "src/content/articles/imperial-matriarch-of-loreticia.md",
+    "src/content/articles/lorelei-conclaves.md",
+    "src/content/articles/loretician-aristocracy.md",
+    "src/content/articles/loretician-empire.md",
+    "src/content/articles/loretician-imperial-chancery.md",
+    "src/content/articles/loretician-imperial-council.md",
+    "src/content/articles/loretician-imperial-government.md",
+    "src/content/articles/loretician-imperial-house.md",
+    "src/content/articles/loretician-imperial-succession-and-regency.md",
+    "src/content/articles/loretician-territorial-domains.md",
+    "src/content/articles/lumos.md",
+    "src/content/articles/world-tree.md"
+  ],
+  "implementationBlobs": {
+    "scripts/check-text-only-browser.mjs": "98a6367decbd7806090203337705c6c14c1d3438",
+    "scripts/export-text-only.py": "826fd1393bccf8b08b6a8d68a4fe4766ef24e6d1",
+    ".github/workflows/pages.yml": "3bc3b601c51041bdc5b54b76dbb12bb2eebd2c03",
+    "scripts/check-le01-2-rendered.py": "d016bd240b2fac68f0357b2684e387e387c7019b",
+    "scripts/check-le01-2-scope.mjs": "857f34bcd2bdfdde63d40a2045f947f005cc6770"
+  },
+  "release": {
+    "requiresExactHeadCI": true,
+    "requiresRenderedAcceptance": true,
+    "requiresSeparateAuthorReleaseApproval": true,
+    "productionUnchanged": true,
+    "artworkDeferred": true,
+    "AS10": "closed"
+  }
+}

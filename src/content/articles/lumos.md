@@ -23,6 +23,12 @@ related:
   - gnomish-historical-chronology
   - religion-and-pantheons
   - gorgonian-faith
+  - loretician-imperial-government
+  - loretician-imperial-council
+  - loretician-imperial-chancery
+  - loretician-aristocracy
+  - imperial-subjecthood-in-loreticia
+  - civil-and-professional-life-in-loreticia
 ---
 The **Lumos** are one of the three principal Human ethnocultural groups. Their identity developed in the northern regions following the Amalgamation and is associated with technological ingenuity, worship of Gorgos and integration into Loretician civilisation.
 
@@ -53,6 +59,14 @@ Gorgonian Priests employ Faith Magic to expand intellectual capabilities and acc
 The Lumos were assimilated into the Elven societies that developed into the Loretician Empire. Lumos partners, spouses and servants became valued for their intellect and problem-solving abilities.
 
 Their political assimilation did not eliminate their distinctive ethnocultural and religious identity.
+
+Within the [Loretician Imperial Government](/Galatonia/articles/loretician-imperial-government/), the Lumos are integrated imperial subjects with recognised civil and professional standing. They may own private property, conduct commerce, pursue education and professional qualifications, practise the Gorgonian faith, seek legal remedies and receive professional honours.
+
+Qualified Lumos may serve within the [Imperial Chancery](/Galatonia/articles/loretician-imperial-chancery/) and contribute to the [Imperial Council](/Galatonia/articles/loretician-imperial-council/) in appointed or advisory professional capacities. Civil and professional rights remain distinct from equal hereditary aristocratic privileges.
+
+The [Loretician aristocracy](/Galatonia/articles/loretician-aristocracy/) distinguishes hereditary territorial authority from property, professional accomplishment and appointed imperial service. Lumos participation in public and commercial institutions does not confer equal hereditary aristocratic privileges.
+
+As integrated imperial subjects, Lumos communities participate in [civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/) while retaining their ethnocultural identity. Their recognised rights form part of [imperial subjecthood](/Galatonia/articles/imperial-subjecthood-in-loreticia/), not a grant of equal hereditary aristocratic privilege.
 
 ## Technological contributions
 

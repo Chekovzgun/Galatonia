@@ -215,11 +215,11 @@ def roster(root):
     return {p.relative_to(root).as_posix(): p for p in root.rglob("*") if p.is_file()}
 
 
-def check_public(root):
+def check_public(root, expected_codices=498):
     files = roster(root)
     html = {k: Document(p.read_text(encoding="utf8")) for k, p in files.items() if k.endswith(".html")}
-    assert len(html) == 510, f"expected 510 pages, found {len(html)}"
-    assert sum(k.startswith("articles/") for k in html) == 498
+    assert len(html) == expected_codices + 12, f"expected {expected_codices + 12} pages, found {len(html)}"
+    assert sum(k.startswith("articles/") for k in html) == expected_codices
     ids = {}
     for name, d in html.items():
         ids[name] = {n.attrs["id"] for n in d.root.walk() if n.attrs.get("id")}
@@ -270,11 +270,11 @@ def check_public(root):
                 for value in re.findall(r"url\(\s*['\"]?([^)'\"]+)", content, re.I):
                     assert not media_url(value), (name, value)
     assert data_charts == 1, "expected exactly one approved Council representation chart"
-    return {"routes": len(html), "codices": 498, "localLinks": links, "fragmentTargets": fragments,
+    return {"routes": len(html), "codices": expected_codices, "localLinks": links, "fragmentTargets": fragments,
             "visualAssets": 0, "visualMarkup": 0, "dataCharts": data_charts}
 
 
-def export(src, dst, evidence):
+def export(src, dst, evidence, expected_codices=498):
     assert src.is_dir() and not dst.exists(), "output must be a new directory"
     assert src.resolve() != dst.resolve()
     dst.mkdir(parents=True)
@@ -301,7 +301,8 @@ def export(src, dst, evidence):
             output.write_bytes(newdata)
         else:
             output.write_bytes(data)
-    assert len(routes) == 510
+    assert len(routes) == expected_codices + 12
+    assert sum(k.startswith("articles/") for k in routes) == expected_codices
     assert totals["captioned_placements"] == 148, totals
     assert totals["retained_data_charts"] == 1, totals
     assert totals["duplicate_charts"] == 0, totals
@@ -309,7 +310,7 @@ def export(src, dst, evidence):
     assert set(roster(src)) == set(original), "archival build changed"
     record = {"mode": "artwork-free-publication-with-data-chart", "archivalCaptionedPlacements": 148,
               "archivalApprovedArtworkPlacements": 147, "archivalDistinctVisuals": 78,
-              "publicCaptionedVisualPlacements": 0, "publicDataCharts": 1, "removedPublicBinaryFiles": removed,
+              "publicCaptionedVisualPlacements": 0, "publicDataCharts": 1, "publicCodices": expected_codices, "publicRoutes": expected_codices + 12, "removedPublicBinaryFiles": removed,
               "totals": dict(totals), "routes": routes}
     (evidence / "withdrawal-manifest.json").write_text(json.dumps(record, indent=2) + "\n")
     print("Exported", len(routes), "routes; withdrew", totals["captioned_placements"],
@@ -322,13 +323,14 @@ def main():
     ap.add_argument("--destination", type=Path, default=Path("dist-public"))
     ap.add_argument("--evidence", type=Path, default=Path("qa-text-only"))
     ap.add_argument("--verify", action="store_true")
+    ap.add_argument("--expected-codices", type=int, choices=[498, 502, 506, 509], default=498)
     args = ap.parse_args()
     if args.verify:
-        result = check_public(args.destination)
+        result = check_public(args.destination, args.expected_codices)
         (args.evidence / "public-validation.json").write_text(json.dumps(result, indent=2) + "\n")
         print(result)
     else:
-        export(args.source, args.destination, args.evidence)
+        export(args.source, args.destination, args.evidence, args.expected_codices)
 
 
 if __name__ == "__main__":
