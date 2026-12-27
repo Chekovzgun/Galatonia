@@ -17,6 +17,8 @@ related:
   - loretician-territorial-domains
   - imperial-subjecthood-in-loreticia
   - civil-and-professional-life-in-loreticia
+  - loretician-economic-governance
+  - loretician-commerce-and-labour
 ---
 **Loretician imperial law and courts** constitute the legal framework of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Common imperial civil law applies throughout the Empire, while territorial administration differs between the hereditary Noble Domains and directly administered Imperial Domains.
 
@@ -46,3 +48,6 @@ Central review preserves the authority of imperial law across both forms of doma
 ## Law and civil society
 
 Legal standing supports commercial activity, professional participation and the exercise of recognised civil rights. In [civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/), acquired property and professional appointments remain distinct from inherited aristocratic authority. The operation of imperial law therefore encompasses subjects whose social position and responsibilities differ without equating their hereditary privileges.
+
+
+The framework of [Loretician economic governance](/Galatonia/articles/loretician-economic-governance/) and [commerce and labour](/Galatonia/articles/loretician-commerce-and-labour/) relies on common civil and contractual law across territorial domains rather than separate sovereign commercial jurisdictions.

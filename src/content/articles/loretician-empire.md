@@ -69,6 +69,9 @@ related:
   - imperial-subjecthood-in-loreticia
   - loretician-imperial-law-and-courts
   - civil-and-professional-life-in-loreticia
+  - loretician-economic-governance
+  - loretician-commerce-and-labour
+  - loretician-magical-industrial-production
 ---
 The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.
 
@@ -149,6 +152,8 @@ Lumos communities contribute to Loretician technological development without con
 ## Magic and industry
 
 The defining characteristic of Loretician technological development is the integration of magical disciplines into industrial and military applications.
+
+[Loretician economic governance](/Galatonia/articles/loretician-economic-governance/) combines imperial coordination, aristocratic estate interests and private enterprise. [Commerce and labour](/Galatonia/articles/loretician-commerce-and-labour/) draw on the recognised civil and professional standing of imperial subjects, while [magical-industrial production](/Galatonia/articles/loretician-magical-industrial-production/) combines Elven magical expertise with Lumos engineering and selective foreign technical exchange.
 
 Rather than abandoning magic following the introduction of gunpowder, Loretician engineers developed technologies that combined conventional mechanisms with magical effects.
 

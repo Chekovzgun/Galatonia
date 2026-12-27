@@ -19,6 +19,7 @@ related:
   - loretician-territorial-domains
   - loretician-imperial-law-and-courts
   - civil-and-professional-life-in-loreticia
+  - loretician-economic-governance
 ---
 The **Loretician Imperial Chancery** is the permanent central civilian administration of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Responsible to the [Imperial Matriarch](/Galatonia/articles/imperial-matriarch-of-loreticia/), it administers imperial affairs and implements authorised policy throughout the Empire.
 
@@ -45,6 +46,8 @@ Professional appointments are open to qualified imperial subjects, including the
 The Chancery's implementation of [imperial law](/Galatonia/articles/loretician-imperial-law-and-courts/) and maintenance of official records support a common civil framework across the Empire. Its appointments form part of [civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/); administrative responsibilities remain distinct from the adjudication of civil disputes.
 
 The Empire's development of magical engineering, scientific expertise and industrial commerce has increased the importance of specialised knowledge within public administration.
+
+Within [Loretician economic governance](/Galatonia/articles/loretician-economic-governance/), the Chancery administers imperial revenue, public infrastructure and commercial regulations, coordinating authorised industrial commissions without assuming control of every enterprise.
 
 ## Institutional relationships
 

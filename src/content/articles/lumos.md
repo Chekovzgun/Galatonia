@@ -29,6 +29,8 @@ related:
   - loretician-aristocracy
   - imperial-subjecthood-in-loreticia
   - civil-and-professional-life-in-loreticia
+  - loretician-commerce-and-labour
+  - loretician-magical-industrial-production
 ---
 The **Lumos** are one of the three principal Human ethnocultural groups. Their identity developed in the northern regions following the Amalgamation and is associated with technological ingenuity, worship of Gorgos and integration into Loretician civilisation.
 
@@ -75,6 +77,8 @@ Lumos engineers and inventors are particularly associated with improving existin
 During the Age of Catastrophe, Lumos engineers associated with the Lorelei Conclaves interacted with Gnomish engineers during the [construction of the Great Wall](/Galatonia/history/#event-058), as part of the allied effort against the Demons. Cooperation was sometimes strained.
 
 These contributions form part of Loretician industrial history.
+
+Lumos entrepreneurs and professionals participate in [Loretician commerce and labour](/Galatonia/articles/loretician-commerce-and-labour/) as imperial subjects. Their engineering and practical invention complement Elven magical expertise within [Loretician magical-industrial production](/Galatonia/articles/loretician-magical-industrial-production/).
 
 ## Political identity
 

@@ -30,6 +30,7 @@ related:
   - archonian-industrial-production-and-research
   - the-mechanised-arms-race
   - continental-industrial-interdependence
+  - loretician-magical-industrial-production
 ---
 **Industrial development and technical exchange** describe the historical transformation of production and engineering in the Known World through the recovery of ancestral knowledge, mechanisation, professional cooperation and the exchange of technologies between civilisations.
 
@@ -80,6 +81,8 @@ During the [expansion of technical exchange](/Galatonia/history/#event-128) betw
 | Human engineering | Participation in multiracial projects and the adaptation of inherited and acquired technologies within varied political communities. |
 
 These contributions are not exclusive national monopolies. Cooperation, independent development and technological adaptation coexist across distinct industrial traditions.
+
+[Loretician magical-industrial production](/Galatonia/articles/loretician-magical-industrial-production/) illustrates how Elven magical expertise and Lumos engineering developed through local practice and selective technical exchange with other civilisations while retaining a distinct industrial tradition.
 
 ## Gunpowder and industrial demand
 

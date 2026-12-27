@@ -17,6 +17,7 @@ related:
   - lumos
   - imperial-subjecthood-in-loreticia
   - loretician-imperial-law-and-courts
+  - loretician-commerce-and-labour
 ---
 **Civil and professional life in Loreticia** encompasses the activities through which imperial subjects acquire standing by education, commercial enterprise, magical practice and public service. Within the predominantly Elven [Loretician Empire](/Galatonia/articles/loretician-empire/), professional accomplishment exists alongside inherited aristocratic privilege.
 
@@ -35,6 +36,8 @@ The contribution of Lumos engineers and inventors complements the Elven magical 
 Imperial subjects possess recognised rights to private property and commerce. Merchants and other professionals may acquire wealth and standing through their activities. [Imperial law and courts](/Galatonia/articles/loretician-imperial-law-and-courts/) provide the common legal framework governing civil and contractual affairs in both Noble and Imperial Domains.
 
 Private property and commercial accomplishment remain distinct from the jurisdiction and hereditary titles of the [aristocracy](/Galatonia/articles/loretician-aristocracy/).
+
+Within [Loretician commerce and labour](/Galatonia/articles/loretician-commerce-and-labour/), enterprise and professional employment offer avenues to acquired wealth and influence alongside inherited aristocratic standing.
 
 ## Appointed public service
 

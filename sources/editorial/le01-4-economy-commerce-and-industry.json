@@ -1,0 +1,278 @@
+{
+  "stage": "LE01.4 — Economy, Commerce and Magical-Industrial Development",
+  "option": "C — mixed imperial economy with aristocratic estates, private enterprise and strategic imperial coordination",
+  "status": "canonised in development; acceptance requires exact-head CI and rendered evidence",
+  "authorDecisions": {
+    "approval": "Author said Go after the consolidated Option C proposal.",
+    "governance": "Imperial Chancery administers imperial revenue, regulation and infrastructure; noble houses retain authorised territorial revenues and economic interests; private enterprises operate under common civil law; strategic industrial commissions coexist with private enterprise.",
+    "commerce": "Elven and Lumos imperial subjects participate in commercial and professional activity; acquired wealth or professional influence does not automatically confer hereditary aristocratic privileges.",
+    "industry": "Integration of Elven magical expertise and Lumos engineering with selective Gnomish technical exchange and Dwarven metallurgical expertise; established technological limitations unchanged."
+  },
+  "baseline": {
+    "commit": "1ec31d858e2a75e9ff8e9f4dfd43580a4fecf5f6",
+    "tree": "e0b181ae6411866c3726a6331d8505a3eb319053",
+    "ci": 538,
+    "acceptanceComment": 8126034664,
+    "production": "76e4e9df626ddb29406bd4154b802deb8c444e4d",
+    "acceptedCodices": 509,
+    "acceptedRoutes": 521
+  },
+  "historicalAnchors": [
+    {
+      "date": "25–5 B.A.",
+      "event": "event-058",
+      "fact": "Construction of the Great Wall involved multiracial cooperation, including Lumos and Gnomish engineers and Dwarven metallurgy."
+    },
+    {
+      "date": "567 A.Di.",
+      "event": "event-092",
+      "fact": "Imperial foundation."
+    },
+    {
+      "date": "1041–1080 A.Di.",
+      "event": "event-128",
+      "fact": "Expansion of technical exchange among Gnomish, Dwarven and Elven engineering traditions."
+    }
+  ],
+  "deferred": [
+    "Named manufacturers and commercial enterprises",
+    "Currency, banking institutions, tax rates, production statistics and trade volumes",
+    "Detailed labour law and trade agreements",
+    "Named industrial centres, domain boundaries and transport routes",
+    "Artwork and heraldry"
+  ],
+  "newArticles": [
+    {
+      "id": "loretician-economic-governance",
+      "related": [
+        "loretician-empire",
+        "loretician-imperial-chancery",
+        "loretician-territorial-domains",
+        "loretician-imperial-law-and-courts",
+        "loretician-commerce-and-labour",
+        "loretician-magical-industrial-production"
+      ],
+      "renderedPhrases": [
+        "mixed imperial economy",
+        "authorised territorial revenues",
+        "commissions strategically important industrial projects",
+        "without administering every enterprise"
+      ],
+      "blob": "6cc53d6a8045414b93bd7d5b1824c66d2b651ba0"
+    },
+    {
+      "id": "loretician-commerce-and-labour",
+      "related": [
+        "loretician-empire",
+        "civil-and-professional-life-in-loreticia",
+        "lumos",
+        "loretician-imperial-law-and-courts",
+        "continental-industrial-interdependence",
+        "loretician-economic-governance",
+        "loretician-magical-industrial-production"
+      ],
+      "renderedPhrases": [
+        "commercial and professional participation",
+        "private commercial activity",
+        "Commercial success may provide considerable wealth",
+        "does not automatically confer hereditary titles"
+      ],
+      "blob": "c8a3ff93a58f4d21edbf5ccee2e12c5e00a96ee0"
+    },
+    {
+      "id": "loretician-magical-industrial-production",
+      "related": [
+        "loretician-empire",
+        "industrial-development-and-technical-exchange",
+        "continental-industrial-interdependence",
+        "mana-density-mapping",
+        "lumos",
+        "loretician-economic-governance",
+        "loretician-commerce-and-labour"
+      ],
+      "renderedPhrases": [
+        "Elven magical expertise and Lumos engineering ingenuity",
+        "Formulaic Magic collects",
+        "Aux Computer interprets",
+        "Dwarven metallurgical expertise",
+        "selective technological exchange"
+      ],
+      "blob": "18ac11b6fa0e931e73accf291a97b87f3acfcfba"
+    }
+  ],
+  "revisions": [
+    {
+      "id": "loretician-empire",
+      "related": [
+        "loretician-economic-governance",
+        "loretician-commerce-and-labour",
+        "loretician-magical-industrial-production"
+      ],
+      "anchor": "The defining characteristic of Loretician technological development is the integration of magical disciplines into industrial and military applications.",
+      "insertion": "[Loretician economic governance](/Galatonia/articles/loretician-economic-governance/) combines imperial coordination, aristocratic estate interests and private enterprise. [Commerce and labour](/Galatonia/articles/loretician-commerce-and-labour/) draw on the recognised civil and professional standing of imperial subjects, while [magical-industrial production](/Galatonia/articles/loretician-magical-industrial-production/) combines Elven magical expertise with Lumos engineering and selective foreign technical exchange.",
+      "renderedPhrases": [
+        "imperial coordination, aristocratic estate interests and private enterprise",
+        "selective foreign technical exchange"
+      ],
+      "beforeBlob": "1023e1fc146ef8acab08fa029e98e533f55d5762",
+      "blob": "a8ded7c9060d7aa52fa97c6bfa70ddc3ba45b739"
+    },
+    {
+      "id": "loretician-imperial-chancery",
+      "related": [
+        "loretician-economic-governance"
+      ],
+      "anchor": "The Empire's development of magical engineering, scientific expertise and industrial commerce has increased the importance of specialised knowledge within public administration.",
+      "insertion": "Within [Loretician economic governance](/Galatonia/articles/loretician-economic-governance/), the Chancery administers imperial revenue, public infrastructure and commercial regulations, coordinating authorised industrial commissions without assuming control of every enterprise.",
+      "renderedPhrases": [
+        "coordinating authorised industrial commissions",
+        "without assuming control of every enterprise"
+      ],
+      "beforeBlob": "8eec2d666c27ddbc99d26e8c7adf40293323e441",
+      "blob": "c5276d3b007527eeeead3458e545f546b2072226"
+    },
+    {
+      "id": "loretician-territorial-domains",
+      "related": [
+        "loretician-economic-governance"
+      ],
+      "anchor": "Noble Domains remain territories of the Empire; their hereditary administration does not make them independent states. Private estates and property are distinct from the jurisdiction exercised by a recognised territorial authority.",
+      "insertion": "The system of [imperial economic governance](/Galatonia/articles/loretician-economic-governance/) distinguishes authorised territorial revenues and estate interests from private enterprise operating under imperial law in both types of domain.",
+      "renderedPhrases": [
+        "distinguishes authorised territorial revenues and estate interests",
+        "private enterprise operating under imperial law"
+      ],
+      "beforeBlob": "cf1d983ee8656a1121e6c33427ef0030c5016c8d",
+      "blob": "adc0a75617260c5c16e63bb78d4fa13446478901"
+    },
+    {
+      "id": "civil-and-professional-life-in-loreticia",
+      "related": [
+        "loretician-commerce-and-labour"
+      ],
+      "anchor": "Private property and commercial accomplishment remain distinct from the jurisdiction and hereditary titles of the [aristocracy](/Galatonia/articles/loretician-aristocracy/).",
+      "insertion": "Within [Loretician commerce and labour](/Galatonia/articles/loretician-commerce-and-labour/), enterprise and professional employment offer avenues to acquired wealth and influence alongside inherited aristocratic standing.",
+      "renderedPhrases": [
+        "enterprise and professional employment",
+        "acquired wealth and influence"
+      ],
+      "beforeBlob": "bbae667da626553119307669e048d86a24740c76",
+      "blob": "95540479faf3a739d07f10f03ebbabfad81fd2c4"
+    },
+    {
+      "id": "lumos",
+      "related": [
+        "loretician-commerce-and-labour",
+        "loretician-magical-industrial-production"
+      ],
+      "anchor": "These contributions form part of Loretician industrial history.",
+      "insertion": "Lumos entrepreneurs and professionals participate in [Loretician commerce and labour](/Galatonia/articles/loretician-commerce-and-labour/) as imperial subjects. Their engineering and practical invention complement Elven magical expertise within [Loretician magical-industrial production](/Galatonia/articles/loretician-magical-industrial-production/).",
+      "renderedPhrases": [
+        "Lumos entrepreneurs and professionals",
+        "complement Elven magical expertise"
+      ],
+      "beforeBlob": "3f7ceaf6cced9e061f7ac420d52290067b8bb656",
+      "blob": "a24fc31bd6c67d9443df8df0006ef44a1d8c615a"
+    },
+    {
+      "id": "industrial-development-and-technical-exchange",
+      "related": [
+        "loretician-magical-industrial-production"
+      ],
+      "anchor": "These contributions are not exclusive national monopolies. Cooperation, independent development and technological adaptation coexist across distinct industrial traditions.",
+      "insertion": "[Loretician magical-industrial production](/Galatonia/articles/loretician-magical-industrial-production/) illustrates how Elven magical expertise and Lumos engineering developed through local practice and selective technical exchange with other civilisations while retaining a distinct industrial tradition.",
+      "renderedPhrases": [
+        "local practice and selective technical exchange",
+        "retaining a distinct industrial tradition"
+      ],
+      "beforeBlob": "bd122af012f4604d3b23aac84fa6b03ce735a477",
+      "blob": "34830c0c74958009109d1ccab1efe179dfa6e15c"
+    },
+    {
+      "id": "continental-industrial-interdependence",
+      "related": [
+        "loretician-commerce-and-labour",
+        "loretician-magical-industrial-production"
+      ],
+      "anchor": "Commercial interdependence does not constitute political integration or an unconditional defence obligation. Specialised industries benefit from exchange even as [The Intensification of Strategic Competition](/Galatonia/articles/intensification-of-strategic-competition/) influences investment and diplomacy. See [The Uneasy Peace](/Galatonia/articles/the-uneasy-peace/) and [The Known World in 1762 A.Di.](/Galatonia/articles/galatonia-in-1762/).\n",
+      "insertion": "[Loretician commerce and labour](/Galatonia/articles/loretician-commerce-and-labour/) participate in this wider exchange, while [Loretician magical-industrial production](/Galatonia/articles/loretician-magical-industrial-production/) draws on Gnomish technical contributions and Dwarven metallurgy alongside its own engineering traditions.",
+      "renderedPhrases": [
+        "draws on Gnomish technical contributions and Dwarven metallurgy",
+        "alongside its own engineering traditions"
+      ],
+      "beforeBlob": "cfdadfb997754801c8aa8d8d2435a230b89fc9de",
+      "blob": "6d18bde1ad97a60003e78765d461c3ce133cb4d3"
+    },
+    {
+      "id": "mana-density-mapping",
+      "related": [
+        "loretician-magical-industrial-production"
+      ],
+      "anchor": "The magical field collects the information. Information processing is a separate function performed by the [Aux Computer](/Galatonia/articles/aux-computer/), which interprets and filters the data into readable information.",
+      "insertion": "The surveying application exemplifies [Loretician magical-industrial production](/Galatonia/articles/loretician-magical-industrial-production/), in which specialised magical practice and acquired computing technology perform complementary functions.",
+      "renderedPhrases": [
+        "specialised magical practice",
+        "acquired computing technology perform complementary functions"
+      ],
+      "beforeBlob": "910d24a8ca859c437df0161b7ef373874f860068",
+      "blob": "9dc7543a5b5469102277e9e231a8d0057f4d811e"
+    },
+    {
+      "id": "loretician-imperial-law-and-courts",
+      "related": [
+        "loretician-economic-governance",
+        "loretician-commerce-and-labour"
+      ],
+      "anchor": "Legal standing supports commercial activity, professional participation and the exercise of recognised civil rights. In [civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/), acquired property and professional appointments remain distinct from inherited aristocratic authority. The operation of imperial law therefore encompasses subjects whose social position and responsibilities differ without equating their hereditary privileges.\n",
+      "insertion": "The framework of [Loretician economic governance](/Galatonia/articles/loretician-economic-governance/) and [commerce and labour](/Galatonia/articles/loretician-commerce-and-labour/) relies on common civil and contractual law across territorial domains rather than separate sovereign commercial jurisdictions.",
+      "renderedPhrases": [
+        "common civil and contractual law across territorial domains",
+        "separate sovereign commercial jurisdictions"
+      ],
+      "beforeBlob": "eba0e6ed029e20b2125abc2c2e8b7dc50dfcfc7d",
+      "blob": "de9ee3b3bff3663bfea71d9f262a7e0189225d1e"
+    }
+  ],
+  "publication": {
+    "codices": 512,
+    "routes": 524,
+    "visualAssets": 0,
+    "dataCharts": 1,
+    "archivalVisualPlacements": 148
+  },
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-le01-4-rendered.py",
+    "scripts/check-le01-4-scope.mjs",
+    "scripts/check-text-only-browser.mjs",
+    "scripts/export-text-only.py",
+    "sources/editorial/le01-4-economy-commerce-and-industry.json",
+    "src/content/articles/civil-and-professional-life-in-loreticia.md",
+    "src/content/articles/continental-industrial-interdependence.md",
+    "src/content/articles/industrial-development-and-technical-exchange.md",
+    "src/content/articles/loretician-commerce-and-labour.md",
+    "src/content/articles/loretician-economic-governance.md",
+    "src/content/articles/loretician-empire.md",
+    "src/content/articles/loretician-imperial-chancery.md",
+    "src/content/articles/loretician-imperial-law-and-courts.md",
+    "src/content/articles/loretician-magical-industrial-production.md",
+    "src/content/articles/loretician-territorial-domains.md",
+    "src/content/articles/lumos.md",
+    "src/content/articles/mana-density-mapping.md"
+  ],
+  "implementationBlobs": {
+    ".github/workflows/pages.yml": "01122631d4aa75e9c92e4cce71dee6e6686afd91",
+    "scripts/check-text-only-browser.mjs": "3470064b80e43fa6e2703504756d3a9569350718",
+    "scripts/export-text-only.py": "5b253daff758b9541f6a755372d72d3ab3df1961",
+    "scripts/check-le01-4-rendered.py": "81c04d789ab5d7d4393cc45d107af741ec996499",
+    "scripts/check-le01-4-scope.mjs": "38ade8a1b7f4eeadcd148868b67f6fe3124bc7b9"
+  },
+  "release": {
+    "requiresExactHeadCI": true,
+    "requiresRenderedAcceptance": true,
+    "requiresSeparateAuthorReleaseApproval": true,
+    "productionUnchanged": true,
+    "artworkDeferred": true,
+    "AS10": "closed"
+  }
+}
