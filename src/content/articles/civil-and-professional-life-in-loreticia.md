@@ -18,12 +18,16 @@ related:
   - imperial-subjecthood-in-loreticia
   - loretician-imperial-law-and-courts
   - loretician-commerce-and-labour
+  - loretician-education-and-scholarly-life
+  - loretician-magical-professions-and-institutions
 ---
 **Civil and professional life in Loreticia** encompasses the activities through which imperial subjects acquire standing by education, commercial enterprise, magical practice and public service. Within the predominantly Elven [Loretician Empire](/Galatonia/articles/loretician-empire/), professional accomplishment exists alongside inherited aristocratic privilege.
 
 ## Education and professional achievement
 
 Education and professional qualifications provide recognised avenues of advancement. Mages are respected within Loretician society for their capabilities, while engineers, scholars, merchants and administrators derive standing from their work and experience. Professional honours recognise acquired distinction; they are not of themselves hereditary titles.
+
+[Education and scholarly life](/Galatonia/articles/loretician-education-and-scholarly-life/) encompass imperial, aristocratic and independent institutions, including professional apprenticeships. The prestige associated with [magical professions](/Galatonia/articles/loretician-magical-professions-and-institutions/) is distinct from hereditary authority and from membership of the military Mage Corps.
 
 ## Lumos participation
 

@@ -22,10 +22,14 @@ related:
   - ka48-rudmig
   - loretician-magical-ammunition
   - loretician-military-detection-systems
+  - loretician-education-and-scholarly-life
+  - loretician-magical-professions-and-institutions
 ---
 **Formulaic Magic** is one of the four magical disciplines of the Known World. Developed after the Amalgamation, it quantifies the world into mathematical equations that practitioners can edit to produce desired outcomes.
 
 Rather than relying upon internal mana as the direct fuel for an effect, as in Incantation Magic, a formulaic mage uses personal mana to interact with and manipulate surrounding mana. The discipline requires precise control of mana and an advanced understanding of mathematics.
+
+Within [Loretician education and scholarly life](/Galatonia/articles/loretician-education-and-scholarly-life/), advanced mathematical study supports the work of [magical professions](/Galatonia/articles/loretician-magical-professions-and-institutions/). The institutional setting does not alter the discipline's requirements for precision, knowledge and personal mana.
 
 ## Fundamental principles
 

@@ -72,6 +72,9 @@ related:
   - loretician-economic-governance
   - loretician-commerce-and-labour
   - loretician-magical-industrial-production
+  - loretician-education-and-scholarly-life
+  - loretician-magical-professions-and-institutions
+  - religious-life-in-loreticia
 ---
 The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.
 
@@ -130,6 +133,8 @@ The Loretician Empire possesses a predominantly Elven population and a comparati
 Incantation Magic occupies an important position within Loretician civilisation, particularly in its military and technological institutions.
 
 Mages are highly respected for their capabilities and contributions to society.
+
+[Loretician education and scholarly life](/Galatonia/articles/loretician-education-and-scholarly-life/) is sustained through imperial-supported institutions, noble patronage and independent professional education. [Magical professions](/Galatonia/articles/loretician-magical-professions-and-institutions/) provide acquired prestige distinct from hereditary authority, while [religious life](/Galatonia/articles/religious-life-in-loreticia/) encompasses World Tree reverence and Gorgonian worship without compulsory imperial adherence to either tradition.
 
 ### Lumos
 

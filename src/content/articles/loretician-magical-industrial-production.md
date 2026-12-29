@@ -17,6 +17,8 @@ related:
   - lumos
   - loretician-economic-governance
   - loretician-commerce-and-labour
+  - loretician-education-and-scholarly-life
+  - loretician-magical-professions-and-institutions
 ---
 **Loretician magical-industrial production** is distinguished by the integration of Elven magical expertise and Lumos engineering ingenuity within the [Loretician Empire](/Galatonia/articles/loretician-empire/). Magical disciplines complement practical engineering rather than displacing conventional manufacturing. Civilian applications and imperial industrial requirements draw upon this combination of professional traditions.
 
@@ -29,6 +31,8 @@ The wider [expansion of industrial development and technical exchange](/Galatoni
 ## Magical and practical expertise
 
 Loretician magical engineering draws on Incantation, Formulaic and Inked Magic in established applications, alongside conventional mechanisms. The [Lumos](/Galatonia/articles/lumos/) are associated with practical invention and the improvement of existing technologies. Cooperation connects magical specialists, engineers and manufacturers without making either ethnocultural identity a universal professional qualification.
+
+[Loretician education and scholarly life](/Galatonia/articles/loretician-education-and-scholarly-life/) provides the educational context for such expertise, while [magical professions and institutions](/Galatonia/articles/loretician-magical-professions-and-institutions/) supply civilian magical specialists distinct from military service.
 
 ## Civilian applications
 

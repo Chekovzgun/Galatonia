@@ -19,6 +19,7 @@ related:
   - master-historical-chronology
   - human-historical-chronology
   - faith-magic
+  - religious-life-in-loreticia
 ---
 **Gorgos** is the God of Innovation associated with the religious traditions of the [Lumos](/Galatonia/articles/lumos/). Worship of Gorgos recognises machinery and magic as two aspects of Innovation, rather than opposing means of understanding or changing the world.
 
@@ -35,6 +36,8 @@ These dates establish the historical consolidation of the religious identity, no
 ## Innovation as a religious principle
 
 The Gorgonian faith considers machinery and magic to be two aspects of Innovation. Technological development is consequently compatible with the religious traditions of the Lumos; magical and mechanical approaches are not treated as inherently contradictory.
+
+As part of [religious life in Loreticia](/Galatonia/articles/religious-life-in-loreticia/), Gorgonian worship coexists with World Tree reverence. The recognised practice of this faith does not establish compulsory adherence for imperial subjects.
 
 Lumos culture places considerable importance on intellectual development, ingenuity and practical problem-solving. These characteristics provide the cultural context for devotion to Gorgos.
 

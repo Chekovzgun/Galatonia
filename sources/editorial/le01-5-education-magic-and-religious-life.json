@@ -1,0 +1,281 @@
+{
+  "stage": "LE01.5 — Education, Magical Professions and Religious Life",
+  "option": "C — plural educational, professional and religious institutions",
+  "status": "canonised in development; acceptance requires exact-head CI and rendered evidence",
+  "authorDecisions": {
+    "approval": "Author said Go after consolidated Option C proposal.",
+    "education": "Imperial-supported specialist institutions, noble patronage and independent education and apprenticeships coexist; qualified Lumos may study and advance.",
+    "professional": "Professional magical expertise does not confer hereditary aristocratic authority; civilian professions and military Mage Corps are distinct. Preserve four disciplines and ancestral druidic traditions.",
+    "religion": "World Tree reverence and Gorgonian spiritual life coexist; neither is compulsory."
+  },
+  "baseline": {
+    "commit": "a255efa7dc9e3e1846f18bd4a5425d7191ea4c95",
+    "tree": "090e1d3acdcc9924280a9c294101f024a43a86d8",
+    "ci": 539,
+    "acceptanceComment": 8137498436,
+    "production": "76e4e9df626ddb29406bd4154b802deb8c444e4d",
+    "acceptedCodices": 512,
+    "acceptedRoutes": 524
+  },
+  "deferred": [
+    "Named schools, founding dates, formal qualifications, religious hierarchies, artwork"
+  ],
+  "newArticles": [
+    {
+      "id": "loretician-education-and-scholarly-life",
+      "section": "organisations",
+      "related": [
+        "loretician-empire",
+        "civil-and-professional-life-in-loreticia",
+        "loretician-magical-industrial-production",
+        "lumos",
+        "formulaic-magic",
+        "loretician-magical-professions-and-institutions",
+        "religious-life-in-loreticia"
+      ],
+      "renderedPhrases": [
+        "imperial-supported, aristocratically patronised and independent institutions",
+        "public administration and technical service",
+        "Independent institutions and apprenticeships",
+        "Qualified Lumos subjects"
+      ],
+      "blob": "94e24ed9cc9ae37728d9b1d9be8b161dcdfa750a"
+    },
+    {
+      "id": "loretician-magical-professions-and-institutions",
+      "section": "organisations",
+      "related": [
+        "loretician-empire",
+        "civil-and-professional-life-in-loreticia",
+        "loretician-magical-industrial-production",
+        "elves",
+        "high-elves",
+        "formulaic-magic",
+        "loretician-military-institutions",
+        "loretician-education-and-scholarly-life",
+        "religious-life-in-loreticia"
+      ],
+      "renderedPhrases": [
+        "prestigious position within Loretician society",
+        "does not automatically confer hereditary authority",
+        "Civilian magical professions remain distinct from military service",
+        "Gnomish-derived technology"
+      ],
+      "blob": "a7ed0a00fca43abaf40c9e297a7895cba89fa7fa"
+    },
+    {
+      "id": "religious-life-in-loreticia",
+      "section": "religion",
+      "related": [
+        "loretician-empire",
+        "lumos",
+        "elves",
+        "high-elves",
+        "world-tree-worship",
+        "gorgonian-faith",
+        "loretician-education-and-scholarly-life",
+        "loretician-magical-professions-and-institutions"
+      ],
+      "renderedPhrases": [
+        "World Tree reverence and Gorgonian worship coexist",
+        "Neither tradition constitutes a compulsory imperial religion",
+        "machinery and magic as complementary expressions of innovation",
+        "custodianship is distinct from spiritual reverence"
+      ],
+      "blob": "c12d3e05568fcb8791f04135fc1d5460d82198e9"
+    }
+  ],
+  "revisions": [
+    {
+      "id": "loretician-empire",
+      "related": [
+        "loretician-education-and-scholarly-life",
+        "loretician-magical-professions-and-institutions",
+        "religious-life-in-loreticia"
+      ],
+      "anchor": "Mages are highly respected for their capabilities and contributions to society.",
+      "insertion": "[Loretician education and scholarly life](/Galatonia/articles/loretician-education-and-scholarly-life/) is sustained through imperial-supported institutions, noble patronage and independent professional education. [Magical professions](/Galatonia/articles/loretician-magical-professions-and-institutions/) provide acquired prestige distinct from hereditary authority, while [religious life](/Galatonia/articles/religious-life-in-loreticia/) encompasses World Tree reverence and Gorgonian worship without compulsory imperial adherence to either tradition.",
+      "renderedPhrases": [
+        "imperial-supported institutions, noble patronage and independent professional education",
+        "without compulsory imperial adherence to either tradition"
+      ],
+      "beforeBlob": "a8ded7c9060d7aa52fa97c6bfa70ddc3ba45b739",
+      "blob": "dcb14b0dfd8294fa344f521b562eb151d294ae99"
+    },
+    {
+      "id": "civil-and-professional-life-in-loreticia",
+      "related": [
+        "loretician-education-and-scholarly-life",
+        "loretician-magical-professions-and-institutions"
+      ],
+      "anchor": "Education and professional qualifications provide recognised avenues of advancement. Mages are respected within Loretician society for their capabilities, while engineers, scholars, merchants and administrators derive standing from their work and experience. Professional honours recognise acquired distinction; they are not of themselves hereditary titles.",
+      "insertion": "[Education and scholarly life](/Galatonia/articles/loretician-education-and-scholarly-life/) encompass imperial, aristocratic and independent institutions, including professional apprenticeships. The prestige associated with [magical professions](/Galatonia/articles/loretician-magical-professions-and-institutions/) is distinct from hereditary authority and from membership of the military Mage Corps.",
+      "renderedPhrases": [
+        "imperial, aristocratic and independent institutions",
+        "distinct from hereditary authority and from membership of the military Mage Corps"
+      ],
+      "beforeBlob": "95540479faf3a739d07f10f03ebbabfad81fd2c4",
+      "blob": "d26518d19eda87d188926f14af37d03813404375"
+    },
+    {
+      "id": "loretician-magical-industrial-production",
+      "related": [
+        "loretician-education-and-scholarly-life",
+        "loretician-magical-professions-and-institutions"
+      ],
+      "anchor": "Loretician magical engineering draws on Incantation, Formulaic and Inked Magic in established applications, alongside conventional mechanisms. The [Lumos](/Galatonia/articles/lumos/) are associated with practical invention and the improvement of existing technologies. Cooperation connects magical specialists, engineers and manufacturers without making either ethnocultural identity a universal professional qualification.",
+      "insertion": "[Loretician education and scholarly life](/Galatonia/articles/loretician-education-and-scholarly-life/) provides the educational context for such expertise, while [magical professions and institutions](/Galatonia/articles/loretician-magical-professions-and-institutions/) supply civilian magical specialists distinct from military service.",
+      "renderedPhrases": [
+        "educational context for such expertise",
+        "civilian magical specialists distinct from military service"
+      ],
+      "beforeBlob": "18ac11b6fa0e931e73accf291a97b87f3acfcfba",
+      "blob": "02d05c49b087811eaf90d4ef83e83d038218b8b3"
+    },
+    {
+      "id": "lumos",
+      "related": [
+        "loretician-education-and-scholarly-life",
+        "religious-life-in-loreticia"
+      ],
+      "anchor": "Within the [Loretician Imperial Government](/Galatonia/articles/loretician-imperial-government/), the Lumos are integrated imperial subjects with recognised civil and professional standing. They may own private property, conduct commerce, pursue education and professional qualifications, practise the Gorgonian faith, seek legal remedies and receive professional honours.",
+      "insertion": "Qualified Lumos participate in [Loretician education and scholarly life](/Galatonia/articles/loretician-education-and-scholarly-life/) through imperial-supported, aristocratically patronised and independent institutions. Gorgonian observance forms part of the wider [religious life of Loreticia](/Galatonia/articles/religious-life-in-loreticia/) without being compulsory for imperial subjects.",
+      "renderedPhrases": [
+        "Qualified Lumos participate",
+        "without being compulsory for imperial subjects"
+      ],
+      "beforeBlob": "a24fc31bd6c67d9443df8df0006ef44a1d8c615a",
+      "blob": "0b7390fa7e10cbb9bcba9cd698d245f1ad9be1ed"
+    },
+    {
+      "id": "elves",
+      "related": [
+        "loretician-magical-professions-and-institutions",
+        "religious-life-in-loreticia"
+      ],
+      "anchor": "These historical traditions do not imply that every Elf practises magic or that all Elves possess identical capabilities.",
+      "insertion": "Within [Loretician magical professions and institutions](/Galatonia/articles/loretician-magical-professions-and-institutions/), these ancestral traditions coexist with acquired specialist disciplines. [Religious life in Loreticia](/Galatonia/articles/religious-life-in-loreticia/) likewise distinguishes Elven spiritual traditions from the separate requirements of professional practice.",
+      "renderedPhrases": [
+        "these ancestral traditions coexist with acquired specialist disciplines",
+        "separate requirements of professional practice"
+      ],
+      "beforeBlob": "e5837945805bc292e28c9a26ac10ce5de2b7bead",
+      "blob": "749fe84049d421df6cfc8c4bd5e3cfee2872012e"
+    },
+    {
+      "id": "high-elves",
+      "related": [
+        "loretician-magical-professions-and-institutions",
+        "religious-life-in-loreticia"
+      ],
+      "anchor": "These traditions contrast with the historical emphasis of Century Elves on spoken incantations. These ancestral magical traditions imply neither exclusive abilities nor universal aptitude among individuals.",
+      "insertion": "High Elven druidic heritage forms part of [Loretician magical professions and institutions](/Galatonia/articles/loretician-magical-professions-and-institutions/) and [religious life in Loreticia](/Galatonia/articles/religious-life-in-loreticia/). Spiritual observance is distinct from professional qualification or hereditary political authority.",
+      "renderedPhrases": [
+        "High Elven druidic heritage",
+        "Spiritual observance is distinct from professional qualification or hereditary political authority"
+      ],
+      "beforeBlob": "b5f4544431916ace92892f05da2ab551d72b5dea",
+      "blob": "3de2181f35a3eb708b5c10687e3c818a387f5b07"
+    },
+    {
+      "id": "world-tree-worship",
+      "related": [
+        "religious-life-in-loreticia"
+      ],
+      "anchor": "Druidic magic and religious worship are related cultural traditions. The magical effects of druidic rites are distinct from the religious significance of those ceremonies.",
+      "insertion": "Within [religious life in Loreticia](/Galatonia/articles/religious-life-in-loreticia/), World Tree reverence coexists with Gorgonian worship. Neither tradition constitutes a compulsory imperial religion.",
+      "renderedPhrases": [
+        "World Tree reverence coexists with Gorgonian worship",
+        "Neither tradition constitutes a compulsory imperial religion"
+      ],
+      "beforeBlob": "ec280ad5cb1a50580f8f1102d84a2931d27fc781",
+      "blob": "af9edba1d5dbd4ecc8dafc2a3d83ac660ab22fab"
+    },
+    {
+      "id": "gorgonian-faith",
+      "related": [
+        "religious-life-in-loreticia"
+      ],
+      "anchor": "The Gorgonian faith considers machinery and magic to be two aspects of Innovation. Technological development is consequently compatible with the religious traditions of the Lumos; magical and mechanical approaches are not treated as inherently contradictory.",
+      "insertion": "As part of [religious life in Loreticia](/Galatonia/articles/religious-life-in-loreticia/), Gorgonian worship coexists with World Tree reverence. The recognised practice of this faith does not establish compulsory adherence for imperial subjects.",
+      "renderedPhrases": [
+        "Gorgonian worship coexists with World Tree reverence",
+        "does not establish compulsory adherence for imperial subjects"
+      ],
+      "beforeBlob": "5e9e6e80bd7f8f824b86b7811f354526945818ec",
+      "blob": "7d70ae5fae5b5fd421be9eea79d55442ed065207"
+    },
+    {
+      "id": "formulaic-magic",
+      "related": [
+        "loretician-education-and-scholarly-life",
+        "loretician-magical-professions-and-institutions"
+      ],
+      "anchor": "Rather than relying upon internal mana as the direct fuel for an effect, as in Incantation Magic, a formulaic mage uses personal mana to interact with and manipulate surrounding mana. The discipline requires precise control of mana and an advanced understanding of mathematics.",
+      "insertion": "Within [Loretician education and scholarly life](/Galatonia/articles/loretician-education-and-scholarly-life/), advanced mathematical study supports the work of [magical professions](/Galatonia/articles/loretician-magical-professions-and-institutions/). The institutional setting does not alter the discipline's requirements for precision, knowledge and personal mana.",
+      "renderedPhrases": [
+        "advanced mathematical study supports the work",
+        "requirements for precision, knowledge and personal mana"
+      ],
+      "beforeBlob": "79dbb077743e98db833d217f4678a2995908b0e6",
+      "blob": "0699cd65ddd17a2fdae6d6c39d8d1ebffd691ff3"
+    },
+    {
+      "id": "loretician-military-institutions",
+      "related": [
+        "loretician-magical-professions-and-institutions"
+      ],
+      "anchor": "The Empire is a predominantly Elven civilisation in which mages are highly respected. Its military development reflects the continued importance of magic as conventional industrial technology developed.",
+      "insertion": "Civilian [Loretician magical professions and institutions](/Galatonia/articles/loretician-magical-professions-and-institutions/) have distinct scholarly, industrial and religious contexts. Civilian magical expertise does not itself establish military membership or authority within the Mage Corps.",
+      "renderedPhrases": [
+        "distinct scholarly, industrial and religious contexts",
+        "does not itself establish military membership or authority"
+      ],
+      "beforeBlob": "0e309e7a5c49fbc2e2d8d3732352664f2cddf461",
+      "blob": "acda46fda115f22bdd3ec1efd9cf1f43a108160b"
+    }
+  ],
+  "publication": {
+    "codices": 515,
+    "routes": 527,
+    "visualAssets": 0,
+    "dataCharts": 1,
+    "archivalVisualPlacements": 148
+  },
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-le01-5-rendered.py",
+    "scripts/check-le01-5-scope.mjs",
+    "scripts/check-text-only-browser.mjs",
+    "scripts/export-text-only.py",
+    "sources/editorial/le01-5-education-magic-and-religious-life.json",
+    "src/content/articles/civil-and-professional-life-in-loreticia.md",
+    "src/content/articles/elves.md",
+    "src/content/articles/formulaic-magic.md",
+    "src/content/articles/gorgonian-faith.md",
+    "src/content/articles/high-elves.md",
+    "src/content/articles/loretician-education-and-scholarly-life.md",
+    "src/content/articles/loretician-empire.md",
+    "src/content/articles/loretician-magical-industrial-production.md",
+    "src/content/articles/loretician-magical-professions-and-institutions.md",
+    "src/content/articles/loretician-military-institutions.md",
+    "src/content/articles/lumos.md",
+    "src/content/articles/religious-life-in-loreticia.md",
+    "src/content/articles/world-tree-worship.md"
+  ],
+  "implementationBlobs": {
+    ".github/workflows/pages.yml": "06e9daa50dfdd189e914d3c92bf26d44e6c776b4",
+    "scripts/check-text-only-browser.mjs": "f97348eb4cf656ca5f7c8cea6a3ee7553ad09ade",
+    "scripts/export-text-only.py": "b9c356f9d84f09c45ad5130730e6dd0d85c7ac1d",
+    "scripts/check-le01-5-rendered.py": "bfdfcdca0f74ad5b21aa58e34d981a80fe16412d",
+    "scripts/check-le01-5-scope.mjs": "d5155d54f4f2d4837830b0cf4b108730c4b7b231"
+  },
+  "release": {
+    "requiresExactHeadCI": true,
+    "requiresRenderedAcceptance": true,
+    "requiresSeparateAuthorReleaseApproval": true,
+    "productionUnchanged": true,
+    "artworkDeferred": true,
+    "AS10": "closed"
+  }
+}

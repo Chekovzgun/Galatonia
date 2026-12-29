@@ -25,6 +25,8 @@ related:
   - arkosian-castle-clans
   - imperial-matriarch-of-loreticia
   - loretician-imperial-house
+  - loretician-magical-professions-and-institutions
+  - religious-life-in-loreticia
 ---
 The **High Elves** are the descendants of the Long-Lived Elves, one of the two ancestral Elven populations brought together by the Amalgamation. Their extended lifespans depend upon their connection to the World Tree, distinguishing them from the naturally century-lived Elves despite their shared physical appearance.
 
@@ -53,6 +55,8 @@ Communities cultivate and preserve these branches, making their maintenance esse
 High Elven magical traditions emphasise ceremonial rites associated with nature and life. Their established capabilities include encouraging plant growth, manipulating vegetation and channelling life energy.
 
 These traditions contrast with the historical emphasis of Century Elves on spoken incantations. These ancestral magical traditions imply neither exclusive abilities nor universal aptitude among individuals.
+
+High Elven druidic heritage forms part of [Loretician magical professions and institutions](/Galatonia/articles/loretician-magical-professions-and-institutions/) and [religious life in Loreticia](/Galatonia/articles/religious-life-in-loreticia/). Spiritual observance is distinct from professional qualification or hereditary political authority.
 
 ## Historical and political development
 

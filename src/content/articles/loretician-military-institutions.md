@@ -28,10 +28,13 @@ related:
   - origins-of-continental-armoured-warfare
   - loretician-imperial-government
   - imperial-matriarch-of-loreticia
+  - loretician-magical-professions-and-institutions
 ---
 **Loretician military institutions** comprise the armed organisations of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Their distinctive character arises from the integration of magical specialists and magically enhanced equipment into conventional military formations. The Mage Corps occupies a prominent position within this tradition.
 
 The Empire is a predominantly Elven civilisation in which mages are highly respected. Its military development reflects the continued importance of magic as conventional industrial technology developed.
+
+Civilian [Loretician magical professions and institutions](/Galatonia/articles/loretician-magical-professions-and-institutions/) have distinct scholarly, industrial and religious contexts. Civilian magical expertise does not itself establish military membership or authority within the Mage Corps.
 
 ## Institutional origins
 
