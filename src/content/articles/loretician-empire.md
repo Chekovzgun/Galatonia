@@ -75,6 +75,9 @@ related:
   - loretician-education-and-scholarly-life
   - loretician-magical-professions-and-institutions
   - religious-life-in-loreticia
+  - loretician-imperial-defence-and-command
+  - loretician-mage-corps
+  - loretician-military-service-and-support
 ---
 The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.
 
@@ -233,6 +236,8 @@ Their capabilities provide forms of support that other civilisations may instead
 This institutional integration reflects the respected position of mages within Loretician society.
 
 The artillery corps belongs to the Mage Corps. This distinguishes the corps from an institution concerned only with direct magical support, and does not imply the absence of conventional artillery. See [Loretician military institutions](/Galatonia/articles/loretician-military-institutions/) for the wider institutional arrangements.
+
+The system of [imperial defence and command](/Galatonia/articles/loretician-imperial-defence-and-command/) combines supreme imperial authority, professional military appointments and the historical military influence of noble houses. The [Mage Corps](/Galatonia/articles/loretician-mage-corps/) retains its distinct artillery and magical infantry support responsibilities, while [military service and support](/Galatonia/articles/loretician-military-service-and-support/) encompasses professional participation and industrial sustainment.
 
 ### Firearms and artillery
 

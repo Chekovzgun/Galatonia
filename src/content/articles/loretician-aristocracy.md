@@ -20,6 +20,7 @@ related:
   - imperial-subjecthood-in-loreticia
   - loretician-imperial-law-and-courts
   - civil-and-professional-life-in-loreticia
+  - loretician-imperial-defence-and-command
 ---
 The **Loretician aristocracy** comprises the hereditary noble houses of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Its political standing developed from the martial and matriarchal traditions of the [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/) and the territorial authority retained by powerful houses at the imperial foundation.
 
@@ -32,6 +33,8 @@ The [Lorelei Frontier Campaigns](/Galatonia/history/#event-089) (491–540 A.Di.
 Recognised aristocratic privileges include hereditary titles, estates, territorial administration where granted and participation in aristocratic consultation. A house's title and its particular territorial responsibilities are distinct from the sovereign authority of the [Imperial House](/Galatonia/articles/loretician-imperial-house/).
 
 Territorial privileges carry corresponding obligations to the Empire: allegiance, observance of imperial law, authorised revenue collection, fiscal contribution, public order and protection of communities. Historical military responsibilities are exercised within the imperial order rather than as a separate sovereign power.
+
+Under [imperial defence and command](/Galatonia/articles/loretician-imperial-defence-and-command/), the noble houses retain military influence and historical service traditions alongside professional military appointments. Hereditary privilege does not of itself establish a professional military appointment.
 
 ## Civil and professional distinction
 

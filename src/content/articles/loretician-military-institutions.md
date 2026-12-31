@@ -29,6 +29,9 @@ related:
   - loretician-imperial-government
   - imperial-matriarch-of-loreticia
   - loretician-magical-professions-and-institutions
+  - loretician-imperial-defence-and-command
+  - loretician-mage-corps
+  - loretician-military-service-and-support
 ---
 **Loretician military institutions** comprise the armed organisations of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Their distinctive character arises from the integration of magical specialists and magically enhanced equipment into conventional military formations. The Mage Corps occupies a prominent position within this tradition.
 
@@ -43,6 +46,8 @@ The Empire inherited the martial and territorial traditions of the [Lorelei Conc
 Supreme authority over the imperial military belongs to the [Imperial Matriarch of Loreticia](/Galatonia/articles/imperial-matriarch-of-loreticia/), within the [Loretician Imperial Government](/Galatonia/articles/loretician-imperial-government/). The historical military responsibilities of noble houses coexist with this imperial authority.
 
 The precise contemporary military authority of the noble houses and their relationship to the Mage Corps remain unconfirmed.
+
+The broader system of [imperial defence and command](/Galatonia/articles/loretician-imperial-defence-and-command/) combines professional military appointments with aristocratic service traditions under the supreme authority of the Imperial Matriarch. The [Mage Corps](/Galatonia/articles/loretician-mage-corps/) exercises its military responsibilities within that order. [Military service and support](/Galatonia/articles/loretician-military-service-and-support/) connect the armed institutions with professional participation and industrial sustainment.
 
 ## Mage Corps
 

@@ -26,6 +26,7 @@ related:
   - imperial-subjecthood-in-loreticia
   - loretician-imperial-law-and-courts
   - civil-and-professional-life-in-loreticia
+  - loretician-imperial-defence-and-command
 ---
 The **Loretician Imperial Government** is the constitutional and administrative order of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Sovereignty is vested in the Imperial House and exercised by the [Imperial Matriarch](/Galatonia/articles/imperial-matriarch-of-loreticia/). Hereditary noble authority coexists with permanent central institutions and professional administration.
 
@@ -48,6 +49,8 @@ The industrial development of the Empire enlarged the responsibilities of perman
 | Imperial Domains | Territories directly administered under imperial authority |
 
 The Matriarch promulgates imperial law, appoints senior officials, convenes the Council, conducts external relations and exercises supreme authority over the imperial military. The Council advises the sovereign; the Chancery administers imperial policy.
+
+Within [imperial defence and command](/Galatonia/articles/loretician-imperial-defence-and-command/), the Imperial Council advises on defence affairs without independently exercising military command. Professional military appointments coexist with the hereditary military traditions of the aristocracy.
 
 ## Noble authority and territorial government
 

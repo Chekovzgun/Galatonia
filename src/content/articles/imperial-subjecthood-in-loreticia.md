@@ -16,6 +16,7 @@ related:
   - lumos
   - loretician-imperial-law-and-courts
   - civil-and-professional-life-in-loreticia
+  - loretician-military-service-and-support
 ---
 **Imperial subjecthood in Loreticia** denotes recognised civil and professional standing within the [Loretician Empire](/Galatonia/articles/loretician-empire/). The imperial order incorporates the predominantly Elven population and the [Lumos](/Galatonia/articles/lumos/) Human ethnocultural community. Civil standing is distinct from the hereditary source of sovereign and aristocratic authority.
 
@@ -35,6 +36,8 @@ The integration of Lumos communities into Lorelei society preceded the imperial 
 | Legal remedies | Access to civil legal remedies through imperial courts |
 
 These rights encompass private and commercial affairs as well as participation in [civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/). Religious observance does not constitute a requirement of subjecthood; the association of Gorgonian worship with Lumos culture does not establish an official imperial religion.
+
+Qualified Lumos subjects may contribute to [imperial military service and support](/Galatonia/articles/loretician-military-service-and-support/) through professional, engineering and administrative roles. Such appointments remain distinct from hereditary aristocratic privileges.
 
 ## Imperial law and obligations
 

@@ -19,6 +19,7 @@ related:
   - loretician-military-institutions
   - loretician-education-and-scholarly-life
   - religious-life-in-loreticia
+  - loretician-mage-corps
 ---
 **Loretician magical professions and institutions** encompass the scholarly, civilian and specialist practice of magic within the [Loretician Empire](/Galatonia/articles/loretician-empire/). Mages occupy a prestigious position within Loretician society. Professional distinction reflects aptitude, knowledge and service and does not automatically confer hereditary authority.
 
@@ -47,6 +48,8 @@ Magical specialists contribute to [magical-industrial production](/Galatonia/art
 ## Military distinction
 
 Civilian magical professions remain distinct from military service within the [Mage Corps](/Galatonia/articles/loretician-military-institutions/). The Corps is a military institution under imperial authority. The prestige of civilian practitioners and their role in education or industry do not establish membership in the Corps.
+
+The [Loretician Mage Corps](/Galatonia/articles/loretician-mage-corps/) combines magical infantry support and responsibility for the artillery corps. Professional military appointment and the prestige of civilian magical practice remain distinct, as does hereditary aristocratic authority.
 
 ## Professional and religious standing
 
