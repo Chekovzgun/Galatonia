@@ -20,6 +20,8 @@ related:
   - loretician-commerce-and-labour
   - loretician-education-and-scholarly-life
   - loretician-magical-professions-and-institutions
+  - loretician-settlements-and-urban-life
+  - loretician-regional-identities-and-communities
 ---
 **Civil and professional life in Loreticia** encompasses the activities through which imperial subjects acquire standing by education, commercial enterprise, magical practice and public service. Within the predominantly Elven [Loretician Empire](/Galatonia/articles/loretician-empire/), professional accomplishment exists alongside inherited aristocratic privilege.
 
@@ -34,6 +36,8 @@ Education and professional qualifications provide recognised avenues of advancem
 The [Lumos](/Galatonia/articles/lumos/) retain a distinct ethnocultural identity within the Empire. Their traditions emphasise innovation and the improvement of existing technologies, while Gorgonian religious practice recognises machinery and magic as expressions of innovation.
 
 The contribution of Lumos engineers and inventors complements the Elven magical traditions in the Empire's magical engineering and industrial development. These contributions form part of Loretician civilisation rather than those of a separate sovereign industrial state.
+
+Shared communities in [Loretician settlements and urban life](/Galatonia/articles/loretician-settlements-and-urban-life/) provide a setting for commercial, familial and professional relationships. [Regional and ethnocultural identities](/Galatonia/articles/loretician-regional-identities-and-communities/) coexist with the common civil framework; acquired professional status remains distinct from hereditary privilege.
 
 ## Commerce and private property
 

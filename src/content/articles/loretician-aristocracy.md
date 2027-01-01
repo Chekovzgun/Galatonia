@@ -21,6 +21,8 @@ related:
   - loretician-imperial-law-and-courts
   - civil-and-professional-life-in-loreticia
   - loretician-imperial-defence-and-command
+  - loretician-settlements-and-urban-life
+  - loretician-regional-identities-and-communities
 ---
 The **Loretician aristocracy** comprises the hereditary noble houses of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Its political standing developed from the martial and matriarchal traditions of the [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/) and the territorial authority retained by powerful houses at the imperial foundation.
 
@@ -39,6 +41,8 @@ Under [imperial defence and command](/Galatonia/articles/loretician-imperial-def
 ## Civil and professional distinction
 
 Hereditary privilege remains distinct from private property, professional achievement and public service. A prosperous merchant, accomplished mage or senior administrator may exercise considerable influence through an appointed position without acquiring hereditary territorial authority.
+
+Aristocratic estates figure prominently in [settlement and urban life](/Galatonia/articles/loretician-settlements-and-urban-life/) as centres of residence, employment and patronage. Historical attachment to a house is one element of [Loretician regional identities and communities](/Galatonia/articles/loretician-regional-identities-and-communities/), distinct from the hereditary titles and public authority of the house itself.
 
 The [Lumos](/Galatonia/articles/lumos/) possess recognised civil and professional rights within Loretician society, including property, commerce, education, religious practice, legal remedies and qualified public service. These rights do not constitute equal hereditary aristocratic privileges. The distinction concerns the constitutional source of authority, rather than the absence of professional standing.
 

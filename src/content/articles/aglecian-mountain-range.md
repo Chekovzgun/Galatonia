@@ -20,6 +20,7 @@ related:
   - pre-recorded-history
   - galatonia-in-1762
   - elven-historical-chronology
+  - loretician-regional-geography
 ---
 The **Aglecian Mountain Range** is a geographical region of the Known World historically associated with the expansionist campaigns of the Lorelei Conclaves preceding the establishment of the Loretician Empire.
 
@@ -60,6 +61,8 @@ The Aglecian Mountain Range consequently occupies a significant position in the 
 ## Political geography
 
 The Aglecian Mountain Range is historically associated with the northern regions of the Known World and the development of Loretician civilisation.
+
+Within [Loretician regional geography](/Galatonia/articles/loretician-regional-geography/), the range represents mountainous country associated with imperial formation, distinct from the constitutional administration of particular territories. Valleys, gradients and practical routes influence mountain settlement patterns.
 
 ## Historical significance
 

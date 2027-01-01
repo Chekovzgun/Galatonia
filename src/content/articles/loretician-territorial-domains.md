@@ -18,6 +18,8 @@ related:
   - world-tree
   - loretician-imperial-law-and-courts
   - loretician-economic-governance
+  - loretician-regional-geography
+  - loretician-settlements-and-urban-life
 ---
 **Loretician territorial domains** are the territories administered within the unified [Loretician Empire](/Galatonia/articles/loretician-empire/). The imperial constitutional order distinguishes hereditary Noble Domains and Imperial Domains administered directly on behalf of the sovereign.
 
@@ -38,6 +40,8 @@ The system of [imperial economic governance](/Galatonia/articles/loretician-econ
 Imperial Domains are territories administered directly on behalf of the sovereign through appointed officials rather than hereditary territorial authority. The [Imperial Chancery](/Galatonia/articles/loretician-imperial-chancery/) coordinates their administration and the application of imperial policy.
 
 Direct administration and hereditary administration are alternative territorial arrangements within the same imperial order. Both are subject to imperial law and central sovereign authority.
+
+The historical landscapes described in [Loretician regional geography](/Galatonia/articles/loretician-regional-geography/) do not constitute constitutional divisions synonymous with these domains. [Urban, rural and estate settlements](/Galatonia/articles/loretician-settlements-and-urban-life/) may exist under either territorial arrangement.
 
 Under [imperial law and courts](/Galatonia/articles/loretician-imperial-law-and-courts/), local judicial administration follows the territorial arrangement. The common imperial civil framework applies in both forms of domain, with provision for central imperial review of disputes concerning imperial rights and territorial jurisdiction.
 

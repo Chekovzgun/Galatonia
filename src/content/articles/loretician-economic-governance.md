@@ -16,6 +16,7 @@ related:
   - loretician-imperial-law-and-courts
   - loretician-commerce-and-labour
   - loretician-magical-industrial-production
+  - loretician-settlements-and-urban-life
 ---
 **Loretician economic governance** is the administration of a mixed imperial economy in the [Loretician Empire](/Galatonia/articles/loretician-empire/). Hereditary estates and territorial interests coexist with private enterprise, professional service and centrally commissioned industrial activity. The economic order reflects the distinction between imperial sovereignty, hereditary jurisdiction and private property.
 
@@ -40,4 +41,6 @@ Private enterprises operate within the common civil and commercial framework of 
 
 ## Industrial coordination
 
-The Imperial government commissions strategically important industrial projects without administering every enterprise. Public commissions and infrastructure connect administrative requirements with private expertise and production. [Magical-industrial production](/Galatonia/articles/loretician-magical-industrial-production/) draws on the professional contribution of mages, engineers, manufacturers and commercial enterprises. Imperial direction of strategic projects does not extinguish the economic role of noble estates or independent private activity.
+The Imperial government commissions strategically important industrial projects without administering every enterprise. Public commissions and infrastructure connect administrative requirements with private expertise and production.
+
+Within [Loretician settlements and urban life](/Galatonia/articles/loretician-settlements-and-urban-life/), markets, workshops, estate communities and industrial centres connect local enterprise with imperial economic activity. These settlement functions are not restricted to either form of territorial administration. [Magical-industrial production](/Galatonia/articles/loretician-magical-industrial-production/) draws on the professional contribution of mages, engineers, manufacturers and commercial enterprises. Imperial direction of strategic projects does not extinguish the economic role of noble estates or independent private activity.

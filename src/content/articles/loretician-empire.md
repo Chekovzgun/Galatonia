@@ -81,6 +81,9 @@ related:
   - loretician-foreign-policy
   - loretician-diplomatic-institutions
   - loretician-relations-with-gnomish-and-dwarven-civilisations
+  - loretician-regional-geography
+  - loretician-settlements-and-urban-life
+  - loretician-regional-identities-and-communities
 ---
 The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.
 
@@ -115,6 +118,8 @@ The transition represented the political transformation of an existing civilisat
 The Empire occupies the northern region of the known continent. The Direwolf Forests and Aglecian Mountain Range are landmarks of its imperial formation, linked by the history of the Lorelei Frontier Campaigns. The northern forests are geographically distinct from the forests of the central Archon Territories.
 
 The Empire's southern neighbour, the Archon Sphere, occupies the central continental region. Their frontier became the subject of prolonged disputes, while the mountainous Cradle formed another area of competition and technical exchange.
+
+The historical heartlands, the northern forest and mountain landscapes and the southern frontier form distinct contexts within [Loretician regional geography](/Galatonia/articles/loretician-regional-geography/). [Settlements and urban life](/Galatonia/articles/loretician-settlements-and-urban-life/) combine aristocratic estates, rural communities and centres of administration, commerce and industrial production. [Regional identities and communities](/Galatonia/articles/loretician-regional-identities-and-communities/) reflect these histories alongside Elven and Lumos participation in imperial civilisation.
 
 ## Political organisation
 

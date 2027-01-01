@@ -21,8 +21,8 @@ await new Promise(done=>server.listen(0,'127.0.0.1',done));
 const origin='http://127.0.0.1:'+server.address().port;
 const manifest=JSON.parse(await readFile(resolve(evidence,'withdrawal-manifest.json'),'utf8'));
 const routes=Object.keys(manifest.routes);
-assert.equal(manifest.publicCodices,521);
-assert.equal(routes.length,533);
+assert.equal(manifest.publicCodices,524);
+assert.equal(routes.length,536);
 const sample=[
   'index.html','geography/index.html','archives/index.html',
   ...['archon-sphere','archon-armed-forces','archon-territories','atlas-of-the-known-world',
@@ -31,7 +31,7 @@ const sample=[
       'league-of-principalities','dwarven-city-states','mesomaic-matriarchy','thalassian-concord',
       'loretician-imperial-government','imperial-matriarch-of-loreticia','loretician-imperial-council','loretician-imperial-chancery',
       'lorelei-conclaves','lumos','high-elves','loretician-military-institutions',
-      'world-tree','loretician-imperial-house','loretician-imperial-succession-and-regency','loretician-aristocracy','loretician-territorial-domains','imperial-subjecthood-in-loreticia','loretician-imperial-law-and-courts','civil-and-professional-life-in-loreticia','loretician-economic-governance','loretician-commerce-and-labour','loretician-magical-industrial-production','loretician-education-and-scholarly-life','loretician-magical-professions-and-institutions','religious-life-in-loreticia','loretician-imperial-defence-and-command','loretician-mage-corps','loretician-military-service-and-support','industrial-development-and-technical-exchange','continental-industrial-interdependence','mana-density-mapping','elves','world-tree-worship','gorgonian-faith','formulaic-magic','loretician-artillery-and-military-magic','loretician-foreign-policy','loretician-diplomatic-institutions','loretician-relations-with-gnomish-and-dwarven-civilisations','archon-loretician-relations','the-uneasy-peace']
+      'world-tree','loretician-imperial-house','loretician-imperial-succession-and-regency','loretician-aristocracy','loretician-territorial-domains','imperial-subjecthood-in-loreticia','loretician-imperial-law-and-courts','civil-and-professional-life-in-loreticia','loretician-economic-governance','loretician-commerce-and-labour','loretician-magical-industrial-production','loretician-education-and-scholarly-life','loretician-magical-professions-and-institutions','religious-life-in-loreticia','loretician-imperial-defence-and-command','loretician-mage-corps','loretician-military-service-and-support','industrial-development-and-technical-exchange','continental-industrial-interdependence','mana-density-mapping','elves','world-tree-worship','gorgonian-faith','formulaic-magic','loretician-artillery-and-military-magic','loretician-foreign-policy','loretician-diplomatic-institutions','loretician-relations-with-gnomish-and-dwarven-civilisations','archon-loretician-relations','the-uneasy-peace','loretician-regional-geography','loretician-settlements-and-urban-life','loretician-regional-identities-and-communities','direwolf-forests','aglecian-mountain-range','geography-of-the-known-world']
     .map(slug=>'articles/'+slug+'/index.html')
 ];
 const url=route=>origin+base+route.replace(/index\.html$/,'');
@@ -96,7 +96,7 @@ try {
           const file=slug+'-'+width+'-'+theme+'.png';
           await page.screenshot({path:resolve(evidence,file),fullPage:false,animations:'disabled'});
           captures.push(file);
-          if(['loretician-imperial-government','imperial-matriarch-of-loreticia','loretician-imperial-council','loretician-imperial-chancery','loretician-imperial-house','loretician-imperial-succession-and-regency','loretician-aristocracy','loretician-territorial-domains','imperial-subjecthood-in-loreticia','loretician-imperial-law-and-courts','civil-and-professional-life-in-loreticia','loretician-economic-governance','loretician-commerce-and-labour','loretician-magical-industrial-production','loretician-education-and-scholarly-life','loretician-magical-professions-and-institutions','religious-life-in-loreticia','loretician-imperial-defence-and-command','loretician-mage-corps','loretician-military-service-and-support','loretician-foreign-policy','loretician-diplomatic-institutions','loretician-relations-with-gnomish-and-dwarven-civilisations'].some(id=>route==='articles/'+id+'/index.html')){
+          if(['loretician-imperial-government','imperial-matriarch-of-loreticia','loretician-imperial-council','loretician-imperial-chancery','loretician-imperial-house','loretician-imperial-succession-and-regency','loretician-aristocracy','loretician-territorial-domains','imperial-subjecthood-in-loreticia','loretician-imperial-law-and-courts','civil-and-professional-life-in-loreticia','loretician-economic-governance','loretician-commerce-and-labour','loretician-magical-industrial-production','loretician-education-and-scholarly-life','loretician-magical-professions-and-institutions','religious-life-in-loreticia','loretician-imperial-defence-and-command','loretician-mage-corps','loretician-military-service-and-support','loretician-foreign-policy','loretician-diplomatic-institutions','loretician-relations-with-gnomish-and-dwarven-civilisations','loretician-regional-geography','loretician-settlements-and-urban-life','loretician-regional-identities-and-communities'].some(id=>route==='articles/'+id+'/index.html')){
             const expand=page.getByRole('button',{name:'Expand all sections'});
             if(await expand.isVisible()) await expand.click();
             assert.equal(await page.locator('details.article-section:not([open])').count(),0,'all selected Loretician article sections expanded');
@@ -140,20 +140,20 @@ try {
     const catalogue=await pf.search(null,{filters:{Type:'Article'}});
     const docs=await Promise.all(catalogue.results.map(r=>r.data()));
     const hits={};
-    for(const q of ['Archon Sphere','Loretician Empire','Thalassian Concord','Concordant Calendar','Loretician Imperial Government','Imperial Matriarch of Loreticia','Loretician Imperial Council','Loretician Imperial Chancery','Loretician Imperial House','Loretician Imperial Succession and Regency','Loretician Aristocracy','Loretician Territorial Domains','Imperial Subjecthood in Loreticia','Loretician Imperial Law and Courts','Civil and Professional Life in Loreticia','Loretician Economic Governance','Loretician Commerce and Labour','Loretician Magical-Industrial Production','Loretician Education and Scholarly Life','Loretician Magical Professions and Institutions','Religious Life in Loreticia','Loretician Imperial Defence and Command','Loretician Mage Corps','Loretician Military Service and Support','Loretician Foreign Policy','Loretician Diplomatic Institutions','Loretician Relations with Gnomish and Dwarven Civilisations']){
+    for(const q of ['Archon Sphere','Loretician Empire','Thalassian Concord','Concordant Calendar','Loretician Imperial Government','Imperial Matriarch of Loreticia','Loretician Imperial Council','Loretician Imperial Chancery','Loretician Imperial House','Loretician Imperial Succession and Regency','Loretician Aristocracy','Loretician Territorial Domains','Imperial Subjecthood in Loreticia','Loretician Imperial Law and Courts','Civil and Professional Life in Loreticia','Loretician Economic Governance','Loretician Commerce and Labour','Loretician Magical-Industrial Production','Loretician Education and Scholarly Life','Loretician Magical Professions and Institutions','Religious Life in Loreticia','Loretician Imperial Defence and Command','Loretician Mage Corps','Loretician Military Service and Support','Loretician Foreign Policy','Loretician Diplomatic Institutions','Loretician Relations with Gnomish and Dwarven Civilisations','Loretician Regional Geography','Loretician Settlements and Urban Life','Loretician Regional Identities and Communities']){
       const r=await pf.search(q);
       hits[q]=(await Promise.all(r.results.slice(0,10).map(x=>x.data()))).map(x=>x.meta?.title);
     }
     return {count:docs.length,images:docs.filter(d=>d.meta?.image).length,hits};
   });
-  assert.equal(result.count,521);
+  assert.equal(result.count,524);
   assert.equal(result.images,0,'search index contains withdrawn visual metadata');
   for(const [q,hits] of Object.entries(result.hits))assert.ok(hits.includes(q),q+' search result missing');
   await search.close();
   assert.deepEqual(errors,[],'browser script errors');
   assert.deepEqual(mediaRequests,[],'browser loaded visual assets');
   await writeFile(resolve(evidence,'browser-validation.json'),JSON.stringify({visits,noJavaScriptRoutes:sample.length,captures,councilDataChart:{route:councilRoute,rows:expectedCouncil,verifiedAtWidths:[1440,390],noJavaScript:true},search:result,mediaRequests,errors},null,2)+'\n');
-  console.log('Verified',visits,'actual publication route visits,',captures.length,'rendered captures, no visual assets, and 521 searchable codices.');
+  console.log('Verified',visits,'actual publication route visits,',captures.length,'rendered captures, no visual assets, and 524 searchable codices.');
 } finally {
   await browser.close();
   await new Promise(done=>server.close(done));

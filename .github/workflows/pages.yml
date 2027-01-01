@@ -24,8 +24,10 @@ jobs:
           cache: npm
       - name: Verify visual withdrawal scope and select archival checkpoint
         run: |
-          node scripts/check-le01-7-scope.mjs
+          node scripts/check-le01-8-scope.mjs
           echo "TEXT_ONLY_CANDIDATE=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          git checkout --detach 1cfe3959f2b674cb99dbbb57a03a2d141a7ca92f
+          node scripts/check-le01-7-scope.mjs
           git checkout --detach 42bc1bec4b3104b26cbf814dd52c32cb1a199f90
           node scripts/check-le01-6-scope.mjs
           git checkout --detach 325cd1c85bdab22c57cd9fc9b854452e8d481fa5
@@ -306,23 +308,34 @@ jobs:
           rm -rf .astro node_modules/.astro
           npm run build
           python3 scripts/check-le01-6-rendered.py "$RUNNER_TEMP/le01-5-dist" dist
-      - name: Restore exact LE01.7 publication candidate
+      - name: Restore accepted LE01.7 baseline
         run: |
-          git checkout --detach "$TEXT_ONLY_CANDIDATE"
-          test "$(git rev-parse HEAD)" = "$TEXT_ONLY_CANDIDATE"
+          git checkout --detach "1cfe3959f2b674cb99dbbb57a03a2d141a7ca92f"
+          test "$(git rev-parse HEAD)" = "1cfe3959f2b674cb99dbbb57a03a2d141a7ca92f"
           node scripts/check-le01-7-scope.mjs
-      - name: Build LE01.7 candidate and compare with accepted LE01.6 render
+      - name: Build accepted LE01.7 baseline and compare with LE01.6 render
         run: |
           mv dist "$RUNNER_TEMP/le01-6-dist"
           rm -rf .astro node_modules/.astro
           npm run build
           python3 scripts/check-le01-7-rendered.py "$RUNNER_TEMP/le01-6-dist" dist
+      - name: Restore exact LE01.8 publication candidate
+        run: |
+          git checkout --detach "$TEXT_ONLY_CANDIDATE"
+          test "$(git rev-parse HEAD)" = "$TEXT_ONLY_CANDIDATE"
+          node scripts/check-le01-8-scope.mjs
+      - name: Build LE01.8 candidate and compare with accepted LE01.7 render
+        run: |
+          mv dist "$RUNNER_TEMP/le01-7-dist"
+          rm -rf .astro node_modules/.astro
+          npm run build
+          python3 scripts/check-le01-8-rendered.py "$RUNNER_TEMP/le01-7-dist" dist
       - name: Build and validate text-only publication
         run: |
           python3 scripts/test-text-only-export.py
-          python3 scripts/export-text-only.py --expected-codices 521
+          python3 scripts/export-text-only.py --expected-codices 524
           ./node_modules/.bin/pagefind --site dist-public
-          python3 scripts/export-text-only.py --verify --expected-codices 521
+          python3 scripts/export-text-only.py --verify --expected-codices 524
           node scripts/check-text-only-browser.mjs
       - name: Preserve text-only publication evidence
         if: always()

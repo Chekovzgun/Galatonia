@@ -36,6 +36,8 @@ related:
   - loretician-imperial-house
   - loretician-aristocracy
   - loretician-territorial-domains
+  - loretician-regional-geography
+  - loretician-regional-identities-and-communities
 ---
 The **Lorelei Conclaves** were a collection of matriarchal Elven communities that emerged during the pre-recorded Age of Clans.
 
@@ -153,6 +155,8 @@ Their expansion contributed to the destruction of the Daelilai and indirectly in
 Their integration of Human populations, particularly the Lumos, also contributed to the cultural and technological development of the later Loretician Empire.
 
 Although the Conclaves ceased to exist as an independent political arrangement, their matriarchal and martial traditions remain important to understanding Loretician history.
+
+The older Lorelei heartlands provide historical context for [Loretician regional geography](/Galatonia/articles/loretician-regional-geography/) and [regional identities and communities](/Galatonia/articles/loretician-regional-identities-and-communities/). The continuity of local traditions and historical associations with noble houses does not establish the survival of independent Conclave governments within the Empire.
 
 ## Historical overview
 

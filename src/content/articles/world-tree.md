@@ -18,6 +18,7 @@ related:
   - arkosian-castle-clans
   - loretician-aristocracy
   - loretician-territorial-domains
+  - loretician-settlements-and-urban-life
 ---
 The **World Tree** is a surviving entity from the ancestral reality of the Long-Lived Elves. Its connection to that population sustains the extended lifespan characteristic of [High Elves](/Galatonia/articles/high-elves/).
 
@@ -50,3 +51,5 @@ High Elven communities maintain the surviving branches to preserve their longevi
 In the Loretician Empire, some houses of the [aristocracy](/Galatonia/articles/loretician-aristocracy/) retain custodianship of surviving Branches. Within the system of [territorial domains](/Galatonia/articles/loretician-territorial-domains/), stewardship of a Branch concerns its preservation and the continuity of High Elven connection, rather than a separate claim to sovereignty.
 
 High Elven ancestral traditions also include druidic rites associated with vegetation, growth and life energy.
+
+In [Loretician settlements and urban life](/Galatonia/articles/loretician-settlements-and-urban-life/), communities associated with surviving Branches reflect the enduring importance of High Elven continuity. Custodianship concerns preservation rather than ownership of longevity.

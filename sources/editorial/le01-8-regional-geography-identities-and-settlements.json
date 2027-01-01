@@ -1,0 +1,285 @@
+{
+  "stage": "LE01.8 — Regional Geography, Identities and Settlements",
+  "option": "C — consolidated expansion",
+  "status": "canonised in development; acceptance requires exact-head CI and rendered evidence",
+  "authorDecisions": {
+    "approval": "Approve LE01.8 with Option C. Canonise the consolidated package, preserve existing safeguards, commit to the development branch and require exact-head CI and rendered acceptance.",
+    "geography": "Distinguish the descriptive Lorelei heartlands, the northern Direwolf Forests and Aglecian Mountain Range, and the southern frontier from formal territorial jurisdiction; preserve existing geographical relationships.",
+    "settlements": "Define functional urban, rural, estate, industrial and Branch-associated settlement contexts without establishing a hierarchy of settlement ranks or assigning specific cities, populations or boundaries.",
+    "communities": "Develop regional traditions and Elven–Lumos integration within the established common civil framework; distinguish acquired professional standing from hereditary aristocratic privilege and Branch custodianship from sovereignty."
+  },
+  "baseline": {
+    "commit": "1cfe3959f2b674cb99dbbb57a03a2d141a7ca92f",
+    "tree": "da72ed668e77f556dcabb7f693ae7fd04f194a00",
+    "ci": 545,
+    "acceptanceComment": 8274413596,
+    "production": "76e4e9df626ddb29406bd4154b802deb8c444e4d",
+    "acceptedCodices": 521,
+    "acceptedRoutes": 533
+  },
+  "sourceGrounding": [
+    "Loretician Empire, Geography and International relations: northern continental location, Archon southern neighbour, Direwolf and Aglecian historical association, Serenity Valley and armistice.",
+    "Lorelei Conclaves, Territorial expansion, Establishment of the Loretician Empire, Historical legacy: campaigns 491–540 A.Di., foundation 567 A.Di., matriarchal communities and Lumos integration.",
+    "Direwolf Forests, Physical geography; Aglecian Mountain Range, Historical background; Geography of the Known World, Political geography: historical regions rather than surveyed boundaries.",
+    "Loretician Territorial Domains, Noble Domains, Imperial Domains and Branch custodianship; Loretician Aristocracy, Status and obligations: public jurisdiction distinct from private property and Branch stewardship.",
+    "Civil and Professional Life in Loreticia, Lumos participation and Commerce and private property; Loretician Economic Governance, Territorial responsibilities and Industrial coordination: qualified participation and differentiated economic activity.",
+    "World Tree, Significance to High Elven communities; Lumos, Origins and Integration into Loretician civilisation; Religious Life in Loreticia: continuity, faith and integrated subjecthood."
+  ],
+  "deferred": [
+    "Named cities, capital designation, formal provincial boundaries, exact geographical extent, settlement population figures, locations of Branches and new maps or artwork; no territorial changes."
+  ],
+  "newArticles": [
+    {
+      "id": "loretician-regional-geography",
+      "section": "geography",
+      "related": [
+        "loretician-empire",
+        "geography-of-the-known-world",
+        "direwolf-forests",
+        "aglecian-mountain-range",
+        "lorelei-conclaves",
+        "loretician-territorial-domains",
+        "loretician-settlements-and-urban-life",
+        "loretician-regional-identities-and-communities"
+      ],
+      "renderedPhrases": [
+        "The Lorelei heartlands are a historical and cultural designation, not a single administrative province.",
+        "The northern Direwolf Forests are distinct from the forests of the central Archon Territories.",
+        "The Loretician Expansion of 626–685 A.Di. strengthened noble authority over settlements and surviving Branches of the World Tree.",
+        "Physical regions and territorial jurisdiction are distinct."
+      ],
+      "blob": "9dfbf3eae06e9ddac1bf1a99799f8273eec7a9ca"
+    },
+    {
+      "id": "loretician-settlements-and-urban-life",
+      "section": "geography",
+      "related": [
+        "loretician-empire",
+        "loretician-territorial-domains",
+        "loretician-aristocracy",
+        "world-tree",
+        "civil-and-professional-life-in-loreticia",
+        "loretician-economic-governance",
+        "loretician-regional-geography",
+        "loretician-regional-identities-and-communities"
+      ],
+      "renderedPhrases": [
+        "Settlement form does not determine the constitutional status of a territory.",
+        "An aristocratic estate may be a centre of employment, residence and patronage without possessing territorial jurisdiction.",
+        "Branch custodianship concerns preservation and continuity of High Elven connection.",
+        "Urban professional life brings together Elven magical traditions and Lumos engineering and commercial expertise."
+      ],
+      "blob": "adc4d47aa75ccda5ecb1f0a1cbb558b5b9b81efd"
+    },
+    {
+      "id": "loretician-regional-identities-and-communities",
+      "section": "peoples",
+      "related": [
+        "loretician-empire",
+        "lorelei-conclaves",
+        "loretician-aristocracy",
+        "civil-and-professional-life-in-loreticia",
+        "loretician-regional-geography",
+        "loretician-settlements-and-urban-life"
+      ],
+      "renderedPhrases": [
+        "Regional identity is distinct from imperial subjecthood and hereditary territorial authority.",
+        "Lumos communities retain an ethnocultural and religious identity within Loretician civilisation.",
+        "Civil and professional rights do not confer equal hereditary aristocratic privileges.",
+        "The religious traditions of Loreticia coexist within its common imperial civil framework."
+      ],
+      "blob": "c3de968ff036ecb61d1b49c6367beb4f92777ec6"
+    }
+  ],
+  "revisions": [
+    {
+      "id": "loretician-empire",
+      "related": [
+        "loretician-regional-geography",
+        "loretician-settlements-and-urban-life",
+        "loretician-regional-identities-and-communities"
+      ],
+      "anchor": "The Empire's southern neighbour, the Archon Sphere, occupies the central continental region. Their frontier became the subject of prolonged disputes, while the mountainous Cradle formed another area of competition and technical exchange.",
+      "insertion": "The historical heartlands, the northern forest and mountain landscapes and the southern frontier form distinct contexts within [Loretician regional geography](/Galatonia/articles/loretician-regional-geography/). [Settlements and urban life](/Galatonia/articles/loretician-settlements-and-urban-life/) combine aristocratic estates, rural communities and centres of administration, commerce and industrial production. [Regional identities and communities](/Galatonia/articles/loretician-regional-identities-and-communities/) reflect these histories alongside Elven and Lumos participation in imperial civilisation.",
+      "renderedPhrases": [
+        "the northern forest and mountain landscapes and the southern frontier",
+        "centres of administration, commerce and industrial production"
+      ],
+      "beforeBlob": "0a6c69eff2f8bf85125b708329a68eb4c1b8b3d7",
+      "blob": "367d37e124b8c893c18e071afcf20f0ae9cc6830"
+    },
+    {
+      "id": "loretician-territorial-domains",
+      "related": [
+        "loretician-regional-geography",
+        "loretician-settlements-and-urban-life"
+      ],
+      "anchor": "Direct administration and hereditary administration are alternative territorial arrangements within the same imperial order. Both are subject to imperial law and central sovereign authority.",
+      "insertion": "The historical landscapes described in [Loretician regional geography](/Galatonia/articles/loretician-regional-geography/) do not constitute constitutional divisions synonymous with these domains. [Urban, rural and estate settlements](/Galatonia/articles/loretician-settlements-and-urban-life/) may exist under either territorial arrangement.",
+      "renderedPhrases": [
+        "do not constitute constitutional divisions synonymous with these domains",
+        "may exist under either territorial arrangement."
+      ],
+      "beforeBlob": "adc0a75617260c5c16e63bb78d4fa13446478901",
+      "blob": "b73c6d0c72655fe78f8c974b1ef44d1bb371ce3c"
+    },
+    {
+      "id": "loretician-aristocracy",
+      "related": [
+        "loretician-settlements-and-urban-life",
+        "loretician-regional-identities-and-communities"
+      ],
+      "anchor": "Hereditary privilege remains distinct from private property, professional achievement and public service. A prosperous merchant, accomplished mage or senior administrator may exercise considerable influence through an appointed position without acquiring hereditary territorial authority.",
+      "insertion": "Aristocratic estates figure prominently in [settlement and urban life](/Galatonia/articles/loretician-settlements-and-urban-life/) as centres of residence, employment and patronage. Historical attachment to a house is one element of [Loretician regional identities and communities](/Galatonia/articles/loretician-regional-identities-and-communities/), distinct from the hereditary titles and public authority of the house itself.",
+      "renderedPhrases": [
+        "centres of residence, employment and patronage.",
+        "Historical attachment to a house is one element"
+      ],
+      "beforeBlob": "90ed359ab9ed3617766d80bdd0f02bee510ded8d",
+      "blob": "c25654bb431e87ca0daec72f323e3bec9e5cb8bb"
+    },
+    {
+      "id": "world-tree",
+      "related": [
+        "loretician-settlements-and-urban-life"
+      ],
+      "anchor": "High Elven ancestral traditions also include druidic rites associated with vegetation, growth and life energy.",
+      "insertion": "In [Loretician settlements and urban life](/Galatonia/articles/loretician-settlements-and-urban-life/), communities associated with surviving Branches reflect the enduring importance of High Elven continuity. Custodianship concerns preservation rather than ownership of longevity.",
+      "renderedPhrases": [
+        "communities associated with surviving Branches reflect the enduring importance of High Elven continuity.",
+        "Custodianship concerns preservation rather than ownership of longevity."
+      ],
+      "beforeBlob": "f20f69d6e1a7901295b871f4766c70199032c7aa",
+      "blob": "d03baa0967480183ec9dfc933d36c684feb359ea"
+    },
+    {
+      "id": "direwolf-forests",
+      "related": [
+        "loretician-regional-geography"
+      ],
+      "anchor": "The Direwolf Forests are historically associated with the northern geographical regions of the Known World and the development of Loretician civilisation.",
+      "insertion": "Within [Loretician regional geography](/Galatonia/articles/loretician-regional-geography/), the forests represent a historical woodland landscape rather than a single constitutional district. Forested terrain influences the distribution and accessibility of settlements.",
+      "renderedPhrases": [
+        "a historical woodland landscape rather than a single constitutional district.",
+        "Forested terrain influences the distribution and accessibility of settlements."
+      ],
+      "beforeBlob": "485c0b9054ab69212e79ec0407fc29c1a041eac9",
+      "blob": "ff6f8f50885c9f1c6e9fd8a4c4456a403654d5ca"
+    },
+    {
+      "id": "aglecian-mountain-range",
+      "related": [
+        "loretician-regional-geography"
+      ],
+      "anchor": "The Aglecian Mountain Range is historically associated with the northern regions of the Known World and the development of Loretician civilisation.",
+      "insertion": "Within [Loretician regional geography](/Galatonia/articles/loretician-regional-geography/), the range represents mountainous country associated with imperial formation, distinct from the constitutional administration of particular territories. Valleys, gradients and practical routes influence mountain settlement patterns.",
+      "renderedPhrases": [
+        "mountainous country associated with imperial formation",
+        "Valleys, gradients and practical routes influence mountain settlement patterns."
+      ],
+      "beforeBlob": "58220113dfb7a2d4a3aaa220ed761b8f9090036d",
+      "blob": "064126856ab0cc6f0f857a3d8950618ac4fb5f15"
+    },
+    {
+      "id": "geography-of-the-known-world",
+      "related": [
+        "loretician-regional-geography"
+      ],
+      "anchor": "Its historical development is associated with the Lorelei Conclaves, the Direwolf Forests and the Aglecian Mountain Range.",
+      "insertion": "[Loretician regional geography](/Galatonia/articles/loretician-regional-geography/) relates these northern landmarks and the historical Lorelei heartlands to the southern frontier with the Archon Sphere. The geographical contexts are distinct from the hereditary or direct administrative arrangements of imperial territory.",
+      "renderedPhrases": [
+        "the historical Lorelei heartlands to the southern frontier with the Archon Sphere.",
+        "distinct from the hereditary or direct administrative arrangements"
+      ],
+      "beforeBlob": "aebb2bfa3296b0162545bb482cd9ab43fd871320",
+      "blob": "98260670c0b5802162213c6b938e56438fba8f0c"
+    },
+    {
+      "id": "lorelei-conclaves",
+      "related": [
+        "loretician-regional-geography",
+        "loretician-regional-identities-and-communities"
+      ],
+      "anchor": "Although the Conclaves ceased to exist as an independent political arrangement, their matriarchal and martial traditions remain important to understanding Loretician history.",
+      "insertion": "The older Lorelei heartlands provide historical context for [Loretician regional geography](/Galatonia/articles/loretician-regional-geography/) and [regional identities and communities](/Galatonia/articles/loretician-regional-identities-and-communities/). The continuity of local traditions and historical associations with noble houses does not establish the survival of independent Conclave governments within the Empire.",
+      "renderedPhrases": [
+        "The older Lorelei heartlands provide historical context",
+        "does not establish the survival of independent Conclave governments"
+      ],
+      "beforeBlob": "11207cbe4b46e6b6c76614e8cf69f84125141e8f",
+      "blob": "81a6dd55e9e6b39ed9f8ddf2be96cd8728f241b8"
+    },
+    {
+      "id": "civil-and-professional-life-in-loreticia",
+      "related": [
+        "loretician-settlements-and-urban-life",
+        "loretician-regional-identities-and-communities"
+      ],
+      "anchor": "The contribution of Lumos engineers and inventors complements the Elven magical traditions in the Empire's magical engineering and industrial development. These contributions form part of Loretician civilisation rather than those of a separate sovereign industrial state.",
+      "insertion": "Shared communities in [Loretician settlements and urban life](/Galatonia/articles/loretician-settlements-and-urban-life/) provide a setting for commercial, familial and professional relationships. [Regional and ethnocultural identities](/Galatonia/articles/loretician-regional-identities-and-communities/) coexist with the common civil framework; acquired professional status remains distinct from hereditary privilege.",
+      "renderedPhrases": [
+        "commercial, familial and professional relationships.",
+        "acquired professional status remains distinct from hereditary privilege."
+      ],
+      "beforeBlob": "d26518d19eda87d188926f14af37d03813404375",
+      "blob": "bbaaabe88e002e39daa36b6a90a21e7df2fe9537"
+    },
+    {
+      "id": "loretician-economic-governance",
+      "related": [
+        "loretician-settlements-and-urban-life"
+      ],
+      "anchor": "The Imperial government commissions strategically important industrial projects without administering every enterprise. Public commissions and infrastructure connect administrative requirements with private expertise and production.",
+      "insertion": "Within [Loretician settlements and urban life](/Galatonia/articles/loretician-settlements-and-urban-life/), markets, workshops, estate communities and industrial centres connect local enterprise with imperial economic activity. These settlement functions are not restricted to either form of territorial administration.",
+      "renderedPhrases": [
+        "markets, workshops, estate communities and industrial centres connect local enterprise",
+        "not restricted to either form of territorial administration."
+      ],
+      "beforeBlob": "6cc53d6a8045414b93bd7d5b1824c66d2b651ba0",
+      "blob": "bf248f636e1ff58ec1911e351d157566da9d831f"
+    }
+  ],
+  "publication": {
+    "codices": 524,
+    "routes": 536,
+    "visualAssets": 0,
+    "dataCharts": 1,
+    "archivalVisualPlacements": 148
+  },
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-le01-8-rendered.py",
+    "scripts/check-le01-8-scope.mjs",
+    "scripts/check-text-only-browser.mjs",
+    "scripts/export-text-only.py",
+    "sources/editorial/le01-8-regional-geography-identities-and-settlements.json",
+    "src/content/articles/aglecian-mountain-range.md",
+    "src/content/articles/civil-and-professional-life-in-loreticia.md",
+    "src/content/articles/direwolf-forests.md",
+    "src/content/articles/geography-of-the-known-world.md",
+    "src/content/articles/lorelei-conclaves.md",
+    "src/content/articles/loretician-aristocracy.md",
+    "src/content/articles/loretician-economic-governance.md",
+    "src/content/articles/loretician-empire.md",
+    "src/content/articles/loretician-regional-geography.md",
+    "src/content/articles/loretician-regional-identities-and-communities.md",
+    "src/content/articles/loretician-settlements-and-urban-life.md",
+    "src/content/articles/loretician-territorial-domains.md",
+    "src/content/articles/world-tree.md"
+  ],
+  "implementationBlobs": {
+    "scripts/check-le01-8-scope.mjs": "47151bd18724d34ddf1d008395e332274a8f0564",
+    "scripts/check-text-only-browser.mjs": "3166152684c2d25d326e41213107606476e0352d",
+    "scripts/check-le01-8-rendered.py": "0597ee600fd51f7e29fcfc2a4ffbceda3174c89b",
+    "scripts/export-text-only.py": "9e38dff39da88884441cf77e30641ae97b8869a7",
+    ".github/workflows/pages.yml": "850f4e7ac07e2a3d8a7645215c445793ac8c3590"
+  },
+  "release": {
+    "requiresExactHeadCI": true,
+    "requiresRenderedAcceptance": true,
+    "requiresSeparateAuthorReleaseApproval": true,
+    "productionUnchanged": true,
+    "artworkDeferred": true,
+    "AS10": "closed"
+  }
+}
