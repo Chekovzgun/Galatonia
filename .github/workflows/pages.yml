@@ -17,14 +17,31 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
           cache: npm
       - name: Verify visual withdrawal scope and select archival checkpoint
         run: |
-          node scripts/check-text-only-scope.mjs
+          node scripts/check-le01-8-scope.mjs
           echo "TEXT_ONLY_CANDIDATE=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          git checkout --detach 1cfe3959f2b674cb99dbbb57a03a2d141a7ca92f
+          node scripts/check-le01-7-scope.mjs
+          git checkout --detach 42bc1bec4b3104b26cbf814dd52c32cb1a199f90
+          node scripts/check-le01-6-scope.mjs
+          git checkout --detach 325cd1c85bdab22c57cd9fc9b854452e8d481fa5
+          node scripts/check-le01-5-scope.mjs
+          git checkout --detach a255efa7dc9e3e1846f18bd4a5425d7191ea4c95
+          node scripts/check-le01-4-scope.mjs
+          git checkout --detach 1ec31d858e2a75e9ff8e9f4dfd43580a4fecf5f6
+          node scripts/check-le01-3-scope.mjs
+          git checkout --detach 08b3b16fd199121cd2527d0d2f1b3b7563b91a99
+          node scripts/check-le01-2-scope.mjs
+          git checkout --detach 6e7c56a33a15d4d76cb9e26a046503d0d2f69de1
+          node scripts/check-le01-1-scope.mjs
+          git checkout --detach 64adf9425c3d96b48cc27536932b7ac6e3d94e5d
+          node scripts/check-text-only-scope.mjs
           git checkout --detach 49d5f89ed95f8ae1dbc41e48986e09860076452a
       - run: npm ci
       - run: npm test
@@ -225,17 +242,100 @@ jobs:
           path: qa-final/
           if-no-files-found: ignore
           retention-days: 14
-      - name: Restore exact publication candidate
+      - name: Restore exact publication candidate baseline
+        run: |
+          git checkout --detach 6e7c56a33a15d4d76cb9e26a046503d0d2f69de1
+          test "$(git rev-parse HEAD)" = "6e7c56a33a15d4d76cb9e26a046503d0d2f69de1"
+          node scripts/check-le01-1-scope.mjs
+      - name: Build accepted LE01.1 baseline and compare with archival render
+        run: |
+          mv dist "$RUNNER_TEMP/le01-archive-dist"
+          rm -rf .astro node_modules/.astro
+          npm run build
+          python3 scripts/check-le01-1-rendered.py "$RUNNER_TEMP/le01-archive-dist" dist
+      - name: Restore accepted LE01.2 baseline
+        run: |
+          git checkout --detach 08b3b16fd199121cd2527d0d2f1b3b7563b91a99
+          test "$(git rev-parse HEAD)" = "08b3b16fd199121cd2527d0d2f1b3b7563b91a99"
+          node scripts/check-le01-2-scope.mjs
+      - name: Build accepted LE01.2 baseline and compare with LE01.1 render
+        run: |
+          mv dist "$RUNNER_TEMP/le01-1-dist"
+          rm -rf .astro node_modules/.astro
+          npm run build
+          python3 scripts/check-le01-2-rendered.py "$RUNNER_TEMP/le01-1-dist" dist
+      - name: Restore accepted LE01.3 baseline
+        run: |
+          git checkout --detach 1ec31d858e2a75e9ff8e9f4dfd43580a4fecf5f6
+          test "$(git rev-parse HEAD)" = "1ec31d858e2a75e9ff8e9f4dfd43580a4fecf5f6"
+          node scripts/check-le01-3-scope.mjs
+      - name: Build accepted LE01.3 baseline and compare with LE01.2 render
+        run: |
+          mv dist "$RUNNER_TEMP/le01-2-dist"
+          rm -rf .astro node_modules/.astro
+          npm run build
+          python3 scripts/check-le01-3-rendered.py "$RUNNER_TEMP/le01-2-dist" dist
+      - name: Restore accepted LE01.4 baseline
+        run: |
+          git checkout --detach a255efa7dc9e3e1846f18bd4a5425d7191ea4c95
+          test "$(git rev-parse HEAD)" = "a255efa7dc9e3e1846f18bd4a5425d7191ea4c95"
+          node scripts/check-le01-4-scope.mjs
+      - name: Build accepted LE01.4 baseline and compare with LE01.3 render
+        run: |
+          mv dist "$RUNNER_TEMP/le01-3-dist"
+          rm -rf .astro node_modules/.astro
+          npm run build
+          python3 scripts/check-le01-4-rendered.py "$RUNNER_TEMP/le01-3-dist" dist
+      - name: Restore accepted LE01.5 baseline
+        run: |
+          git checkout --detach 325cd1c85bdab22c57cd9fc9b854452e8d481fa5
+          test "$(git rev-parse HEAD)" = "325cd1c85bdab22c57cd9fc9b854452e8d481fa5"
+          node scripts/check-le01-5-scope.mjs
+      - name: Build accepted LE01.5 baseline and compare with LE01.4 render
+        run: |
+          mv dist "$RUNNER_TEMP/le01-4-dist"
+          rm -rf .astro node_modules/.astro
+          npm run build
+          python3 scripts/check-le01-5-rendered.py "$RUNNER_TEMP/le01-4-dist" dist
+      - name: Restore accepted LE01.6 baseline
+        run: |
+          git checkout --detach 42bc1bec4b3104b26cbf814dd52c32cb1a199f90
+          test "$(git rev-parse HEAD)" = "42bc1bec4b3104b26cbf814dd52c32cb1a199f90"
+          node scripts/check-le01-6-scope.mjs
+      - name: Build accepted LE01.6 baseline and compare with LE01.5 render
+        run: |
+          mv dist "$RUNNER_TEMP/le01-5-dist"
+          rm -rf .astro node_modules/.astro
+          npm run build
+          python3 scripts/check-le01-6-rendered.py "$RUNNER_TEMP/le01-5-dist" dist
+      - name: Restore accepted LE01.7 baseline
+        run: |
+          git checkout --detach "1cfe3959f2b674cb99dbbb57a03a2d141a7ca92f"
+          test "$(git rev-parse HEAD)" = "1cfe3959f2b674cb99dbbb57a03a2d141a7ca92f"
+          node scripts/check-le01-7-scope.mjs
+      - name: Build accepted LE01.7 baseline and compare with LE01.6 render
+        run: |
+          mv dist "$RUNNER_TEMP/le01-6-dist"
+          rm -rf .astro node_modules/.astro
+          npm run build
+          python3 scripts/check-le01-7-rendered.py "$RUNNER_TEMP/le01-6-dist" dist
+      - name: Restore exact LE01.8 publication candidate
         run: |
           git checkout --detach "$TEXT_ONLY_CANDIDATE"
           test "$(git rev-parse HEAD)" = "$TEXT_ONLY_CANDIDATE"
-          node scripts/check-text-only-scope.mjs
+          node scripts/check-le01-8-scope.mjs
+      - name: Build LE01.8 candidate and compare with accepted LE01.7 render
+        run: |
+          mv dist "$RUNNER_TEMP/le01-7-dist"
+          rm -rf .astro node_modules/.astro
+          npm run build
+          python3 scripts/check-le01-8-rendered.py "$RUNNER_TEMP/le01-7-dist" dist
       - name: Build and validate text-only publication
         run: |
           python3 scripts/test-text-only-export.py
-          python3 scripts/export-text-only.py
+          python3 scripts/export-text-only.py --expected-codices 524
           ./node_modules/.bin/pagefind --site dist-public
-          python3 scripts/export-text-only.py --verify
+          python3 scripts/export-text-only.py --verify --expected-codices 524
           node scripts/check-text-only-browser.mjs
       - name: Preserve text-only publication evidence
         if: always()

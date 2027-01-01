@@ -36,6 +36,7 @@ related:
   - revitide
   - mesomaic-coastal-territories
   - concordant-calendar
+  - loretician-regional-geography
 ---
 The **Known World**, as documented within the contemporary [regional atlas](/Galatonia/articles/atlas-of-the-known-world/), encompasses the principal continental region inhabited by the major known civilisations. Mountain ranges, deep forests, rolling hills, open plains and interconnected river systems distinguish its interior, while Oceanic Mermaid powers exercise authority over maritime environments and parts of the southern coastline.
 
@@ -108,6 +109,8 @@ The [Archon Territories](/Galatonia/articles/archon-territories/) developed thei
 The [Loretician Empire](/Galatonia/articles/loretician-empire/) occupies the northern portion of the documented continental region.
 
 Its historical development is associated with the Lorelei Conclaves, the Direwolf Forests and the Aglecian Mountain Range.
+
+[Loretician regional geography](/Galatonia/articles/loretician-regional-geography/) relates these northern landmarks and the historical Lorelei heartlands to the southern frontier with the Archon Sphere. The geographical contexts are distinct from the hereditary or direct administrative arrangements of imperial territory.
 
 Its northern territories include environments historically associated with the Lumos Human ethnocultural community.
 

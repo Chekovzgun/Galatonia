@@ -58,6 +58,32 @@ related:
   - the-mechanised-arms-race
   - contemporary-geopolitics-of-the-known-world
   - intensification-of-strategic-competition
+  - loretician-imperial-government
+  - imperial-matriarch-of-loreticia
+  - loretician-imperial-council
+  - loretician-imperial-chancery
+  - loretician-imperial-house
+  - loretician-imperial-succession-and-regency
+  - loretician-aristocracy
+  - loretician-territorial-domains
+  - imperial-subjecthood-in-loreticia
+  - loretician-imperial-law-and-courts
+  - civil-and-professional-life-in-loreticia
+  - loretician-economic-governance
+  - loretician-commerce-and-labour
+  - loretician-magical-industrial-production
+  - loretician-education-and-scholarly-life
+  - loretician-magical-professions-and-institutions
+  - religious-life-in-loreticia
+  - loretician-imperial-defence-and-command
+  - loretician-mage-corps
+  - loretician-military-service-and-support
+  - loretician-foreign-policy
+  - loretician-diplomatic-institutions
+  - loretician-relations-with-gnomish-and-dwarven-civilisations
+  - loretician-regional-geography
+  - loretician-settlements-and-urban-life
+  - loretician-regional-identities-and-communities
 ---
 The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.
 
@@ -93,9 +119,17 @@ The Empire occupies the northern region of the known continent. The Direwolf For
 
 The Empire's southern neighbour, the Archon Sphere, occupies the central continental region. Their frontier became the subject of prolonged disputes, while the mountainous Cradle formed another area of competition and technical exchange.
 
+The historical heartlands, the northern forest and mountain landscapes and the southern frontier form distinct contexts within [Loretician regional geography](/Galatonia/articles/loretician-regional-geography/). [Settlements and urban life](/Galatonia/articles/loretician-settlements-and-urban-life/) combine aristocratic estates, rural communities and centres of administration, commerce and industrial production. [Regional identities and communities](/Galatonia/articles/loretician-regional-identities-and-communities/) reflect these histories alongside Elven and Lumos participation in imperial civilisation.
+
 ## Political organisation
 
 The Loretician Empire emerged from the matriarchal traditions of the Lorelei Conclaves. Its foundation in 567 A.Di. established a hereditary Imperial Matriarch; powerful noble houses retained considerable territorial and military influence.
+
+The [Loretician Imperial Government](/Galatonia/articles/loretician-imperial-government/) is a composite hereditary imperial monarchy. Sovereignty is vested in the Imperial House and exercised by the [Imperial Matriarch](/Galatonia/articles/imperial-matriarch-of-loreticia/). Hereditary succession is open to any eligible female Elf of the Imperial House, whether High Elven or ordinary Elven. The Matriarch promulgates imperial law, appoints senior officials and exercises supreme executive and military authority.
+
+The [Imperial Council](/Galatonia/articles/loretician-imperial-council/) advises the sovereign through aristocratic and professional deliberation. The [Imperial Chancery](/Galatonia/articles/loretician-imperial-chancery/) provides permanent central civilian administration. Noble houses administer hereditary domains under imperial law, while Imperial Domains are administered directly. Imperial continuity, hereditary responsibility, martial distinction and professional excellence shape the political traditions of the Empire.
+
+The [Imperial House](/Galatonia/articles/loretician-imperial-house/) follows [designated hereditary succession](/Galatonia/articles/loretician-imperial-succession-and-regency/), allowing the reigning Imperial Matriarch to designate any eligible female Elf of the dynasty. The [Loretician aristocracy](/Galatonia/articles/loretician-aristocracy/) retains hereditary privileges within the imperial order, including recognised authority in [Noble Domains](/Galatonia/articles/loretician-territorial-domains/). Imperial Domains remain directly administered, and some noble houses retain custodianship of surviving World Tree Branches.
 
 Its imperial institutions developed independently from those of other Elven political entities, particularly the Arkos Empire and its successor, the Archon Sphere.
 
@@ -110,6 +144,8 @@ The Loretician Empire possesses a predominantly Elven population and a comparati
 Incantation Magic occupies an important position within Loretician civilisation, particularly in its military and technological institutions.
 
 Mages are highly respected for their capabilities and contributions to society.
+
+[Loretician education and scholarly life](/Galatonia/articles/loretician-education-and-scholarly-life/) is sustained through imperial-supported institutions, noble patronage and independent professional education. [Magical professions](/Galatonia/articles/loretician-magical-professions-and-institutions/) provide acquired prestige distinct from hereditary authority, while [religious life](/Galatonia/articles/religious-life-in-loreticia/) encompasses World Tree reverence and Gorgonian worship without compulsory imperial adherence to either tradition.
 
 ### Lumos
 
@@ -127,9 +163,13 @@ The [Gorgonian faith](/Galatonia/articles/gorgonian-faith/) expresses that relat
 
 Lumos communities contribute to Loretician technological development without constituting a separate sovereign nation or industrial civilisation.
 
+[Imperial subjecthood](/Galatonia/articles/imperial-subjecthood-in-loreticia/) provides the recognised civil and professional standing of integrated Lumos communities. [Imperial law and courts](/Galatonia/articles/loretician-imperial-law-and-courts/) apply across both Noble and Imperial Domains, while [civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/) provides avenues of acquired distinction separate from hereditary aristocratic privilege.
+
 ## Magic and industry
 
 The defining characteristic of Loretician technological development is the integration of magical disciplines into industrial and military applications.
+
+[Loretician economic governance](/Galatonia/articles/loretician-economic-governance/) combines imperial coordination, aristocratic estate interests and private enterprise. [Commerce and labour](/Galatonia/articles/loretician-commerce-and-labour/) draw on the recognised civil and professional standing of imperial subjects, while [magical-industrial production](/Galatonia/articles/loretician-magical-industrial-production/) combines Elven magical expertise with Lumos engineering and selective foreign technical exchange.
 
 Rather than abandoning magic following the introduction of gunpowder, Loretician engineers developed technologies that combined conventional mechanisms with magical effects.
 
@@ -158,6 +198,8 @@ Its applications include specialised magical ammunition and detection systems th
 A significant non-military example is [Mana Density Mapping](/Galatonia/articles/mana-density-mapping/), a geographical surveying technique that uses Formulaic Magic to collect information about environmental mana and an Aux Computer to interpret it. The technique was later adapted for military detection, illustrating how expertise developed for surveying could acquire a different application.
 
 ## International relations
+
+[Loretician foreign policy](/Galatonia/articles/loretician-foreign-policy/) combines imperial sovereignty and prestige with strategic independence and practical cooperation. [Loretician diplomatic institutions](/Galatonia/articles/loretician-diplomatic-institutions/) conduct external affairs under the sovereign's authority. The Empire's rivalry with the Archon Sphere and its [relations with Gnomish and Dwarven civilisations](/Galatonia/articles/loretician-relations-with-gnomish-and-dwarven-civilisations/) represent distinct relationships within this wider order.
 
 ### Archon Sphere
 
@@ -204,6 +246,8 @@ Their capabilities provide forms of support that other civilisations may instead
 This institutional integration reflects the respected position of mages within Loretician society.
 
 The artillery corps belongs to the Mage Corps. This distinguishes the corps from an institution concerned only with direct magical support, and does not imply the absence of conventional artillery. See [Loretician military institutions](/Galatonia/articles/loretician-military-institutions/) for the wider institutional arrangements.
+
+The system of [imperial defence and command](/Galatonia/articles/loretician-imperial-defence-and-command/) combines supreme imperial authority, professional military appointments and the historical military influence of noble houses. The [Mage Corps](/Galatonia/articles/loretician-mage-corps/) retains its distinct artillery and magical infantry support responsibilities, while [military service and support](/Galatonia/articles/loretician-military-service-and-support/) encompasses professional participation and industrial sustainment.
 
 ### Firearms and artillery
 

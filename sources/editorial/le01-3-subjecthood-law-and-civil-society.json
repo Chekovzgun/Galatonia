@@ -1,0 +1,217 @@
+{
+  "stage": "LE01.3 — Imperial Subjecthood, Law and Civil Society",
+  "option": "C — common imperial civil law, local territorial administration and central review",
+  "status": "canonised in development; acceptance requires exact-head CI and rendered evidence",
+  "authorDecisions": {
+    "approval": "Author said Go after the consolidated Option C proposition.",
+    "civil": "Lumos remain integrated imperial subjects with recognised civil and professional rights, without equal hereditary aristocratic privileges.",
+    "law": "Common imperial civil law applies in both kinds of domain; local courts administer justice under imperial law, with provision for central review of disputes about imperial rights or territorial jurisdiction.",
+    "society": "Professional and commercial achievement may provide social standing distinct from inherited authority."
+  },
+  "baseline": {
+    "commit": "08b3b16fd199121cd2527d0d2f1b3b7563b91a99",
+    "tree": "5866d1d749956794b1dd0b2ae39f4096be6465f6",
+    "ci": 537,
+    "acceptanceComment": 8068251089,
+    "production": "76e4e9df626ddb29406bd4154b802deb8c444e4d",
+    "acceptedCodices": 506,
+    "acceptedRoutes": 518
+  },
+  "deferred": [
+    "Named courts, procedural hierarchy and detailed judicial appointments",
+    "Marriage, inheritance, ennoblement and adoption rules",
+    "Named noble houses and domains",
+    "Artwork and heraldry"
+  ],
+  "newArticles": [
+    {
+      "id": "imperial-subjecthood-in-loreticia",
+      "related": [
+        "loretician-empire",
+        "loretician-imperial-government",
+        "loretician-aristocracy",
+        "lumos",
+        "loretician-imperial-law-and-courts",
+        "civil-and-professional-life-in-loreticia"
+      ],
+      "renderedPhrases": [
+        "recognised civil and professional standing",
+        "not a separate foreign population",
+        "remain distinct from hereditary aristocratic privileges",
+        "Access to civil legal remedies"
+      ],
+      "blob": "6658eaa00092a460c1b980fdb886bcb27f8ea489"
+    },
+    {
+      "id": "loretician-imperial-law-and-courts",
+      "related": [
+        "loretician-empire",
+        "loretician-imperial-government",
+        "loretician-imperial-chancery",
+        "loretician-aristocracy",
+        "loretician-territorial-domains",
+        "imperial-subjecthood-in-loreticia",
+        "civil-and-professional-life-in-loreticia"
+      ],
+      "renderedPhrases": [
+        "Common imperial civil law",
+        "subject to imperial law",
+        "central imperial review",
+        "does not constitute sovereign jurisdiction"
+      ],
+      "blob": "eba0e6ed029e20b2125abc2c2e8b7dc50dfcfc7d"
+    },
+    {
+      "id": "civil-and-professional-life-in-loreticia",
+      "related": [
+        "loretician-empire",
+        "loretician-imperial-government",
+        "loretician-imperial-chancery",
+        "loretician-aristocracy",
+        "lumos",
+        "imperial-subjecthood-in-loreticia",
+        "loretician-imperial-law-and-courts"
+      ],
+      "renderedPhrases": [
+        "professional accomplishment",
+        "appointed or advisory professional capacities",
+        "not of themselves hereditary titles",
+        "magical engineering and industrial development"
+      ],
+      "blob": "bbae667da626553119307669e048d86a24740c76"
+    }
+  ],
+  "revisions": [
+    {
+      "id": "loretician-empire",
+      "related": [
+        "imperial-subjecthood-in-loreticia",
+        "loretician-imperial-law-and-courts",
+        "civil-and-professional-life-in-loreticia"
+      ],
+      "anchor": "Lumos communities contribute to Loretician technological development without constituting a separate sovereign nation or industrial civilisation.",
+      "insertion": "[Imperial subjecthood](/Galatonia/articles/imperial-subjecthood-in-loreticia/) provides the recognised civil and professional standing of integrated Lumos communities. [Imperial law and courts](/Galatonia/articles/loretician-imperial-law-and-courts/) apply across both Noble and Imperial Domains, while [civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/) provides avenues of acquired distinction separate from hereditary aristocratic privilege.",
+      "renderedPhrases": [
+        "recognised civil and professional standing of integrated Lumos communities",
+        "avenues of acquired distinction separate from hereditary aristocratic privilege"
+      ],
+      "beforeBlob": "738bf6e1a2d92ff663bb831a8444a5f4e20a7edb",
+      "blob": "1023e1fc146ef8acab08fa029e98e533f55d5762"
+    },
+    {
+      "id": "loretician-imperial-government",
+      "related": [
+        "imperial-subjecthood-in-loreticia",
+        "loretician-imperial-law-and-courts",
+        "civil-and-professional-life-in-loreticia"
+      ],
+      "anchor": "Civil and professional standing remains distinct from hereditary aristocratic privilege. Wealth, learning, industrial achievement and public service provide avenues of influence within the established social hierarchy.",
+      "insertion": "[Imperial subjecthood](/Galatonia/articles/imperial-subjecthood-in-loreticia/) encompasses recognised civil rights under [imperial law and courts](/Galatonia/articles/loretician-imperial-law-and-courts/), including legal remedies in both forms of territorial domain. [Civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/) provides avenues of influence through acquired expertise and appointed service, distinct from hereditary authority.",
+      "renderedPhrases": [
+        "including legal remedies in both forms of territorial domain",
+        "acquired expertise and appointed service"
+      ],
+      "beforeBlob": "4d9b5485dc4bb57425a0034c33b359b48853b019",
+      "blob": "ee74d3ac7c6f12737247608160dd4b96a27f7453"
+    },
+    {
+      "id": "loretician-imperial-chancery",
+      "related": [
+        "loretician-imperial-law-and-courts",
+        "civil-and-professional-life-in-loreticia"
+      ],
+      "anchor": "Professional appointments are open to qualified imperial subjects, including the [Lumos](/Galatonia/articles/lumos/). Civilian administrative achievement provides an avenue of professional distinction alongside the hereditary privileges of noble houses.",
+      "insertion": "The Chancery's implementation of [imperial law](/Galatonia/articles/loretician-imperial-law-and-courts/) and maintenance of official records support a common civil framework across the Empire. Its appointments form part of [civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/); administrative responsibilities remain distinct from the adjudication of civil disputes.",
+      "renderedPhrases": [
+        "support a common civil framework across the Empire",
+        "distinct from the adjudication of civil disputes"
+      ],
+      "beforeBlob": "b701aa020c2a49356099db8c2f18ffe5f9eed8d5",
+      "blob": "8eec2d666c27ddbc99d26e8c7adf40293323e441"
+    },
+    {
+      "id": "loretician-aristocracy",
+      "related": [
+        "imperial-subjecthood-in-loreticia",
+        "loretician-imperial-law-and-courts",
+        "civil-and-professional-life-in-loreticia"
+      ],
+      "anchor": "The [Lumos](/Galatonia/articles/lumos/) possess recognised civil and professional rights within Loretician society, including property, commerce, education, religious practice, legal remedies and qualified public service. These rights do not constitute equal hereditary aristocratic privileges. The distinction concerns the constitutional source of authority, rather than the absence of professional standing.",
+      "insertion": "Recognised [imperial subjecthood](/Galatonia/articles/imperial-subjecthood-in-loreticia/) and participation in [civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/) are distinct from hereditary privilege. Noble houses administer local judicial institutions in their territories under [imperial law](/Galatonia/articles/loretician-imperial-law-and-courts/), rather than exercising sovereign jurisdiction.",
+      "renderedPhrases": [
+        "Noble houses administer local judicial institutions",
+        "rather than exercising sovereign jurisdiction"
+      ],
+      "beforeBlob": "9e77c4fcdab07d6947e4ab282aeb627bd1d69314",
+      "blob": "49bfaa96a58e86bff55299b38cc43f971ea1a7a5"
+    },
+    {
+      "id": "loretician-territorial-domains",
+      "related": [
+        "loretician-imperial-law-and-courts"
+      ],
+      "anchor": "Direct administration and hereditary administration are alternative territorial arrangements within the same imperial order. Both are subject to imperial law and central sovereign authority.",
+      "insertion": "Under [imperial law and courts](/Galatonia/articles/loretician-imperial-law-and-courts/), local judicial administration follows the territorial arrangement. The common imperial civil framework applies in both forms of domain, with provision for central imperial review of disputes concerning imperial rights and territorial jurisdiction.",
+      "renderedPhrases": [
+        "local judicial administration follows the territorial arrangement",
+        "provision for central imperial review"
+      ],
+      "beforeBlob": "c56d194eca0ece0b394f8acb852deff32c7eb939",
+      "blob": "cf1d983ee8656a1121e6c33427ef0030c5016c8d"
+    },
+    {
+      "id": "lumos",
+      "related": [
+        "imperial-subjecthood-in-loreticia",
+        "civil-and-professional-life-in-loreticia"
+      ],
+      "anchor": "The [Loretician aristocracy](/Galatonia/articles/loretician-aristocracy/) distinguishes hereditary territorial authority from property, professional accomplishment and appointed imperial service. Lumos participation in public and commercial institutions does not confer equal hereditary aristocratic privileges.",
+      "insertion": "As integrated imperial subjects, Lumos communities participate in [civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/) while retaining their ethnocultural identity. Their recognised rights form part of [imperial subjecthood](/Galatonia/articles/imperial-subjecthood-in-loreticia/), not a grant of equal hereditary aristocratic privilege.",
+      "renderedPhrases": [
+        "while retaining their ethnocultural identity",
+        "not a grant of equal hereditary aristocratic privilege"
+      ],
+      "beforeBlob": "4526de69aabf611a8f3787f3481242585f3b6912",
+      "blob": "3f7ceaf6cced9e061f7ac420d52290067b8bb656"
+    }
+  ],
+  "publication": {
+    "codices": 509,
+    "routes": 521,
+    "visualAssets": 0,
+    "dataCharts": 1,
+    "archivalVisualPlacements": 148
+  },
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-le01-3-rendered.py",
+    "scripts/check-le01-3-scope.mjs",
+    "scripts/check-text-only-browser.mjs",
+    "scripts/export-text-only.py",
+    "sources/editorial/le01-3-subjecthood-law-and-civil-society.json",
+    "src/content/articles/civil-and-professional-life-in-loreticia.md",
+    "src/content/articles/imperial-subjecthood-in-loreticia.md",
+    "src/content/articles/loretician-aristocracy.md",
+    "src/content/articles/loretician-empire.md",
+    "src/content/articles/loretician-imperial-chancery.md",
+    "src/content/articles/loretician-imperial-government.md",
+    "src/content/articles/loretician-imperial-law-and-courts.md",
+    "src/content/articles/loretician-territorial-domains.md",
+    "src/content/articles/lumos.md"
+  ],
+  "implementationBlobs": {
+    ".github/workflows/pages.yml": "17d4e80ca5a77dc46c145b33f3fb2cdf2b54f9fd",
+    "scripts/check-text-only-browser.mjs": "1844e103f7d3df20caede5badc15f88b8c100909",
+    "scripts/export-text-only.py": "7210d3f1700c94dbbb1bb64ca480ca0d05709171",
+    "scripts/check-le01-3-rendered.py": "c0e3a59eae197b439ded4babb8fe9f6bef92613e",
+    "scripts/check-le01-3-scope.mjs": "06f0e2a8a5605ae6c8c6b5e2b963fa5fcc31893e"
+  },
+  "release": {
+    "requiresExactHeadCI": true,
+    "requiresRenderedAcceptance": true,
+    "requiresSeparateAuthorReleaseApproval": true,
+    "productionUnchanged": true,
+    "artworkDeferred": true,
+    "AS10": "closed"
+  }
+}

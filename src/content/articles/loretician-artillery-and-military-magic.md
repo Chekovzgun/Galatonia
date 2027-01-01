@@ -22,6 +22,7 @@ related:
   - incantation-magic
   - master-historical-chronology
   - loretician-military-detection-systems
+  - loretician-mage-corps
 ---
 **Loretician artillery and military magic** describe the integration of conventional artillery and magical specialists within the military institutions of the [Loretician Empire](/Galatonia/articles/loretician-empire/).
 
@@ -34,6 +35,8 @@ The equipment combines conventional artillery with magical functions performed b
 ## Artillery and the Mage Corps
 
 The Mage Corps provides infantry support in place of conventional infantry mortars. The artillery corps is a subdivision of the Mage Corps. Its personnel operate the Empire's artillery equipment, while the Mage Corps also provides magical infantry support. The two responsibilities are distinct.
+
+The [Loretician Mage Corps](/Galatonia/articles/loretician-mage-corps/) encompasses these two distinct military responsibilities under imperial authority. Its professional military functions remain distinct from civilian magical practice.
 
 The integration of magical specialists reflects the established social position of mages in the Empire's predominantly Elven society. See [Loretician Military Institutions and Mage Corps](/Galatonia/articles/loretician-military-institutions/) for the institutional context.
 

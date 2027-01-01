@@ -1,0 +1,286 @@
+{
+  "stage": "LE01.6 — Imperial Defence and Military Institutions",
+  "option": "C — professional imperial military alongside aristocratic traditions and the Mage Corps",
+  "status": "canonised in development; acceptance requires exact-head CI and rendered evidence",
+  "authorDecisions": {
+    "approval": "Author said Go after consolidated Option C proposal.",
+    "command": "Supreme military authority belongs to Imperial Matriarch; aristocratic influence and historical service traditions coexist with professional military appointments. Imperial Council defence advice is non-command.",
+    "mageCorps": "Artillery corps part of Mage Corps; magical infantry support substitutes for conventional infantry mortars, without eliminating conventional artillery; civilian practice distinct from military service; prestige does not confer hereditary authority.",
+    "service": "Qualified Lumos subjects may contribute through professional, engineering and administrative roles; sustainment integrates Elven magical expertise, Lumos engineering and conventional manufacture.",
+    "history": "Preserve Lorelei Frontier Campaigns, 567 A.Di. foundation, both Loretician–Archon wars and Bushfire War dates and context."
+  },
+  "baseline": {
+    "commit": "325cd1c85bdab22c57cd9fc9b854452e8d481fa5",
+    "tree": "13848a6f43137a83ab299f448c2636089d28ba86",
+    "ci": 540,
+    "acceptanceComment": 8223946821,
+    "production": "76e4e9df626ddb29406bd4154b802deb8c444e4d",
+    "acceptedCodices": 515,
+    "acceptedRoutes": 527
+  },
+  "deferred": [
+    "Detailed ranks, personnel establishments, named formations, recruitment obligations, equipment catalogues, artwork"
+  ],
+  "newArticles": [
+    {
+      "id": "loretician-imperial-defence-and-command",
+      "section": "military",
+      "related": [
+        "loretician-empire",
+        "loretician-military-institutions",
+        "loretician-imperial-government",
+        "imperial-matriarch-of-loreticia",
+        "loretician-imperial-council",
+        "loretician-aristocracy",
+        "loretician-mage-corps",
+        "loretician-military-service-and-support"
+      ],
+      "renderedPhrases": [
+        "Supreme military authority belongs to the Imperial Matriarch.",
+        "The Imperial Council advises on defence affairs but does not independently exercise military command.",
+        "Professional military appointments coexist with hereditary aristocratic privilege.",
+        "military order therefore combines institutional continuity with professional service."
+      ],
+      "blob": "64888d24d3c52a01de313c7efd697934c3f7a0c2"
+    },
+    {
+      "id": "loretician-mage-corps",
+      "section": "military",
+      "related": [
+        "loretician-empire",
+        "loretician-military-institutions",
+        "loretician-magical-professions-and-institutions",
+        "loretician-artillery-and-military-magic",
+        "loretician-imperial-defence-and-command",
+        "loretician-military-service-and-support"
+      ],
+      "renderedPhrases": [
+        "The artillery corps forms part of the Mage Corps.",
+        "in place of conventional infantry mortars.",
+        "Professional military service remains distinct from civilian magical practice.",
+        "Magical prestige does not automatically confer hereditary authority."
+      ],
+      "blob": "a57234814960efc09f77c65eaaf9efcaca6e432e"
+    },
+    {
+      "id": "loretician-military-service-and-support",
+      "section": "military",
+      "related": [
+        "loretician-empire",
+        "loretician-military-institutions",
+        "imperial-subjecthood-in-loreticia",
+        "loretician-magical-industrial-production",
+        "loretician-imperial-defence-and-command",
+        "loretician-mage-corps"
+      ],
+      "renderedPhrases": [
+        "Qualified Lumos subjects may contribute to imperial military service through professional, engineering and administrative roles.",
+        "Military sustainment draws upon the integration of Elven magical expertise, Lumos engineering and conventional industrial manufacturing.",
+        "Military appointment remains distinct from hereditary privilege.",
+        "Magical support complements rather than replaces conventional industrial and logistical requirements."
+      ],
+      "blob": "dac189ca6bc8f91de395c47f1f0f3e1314601261"
+    }
+  ],
+  "revisions": [
+    {
+      "id": "loretician-empire",
+      "related": [
+        "loretician-imperial-defence-and-command",
+        "loretician-mage-corps",
+        "loretician-military-service-and-support"
+      ],
+      "anchor": "The artillery corps belongs to the Mage Corps. This distinguishes the corps from an institution concerned only with direct magical support, and does not imply the absence of conventional artillery. See [Loretician military institutions](/Galatonia/articles/loretician-military-institutions/) for the wider institutional arrangements.",
+      "insertion": "The system of [imperial defence and command](/Galatonia/articles/loretician-imperial-defence-and-command/) combines supreme imperial authority, professional military appointments and the historical military influence of noble houses. The [Mage Corps](/Galatonia/articles/loretician-mage-corps/) retains its distinct artillery and magical infantry support responsibilities, while [military service and support](/Galatonia/articles/loretician-military-service-and-support/) encompasses professional participation and industrial sustainment.",
+      "renderedPhrases": [
+        "professional military appointments and the historical military influence of noble houses",
+        "professional participation and industrial sustainment"
+      ],
+      "beforeBlob": "dcb14b0dfd8294fa344f521b562eb151d294ae99",
+      "blob": "d4707a099fec85cf77eff87f7184c14e2570df2a"
+    },
+    {
+      "id": "loretician-military-institutions",
+      "related": [
+        "loretician-imperial-defence-and-command",
+        "loretician-mage-corps",
+        "loretician-military-service-and-support"
+      ],
+      "anchor": "The precise contemporary military authority of the noble houses and their relationship to the Mage Corps remain unconfirmed.",
+      "insertion": "The broader system of [imperial defence and command](/Galatonia/articles/loretician-imperial-defence-and-command/) combines professional military appointments with aristocratic service traditions under the supreme authority of the Imperial Matriarch. The [Mage Corps](/Galatonia/articles/loretician-mage-corps/) exercises its military responsibilities within that order. [Military service and support](/Galatonia/articles/loretician-military-service-and-support/) connect the armed institutions with professional participation and industrial sustainment.",
+      "renderedPhrases": [
+        "professional military appointments with aristocratic service traditions",
+        "professional participation and industrial sustainment"
+      ],
+      "beforeBlob": "acda46fda115f22bdd3ec1efd9cf1f43a108160b",
+      "blob": "fa58183399341d172a02273e899064b1afa6c378"
+    },
+    {
+      "id": "loretician-imperial-government",
+      "related": [
+        "loretician-imperial-defence-and-command"
+      ],
+      "anchor": "The Matriarch promulgates imperial law, appoints senior officials, convenes the Council, conducts external relations and exercises supreme authority over the imperial military. The Council advises the sovereign; the Chancery administers imperial policy.",
+      "insertion": "Within [imperial defence and command](/Galatonia/articles/loretician-imperial-defence-and-command/), the Imperial Council advises on defence affairs without independently exercising military command. Professional military appointments coexist with the hereditary military traditions of the aristocracy.",
+      "renderedPhrases": [
+        "advises on defence affairs without independently exercising military command",
+        "Professional military appointments coexist"
+      ],
+      "beforeBlob": "ee74d3ac7c6f12737247608160dd4b96a27f7453",
+      "blob": "4986fc67771d537f0c0b97337c50112109a09b8c"
+    },
+    {
+      "id": "imperial-matriarch-of-loreticia",
+      "related": [
+        "loretician-imperial-defence-and-command"
+      ],
+      "anchor": "The Matriarch exercises supreme authority over the [imperial military](/Galatonia/articles/loretician-military-institutions/). The distribution of professional responsibilities within military institutions forms part of their respective organisation.",
+      "insertion": "The system of [imperial defence and command](/Galatonia/articles/loretician-imperial-defence-and-command/) distinguishes her supreme military authority from professional military appointments, aristocratic military influence and the advisory functions of the Imperial Council.",
+      "renderedPhrases": [
+        "supreme military authority from professional military appointments",
+        "advisory functions of the Imperial Council"
+      ],
+      "beforeBlob": "d3baaacb434037bffd4c0a1746612b6ce13ab5b1",
+      "blob": "1d556c753ee6822f08db4d672637cfa4878d2b2b"
+    },
+    {
+      "id": "loretician-imperial-council",
+      "related": [
+        "loretician-imperial-defence-and-command"
+      ],
+      "anchor": "The Council provides a forum for deliberation and mediation; final executive authority rests with the Imperial Matriarch. Its membership derives from aristocratic representation and imperial appointment rather than popular election or guaranteed racial representation.",
+      "insertion": "In matters of [imperial defence and command](/Galatonia/articles/loretician-imperial-defence-and-command/), the Council advises the sovereign and draws upon established sources of professional and aristocratic expertise. It does not independently exercise military command.",
+      "renderedPhrases": [
+        "advises the sovereign",
+        "does not independently exercise military command"
+      ],
+      "beforeBlob": "ccba509baa70aa2932463a37099396de438e6de4",
+      "blob": "6ea9d30fdb669593afea551aaf065d96a7101468"
+    },
+    {
+      "id": "loretician-aristocracy",
+      "related": [
+        "loretician-imperial-defence-and-command"
+      ],
+      "anchor": "Territorial privileges carry corresponding obligations to the Empire: allegiance, observance of imperial law, authorised revenue collection, fiscal contribution, public order and protection of communities. Historical military responsibilities are exercised within the imperial order rather than as a separate sovereign power.",
+      "insertion": "Under [imperial defence and command](/Galatonia/articles/loretician-imperial-defence-and-command/), the noble houses retain military influence and historical service traditions alongside professional military appointments. Hereditary privilege does not of itself establish a professional military appointment.",
+      "renderedPhrases": [
+        "military influence and historical service traditions",
+        "Hereditary privilege does not of itself establish a professional military appointment"
+      ],
+      "beforeBlob": "49bfaa96a58e86bff55299b38cc43f971ea1a7a5",
+      "blob": "90ed359ab9ed3617766d80bdd0f02bee510ded8d"
+    },
+    {
+      "id": "imperial-subjecthood-in-loreticia",
+      "related": [
+        "loretician-military-service-and-support"
+      ],
+      "anchor": "These rights encompass private and commercial affairs as well as participation in [civil and professional life](/Galatonia/articles/civil-and-professional-life-in-loreticia/). Religious observance does not constitute a requirement of subjecthood; the association of Gorgonian worship with Lumos culture does not establish an official imperial religion.",
+      "insertion": "Qualified Lumos subjects may contribute to [imperial military service and support](/Galatonia/articles/loretician-military-service-and-support/) through professional, engineering and administrative roles. Such appointments remain distinct from hereditary aristocratic privileges.",
+      "renderedPhrases": [
+        "professional, engineering and administrative roles",
+        "Such appointments remain distinct from hereditary aristocratic privileges."
+      ],
+      "beforeBlob": "6658eaa00092a460c1b980fdb886bcb27f8ea489",
+      "blob": "1fe2071bb5f54d72ef98ea0740e3dcf24d4de166"
+    },
+    {
+      "id": "loretician-magical-professions-and-institutions",
+      "related": [
+        "loretician-mage-corps"
+      ],
+      "anchor": "Civilian magical professions remain distinct from military service within the [Mage Corps](/Galatonia/articles/loretician-military-institutions/). The Corps is a military institution under imperial authority. The prestige of civilian practitioners and their role in education or industry do not establish membership in the Corps.",
+      "insertion": "The [Loretician Mage Corps](/Galatonia/articles/loretician-mage-corps/) combines magical infantry support and responsibility for the artillery corps. Professional military appointment and the prestige of civilian magical practice remain distinct, as does hereditary aristocratic authority.",
+      "renderedPhrases": [
+        "combines magical infantry support and responsibility for the artillery corps",
+        "Professional military appointment and the prestige of civilian magical practice remain distinct"
+      ],
+      "beforeBlob": "a7ed0a00fca43abaf40c9e297a7895cba89fa7fa",
+      "blob": "1739b77024d7c8fbfc76870e7a1bc0307ab4bf10"
+    },
+    {
+      "id": "loretician-magical-industrial-production",
+      "related": [
+        "loretician-military-service-and-support"
+      ],
+      "anchor": "[Economic governance](/Galatonia/articles/loretician-economic-governance/) combines centrally commissioned strategic projects with private enterprise and aristocratic economic interests. Production depends on trained practitioners, engineers and commercial organisations participating through [commerce and labour](/Galatonia/articles/loretician-commerce-and-labour/). The use of magic does not eliminate the requirements for specialised expertise, materials and conventional mechanisms.",
+      "insertion": "[Loretician military service and support](/Galatonia/articles/loretician-military-service-and-support/) draws upon the Empire's established integration of Elven magical expertise, Lumos engineering and conventional industrial manufacturing. Industrial production and civilian professional participation remain distinct from appointed military service.",
+      "renderedPhrases": [
+        "Elven magical expertise, Lumos engineering and conventional industrial manufacturing",
+        "remain distinct from appointed military service"
+      ],
+      "beforeBlob": "02d05c49b087811eaf90d4ef83e83d038218b8b3",
+      "blob": "744bc955bc32a578a86577ee53b141125666d559"
+    },
+    {
+      "id": "loretician-artillery-and-military-magic",
+      "related": [
+        "loretician-mage-corps"
+      ],
+      "anchor": "The Mage Corps provides infantry support in place of conventional infantry mortars. The artillery corps is a subdivision of the Mage Corps. Its personnel operate the Empire's artillery equipment, while the Mage Corps also provides magical infantry support. The two responsibilities are distinct.",
+      "insertion": "The [Loretician Mage Corps](/Galatonia/articles/loretician-mage-corps/) encompasses these two distinct military responsibilities under imperial authority. Its professional military functions remain distinct from civilian magical practice.",
+      "renderedPhrases": [
+        "two distinct military responsibilities under imperial authority",
+        "distinct from civilian magical practice"
+      ],
+      "beforeBlob": "c37316f7677bd64768276818ffe493fb2dc6a951",
+      "blob": "f28b98518dd56a07d6daaac2923223ecc4e4c351"
+    }
+  ],
+  "publication": {
+    "codices": 518,
+    "routes": 530,
+    "visualAssets": 0,
+    "dataCharts": 1,
+    "archivalVisualPlacements": 148
+  },
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-le01-6-rendered.py",
+    "scripts/check-le01-6-scope.mjs",
+    "scripts/check-text-only-browser.mjs",
+    "scripts/export-text-only.py",
+    "sources/editorial/le01-6-imperial-defence-and-military-institutions.json",
+    "src/content/articles/imperial-matriarch-of-loreticia.md",
+    "src/content/articles/imperial-subjecthood-in-loreticia.md",
+    "src/content/articles/loretician-aristocracy.md",
+    "src/content/articles/loretician-artillery-and-military-magic.md",
+    "src/content/articles/loretician-empire.md",
+    "src/content/articles/loretician-imperial-council.md",
+    "src/content/articles/loretician-imperial-defence-and-command.md",
+    "src/content/articles/loretician-imperial-government.md",
+    "src/content/articles/loretician-mage-corps.md",
+    "src/content/articles/loretician-magical-industrial-production.md",
+    "src/content/articles/loretician-magical-professions-and-institutions.md",
+    "src/content/articles/loretician-military-institutions.md",
+    "src/content/articles/loretician-military-service-and-support.md"
+  ],
+  "implementationBlobs": {
+    ".github/workflows/pages.yml": "137846c371f14f4defb14a08e59d7d8fb5d82d74",
+    "scripts/check-text-only-browser.mjs": "74570b3f9f439a43de1bfabed9d0e76400c9239b",
+    "scripts/export-text-only.py": "217de22c9fec87f32368960d873a2050992a3bc5",
+    "scripts/check-le01-6-rendered.py": "f9d6641c9ec2027562889ee23a1a757e2d82518c",
+    "scripts/check-le01-6-scope.mjs": "474ec0f6e0b0f229e3bcac5cf5960d6b90a11b53"
+  },
+  "release": {
+    "requiresExactHeadCI": true,
+    "requiresRenderedAcceptance": true,
+    "requiresSeparateAuthorReleaseApproval": true,
+    "productionUnchanged": true,
+    "artworkDeferred": true,
+    "AS10": "closed"
+  },
+  "rejectedCandidates": [
+    {
+      "commit": "148e2ad4ba8b23e4d7dd5313c159fed283686414",
+      "ci": 541,
+      "reason": "Scope script changed characters in pinned LE01.2 reference during count update; corrected with prior exact SHA. No lore changed."
+    },
+    {
+      "commit": "f6c27c0bf9d78938d85d2576d909d4f0e8242047",
+      "ci": 542,
+      "reason": "Rendered phrase extractor invented whitespace between an inline link and following punctuation. Fixed phrase extraction only; full sentence, reciprocal links, strict original rendered paragraph comparison and all previously approved gates retained. All 32 required phrases and links preflighted in 13 local Markdown renders."
+    }
+  ]
+}

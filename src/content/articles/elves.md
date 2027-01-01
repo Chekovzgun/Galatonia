@@ -31,6 +31,8 @@ related:
   - magic-and-mana
   - mana
   - incantation-magic
+  - loretician-magical-professions-and-institutions
+  - religious-life-in-loreticia
 ---
 The **Elves** are one of the five principal peoples of the Known World. They descend from two physically indistinguishable populations brought together by the Amalgamation: Century Elves and Long-Lived Elves. The latter subsequently became known as [High Elves](/Galatonia/articles/high-elves/).
 
@@ -65,6 +67,8 @@ Century Elven magic traditionally employs [spoken incantations](/Galatonia/artic
 Long-Lived Elven traditions emphasise ceremonial druidic rites associated with nature and life, including the manipulation of vegetation and the channelling of life energy.
 
 These historical traditions do not imply that every Elf practises magic or that all Elves possess identical capabilities.
+
+Within [Loretician magical professions and institutions](/Galatonia/articles/loretician-magical-professions-and-institutions/), these ancestral traditions coexist with acquired specialist disciplines. [Religious life in Loreticia](/Galatonia/articles/religious-life-in-loreticia/) likewise distinguishes Elven spiritual traditions from the separate requirements of professional practice.
 
 ## Culture and historical memory
 

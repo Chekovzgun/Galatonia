@@ -17,6 +17,10 @@ related:
   - the-uneasy-peace
   - the-mechanised-arms-race
   - intensification-of-strategic-competition
+  - loretician-commerce-and-labour
+  - loretician-magical-industrial-production
+  - loretician-foreign-policy
+  - loretician-relations-with-gnomish-and-dwarven-civilisations
 ---
 **Continental industrial interdependence** describes the exchange of specialised goods, industrial expertise and commercial services among the distinct civilisations of the Known World.
 
@@ -35,3 +39,8 @@ The [The Mechanised Arms Race](/Galatonia/articles/the-mechanised-arms-race/) in
 ## Contemporary significance
 
 Commercial interdependence does not constitute political integration or an unconditional defence obligation. Specialised industries benefit from exchange even as [The Intensification of Strategic Competition](/Galatonia/articles/intensification-of-strategic-competition/) influences investment and diplomacy. See [The Uneasy Peace](/Galatonia/articles/the-uneasy-peace/) and [The Known World in 1762 A.Di.](/Galatonia/articles/galatonia-in-1762/).
+
+
+[Loretician commerce and labour](/Galatonia/articles/loretician-commerce-and-labour/) participate in this wider exchange, while [Loretician magical-industrial production](/Galatonia/articles/loretician-magical-industrial-production/) draws on Gnomish technical contributions and Dwarven metallurgy alongside its own engineering traditions.
+
+In [Loretician foreign policy](/Galatonia/articles/loretician-foreign-policy/), technical exchange complements the preservation of sovereign independence. The Empire's [relations with Gnomish and Dwarven civilisations](/Galatonia/articles/loretician-relations-with-gnomish-and-dwarven-civilisations/) illustrate how commercial exchange can persist despite historical rivalry and differences in political organisation.

@@ -21,6 +21,7 @@ related:
   - galatonia-in-1762
   - aglecian-mountain-range
   - elven-historical-chronology
+  - loretician-regional-geography
 ---
 The **Direwolf Forests** are a geographical region of the Known World historically associated with the territorial expansion of the Lorelei Conclaves and the subsequent establishment of the Loretician Empire.
 
@@ -62,6 +63,8 @@ The Direwolf Forests are historically significant for their association with thi
 ## Political geography
 
 The Direwolf Forests are historically associated with the northern geographical regions of the Known World and the development of Loretician civilisation.
+
+Within [Loretician regional geography](/Galatonia/articles/loretician-regional-geography/), the forests represent a historical woodland landscape rather than a single constitutional district. Forested terrain influences the distribution and accessibility of settlements.
 
 ## Ecology and inhabitants
 

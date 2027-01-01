@@ -16,6 +16,7 @@ related:
   - religion-and-pantheons
   - master-historical-chronology
   - elven-historical-chronology
+  - religious-life-in-loreticia
 ---
 **World Tree Worship** refers to the spiritual traditions associated with the [World Tree](/Galatonia/articles/world-tree/) and the [High Elves](/Galatonia/articles/high-elves/), descendants of the ancestral Long-Lived Elves.
 
@@ -42,6 +43,8 @@ High Elven druidic traditions employ intricate ceremonial procedures. Ancestral 
 Their established magical effects include the encouragement of rapid tree growth, manipulation of branches and vines, channelling of life energy and accelerated fruit formation. These capabilities illustrate the relationship between ceremonial magic and nature in High Elven culture.
 
 Druidic magic and religious worship are related cultural traditions. The magical effects of druidic rites are distinct from the religious significance of those ceremonies.
+
+Within [religious life in Loreticia](/Galatonia/articles/religious-life-in-loreticia/), World Tree reverence coexists with Gorgonian worship. Neither tradition constitutes a compulsory imperial religion.
 
 ## Longevity and religious significance
 

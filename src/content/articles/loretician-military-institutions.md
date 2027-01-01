@@ -26,16 +26,28 @@ related:
   - trench-warfare-of-the-second-loretician-archon-war
   - war-munition-bloc-intervention
   - origins-of-continental-armoured-warfare
+  - loretician-imperial-government
+  - imperial-matriarch-of-loreticia
+  - loretician-magical-professions-and-institutions
+  - loretician-imperial-defence-and-command
+  - loretician-mage-corps
+  - loretician-military-service-and-support
 ---
 **Loretician military institutions** comprise the armed organisations of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Their distinctive character arises from the integration of magical specialists and magically enhanced equipment into conventional military formations. The Mage Corps occupies a prominent position within this tradition.
 
 The Empire is a predominantly Elven civilisation in which mages are highly respected. Its military development reflects the continued importance of magic as conventional industrial technology developed.
 
+Civilian [Loretician magical professions and institutions](/Galatonia/articles/loretician-magical-professions-and-institutions/) have distinct scholarly, industrial and religious contexts. Civilian magical expertise does not itself establish military membership or authority within the Mage Corps.
+
 ## Institutional origins
 
 The Empire inherited the martial and territorial traditions of the [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/). Its [foundation in 567 A.Di.](/Galatonia/history/#event-092) established a hereditary Imperial Matriarch, while powerful noble houses retained considerable territorial and military influence.
 
+Supreme authority over the imperial military belongs to the [Imperial Matriarch of Loreticia](/Galatonia/articles/imperial-matriarch-of-loreticia/), within the [Loretician Imperial Government](/Galatonia/articles/loretician-imperial-government/). The historical military responsibilities of noble houses coexist with this imperial authority.
+
 The precise contemporary military authority of the noble houses and their relationship to the Mage Corps remain unconfirmed.
+
+The broader system of [imperial defence and command](/Galatonia/articles/loretician-imperial-defence-and-command/) combines professional military appointments with aristocratic service traditions under the supreme authority of the Imperial Matriarch. The [Mage Corps](/Galatonia/articles/loretician-mage-corps/) exercises its military responsibilities within that order. [Military service and support](/Galatonia/articles/loretician-military-service-and-support/) connect the armed institutions with professional participation and industrial sustainment.
 
 ## Mage Corps
 

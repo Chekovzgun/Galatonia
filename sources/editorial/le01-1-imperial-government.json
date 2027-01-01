@@ -1,0 +1,216 @@
+{
+  "stage": "LE01.1 — Imperial Government and Political Philosophy",
+  "option": "C",
+  "status": "author-approved-development-pending-exact-head-and-rendered-acceptance",
+  "authorDecisions": {
+    "politicalSystem": "Composite hereditary imperial monarchy",
+    "eligibility": "Any eligible female Elf of the Imperial House, including ordinary Elves and High Elves",
+    "lumos": "Integrated imperial subjects with professional and civil rights, without equal hereditary aristocratic privileges",
+    "institutions": [
+      "Imperial Matriarch",
+      "Imperial Council",
+      "Imperial Chancery",
+      "Noble Domains",
+      "Imperial Domains"
+    ],
+    "approval": "Consolidated four new codices and five reciprocal revisions approved by author; artwork deferred."
+  },
+  "baseline": {
+    "commit": "64adf9425c3d96b48cc27536932b7ac6e3d94e5d",
+    "tree": "8b6411e5fd6ab7941d3c733d718f48724258951b",
+    "ci": 534,
+    "runId": 51738499851,
+    "production": "76e4e9df626ddb29406bd4154b802deb8c444e4d",
+    "productionCI": 533,
+    "stackedOnDraftPR": 35,
+    "archive": "49d5f89ed95f8ae1dbc41e48986e09860076452a"
+  },
+  "historicalAnchors": [
+    {
+      "event": "event-089",
+      "date": "491–540 A.Di.",
+      "fact": "Lorelei Frontier Campaigns strengthened ruling Matriarchs and military aristocracy."
+    },
+    {
+      "event": "event-092",
+      "date": "567 A.Di.",
+      "fact": "Hereditary imperial foundation and retention of noble territorial and military influence."
+    },
+    {
+      "event": "event-096",
+      "date": "626–685 A.Di.",
+      "fact": "Noble houses consolidated important settlements and World Tree Branches."
+    }
+  ],
+  "deferred": [
+    "Detailed succession and regency",
+    "Named Imperial House members and noble house register",
+    "Detailed civil rights, marriage, ennoblement and political status",
+    "Provincial roster and capital",
+    "Detailed Mage Corps command and noble military responsibilities",
+    "Artwork and cartography"
+  ],
+  "newArticles": [
+    {
+      "id": "loretician-imperial-government",
+      "title": "Loretician Imperial Government",
+      "blob": "be567d179311f7b888d23f49a7c739bfe2208530",
+      "renderedPhrases": [
+        "Hereditary noble authority coexists with permanent central institutions and professional administration.",
+        "Civil and professional standing remains distinct from hereditary aristocratic privilege."
+      ]
+    },
+    {
+      "id": "imperial-matriarch-of-loreticia",
+      "title": "Imperial Matriarch of Loreticia",
+      "blob": "e947777a99f2eaf93d657eae960c3715dbea32a5",
+      "renderedPhrases": [
+        "Any eligible female Elf of the Imperial House may ascend to the throne.",
+        "extended longevity is not a constitutional qualification"
+      ]
+    },
+    {
+      "id": "loretician-imperial-council",
+      "title": "Loretician Imperial Council",
+      "blob": "7d9ee198eafe1a395f36bf662293fd9969be408f",
+      "renderedPhrases": [
+        "final executive authority rests with the Imperial Matriarch",
+        "popular election or guaranteed racial representation"
+      ]
+    },
+    {
+      "id": "loretician-imperial-chancery",
+      "title": "Loretician Imperial Chancery",
+      "blob": "b18007a4b3cc7de90e56935efde08f642500218d",
+      "renderedPhrases": [
+        "Professional appointments are open to qualified imperial subjects",
+        "Imperial treasury"
+      ]
+    }
+  ],
+  "revisions": [
+    {
+      "id": "loretician-empire",
+      "beforeBlob": "56a5c2533cb183a1f836275f0dfc9b64eba28653",
+      "blob": "11904506f799decb0aad6375b2e62db2b6305a76",
+      "anchor": "The Loretician Empire emerged from the matriarchal traditions of the Lorelei Conclaves. Its foundation in 567 A.Di. established a hereditary Imperial Matriarch; powerful noble houses retained considerable territorial and military influence.",
+      "insertion": "The [Loretician Imperial Government](/Galatonia/articles/loretician-imperial-government/) is a composite hereditary imperial monarchy. Sovereignty is vested in the Imperial House and exercised by the [Imperial Matriarch](/Galatonia/articles/imperial-matriarch-of-loreticia/). Hereditary succession is open to any eligible female Elf of the Imperial House, whether High Elven or ordinary Elven. The Matriarch promulgates imperial law, appoints senior officials and exercises supreme executive and military authority.\n\nThe [Imperial Council](/Galatonia/articles/loretician-imperial-council/) advises the sovereign through aristocratic and professional deliberation. The [Imperial Chancery](/Galatonia/articles/loretician-imperial-chancery/) provides permanent central civilian administration. Noble houses administer hereditary domains under imperial law, while Imperial Domains are administered directly. Imperial continuity, hereditary responsibility, martial distinction and professional excellence shape the political traditions of the Empire.",
+      "related": [
+        "loretician-imperial-government",
+        "imperial-matriarch-of-loreticia",
+        "loretician-imperial-council",
+        "loretician-imperial-chancery"
+      ],
+      "renderedPhrases": [
+        "composite hereditary imperial monarchy",
+        "any eligible female Elf of the Imperial House"
+      ]
+    },
+    {
+      "id": "lorelei-conclaves",
+      "beforeBlob": "882e069a74617803c8567e26a475c4e261f7e545",
+      "blob": "d240468d1fc76972cfad413fb651e8e352ce7ea4",
+      "anchor": "This transformation marked the emergence of a hereditary imperial government under the Imperial Matriarch. The [Lorelei Frontier Campaigns](/Galatonia/history/#event-089) into the Direwolf Forests and Aglecian Mountain Range took place in 491–540 A.Di.",
+      "insertion": "The subsequent [Loretician Imperial Government](/Galatonia/articles/loretician-imperial-government/) united the earlier matriarchal communities under the [Imperial Matriarch of Loreticia](/Galatonia/articles/imperial-matriarch-of-loreticia/). Hereditary noble authority continued within the unified imperial order, alongside the central institutions that developed under imperial sovereignty.",
+      "related": [
+        "loretician-imperial-government",
+        "imperial-matriarch-of-loreticia"
+      ],
+      "renderedPhrases": [
+        "Hereditary noble authority continued within the unified imperial order"
+      ]
+    },
+    {
+      "id": "lumos",
+      "beforeBlob": "bb8929392e9ac4e6ced291ec9d14fad65bb5b559",
+      "blob": "17e5135d777e65f571fefd7cf95458654a9ad421",
+      "anchor": "Their political assimilation did not eliminate their distinctive ethnocultural and religious identity.",
+      "insertion": "Within the [Loretician Imperial Government](/Galatonia/articles/loretician-imperial-government/), the Lumos are integrated imperial subjects with recognised civil and professional standing. They may own private property, conduct commerce, pursue education and professional qualifications, practise the Gorgonian faith, seek legal remedies and receive professional honours.\n\nQualified Lumos may serve within the [Imperial Chancery](/Galatonia/articles/loretician-imperial-chancery/) and contribute to the [Imperial Council](/Galatonia/articles/loretician-imperial-council/) in appointed or advisory professional capacities. Civil and professional rights remain distinct from equal hereditary aristocratic privileges.",
+      "related": [
+        "loretician-imperial-government",
+        "loretician-imperial-council",
+        "loretician-imperial-chancery"
+      ],
+      "renderedPhrases": [
+        "recognised civil and professional standing",
+        "equal hereditary aristocratic privileges"
+      ]
+    },
+    {
+      "id": "high-elves",
+      "beforeBlob": "c9b9c2246aeaee5764d4d41cc3b806ddbd788b12",
+      "blob": "6bd8a4522f6869646d14abb3cf6a1f55c3fb3a09",
+      "anchor": "In the contemporary Archon Sphere, a council of matriarchs governs under a presiding High Elven Archon.",
+      "insertion": "The hereditary office of the [Imperial Matriarch of Loreticia](/Galatonia/articles/imperial-matriarch-of-loreticia/) follows a distinct constitutional tradition. Eligible female Elves of its Imperial House may ascend to the throne, whether High Elven or ordinary Elven.",
+      "related": [
+        "imperial-matriarch-of-loreticia"
+      ],
+      "renderedPhrases": [
+        "Eligible female Elves of its Imperial House may ascend to the throne"
+      ]
+    },
+    {
+      "id": "loretician-military-institutions",
+      "beforeBlob": "22da3ffe11c7ac79a7561d806e9daff9787cc139",
+      "blob": "0e309e7a5c49fbc2e2d8d3732352664f2cddf461",
+      "anchor": "The Empire inherited the martial and territorial traditions of the [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/). Its [foundation in 567 A.Di.](/Galatonia/history/#event-092) established a hereditary Imperial Matriarch, while powerful noble houses retained considerable territorial and military influence.",
+      "insertion": "Supreme authority over the imperial military belongs to the [Imperial Matriarch of Loreticia](/Galatonia/articles/imperial-matriarch-of-loreticia/), within the [Loretician Imperial Government](/Galatonia/articles/loretician-imperial-government/). The historical military responsibilities of noble houses coexist with this imperial authority.",
+      "related": [
+        "loretician-imperial-government",
+        "imperial-matriarch-of-loreticia"
+      ],
+      "renderedPhrases": [
+        "Supreme authority over the imperial military belongs to the"
+      ]
+    }
+  ],
+  "publication": {
+    "codices": 502,
+    "routes": 514,
+    "visualAssets": 0,
+    "dataCharts": 1,
+    "captionedVisualPlacements": 0,
+    "archivalCaptionedPlacements": 148,
+    "archivalBinaryAssetsPreserved": true
+  },
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-le01-1-rendered.py",
+    "scripts/check-le01-1-scope.mjs",
+    "scripts/check-text-only-browser.mjs",
+    "scripts/export-text-only.py",
+    "sources/editorial/le01-1-imperial-government.json",
+    "src/content/articles/high-elves.md",
+    "src/content/articles/imperial-matriarch-of-loreticia.md",
+    "src/content/articles/lorelei-conclaves.md",
+    "src/content/articles/loretician-empire.md",
+    "src/content/articles/loretician-imperial-chancery.md",
+    "src/content/articles/loretician-imperial-council.md",
+    "src/content/articles/loretician-imperial-government.md",
+    "src/content/articles/loretician-military-institutions.md",
+    "src/content/articles/lumos.md"
+  ],
+  "implementationBlobs": {
+    "scripts/export-text-only.py": "6110c89126fb5f153b96b4498977a024a1f483c5",
+    "scripts/check-text-only-browser.mjs": "97f394ebc7ed40800f95f7c031f92fb6d880b300",
+    ".github/workflows/pages.yml": "9949a2e0bf17a00c025581eb8a76b68f85d0264b",
+    "scripts/check-le01-1-scope.mjs": "1b5f37d70d25236b34b68e2f8994be9b1556b2fe",
+    "scripts/check-le01-1-rendered.py": "91509b1abe4b013011973500c90f933f6b53df8e"
+  },
+  "release": {
+    "requiresExactHeadCI": true,
+    "requiresRenderedAcceptance": true,
+    "requiresSeparateAuthorReleaseApproval": true,
+    "productionUnchanged": true,
+    "artworkDeferred": true,
+    "AS10": "closed"
+  },
+  "validationHistory": [
+    {
+      "rejectedCommit": "6959d0cdda3f54ec56fdbadd89fa1f428e7295a9",
+      "ci": 535,
+      "runId": 51788099456,
+      "disposition": "Rejected before historical regression checks: new preflight incorrectly required related metadata on legacy navigation-only history-index. Corrected to require byte-identical baseline source and no related field for such legacy guides; all actual links remain subject to reciprocal validation. No lore changed."
+    }
+  ]
+}
