@@ -14,6 +14,7 @@ related:
   - continental-industrial-interdependence
   - intensification-of-strategic-competition
   - regional-security-and-diplomatic-independence
+  - loretician-foreign-policy
 ---
 The **Uneasy Peace** describes the relative political continuity of the Known World from [1761 A.Di.](/Galatonia/history/#event-199) into 1762 A.Di. It is a geopolitical condition rather than an international peace treaty. Independent political authorities remain divided by longstanding rivalries while participating in increasingly interconnected industrial and commercial relationships.
 
@@ -24,6 +25,8 @@ The [The Mechanised Arms Race](/Galatonia/articles/the-mechanised-arms-race/) of
 ## Foundations of relative stability
 
 The costs of the two Loretician–Archon wars, awareness of competing military capabilities and the commercial value of specialised industries contribute to relative stability. [Continental Industrial Interdependence](/Galatonia/articles/continental-industrial-interdependence/) coexists with independent political institutions and geographical specialisation. Mesomaic territorial consolidation and diplomatic arrangements between individual governments and autonomous communities also shape regional relations.
+
+[Loretician foreign policy](/Galatonia/articles/loretician-foreign-policy/) combines the preservation of imperial sovereignty with continued diplomatic and commercial engagement. The Empire's participation in the Uneasy Peace does not constitute ideological convergence with the Archon Sphere.
 
 ## Unresolved tensions
 

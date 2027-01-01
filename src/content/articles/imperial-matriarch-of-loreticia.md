@@ -21,6 +21,8 @@ related:
   - loretician-imperial-house
   - loretician-imperial-succession-and-regency
   - loretician-imperial-defence-and-command
+  - loretician-foreign-policy
+  - loretician-diplomatic-institutions
 ---
 The **Imperial Matriarch of Loreticia** is the hereditary sovereign of the [Loretician Empire](/Galatonia/articles/loretician-empire/) and the supreme executive authority within its political order. The office embodies the unity of the Imperial House and the territories of the Empire.
 
@@ -37,6 +39,8 @@ Within the [Imperial House](/Galatonia/articles/loretician-imperial-house/), the
 ## Imperial authority
 
 The Matriarch promulgates imperial laws and appoints senior imperial officials. She convenes the [Imperial Council](/Galatonia/articles/loretician-imperial-council/), directs foreign policy, recognises hereditary titles and territorial privileges, and resolves disputes between noble houses.
+
+The direction of [Loretician foreign policy](/Galatonia/articles/loretician-foreign-policy/) is a prerogative of the Imperial Matriarch. The responsibilities of the [diplomatic institutions](/Galatonia/articles/loretician-diplomatic-institutions/) distinguish the sovereign's authority from consultative advice and administrative implementation.
 
 The Matriarch exercises supreme authority over the [imperial military](/Galatonia/articles/loretician-military-institutions/). The distribution of professional responsibilities within military institutions forms part of their respective organisation.
 

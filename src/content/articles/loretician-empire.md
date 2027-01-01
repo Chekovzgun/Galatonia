@@ -78,6 +78,9 @@ related:
   - loretician-imperial-defence-and-command
   - loretician-mage-corps
   - loretician-military-service-and-support
+  - loretician-foreign-policy
+  - loretician-diplomatic-institutions
+  - loretician-relations-with-gnomish-and-dwarven-civilisations
 ---
 The **Loretician Empire** is a predominantly Elven imperial state in the northern regions of the Known World. Descended from the matriarchal [Lorelei Conclaves](/Galatonia/articles/lorelei-conclaves/), it was [established in 567 A.Di.](/Galatonia/history/#event-092) under a hereditary Imperial Matriarch. Its noble houses retain considerable territorial and military influence.
 
@@ -190,6 +193,8 @@ Its applications include specialised magical ammunition and detection systems th
 A significant non-military example is [Mana Density Mapping](/Galatonia/articles/mana-density-mapping/), a geographical surveying technique that uses Formulaic Magic to collect information about environmental mana and an Aux Computer to interpret it. The technique was later adapted for military detection, illustrating how expertise developed for surveying could acquire a different application.
 
 ## International relations
+
+[Loretician foreign policy](/Galatonia/articles/loretician-foreign-policy/) combines imperial sovereignty and prestige with strategic independence and practical cooperation. [Loretician diplomatic institutions](/Galatonia/articles/loretician-diplomatic-institutions/) conduct external affairs under the sovereign's authority. The Empire's rivalry with the Archon Sphere and its [relations with Gnomish and Dwarven civilisations](/Galatonia/articles/loretician-relations-with-gnomish-and-dwarven-civilisations/) represent distinct relationships within this wider order.
 
 ### Archon Sphere
 

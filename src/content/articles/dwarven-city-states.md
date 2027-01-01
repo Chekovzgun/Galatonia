@@ -51,6 +51,7 @@ related:
   - contemporary-geopolitics-of-the-known-world
   - continental-industrial-interdependence
   - regional-security-and-diplomatic-independence
+  - loretician-relations-with-gnomish-and-dwarven-civilisations
 ---
 The **Dwarven City-States** are independent, predominantly subterranean political communities whose origins lie in the Great Dwarven Diaspora following the Amalgamation. Their cities developed from isolated settlements whose survival depended upon collective effort, shared resources and the knowledge of their inhabitants. Local Councils of Elders govern individual communities, while the Council of City Elders addresses matters of common concern.
 
@@ -247,6 +248,8 @@ These relationships formed part of their wider commercial and diplomatic interac
 The raiding culture of the Lorelei Conclaves historically conflicted with Dwarven communal values.
 
 Consequently, Dwarven communities generally preferred establishing relationships with other Elven societies.
+
+[Relations with the Loretician Empire](/Galatonia/articles/loretician-relations-with-gnomish-and-dwarven-civilisations/) nevertheless include selective industrial and metallurgical exchange. Commercial dealings with independent Dwarven cities do not imply a unified Dwarven foreign policy.
 
 ### Gnomish civilisation
 

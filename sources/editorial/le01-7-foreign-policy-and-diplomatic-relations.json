@@ -1,0 +1,286 @@
+{
+  "stage": "LE01.7 — Foreign Policy and Diplomatic Relations",
+  "option": "C — imperial pragmatism",
+  "status": "canonised in development; acceptance requires exact-head CI and rendered evidence",
+  "authorDecisions": {
+    "approval": "Author said Go after consolidated Option C proposal.",
+    "principles": "Imperial sovereignty under the Matriarch; imperial prestige grounded in historical continuity, magical scholarship and aristocratic traditions; strategic independence; pragmatic commercial and technological cooperation.",
+    "institutions": "Matriarch directs foreign policy, Council advises, Chancery administers diplomatic relations; qualified professional participation distinct from hereditary power.",
+    "relations": "Strategic rivalry and selective commerce with the Sphere; competition and technical exchange with autonomous Gnomish communities; pragmatic industrial exchange with independent Dwarven cities. No invented alliances or treaties; differentiated engagement with other civilisations."
+  },
+  "baseline": {
+    "commit": "42bc1bec4b3104b26cbf814dd52c32cb1a199f90",
+    "tree": "d009239c3112721c3d30e7790338b6f113ab13fc",
+    "ci": 543,
+    "acceptanceComment": 8273584011,
+    "production": "76e4e9df626ddb29406bd4154b802deb8c444e4d",
+    "acceptedCodices": 518,
+    "acceptedRoutes": 530
+  },
+  "deferred": [
+    "Named diplomatic offices and missions, individual diplomats, specific treaties and unestablished relationships, artwork"
+  ],
+  "newArticles": [
+    {
+      "id": "loretician-foreign-policy",
+      "section": "organisations",
+      "related": [
+        "loretician-empire",
+        "loretician-imperial-government",
+        "imperial-matriarch-of-loreticia",
+        "loretician-imperial-council",
+        "archon-loretician-relations",
+        "continental-industrial-interdependence",
+        "the-uneasy-peace",
+        "loretician-diplomatic-institutions",
+        "loretician-relations-with-gnomish-and-dwarven-civilisations"
+      ],
+      "renderedPhrases": [
+        "External relations are the constitutional prerogative of the Imperial Matriarch.",
+        "Diplomatic engagement does not require political or ideological convergence.",
+        "Commercial engagement does not itself establish a common foreign policy",
+        "Loretician diplomacy combines the preservation of imperial sovereignty with selective cooperation."
+      ],
+      "blob": "10cd3bf1b671d749e505ebe4940e7a0a29eaec80"
+    },
+    {
+      "id": "loretician-diplomatic-institutions",
+      "section": "organisations",
+      "related": [
+        "loretician-empire",
+        "loretician-imperial-government",
+        "imperial-matriarch-of-loreticia",
+        "loretician-imperial-council",
+        "loretician-imperial-chancery",
+        "archon-loretician-relations",
+        "loretician-foreign-policy",
+        "loretician-relations-with-gnomish-and-dwarven-civilisations"
+      ],
+      "renderedPhrases": [
+        "The Council’s diplomatic advice does not constitute independent executive authority.",
+        "The Chancery maintains official correspondence and administrative continuity",
+        "Qualified imperial subjects, including Lumos subjects, may contribute through professional administrative responsibilities.",
+        "Agreement with a particular counterpart does not necessarily establish authority over all communities"
+      ],
+      "blob": "971f2fa06cf533d948f6209f2680c1b03c938305"
+    },
+    {
+      "id": "loretician-relations-with-gnomish-and-dwarven-civilisations",
+      "section": "organisations",
+      "related": [
+        "loretician-empire",
+        "cradle-parliament",
+        "dwarven-city-states",
+        "continental-industrial-interdependence",
+        "loretician-foreign-policy",
+        "loretician-diplomatic-institutions"
+      ],
+      "renderedPhrases": [
+        "The Bushfire War of 1471–1476 A.Di. concluded with Loretician withdrawal from contested Gnomish territories",
+        "agreements with particular Gnomish participants bind every community.",
+        "Commercial relations with individual Dwarven cities do not constitute relations with a unified Dwarven state.",
+        "commercial and technical cooperation remains distinct from ideological alignment"
+      ],
+      "blob": "096a31a45d7991a81559b6d469e38c66eae87eda"
+    }
+  ],
+  "revisions": [
+    {
+      "id": "loretician-empire",
+      "related": [
+        "loretician-foreign-policy",
+        "loretician-diplomatic-institutions",
+        "loretician-relations-with-gnomish-and-dwarven-civilisations"
+      ],
+      "anchor": "## International relations",
+      "insertion": "[Loretician foreign policy](/Galatonia/articles/loretician-foreign-policy/) combines imperial sovereignty and prestige with strategic independence and practical cooperation. [Loretician diplomatic institutions](/Galatonia/articles/loretician-diplomatic-institutions/) conduct external affairs under the sovereign's authority. The Empire's rivalry with the Archon Sphere and its [relations with Gnomish and Dwarven civilisations](/Galatonia/articles/loretician-relations-with-gnomish-and-dwarven-civilisations/) represent distinct relationships within this wider order.",
+      "renderedPhrases": [
+        "imperial sovereignty and prestige with strategic independence and practical cooperation",
+        "distinct relationships within this wider order"
+      ],
+      "beforeBlob": "d4707a099fec85cf77eff87f7184c14e2570df2a",
+      "blob": "0a6c69eff2f8bf85125b708329a68eb4c1b8b3d7"
+    },
+    {
+      "id": "loretician-imperial-government",
+      "related": [
+        "loretician-foreign-policy",
+        "loretician-diplomatic-institutions"
+      ],
+      "anchor": "The Matriarch promulgates imperial law, appoints senior officials, convenes the Council, conducts external relations and exercises supreme authority over the imperial military. The Council advises the sovereign; the Chancery administers imperial policy.",
+      "insertion": "The direction of [Loretician foreign policy](/Galatonia/articles/loretician-foreign-policy/) falls within the sovereign's executive authority. The [diplomatic institutions](/Galatonia/articles/loretician-diplomatic-institutions/) combine sovereign direction, advisory deliberation and permanent civilian administration.",
+      "renderedPhrases": [
+        "falls within the sovereign’s executive authority",
+        "sovereign direction, advisory deliberation and permanent civilian administration"
+      ],
+      "beforeBlob": "4986fc67771d537f0c0b97337c50112109a09b8c",
+      "blob": "8984579e98e7ba4bcbd1d0e8d4abe1a3637764f4"
+    },
+    {
+      "id": "imperial-matriarch-of-loreticia",
+      "related": [
+        "loretician-foreign-policy",
+        "loretician-diplomatic-institutions"
+      ],
+      "anchor": "The Matriarch promulgates imperial laws and appoints senior imperial officials. She convenes the [Imperial Council](/Galatonia/articles/loretician-imperial-council/), directs foreign policy, recognises hereditary titles and territorial privileges, and resolves disputes between noble houses.",
+      "insertion": "The direction of [Loretician foreign policy](/Galatonia/articles/loretician-foreign-policy/) is a prerogative of the Imperial Matriarch. The responsibilities of the [diplomatic institutions](/Galatonia/articles/loretician-diplomatic-institutions/) distinguish the sovereign's authority from consultative advice and administrative implementation.",
+      "renderedPhrases": [
+        "is a prerogative of the Imperial Matriarch.",
+        "consultative advice and administrative implementation"
+      ],
+      "beforeBlob": "1d556c753ee6822f08db4d672637cfa4878d2b2b",
+      "blob": "64be36ddbb8bdc8be3dd7297334d70b66d52e8fa"
+    },
+    {
+      "id": "loretician-imperial-council",
+      "related": [
+        "loretician-foreign-policy",
+        "loretician-diplomatic-institutions"
+      ],
+      "anchor": "The Council provides a forum for deliberation and mediation; final executive authority rests with the Imperial Matriarch. Its membership derives from aristocratic representation and imperial appointment rather than popular election or guaranteed racial representation.",
+      "insertion": "In matters of [Loretician foreign policy](/Galatonia/articles/loretician-foreign-policy/), the Council provides advice to the sovereign. Its position within the [diplomatic institutions](/Galatonia/articles/loretician-diplomatic-institutions/) does not confer independent executive authority over external relations.",
+      "renderedPhrases": [
+        "provides advice to the sovereign.",
+        "does not confer independent executive authority over external relations."
+      ],
+      "beforeBlob": "6ea9d30fdb669593afea551aaf065d96a7101468",
+      "blob": "04bdf4bc0cba2e758e255c69c8d247aedb1674e0"
+    },
+    {
+      "id": "loretician-imperial-chancery",
+      "related": [
+        "loretician-diplomatic-institutions"
+      ],
+      "anchor": "The Chancery maintains the continuity of central civilian administration. Its officials coordinate with hereditary territorial authorities in the Noble Domains and administer directly governed Imperial Domains on behalf of the sovereign.",
+      "insertion": "Within the [Loretician diplomatic institutions](/Galatonia/articles/loretician-diplomatic-institutions/), the Chancery administers authorised external relations and maintains official correspondence. Its administrative role remains distinct from the Imperial Matriarch's direction of foreign policy.",
+      "renderedPhrases": [
+        "administers authorised external relations and maintains official correspondence.",
+        "administrative role remains distinct"
+      ],
+      "beforeBlob": "c5276d3b007527eeeead3458e545f546b2072226",
+      "blob": "cfb5f0ac2965790443fe7773d4c6026efc6e9263"
+    },
+    {
+      "id": "archon-loretician-relations",
+      "related": [
+        "loretician-foreign-policy",
+        "loretician-diplomatic-institutions"
+      ],
+      "anchor": "The rivalry shapes the [foreign relations of the Archon Sphere](/Galatonia/articles/foreign-relations-of-the-archon-sphere/), its [foreign policy](/Galatonia/articles/archonian-foreign-policy/) and its [strategic interests](/Galatonia/articles/archonian-strategic-interests/). The [Archonian Diplomatic Service](/Galatonia/articles/archonian-diplomatic-service/) conducts professional engagement with the Empire within the established authority of Foreign Affairs. Diplomatic communication provides a means of managing disagreements without requiring political convergence.",
+      "insertion": "The Empire conducts its external relations through its own [foreign policy](/Galatonia/articles/loretician-foreign-policy/) and [diplomatic institutions](/Galatonia/articles/loretician-diplomatic-institutions/), under sovereign imperial authority. Diplomatic engagement between the two states does not require either to adopt the other's constitutional order.",
+      "renderedPhrases": [
+        "under sovereign imperial authority.",
+        "does not require either to adopt the other’s constitutional order."
+      ],
+      "beforeBlob": "1108f49b9247a109ab55734022359a88e0adcf0b",
+      "blob": "16b38b29aad96408bb6b67ef648801c994f14e54"
+    },
+    {
+      "id": "cradle-parliament",
+      "related": [
+        "loretician-relations-with-gnomish-and-dwarven-civilisations"
+      ],
+      "anchor": "Diplomatic agreements involving particular Gnomish blocs or communities are not necessarily binding upon every Gnome or settlement within the Cradle.",
+      "insertion": "In [relations with the Loretician Empire](/Galatonia/articles/loretician-relations-with-gnomish-and-dwarven-civilisations/), historical competition and technical exchange coexist. The autonomy of Gnomish communities remains distinct from the Empire's hereditary sovereign administration.",
+      "renderedPhrases": [
+        "historical competition and technical exchange coexist.",
+        "autonomy of Gnomish communities remains distinct"
+      ],
+      "beforeBlob": "9766d67b193df6e8a2503076d0c9fdc5be26698d",
+      "blob": "7364e53dc495ae8eb0cfca89c6a279b1f762dba5"
+    },
+    {
+      "id": "dwarven-city-states",
+      "related": [
+        "loretician-relations-with-gnomish-and-dwarven-civilisations"
+      ],
+      "anchor": "Consequently, Dwarven communities generally preferred establishing relationships with other Elven societies.",
+      "insertion": "[Relations with the Loretician Empire](/Galatonia/articles/loretician-relations-with-gnomish-and-dwarven-civilisations/) nevertheless include selective industrial and metallurgical exchange. Commercial dealings with independent Dwarven cities do not imply a unified Dwarven foreign policy.",
+      "renderedPhrases": [
+        "selective industrial and metallurgical exchange.",
+        "do not imply a unified Dwarven foreign policy."
+      ],
+      "beforeBlob": "60d0d0d803d204cd00124cc0a0d6cd5c6459b584",
+      "blob": "afa6b82845454965f99bc0eb19f30d292245e0fa"
+    },
+    {
+      "id": "continental-industrial-interdependence",
+      "related": [
+        "loretician-foreign-policy",
+        "loretician-relations-with-gnomish-and-dwarven-civilisations"
+      ],
+      "anchor": "[Loretician commerce and labour](/Galatonia/articles/loretician-commerce-and-labour/) participate in this wider exchange, while [Loretician magical-industrial production](/Galatonia/articles/loretician-magical-industrial-production/) draws on Gnomish technical contributions and Dwarven metallurgy alongside its own engineering traditions.",
+      "insertion": "In [Loretician foreign policy](/Galatonia/articles/loretician-foreign-policy/), technical exchange complements the preservation of sovereign independence. The Empire's [relations with Gnomish and Dwarven civilisations](/Galatonia/articles/loretician-relations-with-gnomish-and-dwarven-civilisations/) illustrate how commercial exchange can persist despite historical rivalry and differences in political organisation.",
+      "renderedPhrases": [
+        "technical exchange complements the preservation of sovereign independence.",
+        "commercial exchange can persist despite historical rivalry"
+      ],
+      "beforeBlob": "6d18bde1ad97a60003e78765d461c3ce133cb4d3",
+      "blob": "92e424d5b4917480c89cfee67b16fdf7f92602a0"
+    },
+    {
+      "id": "the-uneasy-peace",
+      "related": [
+        "loretician-foreign-policy"
+      ],
+      "anchor": "The costs of the two Loretician–Archon wars, awareness of competing military capabilities and the commercial value of specialised industries contribute to relative stability. [Continental Industrial Interdependence](/Galatonia/articles/continental-industrial-interdependence/) coexists with independent political institutions and geographical specialisation. Mesomaic territorial consolidation and diplomatic arrangements between individual governments and autonomous communities also shape regional relations.",
+      "insertion": "[Loretician foreign policy](/Galatonia/articles/loretician-foreign-policy/) combines the preservation of imperial sovereignty with continued diplomatic and commercial engagement. The Empire's participation in the Uneasy Peace does not constitute ideological convergence with the Archon Sphere.",
+      "renderedPhrases": [
+        "continued diplomatic and commercial engagement.",
+        "does not constitute ideological convergence with the Archon Sphere."
+      ],
+      "beforeBlob": "ca16d8424650c45a704447f05949a7854769f17d",
+      "blob": "2051fd3fa606c5f36804e420897f1506d1cdd275"
+    }
+  ],
+  "publication": {
+    "codices": 521,
+    "routes": 533,
+    "visualAssets": 0,
+    "dataCharts": 1,
+    "archivalVisualPlacements": 148
+  },
+  "allowedPaths": [
+    ".github/workflows/pages.yml",
+    "scripts/check-le01-7-rendered.py",
+    "scripts/check-le01-7-scope.mjs",
+    "scripts/check-text-only-browser.mjs",
+    "scripts/export-text-only.py",
+    "sources/editorial/le01-7-foreign-policy-and-diplomatic-relations.json",
+    "src/content/articles/archon-loretician-relations.md",
+    "src/content/articles/continental-industrial-interdependence.md",
+    "src/content/articles/cradle-parliament.md",
+    "src/content/articles/dwarven-city-states.md",
+    "src/content/articles/imperial-matriarch-of-loreticia.md",
+    "src/content/articles/loretician-diplomatic-institutions.md",
+    "src/content/articles/loretician-empire.md",
+    "src/content/articles/loretician-foreign-policy.md",
+    "src/content/articles/loretician-imperial-chancery.md",
+    "src/content/articles/loretician-imperial-council.md",
+    "src/content/articles/loretician-imperial-government.md",
+    "src/content/articles/loretician-relations-with-gnomish-and-dwarven-civilisations.md",
+    "src/content/articles/the-uneasy-peace.md"
+  ],
+  "implementationBlobs": {
+    ".github/workflows/pages.yml": "29f618b10930a1817c7f9b309e38c9ac6c14470e",
+    "scripts/check-text-only-browser.mjs": "b32c009fb8792b10aa50143ee2826323d9fc095e",
+    "scripts/export-text-only.py": "19f88ea94283fe892c8aecbcf6eaf4f14dbc62d1",
+    "scripts/check-le01-7-rendered.py": "a3e81f6b87d3252134215f0ad1345313bffd7ddd",
+    "scripts/check-le01-7-scope.mjs": "24dcc92e5c4aff26ff8c8b00a088a64167bdbf80"
+  },
+  "release": {
+    "requiresExactHeadCI": true,
+    "requiresRenderedAcceptance": true,
+    "requiresSeparateAuthorReleaseApproval": true,
+    "productionUnchanged": true,
+    "artworkDeferred": true,
+    "AS10": "closed"
+  },
+  "rejectedCandidates": [
+    {
+      "commit": "93bf726fa5eb378f3fd5f80e807c8cbedd3ea693",
+      "ci": 544,
+      "reason": "Rendered phrase expectation used straight apostrophes where the Astro Markdown processor produces typographic apostrophes. Corrected only three rendered expectations to their exact typographic forms, retaining complete sentences, all 32 phrases and all reciprocal links. All article and validation script blobs unchanged."
+    }
+  ]
+}

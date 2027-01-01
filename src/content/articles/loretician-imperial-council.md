@@ -18,6 +18,8 @@ related:
   - lumos
   - loretician-imperial-succession-and-regency
   - loretician-imperial-defence-and-command
+  - loretician-foreign-policy
+  - loretician-diplomatic-institutions
 ---
 The **Loretician Imperial Council** is the principal deliberative and advisory institution of the [Loretician Empire](/Galatonia/articles/loretician-empire/). Convened by the [Imperial Matriarch](/Galatonia/articles/imperial-matriarch-of-loreticia/), it brings the territorial influence of the aristocracy into consultation with the professional institutions of imperial government.
 
@@ -38,6 +40,8 @@ Professional expertise and aristocratic standing provide distinct grounds for pa
 | Industrial development | Coordination of major industrial and infrastructure programmes |
 
 The Council provides a forum for deliberation and mediation; final executive authority rests with the Imperial Matriarch. Its membership derives from aristocratic representation and imperial appointment rather than popular election or guaranteed racial representation.
+
+In matters of [Loretician foreign policy](/Galatonia/articles/loretician-foreign-policy/), the Council provides advice to the sovereign. Its position within the [diplomatic institutions](/Galatonia/articles/loretician-diplomatic-institutions/) does not confer independent executive authority over external relations.
 
 In matters of [imperial defence and command](/Galatonia/articles/loretician-imperial-defence-and-command/), the Council advises the sovereign and draws upon established sources of professional and aristocratic expertise. It does not independently exercise military command.
 

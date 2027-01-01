@@ -45,6 +45,7 @@ related:
   - continental-industrial-interdependence
   - intensification-of-strategic-competition
   - regional-security-and-diplomatic-independence
+  - loretician-relations-with-gnomish-and-dwarven-civilisations
 ---
 The **Cradle Parliament** is the principal representative and deliberative institution of Gnomish civilisation, centred upon the mountainous [Cradle](/Galatonia/articles/the-cradle/) east of the Archon Sphere. It developed from voluntary consultations between individual Gnomes, professional unions and political parties, becoming institutionalised between 400 and 480 A.Di. Its specialist blocs bring together parties possessing complementary expertise.
 
@@ -179,6 +180,8 @@ Diplomatic representation depends upon the matter under consideration.
 A military matter may involve representatives associated with the War Bloc, whereas commercial negotiations may require representatives possessing economic or entrepreneurial expertise.
 
 Diplomatic agreements involving particular Gnomish blocs or communities are not necessarily binding upon every Gnome or settlement within the Cradle.
+
+In [relations with the Loretician Empire](/Galatonia/articles/loretician-relations-with-gnomish-and-dwarven-civilisations/), historical competition and technical exchange coexist. The autonomy of Gnomish communities remains distinct from the Empire's hereditary sovereign administration.
 
 The precise scope of representation depends upon the parties concerned and the nature of the agreement.
 
